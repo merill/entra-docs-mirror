@@ -33,13 +33,11 @@ monikers: []
 item_type: Content
 source_path: docs/global-secure-access/tutorial-private-access-intelligent-local-access.md
 cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
+- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
 - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d5321f31-a36c-484d-a808-69f9088f4f84
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
 spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
 - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6032d191-3b2e-4df1-9108-c955546973aa
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
 platformId: 2e4ea89b-a8aa-dfd0-7e23-1605c1792588
 ---
 
@@ -66,7 +64,7 @@ Detection is based on DNS probe logic (server + FQDN + expected resolution resul
 
 Even if the user is on the corporate network and ILA takes effect, Conditional Access policies for Private Access applications will still apply. This gives you a dual benefit: Zero Trust access continuity for remote users and improved performance for in-office users.
 
-### Step 1: Create a Private Network with ILA configuration
+### Step 1: Create a Private Network
 
 To enable Intelligent Local Access, you need to create a Private Network that defines how the Global Secure Access client identifies it is on the corporate network.
 
@@ -90,7 +88,15 @@ Tip
 
 You can create multiple Private Networks with different target resources to control which applications use Intelligent Local Access on which networks based on your organization's requirements.
 
-### Step 2: Verify ILA flow on the client
+### Step 2: Verify Private Network connectivity
+
+The GSA client will indicate if it is currently connected to a configured private network.
+
+1. On your Windows device, click the GSA client icon from the system tray.
+2. On the **Connections** tab verify you see **Connected to a private network**.
+3. Click on **Connected to a private network** to view the list of which private networks the GSA client is connected to.
+
+### Step 3: Validate Intelligent Local Access traffic flow
 
 To verify that Intelligent Local Access is working correctly, use the **Advanced Diagnostics** tool in the **Global Secure Access** client.
 

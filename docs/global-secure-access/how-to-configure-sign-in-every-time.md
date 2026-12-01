@@ -12,8 +12,8 @@ ms.service: global-secure-access
 manager: dougeby
 description: Configure, test, and deploy sign-in every time for selected Microsoft Entra Private Access apps with one Conditional Access policy and an enforced pilot.
 ms.topic: how-to
-ms.date: 2026-11-02T00:00:00.0000000Z
-ms.custom: msecd-doc-authoring-1026
+ms.date: 2026-11-30T00:00:00.0000000Z
+ms.custom: msecd-doc-authoring-1032
 ai-usage: ai-generated
 locale: en-us
 document_id: f5f1a31c-e674-4cae-e209-80445141ec77
@@ -109,7 +109,7 @@ Don't apply **Every time strict (preview)** to Office 365 applications or broadl
 
 Important
 
-Select **Every time strict (preview)**. The **Every time** option does not apply to Global Secure Access private applications.
+Select **Every time strict (preview)** for Global Secure Access private applications. The **Every time strict (preview)** control supports the 5-minute enforcement in Global Secure Access. The **Every time** option only works when access tokens expire, which would mean that the user will be re-authenticated only once every 60-90 minutes, upon expiration of the access token.
 
 ## Test with an enforced pilot
 

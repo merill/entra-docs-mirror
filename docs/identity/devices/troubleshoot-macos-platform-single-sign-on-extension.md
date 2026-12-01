@@ -13,7 +13,7 @@ ms.subservice: devices
 manager: pmwongera
 description: Identify and resolve known issues with macOS Platform single sign-on (PSSO).
 ms.topic: troubleshooting
-ms.date: 2026-11-04T00:00:00.0000000Z
+ms.date: 2026-11-30T00:00:00.0000000Z
 ai-usage: ai-assisted
 ms.reviewer: brianmel, miepping
 locale: en-us
@@ -32,12 +32,12 @@ monikers: []
 item_type: Content
 source_path: docs/identity/devices/troubleshoot-macos-platform-single-sign-on-extension.md
 cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
 - https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
+- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
 - https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
 spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
 - https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
+- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
 - https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
 platformId: 6219b68f-5f0a-07cf-79a9-8ec01ddceeb7
 ---
@@ -219,7 +219,9 @@ Because Secure Enclave keys are protected by your local account password, passwo
 
 On a Mac registered with Platform SSO, apps might show sign-in errors such as `4ut1e`, `-42008`, or "Failed to sign the request" after you wake or unlock the device. This can happen when token requests start before macOS unlocks the user's cryptographic keys, causing token decryption or request signing to fail. These errors can also have other causes.
 
-On macOS 14 or later, enable **Use Shared Device Keys** in the Platform SSO configuration to help prevent this issue. This setting makes device authentication keys available before the user unlocks the device. For configuration details, see [Configure Platform SSO in Intune](/en-us/intune/device-configuration/settings-catalog/configure-platform-sso-macos#step-2---create-the-platform-sso-policy-in-intune).
+On macOS 14 or later, **Use Shared Device Keys** in the Platform SSO configuration can help prevent these app sign-in errors. Enable it only on Macs that don't rely on on-premises Active Directory (AD) for sign-in at the macOS login window. This setting makes device authentication keys available before the user unlocks the device. For configuration details, see [Configure Platform SSO in Intune](/en-us/intune/device-configuration/settings-catalog/configure-platform-sso-macos#step-2---create-the-platform-sso-policy-in-intune).
+
+On AD-bound Macs that require AD sign-in at the login window, leave the setting disabled. Enabling it can block first-time AD sign-in and mobile account creation. Users might also lose administrator rights granted through AD groups. To work around the app sign-in error without changing the setting, unlock the Mac and try signing in to the app again.
 
 Important
 

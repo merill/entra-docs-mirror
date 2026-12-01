@@ -33,13 +33,11 @@ monikers: []
 item_type: Content
 source_path: docs/global-secure-access/tutorial-private-access-enable-traffic-forwarding.md
 cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
 - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d5321f31-a36c-484d-a808-69f9088f4f84
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
+- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
 spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
 - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6032d191-3b2e-4df1-9108-c955546973aa
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
 platformId: 7c750291-6093-892e-60f8-0c5371e25bc7
 ---
 
@@ -72,22 +70,22 @@ Enabling the forwarding profile alone doesn't grant access to every private reso
 
 1. Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com/) as a **Global Secure Access Administrator**.
 2. Browse to **Global Secure Access &gt; Connect &gt; Traffic forwarding**.
-3. Enable the **Private Access profile** by selecting the checkbox.
+3. If the banner **Traffic Forwarding Profiles v2 is here** is visible, select **Switch to v2** then click **Okay** to confirm.
+4. Select **Private access traffic forwarding profile**.
+5. Set **Status** to **Enable** and click **Save**.
 
 ### Step 2: Assign users and groups
 
-1. On the **Traffic forwarding** page, locate the **Private access profile** section.
-2. Under **User and group assignments**, select **View**.
-3. Under **Assigned**, select **0 users, 0 groups assigned**.
-4. Select **Add user/group**.
-5. Search for and select the users or groups you want to include.
-6. Select **Assign**.
+1. Continuing on the **Edit Private access traffic forwarding profile** page, select **Assignments**.
+2. Next to **User and device assignments**, select **View**.
+3. Select **Selected users and devices** then click **Okay**.
+4. Select **0 users, 0 groups, 0 devices assigned**.
+5. Search for and select the users or groups you want to include, then click **Select**.
+6. Click **Save**.
 
 Note
 
 For POC testing, consider creating a dedicated security group containing only your test users.
-
-![Screenshot showing the Private Access traffic forwarding profile assignment page.](media/tutorial-private-access-enable-traffic-forwarding/enable-private-access-profile.png)
 
 Note
 

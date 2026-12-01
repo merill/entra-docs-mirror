@@ -33,13 +33,13 @@ monikers: []
 item_type: Content
 source_path: docs/global-secure-access/tutorial-private-access-connector-setup.md
 cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
 - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d5321f31-a36c-484d-a808-69f9088f4f84
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
+- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
+- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
 spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
 - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6032d191-3b2e-4df1-9108-c955546973aa
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
+- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
 platformId: 05783d2f-4630-c4bd-5396-cd0f9b189d8e
 ---
 
@@ -61,7 +61,7 @@ This video covers most steps across the Private Access tutorials including conne
 
 ## Background
 
-Before enabling Microsoft Entra Private Access policies, you should validate your test environment and deploy at least one Private Network Connector. The connector is the outbound bridge between Microsoft's service edge and your internal resources.
+Before configuring any Microsoft Entra Private Access applications, you should validate your test environment meets the prerequisites and deploy at least one Private Network Connector. The connector is the bridge between Microsoft's service edge and your internal resources and uses only outbound connectivity from your internal network.
 
 ## Key concepts
 
@@ -90,15 +90,10 @@ You need both components before proceeding: (1) a connector server and (2) at le
 3. Select **Download connector service**.
 4. Copy the downloaded package to your connector server (if you didn't download it directly).
 5. On the connector server, run the installer with local administrator privileges.
-6. Complete sign-in when prompted using an account with the Global Admin role.
-
-Note
-
-You only need Global Admin to register the first Private Network Connector in a tenant. Subsequent connector registrations can be done with the Application Admin role.
-
-1. Wait for installation and registration to complete.
-2. Run the Connector Diagnostics to verify proper connectivity and function.
-    - Default location is `C:/Program Files/Microsoft Entra Private Network Connector/ConnectorDiagnosticsTool.exe`.
+6. Complete sign-in when prompted using an account with the Application Admin role.
+7. Wait for installation and registration to complete.
+8. Run the Connector Diagnostics to verify proper connectivity and function.
+    - You can launch of the Connector Diagnostics from the system tray or directly from `C:/Program Files/Microsoft Entra Private Network Connector/ConnectorDiagnosticsTool.exe`.
 
 ![Screenshot that shows connector health check results with successful connectivity.](media/tutorial-private-access-connector-setup/connector-health-check.png)
 
@@ -106,7 +101,7 @@ You only need Global Admin to register the first Private Network Connector in a 
 
 1. Return to **Global Secure Access** &gt; **Connect** &gt; **Connectors and sensors**.
 2. Confirm your newly installed connector appears in the connector list.
-3. Verify connector health/status shows as **Active**.
+3. Verify connector status shows as **Active**.
 4. Open the connector details and confirm key metadata such as:
     - Machine Name
     - External IP

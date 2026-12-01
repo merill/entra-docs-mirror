@@ -33,13 +33,11 @@ monikers: []
 item_type: Content
 source_path: docs/global-secure-access/tutorial-internet-access-enable-traffic-forwarding.md
 cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
+- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/05a837ba-792f-460a-9e68-3842c0ffd1c0
+- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
 spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
+- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6640a16a-1cc5-458f-8945-86702f70af60
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
 platformId: 0c5ddb80-bc45-11aa-c311-411bb75aa88d
 ---
 
@@ -70,7 +68,9 @@ When you enable the Internet Access profile, the GSA client intercepts outbound 
 
 1. Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com/) as a Global Secure Access administrator.
 2. Browse to **Global Secure Access** &gt; **Connect** &gt; **Traffic forwarding**.
-3. Enable **Internet access profile** by selecting the checkbox.
+3. If the banner **Traffic Forwarding Profiles v2 is here** is visible, select **Switch to v2** then click **Okay** to confirm.
+4. Select **Internet access traffic forwarding profile**.
+5. Set **Status** to **Enable** and click **Save**.
 
 Note
 
@@ -80,16 +80,14 @@ When you enable the Internet Access forwarding profile, you should also enable *
 
 The Internet Access profile must be assigned to users before it takes effect. You can assign it to all users or scope it to specific users and groups for a phased rollout or proof-of-concept testing.
 
-1. On the **Traffic forwarding** page, locate the **Internet access profile** section.
-2. Under **User and group assignments**, select **View**.
-3. Under **Assigned**, select **0 users, 0 groups assigned**.
-4. Select **Add user/group**.
-5. Search for and select the users or groups that you want to include.
-6. Select **Assign**.
+1. Continuing on the **Edit Internet access traffic forwarding profile** page, select **Assignments**.
+2. Next to **User and device assignments**, select **View**.
+3. Select **Selected users and devices** then click **Okay**.
+4. Select **0 users, 0 groups, 0 devices assigned**.
+5. Search for and select the users or groups you want to include, then click **Select**.
+6. Click **Save**.
 
 Internet traffic is now forwarded from client devices to the Microsoft SSE proxy for users who have the GSA client installed and are assigned to the traffic forwarding profile.
-
-![Screenshot that shows the Internet Access traffic forwarding profile assignment page.](media/tutorial-internet-access-enable-traffic-forwarding/internet-access-traffic-forwarding-profile.png)
 
 With the Internet Access traffic profile enabled and assigned to users, the GSA client begins intercepting web traffic bound for the internet. Instead of sending traffic directly to its destination, the GSA client forwards the traffic to the GSA service where security profiles are enforced. Only if the traffic is allowed does the GSA service then forward the traffic to its intended destination.
 

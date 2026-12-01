@@ -33,13 +33,13 @@ monikers: []
 item_type: Content
 source_path: docs/global-secure-access/tutorial-private-access-introduction.md
 cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
 - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d5321f31-a36c-484d-a808-69f9088f4f84
 - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
 spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
 - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6032d191-3b2e-4df1-9108-c955546973aa
 - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
 platformId: eb021acc-d836-4e88-a1b2-f9471490378a
 ---
 
@@ -65,7 +65,7 @@ To complete this tutorial series, you need the following:
 - Either Global Admin role or all three of the following roles: Global Secure Access Admin, Security Admin, Application Admin.
 - A Windows 11 device (must be Entra joined, hybrid joined, or Entra registered) with internet access.
 - A Windows Server 2016 or later to host the Private Network Connector.
-- An on-premises resource such as a server for RDP, an internal website, a file share, or similar. The tutorial steps assume it's an SMB file share.
+- An on-premises resource such as a server for RDP, an internal website, a file share, or similar. The tutorial steps walk through configuring an SMB file share as the resource.
 
 ## Learning progression
 
@@ -74,7 +74,7 @@ Each lab builds upon the previous one, following a logical progression:
 | Exercise | What you learn |
 | --- | --- |
 | [Connector setup](tutorial-private-access-connector-setup) | How to set up the Private Network Connector used to broker access to private resources. |
-| [Enable Private Access](tutorial-private-access-enable-traffic-forwarding) | How to enable the Private Access traffic forwarding profile and assign users or groups. |
+| [Enable traffic forwarding](tutorial-private-access-enable-traffic-forwarding) | How to enable the Private Access traffic forwarding profile, configure the Windows Global Secure Access client, and assign users or groups. |
 | [VPN replacement with Quick Access](tutorial-private-access-vpn-replacement) | How to publish broad private network access using Quick Access, including subnets, private DNS, and assignments. |
 | [Per-app access segmentation](tutorial-private-access-app-segmentation) | How to transition from broad access to least-privilege per-app enterprise applications using discovery insights, and enforce Conditional Access policies on on-premises apps. |
 | [Intelligent Local Access](tutorial-private-access-intelligent-local-access) | How to configure Intelligent Local Access (ILA) to optimize in-office/private network routing and validate traffic behavior. |
