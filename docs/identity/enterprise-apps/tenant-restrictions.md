@@ -13,7 +13,7 @@ ms.subservice: enterprise-apps
 manager: dougeby
 description: How to use tenant restrictions to manage which users can access apps based on their Microsoft Entra tenant.
 ms.topic: concept-article
-ms.date: 2024-11-29T00:00:00.0000000Z
+ms.date: 2026-11-30T00:00:00.0000000Z
 ms.reviewer: vranganathan
 ms.collection: M365-identity-device-management
 ms.custom: enterprise-apps-article
@@ -134,9 +134,9 @@ While configuration of tenant restrictions is done on the corporate proxy infras
 1. Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com) as at least a [Global Reader](../role-based-access-control/permissions-reference#global-reader).
 2. Browse to **Entra ID** &gt; **Overview** &gt; **Tenant restrictions**.
 
-The admin for the tenant specified as the Restricted-Access-Context tenant can use this report to see sign-ins blocked because of the tenant restrictions policy, including the identity used and the target directory ID. Sign-ins are included if the tenant setting the restriction is either the user tenant or resource tenant for the sign-in.
+The admin for the tenant specified as the Restrict-Access-Context tenant can use this report to see sign-ins blocked because of the tenant restrictions policy, including the identity used and the target directory ID. Tenant restrictions v1 sign-in events can be reported to the tenant identified in the Restrict-Access-Context header, even when that tenant is neither the user’s home tenant nor the resource tenant.
 
-The report might contain limited information, such as target directory ID, when a user who is in a tenant other than the Restricted-Access-Context tenant signs in. In this case, user identifiable information, such as name and user principal name, is masked to protect user data in other tenants (For example, `"{PII Removed}@domain.com" or 00000000-0000-0000-0000-000000000000` in place of usernames and object IDs as appropriate).
+The report might contain limited information, such as target directory ID, when a user who is in a tenant other than the Restrict-Access-Context tenant signs in. In this case, user identifiable information, such as name and user principal name, is masked to protect user data in other tenants (For example, `"{PII Removed}@domain.com" or 00000000-0000-0000-0000-000000000000` in place of usernames and object IDs as appropriate).
 
 Like other reports in the Microsoft Entra admin center, you can use filters to specify the scope of your report. You can filter on a specific time interval, user, application, client, or status. If you select the **Columns** button, you can choose to display data with any combination of the following fields:
 

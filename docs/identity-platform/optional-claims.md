@@ -12,7 +12,7 @@ ms.service: identity-platform
 description: Learn how to configure optional claims and attributes in access tokens issued by Microsoft identity platform; optional claims can add useful user information for your app.
 manager: pmwongera
 ms.custom: 
-ms.date: 2026-08-11T00:00:00.0000000Z
+ms.date: 2026-11-30T00:00:00.0000000Z
 ms.reviewer: ludwignick
 ai-usage: ai-assisted
 ms.topic: how-to
@@ -32,13 +32,13 @@ monikers: []
 item_type: Content
 source_path: docs/identity-platform/optional-claims.md
 cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
 - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
 - https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
 spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
 - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
 - https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
 platformId: 51b1a068-a640-bde3-fb18-c08687a4a430
 ---
 
@@ -337,7 +337,11 @@ Configure claims in the manifest:
 
 ## AMR claim
 
-The `amr` (authentication method references) claim identifies how the user authenticated. The `amr` claim is sent by default for Salesforce applications, so no configuration change is required for those apps. For all other SAML applications, the application administrator must add the optional `amr` claim with the `include_granular_amr` additional property to the app registration to request AMR claims. The `multipleauthn` and `mfa` values are emitted only when the user has completed MFA.
+The `amr` (authentication method references) claim identifies how the user authenticated. The `multipleauthn` and `mfa` values are emitted only when the user has completed MFA.
+
+Microsoft Entra ID automatically includes detailed granular authentication information when it issues SAML assertions for the Salesforce and Salesforce Sandbox gallery apps. For other Salesforce integrations, Microsoft Entra ID can also recognize the app by its **Identifier (Entity ID)** if the identifier uses HTTPS and its hostname ends in `.my.salesforce.com`, such as `https://contoso.my.salesforce.com`. Microsoft Entra ID doesn't use the **Reply URL (Assertion Consumer Service URL)** or the **Sign-on URL** for this check.
+
+If your SAML integration doesn't receive this information automatically, open the application manifest for its app registration. Under `optionalClaims.saml2Token`, add or update the `amr` claim and include `include_granular_amr` in the claim's `additionalProperties` array. Preserve any existing optional claims. For a manifest example, see Configure granular AMR values for a SAML application.
 
 ### Configure granular AMR values for a SAML application
 

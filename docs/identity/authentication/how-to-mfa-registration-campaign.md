@@ -13,10 +13,10 @@ ms.subservice: authentication
 manager: dougeby
 description: Learn how to run a registration campaign in Microsoft Entra ID to nudge users toward passkeys or Microsoft Authenticator for stronger sign-in security.
 ms.topic: how-to
-ms.date: 2026-09-15T00:00:00.0000000Z
+ms.date: 2026-11-22T00:00:00.0000000Z
 ms.reviewer: marisanchez
 ai-usage: ai-assisted
-ms.custom: sfi-ga-nochange, sfi-image-nochange, msecd-doc-authoring-1012
+ms.custom: sfi-ga-nochange, sfi-image-nochange, msecd-doc-authoring-1030
 locale: en-us
 document_id: 1c8810aa-a874-83bd-1ce6-42617b75557e
 document_version_independent_id: c5c460d5-e255-40a5-a8bf-2d930d39c392
@@ -544,7 +544,11 @@ No. The nudge works only for users who are doing MFA by using Microsoft Entra MF
 
 ### Are guest users in my tenant nudged?
 
-They're nudged if they're included in a registration campaign for Authenticator. They're not nudged if they're included in a registration campaign for passkeys because passkey support for guest users isn't currently available.
+Guest users are nudged if they're included in a registration campaign for Authenticator and meet its eligibility requirements.
+
+Internal guest users whose credentials are managed in the tenant can also be nudged to register a passkey (FIDO2). They must be included in the campaign, enabled for **Passkey (FIDO2)** in the Authentication methods policy, and meet the campaign's other eligibility requirements.
+
+External users aren't nudged to register a passkey in the resource tenant because passkey support for external users isn't currently available.
 
 ### What if the user closes the browser?
 

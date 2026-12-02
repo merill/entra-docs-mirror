@@ -12,7 +12,7 @@ ms.service: entra-id-governance
 manager: dougeby
 description: Learn about governance policy templates and how to use them to enforce consistent governance across tenants in Microsoft Entra
 ms.topic: concept-article
-ms.date: 2026-11-11T00:00:00.0000000Z
+ms.date: 2026-11-30T00:00:00.0000000Z
 ai-usage: ai-assisted
 locale: en-us
 document_id: b5f28d83-6869-c2bc-a131-ae63a1b2cc4d
@@ -50,9 +50,10 @@ Governance policy templates define cross-tenant access for governance relationsh
 
 ## How governance policy templates work
 
-A governance policy template serves as a blueprint for governance relationships. When you create a template, you define two key areas of access:
+A governance policy template serves as a blueprint for governance relationships. When you create a template, you can define three areas of access:
 
 - Cross-tenant delegated administration roles - Specify which Microsoft Entra built-in roles users from the governing tenant have in the governed tenant.
+- Tenant configuration permissions - Add application and delegated permissions for Tenant Configuration Management.
 - Multitenant applications - Select custom applications to create and manage across tenants.
 
 After you create a template, you can use it to establish multiple governance relationships with different governed tenants, ensuring consistent access policies across your organization.
@@ -77,6 +78,12 @@ By selecting Microsoft Entra built-in roles and assigning them to a group in the
 - Manage the governed tenant without needing a local or business-to-business (B2B) account in that tenant.
 
 Each group can have multiple role assignments, and each policy template can have multiple groups defined. When you create the governance relationship, Tenant Governance creates [granular delegated admin privileges (GDAP)](cross-tenant-delegated-administration) role assignments in the governed tenant.
+
+## Tenant configuration permissions
+
+In the **Create policy template** wizard, use the optional **Tenant configuration** step to add application and delegated permissions for Tenant Configuration Management.
+
+Application permissions support app-only operations, such as capturing snapshots and running monitors. Delegated permissions support configuration deployments on behalf of the signed-in administrator. These API permissions are separate from the cross-tenant delegated administration roles assigned to administrator groups. For workload-specific requirements, see [Configure configuration management service permissions](how-to-set-up-permissions-tenant-monitoring).
 
 ## Multitenant application configuration
 

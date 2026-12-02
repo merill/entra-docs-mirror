@@ -13,7 +13,9 @@ manager: dougeby
 description: This article describes how to configure ID Protection-based approvals for access package requests.
 ms.subservice: entitlement-management
 ms.topic: how-to
-ms.date: 2025-11-04T00:00:00.0000000Z
+ms.date: 2026-12-01T00:00:00.0000000Z
+ms.custom: msecd-doc-authoring-1026
+ai-usage: ai-assisted
 locale: en-us
 document_id: fab8d4da-fff9-3794-e348-09b3508c6a07
 document_version_independent_id: fab8d4da-fff9-3794-e348-09b3508c6a07
@@ -30,13 +32,13 @@ monikers: []
 item_type: Content
 source_path: docs/id-governance/entitlement-management-configure-id-protection-approvals.md
 cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
+- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/079cf7bf-da09-4bd3-ab74-bd5a5da031d1
 - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac4b7417-d4c2-43d4-94bf-f22fa1416b34
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
 spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
+- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b606cead-f1a2-4925-9a71-5fbd7a0d9b81
 - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68876bab-7da4-4e70-b295-395b3a255a1f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
 platformId: df69d791-da41-a09d-69ee-df46563103e7
 ---
 
@@ -46,11 +48,19 @@ Making sure risky users don’t gain access to sensitive resources is an importa
 
 ## License requirements
 
-Using this feature requires Microsoft Entra ID Governance or Microsoft Entra Suite licenses. To find the right license for your requirements, see [Microsoft Entra ID Governance licensing fundamentals](licensing-fundamentals).
+This feature requires one of the following license combinations:
+
+- Microsoft Entra Suite or Microsoft 365 E7, with the prerequisites for the selected offering.
+- Both Microsoft Entra ID P2 (required for Microsoft Entra ID Protection user risk signals) and Microsoft Entra ID Governance.
+
+Note
+
+If a tenant enables this setting and later no longer has Microsoft Entra ID P2, user risk can't be evaluated and the risk-based approval stage won't be added to requests. Requests then follow the standard access package approval policy.
 
 ## Prerequisites
 
-To use ID-protection with Entitlement management, you must first [deploy ID protection](../id-protection/how-to-deploy-identity-protection).
+- [Microsoft Entra ID Protection deployed](../id-protection/how-to-deploy-identity-protection) and user risk detection active.
+- At least one user assigned the [Security Administrator](../identity/role-based-access-control/permissions-reference#security-administrator) role to review requests from risky users.
 
 ## How risk-based approvals work
 

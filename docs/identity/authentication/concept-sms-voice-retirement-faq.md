@@ -15,8 +15,9 @@ ms.subservice: authentication
 manager: dougeby
 description: Frequently asked questions about the retirement of Microsoft-provided SMS and voice authentication in Microsoft Entra ID and the move to passkeys.
 ms.topic: faq
-ms.date: 2026-11-02T00:00:00.0000000Z
+ms.date: 2026-11-22T00:00:00.0000000Z
 ai-usage: ai-assisted
+ms.custom: msecd-doc-authoring-1030
 locale: en-us
 document_id: 7d241049-d1d4-6991-e114-d191c7e423a7
 document_version_independent_id: 7d241049-d1d4-6991-e114-d191c7e423a7
@@ -119,7 +120,9 @@ Azure AD B2C is out of scope and isn't affected. For Microsoft Entra External ID
 
 ## When will passkey support be available for B2B users?
 
-Passkey support for B2B users and internal guest users is planned to be available by the end of calendar year 2026. These users are included in the scope of the retirement of Microsoft-provided SMS and voice authentication.
+Passkey (FIDO2) registration and authentication are generally available for internal guest users. Passkey support for B2B external users (guests and members) is planned to be available in Q1 of calendar year 2027.
+
+These users are included in the scope of the retirement of Microsoft-provided SMS and voice authentication.
 
 External users follow the July 1, 2027 retirement date. Internal guest users still follow the February 1, 2027 retirement date.
 

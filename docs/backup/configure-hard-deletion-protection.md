@@ -11,7 +11,7 @@ ms.author: tazkiaafra
 ms.service: entra-id
 manager: dougeby
 description: Learn how to protect supported Microsoft Entra objects from permanent deletion during the first seven days after they're soft deleted.
-ms.date: 2026-10-12T00:00:00.0000000Z
+ms.date: 2026-12-01T00:00:00.0000000Z
 ms.topic: how-to
 ms.custom: msecd-doc-authoring-1026
 ai-usage: ai-generated
@@ -60,7 +60,7 @@ If you enable protection unintentionally, soft delete the object and wait seven 
 
 Hard Deletion Protection supports:
 
-- Users (on-premises synchronized users aren't supported).
+- Users.
 - Cloud-only groups.
 - Applications.
 - Service principals.
