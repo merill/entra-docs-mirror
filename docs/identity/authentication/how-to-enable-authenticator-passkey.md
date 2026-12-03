@@ -6,15 +6,15 @@ uhfHeaderId: MSDocsHeader-Entra
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: Justinha
-ms.author: justinha
+author: shivani-gupta7
+ms.author: guptashi
 ms.service: entra-id
 ms.subservice: authentication
 manager: dougeby
 description: Learn about Authenticator-specific requirements, configuration, and troubleshooting for passkeys in Microsoft Authenticator for Microsoft Entra ID.
 ms.topic: how-to
 ms.date: 2026-11-18T00:00:00.0000000Z
-ms.reviewer: mjsantani, guptashi, tilarso
+ms.reviewer: mjsantani, guptashi
 ms.collection: M365-identity-device-management
 ms.custom: sfi-ga-nochange, sfi-image-nochange, msecd-doc-authoring-108
 ai-usage: ai-assisted

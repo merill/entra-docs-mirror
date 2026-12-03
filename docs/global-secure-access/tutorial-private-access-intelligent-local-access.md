@@ -94,6 +94,8 @@ The GSA client will indicate if it is currently connected to a configured privat
 
 1. On your Windows device, click the GSA client icon from the system tray.
 2. On the **Connections** tab verify you see **Connected to a private network**.
+
+    [![Screenshot of the Global Secure Access client Connections page with Connected to a private network highlighted.](media/tutorial-private-access-intelligent-local-access/connected-to-private-network.png)](media/tutorial-private-access-intelligent-local-access/connected-to-private-network.png#lightbox)
 3. Click on **Connected to a private network** to view the list of which private networks the GSA client is connected to.
 
 ### Step 3: Validate Intelligent Local Access traffic flow

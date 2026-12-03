@@ -46,10 +46,6 @@ platformId: 3b69e8e8-bbe9-f3fc-3712-354bec72bc04
 
 AI agent adoption is accelerating, resulting in a growing number of agent identities with access to critical resources. Without clear lifecycle controls, these identities can persist beyond their usefulness and introduce security risk. Keeping agent identities around when they are no longer needed can lead to security incidents, as forgotten identities can become easy targets for attackers, while agent identities without clear accountability may continue to retain access indefinitely. As organizations deploy more AI agents, these risks become amplified. Security and identity administrators therefore need automated lifecycle management to avoid agent proliferation to manage unmonitored, inactive and orphaned agent identities.
 
-Important
-
-Agent ID lifecycle policy is in preview. Preview features are provided without a service-level agreement and aren't recommended for production workloads. Certain features might not be supported or might have limited capabilities.
-
 ## Prerequisites
 
 ### License requirements
@@ -73,7 +69,7 @@ One of the following roles:
 Create a policy to define which agent identities should be evaluated and what happens when an agent identity doesn't meet an enabled rule.
 
 1. Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com) as at least a [Lifecycle Workflows Administrator](../identity/role-based-access-control/permissions-reference#lifecycle-workflows-administrator) or [AI Administrator](../identity/role-based-access-control/permissions-reference#ai-administrator).
-2. Browse to **ID Governance** &gt; **Lifecycle Workflows** &gt; **Lifecycle Policies** &gt; **Agent ID (Preview)**.
+2. Browse to **ID Governance** &gt; **Lifecycle Workflows** &gt; **Lifecycle Policies** &gt; **Agent ID**.
 3. Select **New policy**.
 4. Enter a unique policy name and description.
 5. Enable the lifecycle policy.

@@ -71,8 +71,12 @@ Enabling the forwarding profile alone doesn't grant access to every private reso
 1. Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com/) as a **Global Secure Access Administrator**.
 2. Browse to **Global Secure Access &gt; Connect &gt; Traffic forwarding**.
 3. If the banner **Traffic Forwarding Profiles v2 is here** is visible, select **Switch to v2** then click **Okay** to confirm.
+
+    ![Screenshot of the Traffic Forwarding Profiles v2 banner with Switch to v2 highlighted.](media/tutorial-private-access-enable-traffic-forwarding/traffic-forwarding-profile-v2.png)
 4. Select **Private access traffic forwarding profile**.
 5. Set **Status** to **Enable** and click **Save**.
+
+    ![Screenshot of the Traffic forwarding page with the enabled Private access traffic forwarding profile highlighted.](media/tutorial-private-access-enable-traffic-forwarding/private-access-forwarding-profile-v2.png)
 
 ### Step 2: Assign users and groups
 

@@ -14,7 +14,7 @@ ms.subservice: saas-apps
 manager: pmwongera
 description: Learn how to automatically provision and de-provision user accounts from Microsoft Entra ID to Datadog.
 ms.topic: how-to
-ms.date: 2026-03-05T00:00:00.0000000Z
+ms.date: 2026-12-02T00:00:00.0000000Z
 locale: en-us
 document_id: c3cab121-9f05-e6a8-6d9a-ca538a870d54
 document_version_independent_id: 9879305b-e6bb-d76f-00bf-34bda427ffb5
@@ -32,9 +32,11 @@ item_type: Content
 source_path: docs/identity/saas-apps/datadog-provisioning-tutorial.md
 cmProducts:
 - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
+- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
 - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
 spProducts:
 - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
+- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
 - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
 platformId: be1e2e36-f594-579d-6759-540920c726d2
 ---
@@ -42,6 +44,11 @@ platformId: be1e2e36-f594-579d-6759-540920c726d2
 # Configure Datadog for automatic user provisioning with Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
 
 This article describes the steps you need to perform in both Datadog and Microsoft Entra ID to configure automatic user provisioning. When configured, Microsoft Entra ID automatically provisions and de-provisions users to [Datadog](https://www.datadog.com/) using the Microsoft Entra provisioning service. For important details on what this service does, how it works, and frequently asked questions, see [Automate user provisioning and deprovisioning to SaaS applications with Microsoft Entra ID](../app-provisioning/user-provisioning).
+
+Important
+
+> 
+> To improve the security posture of application provisioning, Microsoft is retiring the **OAuth 2.0 Authorization Code Grant** for this application. **Migrate affected provisioning jobs to Workload Identity based authentication by March 31, 2027**, to avoid disruption to provisioning. After this date, provisioning jobs that continue to use Authorization Code Grant might stop working and could eventually be removed from the service. **This change doesn't affect SSO.** Existing provisioned users can continue signing in, but new users won't be provisioned and changes to existing users and groups won't be synchronized while provisioning isn't functioning.
 
 ## Supported capabilities
 
@@ -51,6 +58,7 @@ Datadog supports the following provisioning and access capabilities:
 - Remove users in Datadog when they don't require access anymore.
 - Keep user attributes synchronized between Microsoft Entra ID and Datadog.
 - [Single sign-on](datadog-tutorial) to Datadog (recommended).
+- long lived bearer token and workload identity federation (WIF) authentication supported.
 
 ## Prerequisites
 
@@ -104,16 +112,24 @@ The following procedure explains how to configure the Microsoft Entra provisioni
 5. Set **+ New configuration**.
 
     ![Screenshot of Provisioning tab automatic.](common/application-provisioning.png)
-6. In the **Tenant URL** field, input your Datadog Tenant URL and Secret Token. Select **Test Connection** to ensure Microsoft Entra ID can connect to Datadog. If the connection fails, ensure your Datadog account has the required admin permissions and try again.
+6. Under **Authentication** method, choose the **workload identity based authentication** option.
+
+    ![Screenshot of showing the workload identity based authentication.](media/datadog-provisioning-tutorial/authentication.png)
+7. In the **Application API URL**, paste the application API URL value.
+8. Register a new workload identity or select one already configured for this integration.
+9. Keep the Entra configuration open. Copy the **Token Issuer**, **JWKS URL**, **Subject** **Audience**, and **Authorized Party** values from it into Datadog.
+10. In the **OAuth token endpoint** and **Client identifier** fields, please input their respective values, please refer to the [Microsoft’s workload identity setup guide](https://github.com/AzureAD/SCIMReferenceCode/blob/master/Workload-Identity-Federation-for-SCIM-Provisioning.md#wif-configuration-flow-3-step-admin-setup).
+11. Select **Test Connection** to ensure Microsoft Entra ID can connect to Datadog for Business. If the connection fails, ensure your Datadog for Business account has Admin permissions and try again.
+12. For **Long lived bearer token** authentication method, in the **Tenant URL** field, input your Datadog Tenant URL and Secret Token. Select **Test Connection** to ensure Microsoft Entra ID can connect to Datadog. If the connection fails, ensure your Datadog account has the required admin permissions and try again.
 
     ![Screenshot of Provisioning test connection.](common/provisioning-test-connection.png)
-7. Select **Create** to create your configuration.
-8. Select **Properties** in the **Overview** page.
-9. Select the pencil to edit the properties. Enable notification emails and provide an email to receive quarantine emails. Enable accidental deletions prevention. Select **Apply** to save the changes.
+13. Select **Create** to create your configuration.
+14. Select **Properties** in the **Overview** page.
+15. Select the pencil to edit the properties. Enable notification emails and provide an email to receive quarantine emails. Enable accidental deletions prevention. Select **Apply** to save the changes.
 
     ![Screenshot of Provisioning properties.](common/provisioning-properties.png)
-10. Select **Attribute Mapping** in the left panel and select **users**.
-11. Review the user attributes that are synchronized from Microsoft Entra ID to Datadog in the **Attribute-Mapping** section. The attributes selected as **Matching** properties are used to match the user accounts in Datadog for update operations. If you choose to change the [matching target attribute](../app-provisioning/customize-application-attributes), you need to ensure that the Datadog API supports filtering users based on that attribute. Select the **Save** button to commit any changes.
+16. Select **Attribute Mapping** in the left panel and select **users**.
+17. Review the user attributes that are synchronized from Microsoft Entra ID to Datadog in the **Attribute-Mapping** section. The attributes selected as **Matching** properties are used to match the user accounts in Datadog for update operations. If you choose to change the [matching target attribute](../app-provisioning/customize-application-attributes), you need to ensure that the Datadog API supports filtering users based on that attribute. Select the **Save** button to commit any changes.
 
     | Attribute | Type | Supported for filtering | Required by Datadog |
     | --- | --- | --- | --- |
@@ -122,9 +138,9 @@ The following procedure explains how to configure the Microsoft Entra provisioni
     | title | string |  |  |
     | emails[type eq "work"].value | String |  |  |
     | name.formatted | String |  |  |
-12. To configure scoping filters, see the [Define scoping filters for provisioning user accounts](../app-provisioning/define-conditional-rules-for-provisioning-user-accounts).
-13. Use [on-demand provisioning](../app-provisioning/provision-on-demand) to validate sync with a small number of users before deploying more broadly in your organization.
-14. When you're ready to provision, select **Start Provisioning** from the **Overview** page.
+18. To configure scoping filters, see the [Define scoping filters for provisioning user accounts](../app-provisioning/define-conditional-rules-for-provisioning-user-accounts).
+19. Use [on-demand provisioning](../app-provisioning/provision-on-demand) to validate sync with a small number of users before deploying more broadly in your organization.
+20. When you're ready to provision, select **Start Provisioning** from the **Overview** page.
 
 ## Step 6: Monitor your deployment
 

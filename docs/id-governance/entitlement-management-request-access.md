@@ -14,7 +14,7 @@ description: Learn how to use the My Access portal to request access to an acces
 editor: mamtakumar
 ms.subservice: entitlement-management
 ms.topic: how-to
-ms.date: 2026-06-17T00:00:00.0000000Z
+ms.date: 2026-12-02T00:00:00.0000000Z
 ms.reviewer: mamkumar
 locale: en-us
 document_id: 52f03984-fb13-e5b4-7033-19375ad86f32
@@ -106,6 +106,10 @@ For more information on this process, see: [Request access packages on-behalf-of
 Note
 
 You might notice that some of the additional requestor information has pre-populated values. This generally occurs if your account already has attribute information set, either from a previous request or other process. These values can be editable or not depending on the settings of the policy selected.
+
+## Request an extension
+
+If the access package policy allows extensions, you can request an extension only during the 14 days before your access package assignment expires. You can't request an extension earlier than this.
 
 ## Resubmit a request
 
