@@ -13,7 +13,7 @@ ms.subservice: authentication
 manager: dougeby
 description: Learn how to run a registration campaign in Microsoft Entra ID to nudge users toward passkeys or Microsoft Authenticator for stronger sign-in security.
 ms.topic: how-to
-ms.date: 2026-11-22T00:00:00.0000000Z
+ms.date: 2026-12-03T00:00:00.0000000Z
 ms.reviewer: marisanchez
 ai-usage: ai-assisted
 ms.custom: sfi-ga-nochange, sfi-image-nochange, msecd-doc-authoring-1030
@@ -35,11 +35,9 @@ source_path: docs/identity/authentication/how-to-mfa-registration-campaign.md
 cmProducts:
 - https://authoring-docs-microsoft.poolparty.biz/devrel/5686b492-7c45-4088-8291-ecc0458747d3
 - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
 spProducts:
 - https://authoring-docs-microsoft.poolparty.biz/devrel/838f4f15-80c1-4d49-b873-501fe4ed2d28
 - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
 platformId: d9ca3ff7-f2f2-98d6-7b68-70ccc13a4e85
 ---
 
@@ -53,6 +51,10 @@ The registration campaign supports two authentication methods:
 - **Authenticator**: Nudges users to download and set up Authenticator for push notifications.
 
 The registration campaign can target one authentication method at a time.
+
+Important
+
+If passkeys are automatically enabled and your registration campaign changes to **Microsoft managed**, these changes are part of the retirement of Microsoft-provided SMS and voice authentication. Users enabled for SMS or voice are automatically enabled for passkeys and targeted for passkey registration. You can temporarily opt out of this automatic passkey enablement and registration campaign rollout. For instructions and the limits of the opt-out, see [Temporarily opt out of automatic passkey enablement](concept-sms-voice-retirement#temporarily-opt-out-of-the-automatic-passkey-enablement). The temporary opt-out doesn't exempt users from enforcement on their applicable retirement date.
 
 ## Prerequisites
 
@@ -188,13 +190,13 @@ When you're targeted for an Authenticator registration campaign, you experience 
 When you're targeted for a passkey registration campaign, you experience the following flow:
 
 1. You need to complete MFA.
-2. If passkey registration is enabled for your account and a qualifying passkey isn't available for your current platform, you're prompted to set up a passkey.
+2. If passkey registration is enabled for your account, you're prompted to register a passkey until every passkey profile you're scoped into is satisfied. Platform-specific evaluation applies when required by the profile.
 
     [![Screenshot that shows a passkey registration campaign prompt with Next and Other options.](media/how-to-mfa-registration-campaign/passkey-campaign-prompt.png)](media/how-to-mfa-registration-campaign/passkey-campaign-prompt.png#lightbox)
 
     Note
 
-    The passkey nudge evaluation determines whether you have a local passkey for your current OS and browser combination. If you already have a local passkey for that experience, you aren't nudged. The nudge evaluation is based on each device-and-browser combination that you use, rather than what is registered for your user account. For more information about which passkey types satisfy the nudge on each platform, see the Passkey nudge evaluation by platform section.
+    A registered passkey doesn't stop nudges if a passkey profile you're scoped into remains unsatisfied. Some profiles also evaluate your current OS and browser combination. For details, see How passkey registration nudges are evaluated.
 3. Select **Next**. Your device or browser displays the passkey creation prompt and shows where the passkey will be saved. Depending on your platform, you might be able to select a different passkey provider or save location.
 
     [![Screenshot that shows the Setting up your passkey screen while the device opens a security window.](media/how-to-mfa-registration-campaign/passkey-campaign-create.png)](media/how-to-mfa-registration-campaign/passkey-campaign-create.png#lightbox)
@@ -207,6 +209,19 @@ When you're targeted for a passkey registration campaign, you experience the fol
     [![Screenshot that shows the Passkey created screen confirming that registration succeeded.](media/how-to-mfa-registration-campaign/passkey-campaign-success.png)](media/how-to-mfa-registration-campaign/passkey-campaign-success.png#lightbox)
 7. If you don't want to set up a passkey, select **Skip for now** to snooze the prompt.
 8. If you encounter an error during passkey registration, you see an error screen with a **Skip** option. Skips from the error screen don't count toward your limited snooze count, so registration errors don't block your sign-in.
+
+### How passkey profiles affect registration nudges
+
+A passkey registration campaign evaluates the passkey profiles that a user is scoped into. **The user needs to satisfy each profile, not just register any passkey.** If the user is scoped into multiple profiles, nudges continue until every profile is satisfied, subject to campaign eligibility. Platform-specific evaluation applies when required by each profile.
+
+For example, consider a user scoped into two passkey profiles with different authenticator attestation globally unique identifier (AAGUID) restrictions:
+
+- **Profile 1** allows only the AAGUID for a passkey in Microsoft Authenticator.
+- **Profile 2** allows only the AAGUID for a specific security key.
+
+The user continues to receive nudges until they register **both a passkey in Microsoft Authenticator and the specified security key**. Registering only one satisfies only one of the two profiles.
+
+In contrast, if the user is scoped into **one profile that allows both AAGUIDs**, registering either a passkey in Microsoft Authenticator or the specified security key satisfies that profile. The user doesn't need to register both to stop nudges for that profile. For details about profile and platform rules, see How passkey registration nudges are evaluated.
 
 ## Enable the registration campaign policy by using the Microsoft Entra admin center
 
@@ -221,7 +236,7 @@ To enable a registration campaign in the Microsoft Entra admin center, follow th
 4. For **Authentication method**, select the method to target:
 
     - **Microsoft Authenticator**: Nudges users to set up Authenticator.
-    - **Passkey**: Nudges users to register a passkey that meets the requirements of at least one passkey profile configuration they're scoped to.
+    - **Passkey**: Nudges users to register passkeys until every passkey profile they're scoped into is satisfied.
 5. Select the users or groups to include in or exclude from the registration campaign, and then select **Save**.
 
     [![Screenshot that shows the Registration campaign page in the Microsoft Entra admin center showing an enabled passkey campaign with authentication method, snooze settings, and include/exclude targets.](media/how-to-mfa-registration-campaign/enabled-passkey-campaign.png)](media/how-to-mfa-registration-campaign/enabled-passkey-campaign.png#lightbox)
@@ -229,6 +244,8 @@ To enable a registration campaign in the Microsoft Entra admin center, follow th
 ## How passkey registration nudges are evaluated
 
 After a user meets the registration campaign’s eligibility requirements, their passkey profile determines whether existing registered passkeys suppress the nudge across all platforms or only for the current operating system and browser combination (platform). **Start with the profile table. Use the platform table only when platform-specific evaluation applies.**
+
+When a user is scoped into multiple passkey profiles, evaluate each profile separately. Nudges stop only when every profile's nudge-suppression condition is met. One passkey can satisfy multiple profiles if it meets each profile's requirements. For contrasting examples, see How passkey profiles affect registration nudges.
 
 These rules apply to passkey campaigns in both the **Enabled** and **Microsoft managed** states. They are separate from passkey profile eligibility for the Microsoft managed registration campaign. In the **Microsoft managed** state, only users assigned to at least one eligible passkey profile are nudged. In contrast, when the registration campaign is set to **Enabled**, any user who is enabled for passkeys can be nudged, regardless of their passkey profile.
 
@@ -520,7 +537,13 @@ The user is eligible for an Authenticator registration campaign if Authenticator
 
 ### Does a user who already has a passkey see the nudge?
 
-The passkey nudge evaluates whether a user has a local passkey for their current OS and browser combination. If the user already has a local passkey for that experience, they aren't nudged. For this reason, a user might be nudged on one device but not another. For platform-specific information, see the Passkey nudge evaluation by platform section.
+Yes, a user can still be nudged if their registered passkeys don't satisfy every passkey profile they're scoped into. Some profiles also evaluate the user's current OS and browser combination, so a user might be nudged on one platform but not another. Nudges stop when every profile's nudge-suppression condition is met. For details, see How passkey registration nudges are evaluated.
+
+### How do multiple passkey profiles affect when nudges stop?
+
+A user needs a registered passkey that satisfies each passkey profile they're scoped into. For example, one profile might allow only the AAGUID for a passkey in Microsoft Authenticator, while a second allows only the AAGUID for a specific security key. The user continues to receive nudges until they register **both** the Authenticator passkey and the specified security key.
+
+If a **single profile allows both AAGUIDs**, registering **either** passkey satisfies that profile; both aren't required. Campaign eligibility still applies. For details, see How passkey profiles affect registration nudges.
 
 ### Can I run registration campaigns for both Authenticator and passkeys at the same time?
 
