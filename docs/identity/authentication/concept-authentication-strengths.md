@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: Overview of Conditional Access Authentication Strengths - Microsoft Entra ID | Microsoft Learn
+description: Learn how admins can use Microsoft Entra Conditional Access to distinguish which authentication methods users can use based on relevant security factors.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-strengths
+platformId: dff2fb71-06d8-c8ad-1e30-43787a00b351
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tilarso
+ms.author: tilarso
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: Justinha
-ms.author: justinha
 ms.service: entra-id
 ms.subservice: authentication
-manager: dougeby
-description: Learn how admins can use Microsoft Entra Conditional Access to distinguish which authentication methods users can use based on relevant security factors.
+manager: tilarso
 ms.topic: concept-article
-ms.date: 2025-03-04T00:00:00.0000000Z
+ms.date: 2025-03-04T00:00:00Z
 ms.reviewer: inbarc
-locale: en-us
 document_id: 14d95746-1fc3-daba-85ac-c07ce9f67ab4
 document_version_independent_id: ee143f12-672f-455b-cc9b-4c8c3def0a17
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/authentication/concept-authentication-strengths.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/authentication/concept-authentication-strengths
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/authentication/concept-authentication-strengths.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: dff2fb71-06d8-c8ad-1e30-43787a00b351
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/authentication/concept-authentication-strengths.md
 ---
 
-# Overview of Conditional Access Authentication Strengths - Microsoft Entra ID | Microsoft Learn
+# Overview of Conditional Access Authentication Strengths - Microsoft Entra ID
 
 An authentication strength is a Microsoft Entra Conditional Access control that specifies which combinations of authentication methods users can use to access a resource. Users can satisfy the strength requirements by authenticating with any of the allowed combinations.
 

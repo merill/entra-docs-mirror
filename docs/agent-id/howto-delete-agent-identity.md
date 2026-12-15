@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Delete and restore agent identity objects - Microsoft Entra Agent ID | Microsoft Learn
+description: Learn how to delete an agent identity blueprint and restore soft-deleted agent identity objects in Microsoft Entra.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/agent-id/howto-delete-agent-identity
+platformId: 295a8c0a-11cf-92a7-7b19-6ee3098323ce
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: Dickson-Mwendia
-ms.author: dmwendia
 ms.service: entra-id
 ms.subservice: agent-id
-manager: pmwongera
-description: Learn how to delete an agent identity blueprint and restore soft-deleted agent identity objects in Microsoft Entra.
+manager: rogulati
 ms.topic: how-to
-ms.date: 2026-11-06T00:00:00.0000000Z
+ms.date: 2026-11-06T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 06aac48f-ef7f-1dcc-728a-0c0d529e3bdb
 document_version_independent_id: 06aac48f-ef7f-1dcc-728a-0c0d529e3bdb
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/agent-id/howto-delete-agent-identity.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: agent-id/howto-delete-agent-identity
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/agent-id/howto-delete-agent-identity.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/5cf46315-b33f-4e99-8224-a1592697eff9
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/715d24c3-3683-4219-82c5-1e3c813fb7fc
-platformId: 295a8c0a-11cf-92a7-7b19-6ee3098323ce
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/agent-id/howto-delete-agent-identity.md
 ---
 
-# Delete and restore agent identity objects - Microsoft Entra Agent ID | Microsoft Learn
+# Delete and restore agent identity objects - Microsoft Entra Agent ID
 
 Microsoft Graph documents soft deletion and recovery for application and agent identity objects. Its public delete API references don't specify whether deleting a blueprint or blueprint principal also deletes child agent identities or associated agent user accounts. Don't rely on a cascade unless Microsoft confirms the behavior for your scenario.
 

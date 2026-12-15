@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Set up multi-tier governance relationships (Preview) - Microsoft Entra ID Governance | Microsoft Learn
+description: Learn how a Microsoft Entra tenant can be governed by another tenant while governing downstream tenants, with independent approvals and permissions.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/tenant-governance/how-to-set-up-multi-tier-governance
+platformId: c2770a66-0f0b-edfe-01cf-051127127f69
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: AlexFilipin
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: Learn how a Microsoft Entra tenant can be governed by another tenant while governing downstream tenants, with independent approvals and permissions.
+manager: alfilipi
 ms.topic: how-to
-ms.date: 2026-11-11T00:00:00.0000000Z
+ms.date: 2026-11-11T00:00:00Z
 ai-usage: ai-generated
-locale: en-us
 document_id: 72b0f866-2192-dea7-1e9a-5582cec43d0c
 document_version_independent_id: 72b0f866-2192-dea7-1e9a-5582cec43d0c
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/tenant-governance/how-to-set-up-multi-tier-governance.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/tenant-governance/how-to-set-up-multi-tier-governance
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/tenant-governance/how-to-set-up-multi-tier-governance.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/64b65f6c-101f-411a-9b83-9f577fab52d0
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1a667fd1-8145-4b11-af0f-9f5de205a6e5
-platformId: c2770a66-0f0b-edfe-01cf-051127127f69
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/tenant-governance/how-to-set-up-multi-tier-governance.md
 ---
 
-# Set up multi-tier governance relationships (Preview) - Microsoft Entra ID Governance | Microsoft Learn
+# Set up multi-tier governance relationships (Preview) - Microsoft Entra ID Governance
 
 Multi-tier governance lets a Microsoft Entra tenant be governed by another tenant while governing its own downstream tenants. For example, a central IT tenant can govern a regional tenant that separately governs project tenants.
 

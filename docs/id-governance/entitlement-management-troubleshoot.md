@@ -1,49 +1,39 @@
 ---
-layout: Conceptual
 title: Troubleshoot entitlement management - Microsoft Entra ID Governance | Microsoft Learn
+description: Learn about some items you should check to help you troubleshoot Microsoft Entra entitlement management.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-troubleshoot
+platformId: bdd0489f-28bd-9ea1-b6a8-f7ae42e2c03c
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: markwahl-msft
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: Learn about some items you should check to help you troubleshoot Microsoft Entra entitlement management.
-editor: markwahl-msft
+manager: alfilipi
 ms.subservice: entitlement-management
 ms.topic: troubleshooting
-ms.date: 2025-06-02T00:00:00.0000000Z
+ms.date: 2025-06-02T00:00:00Z
 ms.reviewer: markwahl-msft
 ms.custom: sfi-ga-nochange
-locale: en-us
 document_id: 86dcc449-d02e-b6da-8cf3-e3bd4ed59665
 document_version_independent_id: 8cb0a6f4-4ed2-18e0-5948-fb49986023d5
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/entitlement-management-troubleshoot.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/entitlement-management-troubleshoot
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/entitlement-management-troubleshoot.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac4b7417-d4c2-43d4-94bf-f22fa1416b34
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68876bab-7da4-4e70-b295-395b3a255a1f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: bdd0489f-28bd-9ea1-b6a8-f7ae42e2c03c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/entitlement-management-troubleshoot.md
 ---
 
-# Troubleshoot entitlement management - Microsoft Entra ID Governance | Microsoft Learn
+# Troubleshoot entitlement management - Microsoft Entra ID Governance
 
 This article describes some items you should check to help you troubleshoot entitlement management.
 

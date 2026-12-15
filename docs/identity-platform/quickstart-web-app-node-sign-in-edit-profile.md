@@ -1,42 +1,36 @@
 ---
-layout: Conceptual
 title: Quickstart - Edit profile in a sample Node.js web app - Microsoft identity platform | Microsoft Learn
+description: Learn how to configure a sample web app to edit user's profile. The edit profile operation requires a customer user to complete multifactor authentication (MFA)
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/quickstart-web-app-node-sign-in-edit-profile
+platformId: 3ae43495-f4a6-d8e9-49c9-f6cb8cdac9a3
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Learn how to configure a sample web app to edit user's profile. The edit profile operation requires a customer user to complete multifactor authentication (MFA)
-manager: dougeby
+manager: adamstoffel
 ms.topic: quickstart
-ms.date: 2024-11-28T00:00:00.0000000Z
-ms.custom: 
-locale: en-us
+ms.date: 2024-11-28T00:00:00Z
 document_id: 4c7ba8f9-d8b0-cd1f-a523-c2f09ad3e6e7
 document_version_independent_id: 4c7ba8f9-d8b0-cd1f-a523-c2f09ad3e6e7
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/quickstart-web-app-node-sign-in-edit-profile.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/quickstart-web-app-node-sign-in-edit-profile
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/quickstart-web-app-node-sign-in-edit-profile.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7ebba99b-05c3-4387-8883-f7bbf6632cb8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/006ab567-b18c-4cf1-9a25-c24daa46ede1
-platformId: 3ae43495-f4a6-d8e9-49c9-f6cb8cdac9a3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/quickstart-web-app-node-sign-in-edit-profile.md
 ---
 
-# Quickstart - Edit profile in a sample Node.js web app - Microsoft identity platform | Microsoft Learn
+# Quickstart - Edit profile in a sample Node.js web app - Microsoft identity platform
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to external tenants.](../external-id/media/common/applies-to-yes.png) External tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

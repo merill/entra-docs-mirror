@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Troubleshoot Secure Enterprise Browser (Preview) - Global Secure Access | Microsoft Learn
+description: Troubleshoot secure enterprise browser in Microsoft Edge and Global Secure Access by checking configuration, policy assignments, traffic logs, and network traces.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/troubleshoot-secure-enterprise-browser
+platformId: 8c75f5ab-d90d-2f3f-057e-e330c64edeb7
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: alexpav
 ms.service: global-secure-access
-manager: dougeby
-description: Troubleshoot secure enterprise browser in Microsoft Edge and Global Secure Access by checking configuration, policy assignments, traffic logs, and network traces.
+manager: alexpav
 ms.topic: troubleshooting-general
-ms.date: 2026-11-13T00:00:00.0000000Z
+ms.date: 2026-11-13T00:00:00Z
 ms.custom: msecd-doc-authoring-1026
 ai-usage: ai-generated
-locale: en-us
 document_id: afa5b352-3be9-b9df-6770-36d5e0e2665b
 document_version_independent_id: afa5b352-3be9-b9df-6770-36d5e0e2665b
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/troubleshoot-secure-enterprise-browser.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/troubleshoot-secure-enterprise-browser
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/troubleshoot-secure-enterprise-browser.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5287f575-02f0-405f-92b7-800456526b0c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/06e86142-34c2-4b94-ab9c-9477c21f7152
-platformId: 8c75f5ab-d90d-2f3f-057e-e330c64edeb7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/troubleshoot-secure-enterprise-browser.md
 ---
 
-# Troubleshoot Secure Enterprise Browser (Preview) - Global Secure Access | Microsoft Learn
+# Troubleshoot Secure Enterprise Browser (Preview) - Global Secure Access
 
 Use this article to diagnose secure enterprise browser access and policy issues in Microsoft Edge with Global Secure Access. Check browser sign-in, configuration in both admin centers, and traffic logs before collecting a network trace. The guidance covers internet, Microsoft 365, and private web application access on Windows and macOS. It also helps you investigate Transport Layer Security (TLS) inspection issues for Internet Access traffic.
 

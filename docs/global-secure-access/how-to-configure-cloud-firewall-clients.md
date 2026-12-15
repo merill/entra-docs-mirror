@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Configure cloud firewall for Global Secure Access clients (preview) - Global Secure Access | Microsoft Learn
+description: Learn how to configure cloud firewall for traffic from Global Secure Access clients and verify Allow and Block decisions in Microsoft Entra Internet Access.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-configure-cloud-firewall-clients
+platformId: 57fa8e1e-8806-33eb-a33e-b57170072a15
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: jayrusso
 ms.service: global-secure-access
-manager: dougeby
-description: Learn how to configure cloud firewall for traffic from Global Secure Access clients and verify Allow and Block decisions in Microsoft Entra Internet Access.
+manager: alexpav
 ms.topic: how-to
 ms.subservice: entra-internet-access
-ms.date: 2026-10-27T00:00:00.0000000Z
+ms.date: 2026-10-27T00:00:00Z
 ms.custom: it-pro
 ai-usage: ai-generated
-locale: en-us
 document_id: 3a43881b-7d8a-5f30-170f-8779a96ef844
 document_version_independent_id: 3a43881b-7d8a-5f30-170f-8779a96ef844
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/how-to-configure-cloud-firewall-clients.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/how-to-configure-cloud-firewall-clients
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/how-to-configure-cloud-firewall-clients.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/05a837ba-792f-460a-9e68-3842c0ffd1c0
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6640a16a-1cc5-458f-8945-86702f70af60
-platformId: 57fa8e1e-8806-33eb-a33e-b57170072a15
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/how-to-configure-cloud-firewall-clients.md
 ---
 
-# Configure cloud firewall for Global Secure Access clients (preview) - Global Secure Access | Microsoft Learn
+# Configure cloud firewall for Global Secure Access clients (preview) - Global Secure Access
 
 Cloud firewall in Microsoft Entra Internet Access helps you control outbound network access by applying **Allow** or **Block** rules to internet traffic. Use cloud firewall to restrict access to specific destinations, ports, and protocols.
 

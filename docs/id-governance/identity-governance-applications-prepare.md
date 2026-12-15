@@ -1,48 +1,38 @@
 ---
-layout: Conceptual
 title: Govern access for applications in your environment - Microsoft Entra ID Governance | Microsoft Learn
+description: Microsoft Entra ID Governance allows you to balance your organization's need for security and employee productivity with the right processes and visibility. These features can be used for your existing business critical third party on-premises and cloud-based applications.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/identity-governance-applications-prepare
+platformId: 5b985797-8491-d774-64b5-f4991c0e9ebe
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: markwahl-msft
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: Microsoft Entra ID Governance allows you to balance your organization's need for security and employee productivity with the right processes and visibility. These features can be used for your existing business critical third party on-premises and cloud-based applications.
-editor: markwahl-msft
+manager: alfilipi
 ms.topic: how-to
-ms.date: 2024-11-21T00:00:00.0000000Z
+ms.date: 2024-11-21T00:00:00Z
 ms.reviewer: markwahl-msft
 ms.custom: sfi-ga-nochange
-locale: en-us
 document_id: d47b6dbe-58df-a8f7-fbed-c3fc037c92ab
 document_version_independent_id: ea1cad7a-fec7-2c4b-7522-4dc96f07a25c
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/identity-governance-applications-prepare.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/identity-governance-applications-prepare
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/identity-governance-applications-prepare.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac4b7417-d4c2-43d4-94bf-f22fa1416b34
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68876bab-7da4-4e70-b295-395b3a255a1f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 5b985797-8491-d774-64b5-f4991c0e9ebe
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/identity-governance-applications-prepare.md
 ---
 
-# Govern access for applications in your environment - Microsoft Entra ID Governance | Microsoft Learn
+# Govern access for applications in your environment - Microsoft Entra ID Governance
 
 Microsoft Entra ID Governance allows you to balance your organization's need for security and employee productivity with the right processes and visibility. Its features ensure that users and agent IDs have the right access to the right resources in your organization at the right time.
 

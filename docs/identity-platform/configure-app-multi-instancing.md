@@ -1,45 +1,36 @@
 ---
-layout: Conceptual
 title: Configure app multi-instancing - Microsoft identity platform | Microsoft Learn
+description: Learn about multi-instancing, which is needed for configuring multiple instances of the same application within a tenant.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/configure-app-multi-instancing
+platformId: 9c04a76a-92ea-07ac-c21b-0ad22e72f320
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Learn about multi-instancing, which is needed for configuring multiple instances of the same application within a tenant.
-manager: pmwongera
-ms.custom: 
-ms.date: 2023-06-09T00:00:00.0000000Z
-ms.reviewer: alamaral
+manager: adamstoffel
+ms.date: 2023-06-09T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 1ad581e1-1779-511c-1dd5-22eb9eaaa9b0
 document_version_independent_id: 66076cd9-0c2f-7b80-4911-b276673970cd
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/configure-app-multi-instancing.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/configure-app-multi-instancing
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/configure-app-multi-instancing.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 9c04a76a-92ea-07ac-c21b-0ad22e72f320
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/configure-app-multi-instancing.md
 ---
 
-# Configure app multi-instancing - Microsoft identity platform | Microsoft Learn
+# Configure app multi-instancing - Microsoft identity platform
 
 App multi-instancing refers to the need for the configuration of multiple instances of the same application within a tenant. For example, the organization has multiple accounts, each of which needs a separate service principal to handle instance-specific claims mapping and roles assignment. Or the customer has multiple instances of an application, which doesn't need special claims mapping, but does need separate service principals for separate signing keys.
 

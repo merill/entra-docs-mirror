@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: How to archive activity logs to a storage account - Microsoft Entra ID | Microsoft Learn
+description: Learn how to archive Microsoft Entra activity logs to a storage account through Diagnostic settings.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/monitoring-health/howto-archive-logs-to-storage-account
+platformId: 77fe4037-b96f-0544-30de-ee2526b78715
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: dkershaw10
+ms.author: dkershaw
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: jenniferf-skc
-ms.author: jfields
 ms.service: entra-id
 ms.subservice: monitoring-health
-manager: dougeby
-description: Learn how to archive Microsoft Entra activity logs to a storage account through Diagnostic settings.
+manager: dkershaw
 ms.topic: how-to
-ms.date: 2024-11-08T00:00:00.0000000Z
+ms.date: 2024-11-08T00:00:00Z
 ms.reviewer: egreenberg
-locale: en-us
 document_id: 96b35262-d52a-00f0-e8f8-225322f9c156
 document_version_independent_id: dd46aa98-a9b7-954e-77a5-1f2a0bcf3879
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/monitoring-health/howto-archive-logs-to-storage-account.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/monitoring-health/howto-archive-logs-to-storage-account
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/monitoring-health/howto-archive-logs-to-storage-account.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 77fe4037-b96f-0544-30de-ee2526b78715
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/monitoring-health/howto-archive-logs-to-storage-account.md
 ---
 
-# How to archive activity logs to a storage account - Microsoft Entra ID | Microsoft Learn
+# How to archive activity logs to a storage account - Microsoft Entra ID
 
 If you need to store Microsoft Entra activity logs for longer than the [default retention period](reference-reports-data-retention), you can archive your logs to a storage account. We recommend that you use a general storage account and not a Blob storage account. For storage pricing information, see the [Azure Storage pricing calculator](https://azure.microsoft.com/pricing/calculator/?service=storage).
 

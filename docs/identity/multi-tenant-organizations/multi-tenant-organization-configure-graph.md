@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: Configure a multitenant organization using PowerShell or Microsoft Graph API - Microsoft Entra ID | Microsoft Learn
+description: Create and manage a multitenant organization using Microsoft Graph PowerShell or Microsoft Graph API. Covers creating the organization, adding tenants, joining, and managing roles.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/multi-tenant-organizations/multi-tenant-organization-configure-graph
+platformId: 03b92039-d107-82bd-1bf3-b66c045e6ee5
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: akhil-potturi
+ms.author: potturiakhil
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: kenwith
-ms.author: kenwith
 ms.reviewer: hafowler
 ms.service: entra-id
 ms.subservice: multitenant-organizations
-manager: dougeby
-description: Create and manage a multitenant organization using Microsoft Graph PowerShell or Microsoft Graph API. Covers creating the organization, adding tenants, joining, and managing roles.
+manager: potturiakhil
 ms.topic: how-to
-ms.date: 2026-03-25T00:00:00.0000000Z
+ms.date: 2026-03-25T00:00:00Z
 ms.custom: it-pro
 ai-usage: ai-assisted
-locale: en-us
 document_id: 876c5a7a-5038-7f93-be1b-8b908b282da8
 document_version_independent_id: 564958ee-1c2c-2be3-b901-a10e903a9f5d
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/multi-tenant-organizations/multi-tenant-organization-configure-graph.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/multi-tenant-organizations/multi-tenant-organization-configure-graph
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/multi-tenant-organizations/multi-tenant-organization-configure-graph.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-platformId: 03b92039-d107-82bd-1bf3-b66c045e6ee5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/multi-tenant-organizations/multi-tenant-organization-configure-graph.md
 ---
 
-# Configure a multitenant organization using PowerShell or Microsoft Graph API - Microsoft Entra ID | Microsoft Learn
+# Configure a multitenant organization using PowerShell or Microsoft Graph API - Microsoft Entra ID
 
 ## Overview
 

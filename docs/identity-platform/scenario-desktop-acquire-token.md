@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Acquire a token to call a web API (desktop app) - Microsoft identity platform | Microsoft Learn
+description: Learn how to build a desktop app that calls web APIs to acquire a token for the app
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/scenario-desktop-acquire-token
+platformId: 63497ab9-2a7b-41f1-403a-6c4610a7b35d
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Learn how to build a desktop app that calls web APIs to acquire a token for the app
-manager: pmwongera
-ms.date: 2023-03-27T00:00:00.0000000Z
+manager: adamstoffel
+ms.date: 2023-03-27T00:00:00Z
 ms.subservice: workforce
 ms.topic: how-to
-locale: en-us
 document_id: a7a27a93-a596-114e-6bc2-7a8ab5b20ef2
 document_version_independent_id: 54077d4d-6f1c-5a92-9d61-0533f85628fe
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/scenario-desktop-acquire-token.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/scenario-desktop-acquire-token
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/scenario-desktop-acquire-token.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-- https://authoring-docs-microsoft.poolparty.biz/devrel/975ff2ab-3df8-442b-a5cf-236875030666
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/36e77619-d82e-46c7-aae6-66992ad8435d
-platformId: 63497ab9-2a7b-41f1-403a-6c4610a7b35d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/scenario-desktop-acquire-token.md
 ---
 
-# Acquire a token to call a web API (desktop app) - Microsoft identity platform | Microsoft Learn
+# Acquire a token to call a web API (desktop app) - Microsoft identity platform
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to workforce tenants.](../external-id/media/common/applies-to-yes.png) Workforce tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

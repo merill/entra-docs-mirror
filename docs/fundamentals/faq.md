@@ -1,52 +1,39 @@
 ---
-layout: FAQ
 title: Frequently asked questions (FAQ) about Microsoft Entra, Microsoft Entra ID, and Azure - Microsoft Entra | Microsoft Learn
+description: Common questions and answers about Microsoft Entra, Microsoft Entra ID and Azure, such as password management and application access.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/fundamentals/faq
-summary: >
-  <p>Microsoft Entra ID is a cloud-based identity and access management solution. It's a directory and identity management service that operates in the cloud and offers authentication and authorization services to various Microsoft services, such as Microsoft 365, Dynamics 365, and Microsoft Azure.</p>
-
-  <p>For more information, see <a href="what-is-entra">What is Microsoft Entra ID?</a></p>
+platformId: 0638d930-e77e-ffd9-3579-0a17d260f399
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: faq
+summary: "<p>Microsoft Entra ID is a cloud-based identity and access management solution. It's a directory and identity management service that operates in the cloud and offers authentication and authorization services to various Microsoft services, such as Microsoft 365, Dynamics 365, and Microsoft Azure.</p>\n<p>For more information, see <a href=\"what-is-entra\">What is Microsoft Entra ID?</a></p>"
+schema: FAQ
+author: Priyankatyagi1705
+ms.author: ptyagi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: kenwith
 ms.service: entra
 ms.subservice: fundamentals
-manager: dougeby
-description: Common questions and answers about Microsoft Entra, Microsoft Entra ID and Azure, such as password management and application access.
+manager: ptyagi
 ms.topic: faq
-ms.date: 2025-03-05T00:00:00.0000000Z
-ms.custom:
-- sfi-ga-nochange
-locale: en-us
+ms.date: 2025-03-05T00:00:00Z
+ms.custom: sfi-ga-nochange
 document_id: 9af66eb7-1320-cd66-7eb8-9715dd1c0b96
 document_version_independent_id: 3d40ebea-75cf-a8c1-1f2d-13a2d8704fd6
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/fundamentals/faq.yml
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: faq
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: fundamentals/faq
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/fundamentals/faq.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: 0638d930-e77e-ffd9-3579-0a17d260f399
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/fundamentals/faq.yml
 ---
 
-# Frequently asked questions (FAQ) about Microsoft Entra, Microsoft Entra ID, and Azure - Microsoft Entra | Microsoft Learn
+# Frequently asked questions (FAQ) about Microsoft Entra, Microsoft Entra ID, and Azure - Microsoft Entra
 
 Microsoft Entra ID is a cloud-based identity and access management solution. It's a directory and identity management service that operates in the cloud and offers authentication and authorization services to various Microsoft services, such as Microsoft 365, Dynamics 365, and Microsoft Azure.
 

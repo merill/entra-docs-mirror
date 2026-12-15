@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Configure Lexmark Cloud Services (SAML) for automatic user provisioning with Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+description: Learn how to automatically provision and de-provision user accounts from Microsoft Entra ID to Lexmark Cloud Services (SAML).
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/saas-apps/lexmark-cloud-services-provisioning-saml-tutorial
+platformId: e5f6eabe-8bf0-933d-6f99-305af8ff246d
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: jeevansd
-ms.author: jeedes
 ms.reviewer: jomondi
 ms.service: entra-id
 ms.subservice: saas-apps
-manager: pmwongera
-description: Learn how to automatically provision and de-provision user accounts from Microsoft Entra ID to Lexmark Cloud Services (SAML).
+manager: arvinh
 ms.topic: how-to
-ms.date: 2025-03-25T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-03-25T00:00:00Z
 document_id: 620603ca-85c4-befc-30d0-e72b477f3f71
 document_version_independent_id: 620603ca-85c4-befc-30d0-e72b477f3f71
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/saas-apps/lexmark-cloud-services-provisioning-saml-tutorial.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/saas-apps/lexmark-cloud-services-provisioning-saml-tutorial
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/saas-apps/lexmark-cloud-services-provisioning-saml-tutorial.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/486161dc-fa28-4625-9b1c-1a21d690bc8d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5dd28c86-729c-4723-ab5a-57e26fcec2a8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: e5f6eabe-8bf0-933d-6f99-305af8ff246d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/saas-apps/lexmark-cloud-services-provisioning-saml-tutorial.md
 ---
 
-# Configure Lexmark Cloud Services (SAML) for automatic user provisioning with Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+# Configure Lexmark Cloud Services (SAML) for automatic user provisioning with Microsoft Entra ID - Microsoft Entra ID
 
 This article describes the steps you need to perform in both Lexmark Cloud Services (SAML) and Microsoft Entra ID to configure automatic user provisioning. When configured, Microsoft Entra ID automatically provisions and de-provisions users to Lexmark Cloud Services (SAML) using the Microsoft Entra provisioning service. For important details on what this service does, how it works, and frequently asked questions, see [Automate user provisioning and deprovisioning to SaaS applications with Microsoft Entra ID](../app-provisioning/user-provisioning).
 

@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Azure Active Directory B2C deployment plans - Microsoft Entra | Microsoft Learn
+description: Azure Active Directory B2C deployment guide for planning, implementation, and monitoring
 canonicalUrl: https://learn.microsoft.com/en-us/entra/architecture/b2c-deployment-plans
+platformId: e3c6b97b-49b7-b036-cbcd-1d70dbc0cb67
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: janicericketts
-ms.author: jricketts
 ms.service: entra
-manager: martinco
-description: Azure Active Directory B2C deployment guide for planning, implementation, and monitoring
+manager: adamstoffel
 ms.topic: how-to
-ms.date: 2025-05-20T00:00:00.0000000Z
+ms.date: 2025-05-20T00:00:00Z
 ms.reviewer: gasinh
 ms.subservice: architecture
-locale: en-us
 document_id: 9a2a1e7b-4ccd-02da-03a6-0d5967452aa8
 document_version_independent_id: 15eb0bec-4438-a03b-768e-308b79f87baf
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/architecture/b2c-deployment-plans.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: architecture/b2c-deployment-plans
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/architecture/b2c-deployment-plans.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: e3c6b97b-49b7-b036-cbcd-1d70dbc0cb67
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/architecture/b2c-deployment-plans.md
 ---
 
-# Azure Active Directory B2C deployment plans - Microsoft Entra | Microsoft Learn
+# Azure Active Directory B2C deployment plans - Microsoft Entra
 
 Important
 

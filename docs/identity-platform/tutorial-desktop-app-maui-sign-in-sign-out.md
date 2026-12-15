@@ -1,42 +1,36 @@
 ---
-layout: Conceptual
 title: 'Tutorial: Sign in users in .NET MAUI app using an external tenant - Microsoft identity platform | Microsoft Learn'
+description: This tutorial demonstrates how to add sign-in and sign-out code in .NET Multi-platform App UI (.NET MAUI) shell and run the app on the Windows platform.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/tutorial-desktop-app-maui-sign-in-sign-out
+platformId: 4b0b82e5-d011-afe8-fe9e-763bd2520b92
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: This tutorial demonstrates how to add sign-in and sign-out code in .NET Multi-platform App UI (.NET MAUI) shell and run the app on the Windows platform.
-manager: pmwongera
+manager: adamstoffel
 ms.topic: tutorial
-ms.custom: 
-ms.date: 2025-04-16T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-04-16T00:00:00Z
 document_id: 5c72ee37-3489-dc2e-eb5e-2eadd2ee7d19
 document_version_independent_id: 5c72ee37-3489-dc2e-eb5e-2eadd2ee7d19
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/tutorial-desktop-app-maui-sign-in-sign-out.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/tutorial-desktop-app-maui-sign-in-sign-out
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/tutorial-desktop-app-maui-sign-in-sign-out.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7696cda6-0510-47f6-8302-71bb5d2e28cf
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/69c76c32-967e-4c65-b89a-74cc527db725
-platformId: 4b0b82e5-d011-afe8-fe9e-763bd2520b92
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/tutorial-desktop-app-maui-sign-in-sign-out.md
 ---
 
-# Tutorial: Sign in users in .NET MAUI app using an external tenant - Microsoft identity platform | Microsoft Learn
+# Tutorial: Sign in users in .NET MAUI app using an external tenant - Microsoft identity platform
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to external tenants.](../external-id/media/common/applies-to-yes.png) External tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

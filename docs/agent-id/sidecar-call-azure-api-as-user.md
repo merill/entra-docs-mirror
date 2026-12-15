@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Call Azure services as a user with the Auth SDK sidecar - Microsoft Entra Agent ID | Microsoft Learn
+description: Use the Auth SDK sidecar and On-Behalf-Of flow to call an Azure service for the signed-in user.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/agent-id/sidecar-call-azure-api-as-user
+platformId: ffc5cfe7-96a9-d2d2-ef26-5dbf35ae149d
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: Dickson-Mwendia
-ms.author: dmwendia
 ms.service: entra-id
 ms.subservice: agent-id
-manager: pmwongera
-description: Use the Auth SDK sidecar and On-Behalf-Of flow to call an Azure service for the signed-in user.
+manager: rogulati
 ms.topic: how-to
-ms.date: 2026-11-06T00:00:00.0000000Z
+ms.date: 2026-11-06T00:00:00Z
 ai-usage: ai-assisted
 ms.reviewer: dastrock
-locale: en-us
 document_id: fbd42246-7229-e28d-1f77-fc40930161be
 document_version_independent_id: fbd42246-7229-e28d-1f77-fc40930161be
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/agent-id/sidecar-call-azure-api-as-user.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: agent-id/sidecar-call-azure-api-as-user
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/agent-id/sidecar-call-azure-api-as-user.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/4e834929-0ce1-4c1d-9c81-fcb14721edfb
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/75670257-a3f0-4627-9981-8046f99219e6
-platformId: ffc5cfe7-96a9-d2d2-ef26-5dbf35ae149d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/agent-id/sidecar-call-azure-api-as-user.md
 ---
 
-# Call Azure services as a user with the Auth SDK sidecar - Microsoft Entra Agent ID | Microsoft Learn
+# Call Azure services as a user with the Auth SDK sidecar - Microsoft Entra Agent ID
 
 Use this pattern when an Azure service supports delegated access and should evaluate the signed-in user's permissions.
 

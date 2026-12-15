@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Share link to request an access package in entitlement management - Microsoft Entra ID Governance | Microsoft Learn
+description: Learn how to share link to request an access package in entitlement management.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-access-package-settings
+platformId: 8a4ec78b-6655-996b-413a-a74cdc62d081
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: AlexFilipin
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: Learn how to share link to request an access package in entitlement management.
+manager: alfilipi
 ms.subservice: entitlement-management
 ms.topic: how-to
-ms.date: 2025-06-25T00:00:00.0000000Z
+ms.date: 2025-06-25T00:00:00Z
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 5a3b8b61-463f-e439-a894-4c67977a57f1
 document_version_independent_id: ff886517-c264-6e49-dbd2-c0a6388f4428
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/entitlement-management-access-package-settings.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/entitlement-management-access-package-settings
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/entitlement-management-access-package-settings.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac4b7417-d4c2-43d4-94bf-f22fa1416b34
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68876bab-7da4-4e70-b295-395b3a255a1f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: 8a4ec78b-6655-996b-413a-a74cdc62d081
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/entitlement-management-access-package-settings.md
 ---
 
-# Share link to request an access package in entitlement management - Microsoft Entra ID Governance | Microsoft Learn
+# Share link to request an access package in entitlement management - Microsoft Entra ID Governance
 
 This article explains how to share a link for a specific access package that will direct a user straight into the access package request flow in the My Access portal, skipping the need for the user to locate and select the access package within the My Access portal.
 

@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Test and troubleshoot a Microsoft Entra resource policy (preview) - Microsoft Entra ID Governance | Microsoft Learn
+description: Validate custom and assigned resource policies, inspect normalized request input, and troubleshoot unexpected evaluation and enforcement results.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/tenant-governance/resource-policy-test-troubleshoot
+platformId: a8135566-49c6-dc63-4c65-1a7cad09ad77
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: AlexFilipin
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: Validate custom and assigned resource policies, inspect normalized request input, and troubleshoot unexpected evaluation and enforcement results.
+manager: alfilipi
 ms.topic: how-to
-ms.date: 2026-11-11T00:00:00.0000000Z
+ms.date: 2026-11-11T00:00:00Z
 ai-usage: ai-generated
-locale: en-us
 document_id: f13fb72b-3f33-9914-3250-603e608b97a4
 document_version_independent_id: f13fb72b-3f33-9914-3250-603e608b97a4
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/tenant-governance/resource-policy-test-troubleshoot.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/tenant-governance/resource-policy-test-troubleshoot
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/tenant-governance/resource-policy-test-troubleshoot.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac4b7417-d4c2-43d4-94bf-f22fa1416b34
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68876bab-7da4-4e70-b295-395b3a255a1f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: a8135566-49c6-dc63-4c65-1a7cad09ad77
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/tenant-governance/resource-policy-test-troubleshoot.md
 ---
 
-# Test and troubleshoot a Microsoft Entra resource policy (preview) - Microsoft Entra ID Governance | Microsoft Learn
+# Test and troubleshoot a Microsoft Entra resource policy (preview) - Microsoft Entra ID Governance
 
 Test custom Rego or assigned policies with simulated requests, then investigate unexpected results. Evaluation actions don't perform the requested resource change.
 

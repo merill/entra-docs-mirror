@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Manage app consent policies - Microsoft Entra ID | Microsoft Learn
+description: Learn how to manage built-in and custom app consent policies to control when consent can be granted.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/manage-app-consent-policies
+platformId: df7c8b2f-2649-ffee-5fdf-4113a76ca158
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: aricrowe57
+ms.author: arcrowe
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: omondiatieno
-ms.author: jomondi
 ms.service: entra-id
 ms.subservice: enterprise-apps
-manager: dougeby
-description: Learn how to manage built-in and custom app consent policies to control when consent can be granted.
+manager: arcrowe
 ms.topic: how-to
-ms.date: 2026-01-22T00:00:00.0000000Z
+ms.date: 2026-01-22T00:00:00Z
 ms.reviewer: ergreenl, phsignor
 ms.custom: enterprise-apps
 zone_pivot_groups: enterprise-apps-minus-portal-aad
-locale: en-us
 document_id: 819bffaf-da09-9370-762f-fe657a6cc7d0
 document_version_independent_id: ec50883b-345f-db49-1127-267456733c00
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/enterprise-apps/manage-app-consent-policies.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/enterprise-apps/manage-app-consent-policies
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/enterprise-apps/manage-app-consent-policies.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d56bfe0c-ecd5-4d90-854f-35482bbb1314
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-- https://authoring-docs-microsoft.poolparty.biz/devrel/02e99b71-5808-477b-9387-4c6efa24e46b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: df7c8b2f-2649-ffee-5fdf-4113a76ca158
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/enterprise-apps/manage-app-consent-policies.md
 ---
 
-# Manage app consent policies - Microsoft Entra ID | Microsoft Learn
+# Manage app consent policies - Microsoft Entra ID
 
 App consent policies are a way to manage the permissions that apps have to access data in your organization. They're used to control what apps users can consent to and to ensure that apps meet certain criteria before they can access data. These policies help organizations maintain control over their data and ensure they only grant access to trusted apps. With [Microsoft Graph](/en-us/graph/overview) and [Microsoft Graph PowerShell](/en-us/powershell/microsoftgraph/get-started?view=graph-powershell-1.0&amp;preserve-view=true), you can view and manage app consent policies.
 

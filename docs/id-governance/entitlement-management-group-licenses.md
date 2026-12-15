@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Manage the lifecycle of group-based licenses in Microsoft Entra ID - Microsoft Entra ID Governance | Microsoft Learn
+description: This step-by-step tutorial shows how to create an access package for managing group-based licenses in entitlement management.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-group-licenses
+platformId: bcb87818-90a2-ab23-cd95-c8925281b4d7
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: AlexFilipin
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: This step-by-step tutorial shows how to create an access package for managing group-based licenses in entitlement management.
+manager: alfilipi
 ms.subservice: entitlement-management
 ms.topic: tutorial
-ms.date: 2024-07-15T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-07-15T00:00:00Z
 document_id: 962b0e53-34f1-a664-9111-74fbbee47fda
 document_version_independent_id: 5f763fe4-756a-375e-675a-47bdb506b79f
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/entitlement-management-group-licenses.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/entitlement-management-group-licenses
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/entitlement-management-group-licenses.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac4b7417-d4c2-43d4-94bf-f22fa1416b34
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b8932893-874f-48e4-b2d5-5521fe75a61e
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68876bab-7da4-4e70-b295-395b3a255a1f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e757ef92-a039-44aa-8ed6-705843b26fea
-platformId: bcb87818-90a2-ab23-cd95-c8925281b4d7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/entitlement-management-group-licenses.md
 ---
 
-# Manage the lifecycle of group-based licenses in Microsoft Entra ID - Microsoft Entra ID Governance | Microsoft Learn
+# Manage the lifecycle of group-based licenses in Microsoft Entra ID - Microsoft Entra ID Governance
 
 With Microsoft Entra ID, you can use groups to manage the [licenses for your applications](/en-us/microsoft-365/admin/manage/manage-group-licenses?view=o365-worldwide&amp;preserve-view=true). You can make the management of these groups even easier by using entitlement management:
 

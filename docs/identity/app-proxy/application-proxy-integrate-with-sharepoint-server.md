@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Enable remote access to SharePoint - Microsoft Entra application proxy - Microsoft Entra ID | Microsoft Learn
+description: Configure Microsoft Entra application proxy to enable secure external access to on-premises SharePoint Server using Kerberos Constrained Delegation for single sign-on.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/app-proxy/application-proxy-integrate-with-sharepoint-server
+platformId: 8d67e2c0-dde8-ce17-9e5a-00cb81f5e0ba
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: KaTabish
+ms.author: katabish
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: kenwith
-ms.author: kenwith
 ms.service: entra-id
 ms.subservice: app-proxy
-manager: dougeby
-description: Configure Microsoft Entra application proxy to enable secure external access to on-premises SharePoint Server using Kerberos Constrained Delegation for single sign-on.
+manager: katabish
 ms.topic: how-to
-ms.date: 2026-03-25T00:00:00.0000000Z
+ms.date: 2026-03-25T00:00:00Z
 ms.reviewer: KaTabish
 ai-usage: ai-assisted
-locale: en-us
 document_id: aad211da-8b38-846c-d439-54d8d8e2f7e2
 document_version_independent_id: 734c3410-a632-8248-a93a-f2e6f240633a
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/app-proxy/application-proxy-integrate-with-sharepoint-server.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/app-proxy/application-proxy-integrate-with-sharepoint-server
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/app-proxy/application-proxy-integrate-with-sharepoint-server.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 8d67e2c0-dde8-ce17-9e5a-00cb81f5e0ba
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/app-proxy/application-proxy-integrate-with-sharepoint-server.md
 ---
 
-# Enable remote access to SharePoint - Microsoft Entra application proxy - Microsoft Entra ID | Microsoft Learn
+# Enable remote access to SharePoint - Microsoft Entra application proxy - Microsoft Entra ID
 
 ## Overview
 

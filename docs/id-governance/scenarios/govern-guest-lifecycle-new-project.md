@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Plan new governance scenarios for business partners and external users with Microsoft ID Governance | Microsoft Learn
+description: Describes overview of getting started with new business partner and external user scenarios.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/scenarios/govern-guest-lifecycle-new-project
+platformId: e854cdc6-03a4-d7af-91e5-8e07a8c9ac69
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: AlexFilipin
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: Describes overview of getting started with new business partner and external user scenarios.
+manager: alfilipi
 ms.topic: overview
-ms.date: 2025-04-09T00:00:00.0000000Z
+ms.date: 2025-04-09T00:00:00Z
 zone_pivot_groups: identity-governance-guest-new-project
-locale: en-us
 document_id: a9e6a386-d790-7d66-3ca1-c97c68b42766
 document_version_independent_id: a9e6a386-d790-7d66-3ca1-c97c68b42766
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/scenarios/govern-guest-lifecycle-new-project.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/scenarios/govern-guest-lifecycle-new-project
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/scenarios/govern-guest-lifecycle-new-project.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c77bc83e-f0b0-4b63-836e-6630e606bf7c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac4b7417-d4c2-43d4-94bf-f22fa1416b34
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b98eda1f-6af8-444f-bbfb-7f2366948cbc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68876bab-7da4-4e70-b295-395b3a255a1f
-platformId: e854cdc6-03a4-d7af-91e5-8e07a8c9ac69
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/scenarios/govern-guest-lifecycle-new-project.md
 ---
 
-# Plan new governance scenarios for business partners and external users with Microsoft ID Governance | Microsoft Learn
+# Plan new governance scenarios for business partners and external users with Microsoft ID Governance
 
 ::: zone pivot="identity-governance-guest-overview"
 

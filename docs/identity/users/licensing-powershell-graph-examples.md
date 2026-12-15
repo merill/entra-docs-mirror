@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: PowerShell examples for group-based licensing - Microsoft Entra ID | Microsoft Learn
+description: Learn how to manage group-based licensing in Microsoft Entra ID using Microsoft PowerShell. Includes examples for assigning licenses and troubleshooting errors.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/users/licensing-powershell-graph-examples
+platformId: 69f0c0ba-20d4-eeb8-a090-66bee4621e87
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: myra-ramdenbourg
+ms.author: mramdenbourg
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: kenwith
-ms.author: kenwith
 ms.service: entra-id
 ms.subservice: users
-manager: dougeby
-description: Learn how to manage group-based licensing in Microsoft Entra ID using Microsoft PowerShell. Includes examples for assigning licenses and troubleshooting errors.
+manager: mramdenbourg
 keywords: Entra ID licensing
 ms.topic: how-to
-ms.date: 2026-07-01T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-07-01T00:00:00Z
 document_id: 62f978ec-9661-d804-bcc5-d4af11287414
 document_version_independent_id: beba2bc9-c45b-1d0f-7bbe-bcb7c0f5d8e7
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/users/licensing-powershell-graph-examples.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/users/licensing-powershell-graph-examples
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/users/licensing-powershell-graph-examples.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-platformId: 69f0c0ba-20d4-eeb8-a090-66bee4621e87
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/users/licensing-powershell-graph-examples.md
 ---
 
-# PowerShell examples for group-based licensing - Microsoft Entra ID | Microsoft Learn
+# PowerShell examples for group-based licensing - Microsoft Entra ID
 
 ## Overview
 

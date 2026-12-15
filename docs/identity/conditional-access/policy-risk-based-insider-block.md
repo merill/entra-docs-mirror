@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Block access for users with elevated insider risk - Microsoft Entra ID | Microsoft Learn
+description: Create Conditional Access policies using signals from Adaptive protection in Microsoft Purview.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/conditional-access/policy-risk-based-insider-block
+platformId: 7d2198e2-d764-607a-71c4-4fe7578017ab
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: kenwith
-ms.author: kenwith
 ms.service: entra-id
 ms.subservice: conditional-access
-manager: dougeby
-description: Create Conditional Access policies using signals from Adaptive protection in Microsoft Purview.
+manager: adamstoffel
 ms.topic: how-to
-ms.date: 2026-03-24T00:00:00.0000000Z
+ms.date: 2026-03-24T00:00:00Z
 ms.reviewer: poulomib
-locale: en-us
 document_id: d9926de7-b17b-1e56-3cac-92c7b0ff001a
 document_version_independent_id: d9926de7-b17b-1e56-3cac-92c7b0ff001a
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/conditional-access/policy-risk-based-insider-block.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/conditional-access/policy-risk-based-insider-block
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/conditional-access/policy-risk-based-insider-block.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 7d2198e2-d764-607a-71c4-4fe7578017ab
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/conditional-access/policy-risk-based-insider-block.md
 ---
 
-# Block access for users with elevated insider risk - Microsoft Entra ID | Microsoft Learn
+# Block access for users with elevated insider risk - Microsoft Entra ID
 
 ## Overview
 

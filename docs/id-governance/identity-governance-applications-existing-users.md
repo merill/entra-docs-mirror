@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: Govern an application's existing users in Microsoft Entra ID with Microsoft PowerShell - Microsoft Entra ID Governance | Microsoft Learn
+description: Planning for a successful access reviews campaign for a particular application includes identifying if any users in that application have access that doesn't derive from Microsoft Entra ID.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/identity-governance-applications-existing-users
+platformId: 3a93669d-ccd5-29ef-1400-7e8c87c22863
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: markwahl-msft
+ms.author: mwahl
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: markwahl-msft
-ms.author: mwahl
 ms.service: entra-id-governance
-manager: dougeby
-description: Planning for a successful access reviews campaign for a particular application includes identifying if any users in that application have access that doesn't derive from Microsoft Entra ID.
+manager: alfilipi
 ms.topic: how-to
-ms.date: 2026-04-21T00:00:00.0000000Z
+ms.date: 2026-04-21T00:00:00Z
 ms.reviewer: mwahl
 ms.custom: sfi-ga-blocked, sfi-ropc-nochange
-locale: en-us
 document_id: 52cf9fd0-5aaa-5b42-495f-6ea76e5bb8c1
 document_version_independent_id: b3a2a174-e5ff-db96-6164-7f3836a486a7
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/identity-governance-applications-existing-users.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/identity-governance-applications-existing-users
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/identity-governance-applications-existing-users.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 3a93669d-ccd5-29ef-1400-7e8c87c22863
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/identity-governance-applications-existing-users.md
 ---
 
-# Govern an application's existing users in Microsoft Entra ID with Microsoft PowerShell - Microsoft Entra ID Governance | Microsoft Learn
+# Govern an application's existing users in Microsoft Entra ID with Microsoft PowerShell - Microsoft Entra ID Governance
 
 There are four common scenarios in which it's necessary to populate Microsoft Entra ID with existing access rights and users of an application before you use the application with a Microsoft Entra ID Governance feature such as [access reviews](access-reviews-application-preparation).
 

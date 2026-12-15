@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: Tutorial - Add authentication to Azure App Service - Microsoft identity platform | Microsoft Learn
+description: In this tutorial, you learn how to enable authentication for a web app running on Azure App Service. Limit access to the web app to users in your organization​.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/multi-service-web-app-authentication-app-service
+platformId: 79ca9080-667b-75ff-4d13-09317b1b98f1
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: In this tutorial, you learn how to enable authentication for a web app running on Azure App Service. Limit access to the web app to users in your organization​.
-manager: pmwongera
-ms.date: 2024-02-17T00:00:00.0000000Z
-ms.reviewer: stsoneff
-ms.subservice: 
+manager: adamstoffel
+ms.date: 2024-02-17T00:00:00Z
 ms.topic: tutorial
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: da98f6cd-4869-689c-9357-accb7ed04591
 document_version_independent_id: 3da7391b-a925-fc5e-6b80-03ef5c7f8023
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/multi-service-web-app-authentication-app-service.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/multi-service-web-app-authentication-app-service
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/multi-service-web-app-authentication-app-service.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7ebba99b-05c3-4387-8883-f7bbf6632cb8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/006ab567-b18c-4cf1-9a25-c24daa46ede1
-platformId: 79ca9080-667b-75ff-4d13-09317b1b98f1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/multi-service-web-app-authentication-app-service.md
 ---
 
-# Tutorial - Add authentication to Azure App Service - Microsoft identity platform | Microsoft Learn
+# Tutorial - Add authentication to Azure App Service - Microsoft identity platform
 
 Learn how to enable authentication for your web app running on Azure App Service and limit access to users in your organization.
 

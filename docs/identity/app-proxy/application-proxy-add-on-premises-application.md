@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Add an on-premises application for remote access through application proxy in Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+description: Learn how to prepare your environment for application proxy and add an on-premises application to your Microsoft Entra tenant.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/app-proxy/application-proxy-add-on-premises-application
+platformId: 152a051d-97b1-9a39-8873-3ca6a7f4c883
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: KaTabish
+ms.author: katabish
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: kenwith
-ms.author: kenwith
 ms.service: entra-id
 ms.subservice: app-proxy
-manager: dougeby
-description: Learn how to prepare your environment for application proxy and add an on-premises application to your Microsoft Entra tenant.
+manager: katabish
 ms.topic: tutorial
-ms.date: 2026-03-10T00:00:00.0000000Z
+ms.date: 2026-03-10T00:00:00Z
 ms.reviewer: KaTabish
 ai-usage: ai-assisted
-locale: en-us
 document_id: 861ceb04-ecea-4eb3-62b5-14163d12e3f2
 document_version_independent_id: edac4607-e5d1-4d17-0af5-9ea432bfc5c6
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/app-proxy/application-proxy-add-on-premises-application.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/app-proxy/application-proxy-add-on-premises-application
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/app-proxy/application-proxy-add-on-premises-application.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 152a051d-97b1-9a39-8873-3ca6a7f4c883
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/app-proxy/application-proxy-add-on-premises-application.md
 ---
 
-# Add an on-premises application for remote access through application proxy in Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+# Add an on-premises application for remote access through application proxy in Microsoft Entra ID - Microsoft Entra ID
 
 ## Overview
 

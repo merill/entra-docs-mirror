@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Cross-cloud settings - Microsoft Entra External ID | Microsoft Learn
+description: Enable secure cross-cloud B2B collaboration between organizations in different sovereign (national) Microsoft Azure clouds by configuring Microsoft cloud settings.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/external-id/cross-cloud-settings
+platformId: e4f67774-494b-5f64-0f55-5b26f640c27f
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://aka.ms/microsoftentraexternalid
-author: csmulligan
-ms.author: cmulligan
 ms.service: entra-external-id
 ms.subservice: external
-manager: dougeby
-description: Enable secure cross-cloud B2B collaboration between organizations in different sovereign (national) Microsoft Azure clouds by configuring Microsoft cloud settings.
+manager: adamstoffel
 ms.topic: how-to
-ms.date: 2026-07-27T00:00:00.0000000Z
+ms.date: 2026-07-27T00:00:00Z
 ai-usage: ai-assisted
 ms.collection: M365-identity-device-management
 ms.custom: it-pro, seo-july-2024, sfi-image-nochange
-locale: en-us
 document_id: 23465c7c-cda1-ca2f-e958-cbf835a2ba93
 document_version_independent_id: 5f20559a-f258-bedf-786a-5b264bcfd6cf
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/external-id/cross-cloud-settings.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: external-id/cross-cloud-settings
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/external-id/cross-cloud-settings.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c77bc83e-f0b0-4b63-836e-6630e606bf7c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b98eda1f-6af8-444f-bbfb-7f2366948cbc
-platformId: e4f67774-494b-5f64-0f55-5b26f640c27f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/external-id/cross-cloud-settings.md
 ---
 
-# Cross-cloud settings - Microsoft Entra External ID | Microsoft Learn
+# Cross-cloud settings - Microsoft Entra External ID
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to workforce tenants.](media/common/applies-to-yes.png) Workforce tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

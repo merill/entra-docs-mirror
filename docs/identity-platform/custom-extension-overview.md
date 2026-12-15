@@ -1,47 +1,36 @@
 ---
-layout: Conceptual
 title: Custom authentication extensions overview - Microsoft identity platform | Microsoft Learn
+description: Use Microsoft Entra custom authentication extensions to customize your user's sign-in experience by using REST APIs or outbound webhooks.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/custom-extension-overview
+platformId: fd47af07-aebc-37a4-1aa2-e86e78a8129d
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Use Microsoft Entra custom authentication extensions to customize your user's sign-in experience by using REST APIs or outbound webhooks.
-manager: pmwongera
-ms.custom: 
-ms.date: 2025-06-25T00:00:00.0000000Z
-ms.reviewer: jasuri
+manager: adamstoffel
+ms.date: 2025-06-25T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: ca040724-e255-7ede-4509-aceab9bf4258
 document_version_independent_id: 5e1e1f68-478a-e60f-8e78-bbd4a9de014e
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/custom-extension-overview.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/custom-extension-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/custom-extension-overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: fd47af07-aebc-37a4-1aa2-e86e78a8129d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/custom-extension-overview.md
 ---
 
-# Custom authentication extensions overview - Microsoft identity platform | Microsoft Learn
+# Custom authentication extensions overview - Microsoft identity platform
 
 The Microsoft Entra ID authentication pipeline consists of several built-in authentication events, like the validation of user credentials, Conditional Access policies, multifactor authentication, self-service password reset, and more.
 

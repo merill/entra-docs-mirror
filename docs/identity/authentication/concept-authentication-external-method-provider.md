@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Microsoft Entra External MFA Method Provider Reference - Microsoft Entra ID | Microsoft Learn
+description: Learn how to configure an external MFA method provider for Microsoft Entra multifactor authentication.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-external-method-provider
+platformId: 63fac06c-ed13-5093-2f21-15580231da5d
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tilarso
+ms.author: tilarso
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: Justinha
-ms.author: justinha
 ms.service: entra-id
 ms.subservice: authentication
-manager: dougeby
-description: Learn how to configure an external MFA method provider for Microsoft Entra multifactor authentication.
+manager: tilarso
 ms.topic: how-to
-ms.date: 2026-02-23T00:00:00.0000000Z
+ms.date: 2026-02-23T00:00:00Z
 ms.reviewer: akulloomba
 ms.custom: sfi-ropc-blocked
-locale: en-us
 document_id: 68d18dbd-7d5a-81a7-7d31-5fbba573f068
 document_version_independent_id: 68d18dbd-7d5a-81a7-7d31-5fbba573f068
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/authentication/concept-authentication-external-method-provider.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/authentication/concept-authentication-external-method-provider
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/authentication/concept-authentication-external-method-provider.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 63fac06c-ed13-5093-2f21-15580231da5d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/authentication/concept-authentication-external-method-provider.md
 ---
 
-# Microsoft Entra External MFA Method Provider Reference - Microsoft Entra ID | Microsoft Learn
+# Microsoft Entra External MFA Method Provider Reference - Microsoft Entra ID
 
 This article describes how an external multifactor authentication (MFA) provider connects to Microsoft Entra MFA.
 

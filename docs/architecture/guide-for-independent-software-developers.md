@@ -1,42 +1,37 @@
 ---
-layout: Conceptual
 title: Microsoft Entra ID Guide for independent software developers - Microsoft Entra | Microsoft Learn
+description: How independent software developers (ISVs) can build and optimize applications for Microsoft Entra ID
 canonicalUrl: https://learn.microsoft.com/en-us/entra/architecture/guide-for-independent-software-developers
+platformId: d9ccce76-7a70-fca1-4c01-43a9a7d1b046
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: janicericketts
-ms.author: jricketts
 ms.service: entra
-manager: martinco
-description: How independent software developers (ISVs) can build and optimize applications for Microsoft Entra ID
+manager: adamstoffel
 customer-intent: As an independent software developer, I want to learn how to build and optimize my applications to use Microsoft Entra ID.
 ms.topic: concept-article
-ms.date: 2024-03-14T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-03-14T00:00:00Z
 document_id: 8f49e4dd-458c-6fa2-05b7-f0dd501185a6
 document_version_independent_id: 8f49e4dd-458c-6fa2-05b7-f0dd501185a6
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/architecture/guide-for-independent-software-developers.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: architecture/guide-for-independent-software-developers
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/architecture/guide-for-independent-software-developers.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: d9ccce76-7a70-fca1-4c01-43a9a7d1b046
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/architecture/guide-for-independent-software-developers.md
 ---
 
-# Microsoft Entra ID Guide for independent software developers - Microsoft Entra | Microsoft Learn
+# Microsoft Entra ID Guide for independent software developers - Microsoft Entra
 
 [Microsoft Entra ID](../fundamentals/what-is-entra) is a cloud-based identity and access management service that enables employees to access resources. Industry analysts consistently recognize Microsoft Entra ID as a leader. It's a seven-time Leader in the [Gartner Magic Quadrant for Access Management](https://go.microsoft.com/fwlink/p/?linkid=2215126). [KuppingerCole rates Microsoft Entra ID](https://www.kuppingercole.com/reprints/62c08b4d46f70b1c19245b8f09011f5e) as positive across all dimensions in access management. Frost & Sullivan named Microsoft the 2022 Company of the Year for the Global Identity and Access Management industry. [Read stories](https://customers.microsoft.com/search?sq=%22Entra%20ID%22&amp;ff=language%26%3EEnglish&amp;p=6&amp;so=story_publish_date%20desc) about some of more than 300,000 organizations that use Microsoft Entra ID.
 

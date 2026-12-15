@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: 'Troubleshoot the Global Secure Access Mobile Client: Advanced Diagnostics - Global Secure Access | Microsoft Learn'
+description: Discover how to use advanced diagnostics to resolve issues with the Global Secure Access mobile client for Android and iOS.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/troubleshoot-global-secure-access-mobile-client-advanced-diagnostics
+platformId: ce5ffe65-41a3-024a-cbe5-9f7ffaa07802
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: jayrusso
 ms.service: global-secure-access
-manager: dougeby
-description: Discover how to use advanced diagnostics to resolve issues with the Global Secure Access mobile client for Android and iOS.
+manager: alexpav
 ms.topic: troubleshooting
-ms.date: 2026-03-09T00:00:00.0000000Z
+ms.date: 2026-03-09T00:00:00Z
 ms.reviewer: cagautham
 ai-usage: ai-assisted
-locale: en-us
 document_id: bc828731-cc29-4d1b-1dee-44d73c55ad73
 document_version_independent_id: bc828731-cc29-4d1b-1dee-44d73c55ad73
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/troubleshoot-global-secure-access-mobile-client-advanced-diagnostics.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/troubleshoot-global-secure-access-mobile-client-advanced-diagnostics
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/troubleshoot-global-secure-access-mobile-client-advanced-diagnostics.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: ce5ffe65-41a3-024a-cbe5-9f7ffaa07802
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/troubleshoot-global-secure-access-mobile-client-advanced-diagnostics.md
 ---
 
-# Troubleshoot the Global Secure Access Mobile Client: Advanced Diagnostics - Global Secure Access | Microsoft Learn
+# Troubleshoot the Global Secure Access Mobile Client: Advanced Diagnostics - Global Secure Access
 
 This article explains how to troubleshoot the Global Secure Access mobile client for Android and iOS using the advanced diagnostics utility.
 

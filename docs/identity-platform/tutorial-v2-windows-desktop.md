@@ -1,47 +1,36 @@
 ---
-layout: Conceptual
 title: 'Tutorial: Create a Windows Presentation Foundation (WPF) app that uses the Microsoft identity platform for authentication - Microsoft identity platform | Microsoft Learn'
+description: In this tutorial, you build a WPF application that uses the Microsoft identity platform to sign in users and get an access token to call the Microsoft Graph API on their behalf.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/tutorial-v2-windows-desktop
+platformId: a93dcd82-c2d0-b943-c489-826eb57a2700
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: In this tutorial, you build a WPF application that uses the Microsoft identity platform to sign in users and get an access token to call the Microsoft Graph API on their behalf.
-manager: pmwongera
-ms.custom: 
-ms.date: 2024-06-27T00:00:00.0000000Z
-ms.reviewer: jmprieur
+manager: adamstoffel
+ms.date: 2024-06-27T00:00:00Z
 ms.topic: tutorial
-locale: en-us
 document_id: c9b69d53-2f6f-38bc-321d-f5330518670e
 document_version_independent_id: d0a8b8ab-02bf-d588-465c-03dc1e1fd013
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/tutorial-v2-windows-desktop.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/tutorial-v2-windows-desktop
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/tutorial-v2-windows-desktop.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5f286262-a4cb-47f4-92d3-dc24f172492b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1e31b9be-b6e9-4221-a20b-d1460dbd5dfa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90571f66-8410-4272-8117-79ce87fc2dcc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8d63a4c4-4889-43b4-a98e-8e50dbfdb083
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-platformId: a93dcd82-c2d0-b943-c489-826eb57a2700
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/tutorial-v2-windows-desktop.md
 ---
 
-# Tutorial: Create a Windows Presentation Foundation (WPF) app that uses the Microsoft identity platform for authentication - Microsoft identity platform | Microsoft Learn
+# Tutorial: Create a Windows Presentation Foundation (WPF) app that uses the Microsoft identity platform for authentication - Microsoft identity platform
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to workforce tenants.](../external-id/media/common/applies-to-yes.png) Workforce tenants ![Green circle with a white check mark symbol that indicates the following content applies to external tenants.](../external-id/media/common/applies-to-yes.png) External tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

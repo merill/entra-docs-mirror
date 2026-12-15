@@ -1,46 +1,36 @@
 ---
-layout: Conceptual
 title: Set up a test environment for your app - Microsoft identity platform | Microsoft Learn
+description: Learn how to set up a Microsoft Entra test environment so you can test your application integrated with Microsoft identity platform. Evaluate whether you need a separate tenant for testing or if you can use your production tenant.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/test-setup-environment
+platformId: bdd6d122-7ee6-4842-a43f-3c91e977829a
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Learn how to set up a Microsoft Entra test environment so you can test your application integrated with Microsoft identity platform. Evaluate whether you need a separate tenant for testing or if you can use your production tenant.
-manager: pmwongera
-ms.date: 2025-01-24T00:00:00.0000000Z
-ms.reviewer: 
+manager: adamstoffel
+ms.date: 2025-01-24T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 56d204ef-c5cd-9dc4-3b4c-84e6502b6adc
 document_version_independent_id: b01c3e19-f3cd-858f-629e-54e196b0d29a
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/test-setup-environment.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/test-setup-environment
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/test-setup-environment.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: bdd6d122-7ee6-4842-a43f-3c91e977829a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/test-setup-environment.md
 ---
 
-# Set up a test environment for your app - Microsoft identity platform | Microsoft Learn
+# Set up a test environment for your app - Microsoft identity platform
 
 To help move your app through the development, test, and production lifecycle, set up a Microsoft Entra test environment. You can use your Microsoft Entra test environment during the early stages of app development and long-term as a permanent test environment.
 

@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: What is a Microsoft Entra joined device? - Microsoft Entra ID | Microsoft Learn
+description: Microsoft Entra joined devices can help you to manage devices accessing resources in your environment.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/devices/concept-directory-join
+platformId: 86239553-90d2-a938-7e3b-69591760fc28
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: mipetriu
+ms.author: mipetriu
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id
 ms.subservice: devices
-manager: dougeby
-description: Microsoft Entra joined devices can help you to manage devices accessing resources in your environment.
+manager: mipetriu
 ms.topic: concept-article
-ms.date: 2025-06-27T00:00:00.0000000Z
+ms.date: 2025-06-27T00:00:00Z
 ms.reviewer: sandeo
-locale: en-us
 document_id: 08003efa-d3f6-6b9a-c855-67e356ba2e4f
 document_version_independent_id: 60949414-f20a-951b-832a-7e2f3a1f342b
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/devices/concept-directory-join.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/devices/concept-directory-join
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/devices/concept-directory-join.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 86239553-90d2-a938-7e3b-69591760fc28
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/devices/concept-directory-join.md
 ---
 
-# What is a Microsoft Entra joined device? - Microsoft Entra ID | Microsoft Learn
+# What is a Microsoft Entra joined device? - Microsoft Entra ID
 
 Any organization can deploy Microsoft Entra joined devices no matter the size or industry. Microsoft Entra join works even in hybrid environments, enabling access to both cloud and on-premises apps and resources.
 

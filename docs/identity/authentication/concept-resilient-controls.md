@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Create a resilient access control management strategy - Microsoft Entra ID | Microsoft Learn
+description: This document provides guidance on strategies an organization should adopt to provide resilience to reduce the risk of lockout during unforeseen disruptions
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/authentication/concept-resilient-controls
+platformId: b32cb3d9-3987-9cb0-1432-ea0231d5beae
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tilarso
+ms.author: tilarso
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: Justinha
-ms.author: justinha
 ms.service: entra-id
 ms.subservice: authentication
-manager: dougeby
-description: This document provides guidance on strategies an organization should adopt to provide resilience to reduce the risk of lockout during unforeseen disruptions
+manager: tilarso
 tags: azuread
 ms.custom: has-azure-ad-ps-ref
 ms.topic: how-to
-ms.date: 2025-03-04T00:00:00.0000000Z
+ms.date: 2025-03-04T00:00:00Z
 ms.reviewer: martinco
-locale: en-us
 document_id: 5ffbdff9-9aba-6ea7-73a0-a507554de265
 document_version_independent_id: b427e4d3-4f9a-1d5f-4682-94bb87e9ae86
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/authentication/concept-resilient-controls.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/authentication/concept-resilient-controls
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/authentication/concept-resilient-controls.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: b32cb3d9-3987-9cb0-1432-ea0231d5beae
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/authentication/concept-resilient-controls.md
 ---
 
-# Create a resilient access control management strategy - Microsoft Entra ID | Microsoft Learn
+# Create a resilient access control management strategy - Microsoft Entra ID
 
 Note
 

@@ -1,47 +1,37 @@
 ---
-layout: Conceptual
 title: Get a token for a web API that calls web APIs - Microsoft identity platform | Microsoft Learn
+description: 'As a developer, I want to learn how to acquire tokens for web APIs so that I can enable secure API calls in my application.  '
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/scenario-web-api-call-api-acquire-token
+platformId: 09b28988-8c93-6800-f2ed-17017b53a464
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: 'As a developer, I want to learn how to acquire tokens for web APIs so that I can enable secure API calls in my application.  '
-manager: pmwongera
-ms.date: 2025-03-21T00:00:00.0000000Z
-ms.reviewer: jmprieur
+manager: adamstoffel
+ms.date: 2025-03-21T00:00:00Z
 ms.subservice: workforce
 ms.topic: how-to
-locale: en-us
 document_id: 1c456150-7962-0c4f-f0ec-6d461cd4dfb4
 document_version_independent_id: c526d455-a610-c28c-b0b8-db0a32a89af1
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/scenario-web-api-call-api-acquire-token.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/scenario-web-api-call-api-acquire-token
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/scenario-web-api-call-api-acquire-token.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/43ab1a66-ffe1-45dd-a4cb-6580218ef802
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7ebba99b-05c3-4387-8883-f7bbf6632cb8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bbc4fbf6-70c4-4d12-b47f-9360080c4977
-- https://authoring-docs-microsoft.poolparty.biz/devrel/006ab567-b18c-4cf1-9a25-c24daa46ede1
-platformId: 09b28988-8c93-6800-f2ed-17017b53a464
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/scenario-web-api-call-api-acquire-token.md
 ---
 
-# Get a token for a web API that calls web APIs - Microsoft identity platform | Microsoft Learn
+# Get a token for a web API that calls web APIs - Microsoft identity platform
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to workforce tenants.](../external-id/media/common/applies-to-yes.png) Workforce tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

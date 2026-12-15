@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Common considerations for multitenant user management in Microsoft Entra ID - Microsoft Entra | Microsoft Learn
+description: Learn about the common design considerations for user access across Microsoft Entra tenants with guest accounts
 canonicalUrl: https://learn.microsoft.com/en-us/entra/architecture/multi-tenant-common-considerations
+platformId: 882d5997-d52e-3f21-34af-d10883e3e669
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: janicericketts
-ms.author: jricketts
 ms.service: entra
-manager: martinco
-description: Learn about the common design considerations for user access across Microsoft Entra tenants with guest accounts
+manager: adamstoffel
 ms.topic: concept-article
-ms.date: 2026-02-04T00:00:00.0000000Z
+ms.date: 2026-02-04T00:00:00Z
 ms.custom: has-azure-ad-ps-ref, azure-ad-ref-level-one-done
 ms.subservice: architecture
-locale: en-us
 document_id: 170d6994-6a0c-dc98-bb6e-00d7b37a3dd0
 document_version_independent_id: 32359c70-5952-20cb-64c2-c8f03fa85f68
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/architecture/multi-tenant-common-considerations.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: architecture/multi-tenant-common-considerations
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/architecture/multi-tenant-common-considerations.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: 882d5997-d52e-3f21-34af-d10883e3e669
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/architecture/multi-tenant-common-considerations.md
 ---
 
-# Common considerations for multitenant user management in Microsoft Entra ID - Microsoft Entra | Microsoft Learn
+# Common considerations for multitenant user management in Microsoft Entra ID - Microsoft Entra
 
 This article is the third in a series of articles that provide guidance for configuring and providing user lifecycle management in Microsoft Entra multitenant environments. The following articles in the series provide more information as described.
 

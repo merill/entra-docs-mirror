@@ -1,49 +1,39 @@
 ---
-layout: FAQ
 title: On-premises Microsoft Entra Password Protection FAQ - Microsoft Entra ID | Microsoft Learn
+description: Review frequently asked questions for Microsoft Entra Password Protection in an on-premises Active Directory Domain Services environment
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/authentication/howto-password-ban-bad-on-premises-faq
-summary: >
-  <p>This section provides answers to many commonly asked questions about Microsoft Entra Password Protection.</p>
+platformId: 05f31ea4-36c0-beb5-21cb-45acf98bfaba
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: faq
+summary: <p>This section provides answers to many commonly asked questions about Microsoft Entra Password Protection.</p>
+schema: FAQ
+author: tilarso
+ms.author: tilarso
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: Justinha
-ms.author: justinha
 ms.service: entra-id
 ms.subservice: authentication
-manager: dougeby
-description: Review frequently asked questions for Microsoft Entra Password Protection in an on-premises Active Directory Domain Services environment
+manager: tilarso
 ms.topic: how-to
-ms.date: 2025-01-14T00:00:00.0000000Z
+ms.date: 2025-01-14T00:00:00Z
 ms.reviewer: jsimmons
-locale: en-us
 document_id: bd810b22-4e2a-5a66-db90-dd39b1b5c565
 document_version_independent_id: 8e36df09-f7f1-dcbd-dc3d-93cbeed1b040
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/authentication/howto-password-ban-bad-on-premises-faq.yml
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: faq
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/authentication/howto-password-ban-bad-on-premises-faq
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/authentication/howto-password-ban-bad-on-premises-faq.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-platformId: 05f31ea4-36c0-beb5-21cb-45acf98bfaba
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/authentication/howto-password-ban-bad-on-premises-faq.yml
 ---
 
-# On-premises Microsoft Entra Password Protection FAQ - Microsoft Entra ID | Microsoft Learn
+# On-premises Microsoft Entra Password Protection FAQ - Microsoft Entra ID
 
 This section provides answers to many commonly asked questions about Microsoft Entra Password Protection.
 

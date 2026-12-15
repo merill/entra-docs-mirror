@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Microsoft Entra Suite deployment scenario - Secure internet access - Microsoft Entra | Microsoft Learn
+description: Configure Microsoft Entra Suite products for strict default internet access policies to control internet access according to business requirements.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/architecture/deployment-scenario-internet-access
+platformId: 3280fdf0-d42b-1761-3026-d2541310b68f
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: janicericketts
-ms.author: jricketts
 ms.service: entra
-manager: martinco
-description: Configure Microsoft Entra Suite products for strict default internet access policies to control internet access according to business requirements.
+manager: adamstoffel
 ms.reviewer: gasinh
 ms.topic: concept-article
-ms.date: 2024-06-13T00:00:00.0000000Z
+ms.date: 2024-06-13T00:00:00Z
 ms.custom: sfi-ga-nochange
 ms.subservice: architecture
-locale: en-us
 document_id: fea1754a-837f-7a7b-2cb8-bc35a7acb11a
 document_version_independent_id: fea1754a-837f-7a7b-2cb8-bc35a7acb11a
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/architecture/deployment-scenario-internet-access.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: architecture/deployment-scenario-internet-access
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/architecture/deployment-scenario-internet-access.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 3280fdf0-d42b-1761-3026-d2541310b68f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/architecture/deployment-scenario-internet-access.md
 ---
 
-# Microsoft Entra Suite deployment scenario - Secure internet access - Microsoft Entra | Microsoft Learn
+# Microsoft Entra Suite deployment scenario - Secure internet access - Microsoft Entra
 
 The Microsoft Entra Suite deployment scenarios provide you with detailed guidance on how to combine and test these Microsoft Entra Suite products:
 

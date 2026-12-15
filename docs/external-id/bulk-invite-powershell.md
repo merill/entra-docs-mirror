@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Tutorial for bulk inviting B2B collaboration users - Microsoft Entra External ID | Microsoft Learn
+description: In this tutorial, you learn how to use PowerShell and a CSV file to send bulk invitations to external Microsoft Entra B2B collaboration guest users.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/external-id/bulk-invite-powershell
+platformId: ba3b51b2-721a-b0f9-fe60-8097039714b7
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://aka.ms/microsoftentraexternalid
-author: csmulligan
-ms.author: cmulligan
 ms.service: entra-external-id
 ms.subservice: external
-manager: dougeby
-description: In this tutorial, you learn how to use PowerShell and a CSV file to send bulk invitations to external Microsoft Entra B2B collaboration guest users.
+manager: adamstoffel
 ms.topic: tutorial
-ms.date: 2025-03-13T00:00:00.0000000Z
+ms.date: 2025-03-13T00:00:00Z
 ms.collection: M365-identity-device-management
 ms.custom: has-azure-ad-ps-ref, azure-ad-ref-level-one-done, sfi-image-nochange
-locale: en-us
 document_id: 8984951b-7ece-4964-ed6e-5266174d2ffb
 document_version_independent_id: 163b743d-fd7f-9c50-f01c-79a4521c5236
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/external-id/bulk-invite-powershell.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: external-id/bulk-invite-powershell
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/external-id/bulk-invite-powershell.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: ba3b51b2-721a-b0f9-fe60-8097039714b7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/external-id/bulk-invite-powershell.md
 ---
 
-# Tutorial for bulk inviting B2B collaboration users - Microsoft Entra External ID | Microsoft Learn
+# Tutorial for bulk inviting B2B collaboration users - Microsoft Entra External ID
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to workforce tenants.](media/common/applies-to-yes.png) Workforce tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 
@@ -121,8 +116,13 @@ $messageInfo = New-Object Microsoft.Graph.PowerShell.Models.MicrosoftGraphInvite
 
 $messageInfo.customizedMessageBody = "Hello. You are invited to the Contoso organization."
 
-foreach ($email in $invitations) {New-MgInvitation ` 
-      -InvitedUserEmailAddress $email.InvitedUserEmailAddress `	-InvitedUserDisplayName $email.Name `	-InviteRedirectUrl https://myapplications.microsoft.com/?tenantid=aaaabbbb-0000-cccc-1111-dddd2222eeee `	-InvitedUserMessageInfo $messageInfo `	-SendInvitationMessage
+foreach ($email in $invitations) {
+	New-MgInvitation ` 
+      -InvitedUserEmailAddress $email.InvitedUserEmailAddress `
+		-InvitedUserDisplayName $email.Name `
+		-InviteRedirectUrl https://myapplications.microsoft.com/?tenantid=aaaabbbb-0000-cccc-1111-dddd2222eeee `
+		-InvitedUserMessageInfo $messageInfo `
+		-SendInvitationMessage
 }
 ```
 

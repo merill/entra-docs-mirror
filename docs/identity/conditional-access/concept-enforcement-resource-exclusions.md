@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Enforcement for baseline scopes in Conditional Access - Microsoft Entra ID | Microsoft Learn
+description: Learn about the Conditional Access enforcement behavior for baseline scopes when targeting all resources with resource exclusions.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/conditional-access/concept-enforcement-resource-exclusions
+platformId: 94522c2d-93d3-c897-8c3f-ba4a85375e79
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: kenwith
-ms.author: kenwith
 ms.service: entra-id
 ms.subservice: conditional-access
-manager: dougeby
-description: Learn about the Conditional Access enforcement behavior for baseline scopes when targeting all resources with resource exclusions.
+manager: adamstoffel
 ms.topic: concept-article
-ms.date: 2026-06-19T00:00:00.0000000Z
+ms.date: 2026-06-19T00:00:00Z
 ms.reviewer: kvenkit
 ai-usage: ai-assisted
-locale: en-us
 document_id: f86ff58e-f724-16ae-9e47-7e4dafbe10b9
 document_version_independent_id: f86ff58e-f724-16ae-9e47-7e4dafbe10b9
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/conditional-access/concept-enforcement-resource-exclusions.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/conditional-access/concept-enforcement-resource-exclusions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/conditional-access/concept-enforcement-resource-exclusions.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: 94522c2d-93d3-c897-8c3f-ba4a85375e79
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/conditional-access/concept-enforcement-resource-exclusions.md
 ---
 
-# Enforcement for baseline scopes in Conditional Access - Microsoft Entra ID | Microsoft Learn
+# Enforcement for baseline scopes in Conditional Access - Microsoft Entra ID
 
 ## Overview
 

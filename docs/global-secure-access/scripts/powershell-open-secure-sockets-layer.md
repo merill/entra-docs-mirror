@@ -1,42 +1,37 @@
 ---
-layout: Conceptual
 title: PowerShell Sample - Create a TLS Certificate Using OpenSSL | Microsoft Learn
+description: Use this PowerShell script to generate and sign Transport Layer Security (TLS) certificates using OpenSSL in a test environment.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/scripts/powershell-open-secure-sockets-layer
+platformId: 7add5261-cb8c-0e03-bf81-8aa84e34b4c0
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: jayrusso
 ms.service: global-secure-access
-manager: dougeby
-description: Use this PowerShell script to generate and sign Transport Layer Security (TLS) certificates using OpenSSL in a test environment.
+manager: alexpav
 ms.topic: sample
-ms.date: 2025-09-09T00:00:00.0000000Z
+ms.date: 2025-09-09T00:00:00Z
 ms.reviewer: teresayao
-locale: en-us
 document_id: 89cc7154-5156-8c0f-cfc3-1e6db6622b88
 document_version_independent_id: 89cc7154-5156-8c0f-cfc3-1e6db6622b88
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/scripts/powershell-open-secure-sockets-layer.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/scripts/powershell-open-secure-sockets-layer
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/scripts/powershell-open-secure-sockets-layer.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 7add5261-cb8c-0e03-bf81-8aa84e34b4c0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/scripts/powershell-open-secure-sockets-layer.md
 ---
 
-# PowerShell Sample - Create a TLS Certificate Using OpenSSL | Microsoft Learn
+# PowerShell Sample - Create a TLS Certificate Using OpenSSL
 
 This script automates generating and signing Transport Layer Security (TLS) certificates using OpenSSL. It creates a certificate signing request (CSR) using the TLS inspection graph API. The script creates a self-signed root certificate authority using OpenSSL, signs the CSR, and uploads the certificate and chain to TLS inspection settings.
 

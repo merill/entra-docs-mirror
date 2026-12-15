@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Federating multiple Microsoft Entra IDs with single AD FS - Microsoft Entra ID | Microsoft Learn
+description: In this document, you'll learn how to federate multiple Microsoft Entra IDs with a single AD FS.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-fed-single-adfs-multitenant-federation
+platformId: 920b9b11-1ecc-371f-5f59-d5bac7a98b36
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: boscoMW
-ms.author: bmutunga
 ms.service: entra-id
-manager: pmwongera
-description: In this document, you'll learn how to federate multiple Microsoft Entra IDs with a single AD FS.
+manager: arvinh
 keywords: federate, ADFS, AD FS, multiple tenants, single AD FS, one ADFS, multi-tenant federation, multi-forest adfs, aad connect, federation, cross-tenant federation
 ms.tgt_pltfrm: na
 ms.custom: no-azure-ad-ps-ref
 ms.topic: how-to
-ms.date: 2025-04-09T00:00:00.0000000Z
+ms.date: 2025-04-09T00:00:00Z
 ms.subservice: hybrid-connect
-locale: en-us
 document_id: 181ad732-c626-29e5-22e2-1cc1997de09d
 document_version_independent_id: 687c2c01-59e1-8f4b-2a04-456f3a5a4cab
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/hybrid/connect/how-to-connect-fed-single-adfs-multitenant-federation.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/hybrid/connect/how-to-connect-fed-single-adfs-multitenant-federation
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/hybrid/connect/how-to-connect-fed-single-adfs-multitenant-federation.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 920b9b11-1ecc-371f-5f59-d5bac7a98b36
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/hybrid/connect/how-to-connect-fed-single-adfs-multitenant-federation.md
 ---
 
-# Federating multiple Microsoft Entra IDs with single AD FS - Microsoft Entra ID | Microsoft Learn
+# Federating multiple Microsoft Entra IDs with single AD FS - Microsoft Entra ID
 
 A single high available AD FS farm can federate multiple forests if they have two-way trust between them. These multiple forests may or may not correspond to the same Microsoft Entra ID. This article provides instructions on how to configure federation between a single AD FS deployment and multiple instances of Microsoft Entra ID.
 

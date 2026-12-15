@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: macOS Platform single sign-on known issues and troubleshooting - Microsoft Entra ID | Microsoft Learn
+description: Identify and resolve known issues with macOS Platform single sign-on (PSSO).
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/devices/troubleshoot-macos-platform-single-sign-on-extension
+platformId: 6219b68f-5f0a-07cf-79a9-8ec01ddceeb7
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: mipetriu
+ms.author: mipetriu
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id
 ms.subservice: devices
-manager: pmwongera
-description: Identify and resolve known issues with macOS Platform single sign-on (PSSO).
+manager: mipetriu
 ms.topic: troubleshooting
-ms.date: 2026-11-30T00:00:00.0000000Z
+ms.date: 2026-11-30T00:00:00Z
 ai-usage: ai-assisted
 ms.reviewer: brianmel, miepping
-locale: en-us
 document_id: 0693f824-4a92-2ce2-f6ea-9f5a3759c1ff
 document_version_independent_id: 0693f824-4a92-2ce2-f6ea-9f5a3759c1ff
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/devices/troubleshoot-macos-platform-single-sign-on-extension.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/devices/troubleshoot-macos-platform-single-sign-on-extension
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/devices/troubleshoot-macos-platform-single-sign-on-extension.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: 6219b68f-5f0a-07cf-79a9-8ec01ddceeb7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/devices/troubleshoot-macos-platform-single-sign-on-extension.md
 ---
 
-# macOS Platform single sign-on known issues and troubleshooting - Microsoft Entra ID | Microsoft Learn
+# macOS Platform single sign-on known issues and troubleshooting - Microsoft Entra ID
 
 This article outlines the current known issues and common questions with macOS Platform single sign-on (PSSO). It provides issue solutions and information on how to report an issue that isn't covered. This article also includes troubleshooting guidance.
 

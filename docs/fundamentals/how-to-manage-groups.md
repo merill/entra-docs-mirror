@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: How to manage groups - Microsoft Entra | Microsoft Learn
+description: Instructions about how to create and update Microsoft Entra groups, such as membership and settings.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/fundamentals/how-to-manage-groups
+platformId: ea3b9ace-1e89-ae12-9ad8-ddf720d56bc1
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: Priyankatyagi1705
+ms.author: ptyagi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: kenwith
 ms.service: entra
 ms.subservice: fundamentals
-manager: dougeby
-description: Instructions about how to create and update Microsoft Entra groups, such as membership and settings.
-ms.date: 2026-06-17T00:00:00.0000000Z
+manager: ptyagi
+ms.date: 2026-06-17T00:00:00Z
 ms.topic: how-to
 ms.custom:
 - ge-structured-content-pilot
 - sfi-image-nochange
-locale: en-us
 document_id: 21b5b297-ac9c-3b4d-ef17-4771050ff989
 document_version_independent_id: 21b5b297-ac9c-3b4d-ef17-4771050ff989
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/fundamentals/how-to-manage-groups.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: fundamentals/how-to-manage-groups
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/fundamentals/how-to-manage-groups.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: ea3b9ace-1e89-ae12-9ad8-ddf720d56bc1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/fundamentals/how-to-manage-groups.md
 ---
 
-# How to manage groups - Microsoft Entra | Microsoft Learn
+# How to manage groups - Microsoft Entra
 
 Microsoft Entra groups are used to manage users that all need the same access and permissions to resources, such as potentially restricted apps and services. Instead of adding special permissions to individual users, you create a group that applies the special permissions to every member of that group.
 

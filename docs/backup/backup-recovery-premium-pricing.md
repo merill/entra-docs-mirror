@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Microsoft Entra Backup and Recovery Premium pricing (preview) - Microsoft Entra | Microsoft Learn
+description: Learn how Microsoft Entra Backup and Recovery Premium pricing works and estimate monthly costs based on the number of protected objects.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/backup/backup-recovery-premium-pricing
+platformId: 29718ff1-63c6-13ff-89b2-3f78d24946e5
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tazkiaafra
+ms.author: tazkiaafra
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: tazkiaafra
-ms.author: tazkiaafra
 ms.service: entra-id
-manager: dougeby
-description: Learn how Microsoft Entra Backup and Recovery Premium pricing works and estimate monthly costs based on the number of protected objects.
-ms.date: 2026-11-16T00:00:00.0000000Z
+manager: tazkiaafra
+ms.date: 2026-11-16T00:00:00Z
 ms.topic: concept-article
 ms.custom: msecd-doc-authoring-1026
 ai-usage: ai-generated
-locale: en-us
 document_id: 4ab46e66-a892-1bfe-8e6a-6b5e9c81dbd5
 document_version_independent_id: 4ab46e66-a892-1bfe-8e6a-6b5e9c81dbd5
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/backup/backup-recovery-premium-pricing.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: backup/backup-recovery-premium-pricing
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/backup/backup-recovery-premium-pricing.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aebdc4a3-c54b-4eea-94e3-663d5e166f57
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1baec8e6-ab38-4b56-bb59-f6282d94f311
-platformId: 29718ff1-63c6-13ff-89b2-3f78d24946e5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/backup/backup-recovery-premium-pricing.md
 ---
 
-# Microsoft Entra Backup and Recovery Premium pricing (preview) - Microsoft Entra | Microsoft Learn
+# Microsoft Entra Backup and Recovery Premium pricing (preview) - Microsoft Entra
 
 Microsoft Entra Backup and Recovery Premium uses consumption-based pricing. The price is $0.025 USD per protected Microsoft Entra object per month.
 

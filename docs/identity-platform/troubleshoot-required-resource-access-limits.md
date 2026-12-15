@@ -1,45 +1,36 @@
 ---
-layout: Conceptual
 title: Troubleshooting the configured permissions limits - Microsoft identity platform | Microsoft Learn
+description: Learn why some apps may exceed the limits on configured permissions and how to address this issue.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/troubleshoot-required-resource-access-limits
+platformId: a1210309-e63f-88df-ad30-93db9653f08e
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Learn why some apps may exceed the limits on configured permissions and how to address this issue.
-manager: pmwongera
-ms.custom: 
-ms.date: 2024-04-10T00:00:00.0000000Z
-ms.reviewer: phsignor, jawoods
+manager: adamstoffel
+ms.date: 2024-04-10T00:00:00Z
 ms.topic: troubleshooting
-locale: en-us
 document_id: d61c18ad-1d42-7e6f-d8dc-d05648ca5c2f
 document_version_independent_id: 4e6e15ba-ada3-6920-4c65-5f40a8d85dd2
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/troubleshoot-required-resource-access-limits.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/troubleshoot-required-resource-access-limits
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/troubleshoot-required-resource-access-limits.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: a1210309-e63f-88df-ad30-93db9653f08e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/troubleshoot-required-resource-access-limits.md
 ---
 
-# Troubleshooting the configured permissions limits - Microsoft identity platform | Microsoft Learn
+# Troubleshooting the configured permissions limits - Microsoft identity platform
 
 The `RequiredResourceAccess` collection (RRA) on an application object contains all the configured API permissions that an app requires for its default consent request. This collection has various limits depending on which types of identities the app supports. For more information on the limits for supported account types, see [Validation differences by supported account types](supported-accounts-validation).
 

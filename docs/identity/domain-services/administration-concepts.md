@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Management concepts for Microsoft Entra Domain Services - Microsoft Entra ID | Microsoft Learn
+description: Learn about how to administer a Microsoft Entra Domain Services managed domain and the behavior of user accounts and passwords
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/domain-services/administration-concepts
+platformId: 13284d8c-ad8d-9f0f-ad5c-21234e2a16c6
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: BenMannMicrosoft2
+ms.author: benmann
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: Justinha
-ms.author: justinha
 ms.service: entra-id
 ms.subservice: domain-services
-manager: dougeby
-description: Learn about how to administer a Microsoft Entra Domain Services managed domain and the behavior of user accounts and passwords
+manager: benmann
 ms.topic: concept-article
-ms.date: 2026-06-22T00:00:00.0000000Z
+ms.date: 2026-06-22T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1013
-locale: en-us
 document_id: bf1d7ba3-d387-0849-5cb2-ceb4a399e8da
 document_version_independent_id: 567f3381-2b1e-4bc1-75c6-268494bea214
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/domain-services/administration-concepts.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/domain-services/administration-concepts
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/domain-services/administration-concepts.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 13284d8c-ad8d-9f0f-ad5c-21234e2a16c6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/domain-services/administration-concepts.md
 ---
 
-# Management concepts for Microsoft Entra Domain Services - Microsoft Entra ID | Microsoft Learn
+# Management concepts for Microsoft Entra Domain Services - Microsoft Entra ID
 
 When you create and run a Microsoft Entra Domain Services managed domain, there are some differences in behavior compared to a traditional on-premises AD DS environment. You use the same administrative tools in Domain Services as a self-managed domain, but you can't directly access the domain controllers (DC). There's also some differences in behavior for password policies and password hashes depending on the source of the user account creation.
 

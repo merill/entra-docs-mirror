@@ -1,48 +1,37 @@
 ---
-layout: Conceptual
 title: Configure a web API that calls web APIs - Microsoft identity platform | Microsoft Learn
+description: Learn how to build a web API that calls web APIs (app's code configuration)
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/scenario-web-api-call-api-app-configuration
+platformId: dec98fc3-d649-9c7f-9af0-a6bf7bcea763
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Learn how to build a web API that calls web APIs (app's code configuration)
-manager: pmwongera
-ms.custom: 
-ms.date: 2024-07-19T00:00:00.0000000Z
-ms.reviewer: jmprieur
+manager: adamstoffel
+ms.date: 2024-07-19T00:00:00Z
 ms.subservice: workforce
 ms.topic: how-to
-locale: en-us
 document_id: 2fc5b4a3-0d85-102b-8b4c-8dfdd664b2d8
 document_version_independent_id: 13086ddd-1cf0-a8ca-46f2-588e59734122
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/scenario-web-api-call-api-app-configuration.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/scenario-web-api-call-api-app-configuration
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/scenario-web-api-call-api-app-configuration.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7ebba99b-05c3-4387-8883-f7bbf6632cb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d452572f-6212-498f-9050-ca4a9e50a425
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-- https://authoring-docs-microsoft.poolparty.biz/devrel/006ab567-b18c-4cf1-9a25-c24daa46ede1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a12e40b7-59a2-4437-96e2-166ce622b864
-platformId: dec98fc3-d649-9c7f-9af0-a6bf7bcea763
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/scenario-web-api-call-api-app-configuration.md
 ---
 
-# Configure a web API that calls web APIs - Microsoft identity platform | Microsoft Learn
+# Configure a web API that calls web APIs - Microsoft identity platform
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to workforce tenants.](../external-id/media/common/applies-to-yes.png) Workforce tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

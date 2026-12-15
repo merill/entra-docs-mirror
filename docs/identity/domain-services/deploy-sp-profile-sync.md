@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Enable SharePoint User Profile service with Domain Services - Microsoft Entra ID | Microsoft Learn
+description: Learn how to configure a Microsoft Entra Domain Services managed domain to support profile synchronization for SharePoint Server
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/domain-services/deploy-sp-profile-sync
+platformId: 485fe3b0-5f50-a535-8d2a-e3a98af728bb
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: BenMannMicrosoft2
+ms.author: benmann
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: Justinha
-ms.author: justinha
 ms.service: entra-id
 ms.subservice: domain-services
-manager: dougeby
-description: Learn how to configure a Microsoft Entra Domain Services managed domain to support profile synchronization for SharePoint Server
+manager: benmann
 ms.assetid: 938a5fbc-2dd1-4759-bcce-628a6e19ab9d
 ms.topic: how-to
-ms.date: 2025-01-21T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-01-21T00:00:00Z
 document_id: f95ecc6f-90c2-338c-cb74-f202da4afd4b
 document_version_independent_id: b7c5da87-33d9-e82d-f3f5-20ab9e970c58
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/domain-services/deploy-sp-profile-sync.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/domain-services/deploy-sp-profile-sync
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/domain-services/deploy-sp-profile-sync.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/dc29fde7-b949-4135-9273-ad8e4a53d516
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/25d6050c-71f5-4b48-8bc7-575debd6530a
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: 485fe3b0-5f50-a535-8d2a-e3a98af728bb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/domain-services/deploy-sp-profile-sync.md
 ---
 
-# Enable SharePoint User Profile service with Domain Services - Microsoft Entra ID | Microsoft Learn
+# Enable SharePoint User Profile service with Domain Services - Microsoft Entra ID
 
 SharePoint Server includes a service to synchronize user profiles. This feature allows user profiles to be stored in a central location and accessible across multiple SharePoint sites and farms. To configure the SharePoint Server user profile service, the appropriate permissions must be granted in a Microsoft Entra Domain Services managed domain. For more information, see [user profile synchronization in SharePoint Server](/en-us/SharePoint/administration/user-profile-service-administration).
 

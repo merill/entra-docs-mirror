@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: RC4 deprecation advance dependency test in Microsoft Entra Domain Services - Microsoft Entra ID | Microsoft Learn
+description: Learn what the RC4 deprecation advance dependency test is, when it runs, and how to prepare for and recover from it in Microsoft Entra Domain Services.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/domain-services/rc4-deprecation-advance-dependency-test
+platformId: cd11e46e-beae-05f9-5fec-2221076f3f3c
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: BenMannMicrosoft2
+ms.author: benmann
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: Justinha
-ms.author: justinha
 ms.service: entra-id
 ms.subservice: domain-services
-manager: dougeby
-description: Learn what the RC4 deprecation advance dependency test is, when it runs, and how to prepare for and recover from it in Microsoft Entra Domain Services.
+manager: benmann
 ms.assetid: 9d1f2e7a-1c3b-4f6e-9b2a-7c8d5e4f1a23
 ms.topic: how-to
-ms.date: 2026-07-01T00:00:00.0000000Z
+ms.date: 2026-07-01T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: bb7c771d-4781-a672-6b61-7c9572bc9d53
 document_version_independent_id: bb7c771d-4781-a672-6b61-7c9572bc9d53
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/domain-services/rc4-deprecation-advance-dependency-test.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/domain-services/rc4-deprecation-advance-dependency-test
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/domain-services/rc4-deprecation-advance-dependency-test.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: cd11e46e-beae-05f9-5fec-2221076f3f3c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/domain-services/rc4-deprecation-advance-dependency-test.md
 ---
 
-# RC4 deprecation advance dependency test in Microsoft Entra Domain Services - Microsoft Entra ID | Microsoft Learn
+# RC4 deprecation advance dependency test in Microsoft Entra Domain Services - Microsoft Entra ID
 
 Microsoft is deprecating RC4 encryption for Kerberos in Microsoft Entra Domain Services as part of the security hardening related to [CVE-2026-20833](https://www.cve.org/CVERecord?id=CVE-2026-20833). To assess customer readiness before RC4 is permanently disabled, the Domain Services team runs an *advance dependency test*: a controlled, time-limited disablement of RC4 encryption on managed domain controllers. The test surfaces active RC4 dependencies so you can remediate them before enforcement becomes permanent.
 

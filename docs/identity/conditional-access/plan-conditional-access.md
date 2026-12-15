@@ -1,20 +1,21 @@
 ---
-layout: Conceptual
 title: Plan Your Microsoft Entra Conditional Access Deployment - Microsoft Entra ID | Microsoft Learn
+description: Plan your Conditional Access policies to balance security and productivity. Learn how to design and deploy effective policies for your organization.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/conditional-access/plan-conditional-access
+platformId: 2cffc93c-7ef9-89d3-61cc-54a36f0c75be
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: kenwith
-ms.author: kenwith
 ms.service: entra-id
 ms.subservice: conditional-access
-manager: martinco
-description: Plan your Conditional Access policies to balance security and productivity. Learn how to design and deploy effective policies for your organization.
+manager: adamstoffel
 ms.topic: how-to
-ms.date: 2026-06-01T00:00:00.0000000Z
-ms.reviewer: joflore
+ms.date: 2026-06-01T00:00:00Z
 ms.custom:
 - sfi-image-nochange
 - ai-gen-docs-bap
@@ -22,31 +23,22 @@ ms.custom:
 - ai-seo-date:09/02/2025
 - ai-gen-description
 ai-usage: ai-assisted
-locale: en-us
 document_id: 1e4eb266-d556-29dd-8c22-1b0221a048a7
 document_version_independent_id: 3b4c4a89-85a8-5948-3ad2-efc7459945c2
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/conditional-access/plan-conditional-access.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/conditional-access/plan-conditional-access
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/conditional-access/plan-conditional-access.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 2cffc93c-7ef9-89d3-61cc-54a36f0c75be
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/conditional-access/plan-conditional-access.md
 ---
 
-# Plan Your Microsoft Entra Conditional Access Deployment - Microsoft Entra ID | Microsoft Learn
+# Plan Your Microsoft Entra Conditional Access Deployment - Microsoft Entra ID
 
 ## Overview
 

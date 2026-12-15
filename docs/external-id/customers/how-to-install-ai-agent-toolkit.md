@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Install the Microsoft Entra External ID agent toolkit - Microsoft Entra External ID | Microsoft Learn
+description: Set up the Microsoft Entra External ID agent toolkit with your AI coding agent, then choose the skill for your app's task.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/external-id/customers/how-to-install-ai-agent-toolkit
+platformId: 112245b6-4887-3945-3efe-08888cf025b8
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://aka.ms/microsoftentraexternalid
-author: csmulligan
-ms.author: cmulligan
 ms.service: entra-external-id
 ms.subservice: external
-manager: dougeby
-description: Set up the Microsoft Entra External ID agent toolkit with your AI coding agent, then choose the skill for your app's task.
+manager: adamstoffel
 ms.topic: how-to
-ms.date: 2026-11-11T00:00:00.0000000Z
+ms.date: 2026-11-11T00:00:00Z
 ai-usage: ai-generated
 ms.custom: msecd-doc-authoring-1030
-locale: en-us
 document_id: 2c4a1838-ae69-dd7b-fdff-a28639397551
 document_version_independent_id: 2c4a1838-ae69-dd7b-fdff-a28639397551
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/external-id/customers/how-to-install-ai-agent-toolkit.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: external-id/customers/how-to-install-ai-agent-toolkit
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/external-id/customers/how-to-install-ai-agent-toolkit.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c77bc83e-f0b0-4b63-836e-6630e606bf7c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/341fdab2-4964-4759-8241-f5820b012a47
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b98eda1f-6af8-444f-bbfb-7f2366948cbc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cc1f92bb-c0d6-4d40-99ce-dabea3161a84
-platformId: 112245b6-4887-3945-3efe-08888cf025b8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/external-id/customers/how-to-install-ai-agent-toolkit.md
 ---
 
-# Install the Microsoft Entra External ID agent toolkit - Microsoft Entra External ID | Microsoft Learn
+# Install the Microsoft Entra External ID agent toolkit - Microsoft Entra External ID
 
 Install the Microsoft Entra External ID agent toolkit for your AI coding agent so you can choose a skill for your app's task. Installation is shared across the toolkit; follow the guide for your chosen skill after setup.
 

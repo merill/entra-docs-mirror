@@ -1,42 +1,37 @@
 ---
-layout: Conceptual
 title: Migrate JavaScript single-page app from implicit grant to authorization code flow - Microsoft identity platform | Microsoft Learn
+description: How to update a JavaScript SPA using MSAL.js 2.x and the authorization code flow with PKCE and CORS support.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/migrate-spa-implicit-to-auth-code
+platformId: 5da1f2fe-1cfc-89fb-0efd-b127f0abe9a6
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: How to update a JavaScript SPA using MSAL.js 2.x and the authorization code flow with PKCE and CORS support.
-manager: pmwongera
-ms.date: 2025-05-12T00:00:00.0000000Z
+manager: adamstoffel
+ms.date: 2025-05-12T00:00:00Z
 ms.topic: how-to
 ms.custom: sfi-ropc-nochange
-locale: en-us
 document_id: d2e35563-a9af-c235-f151-7771cee56326
 document_version_independent_id: f196053d-a74e-b19f-bb7d-8470d73942dc
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/migrate-spa-implicit-to-auth-code.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/migrate-spa-implicit-to-auth-code
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/migrate-spa-implicit-to-auth-code.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: 5da1f2fe-1cfc-89fb-0efd-b127f0abe9a6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/migrate-spa-implicit-to-auth-code.md
 ---
 
-# Migrate JavaScript single-page app from implicit grant to authorization code flow - Microsoft identity platform | Microsoft Learn
+# Migrate JavaScript single-page app from implicit grant to authorization code flow - Microsoft identity platform
 
 The Microsoft Authentication Library for JavaScript (MSAL.js) v2.0 brings support for the authorization code flow with PKCE and CORS to single-page applications on the Microsoft identity platform. Follow the steps in the sections below to migrate your MSAL.js 1.x application using the implicit grant to MSAL.js 2.0+ (hereafter *2.x*) and the auth code flow.
 

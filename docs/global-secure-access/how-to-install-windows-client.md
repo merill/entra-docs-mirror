@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Install the Global Secure Access Client for Windows - Global Secure Access | Microsoft Learn
+description: The Global Secure Access client helps secure network traffic at the user device. This article describes how to download and install the Windows client.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-install-windows-client
+platformId: 3bc6d2fa-70db-8896-7b5b-61ae149a5775
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: jayrusso
 ms.service: global-secure-access
-manager: dougeby
-description: The Global Secure Access client helps secure network traffic at the user device. This article describes how to download and install the Windows client.
+manager: alexpav
 ms.topic: how-to
-ms.date: 2026-11-03T00:00:00.0000000Z
+ms.date: 2026-11-03T00:00:00Z
 ms.reviewer: lirazbarak
 ai-usage: ai-assisted
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 44c5e5d2-9999-6e26-1a24-a675b878e08a
 document_version_independent_id: 329a1508-45db-8062-d753-9b9f86629063
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/how-to-install-windows-client.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/how-to-install-windows-client
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/how-to-install-windows-client.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 3bc6d2fa-70db-8896-7b5b-61ae149a5775
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/how-to-install-windows-client.md
 ---
 
-# Install the Global Secure Access Client for Windows - Global Secure Access | Microsoft Learn
+# Install the Global Secure Access Client for Windows - Global Secure Access
 
 The Global Secure Access client is an essential part of Global Secure Access. It helps organizations manage and secure network traffic on user devices. The client routes traffic that needs to be secured by Global Secure Access to the cloud service. All other traffic goes directly to the network. The [forwarding profiles](concept-traffic-forwarding) that you set up in the portal determine which traffic the Global Secure Access client routes to the cloud service.
 

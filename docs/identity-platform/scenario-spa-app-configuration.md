@@ -1,47 +1,37 @@
 ---
-layout: Conceptual
 title: Configure single-page app - Microsoft identity platform | Microsoft Learn
+description: Learn how to build a single-page application (app's code configuration)
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/scenario-spa-app-configuration
+platformId: dcb64b8f-0722-aa04-7f7f-3a53ba3eb11b
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Learn how to build a single-page application (app's code configuration)
-manager: pmwongera
-ms.custom: 
-ms.date: 2025-05-12T00:00:00.0000000Z
+manager: adamstoffel
+ms.date: 2025-05-12T00:00:00Z
 ms.subservice: workforce
 ms.topic: how-to
-locale: en-us
 document_id: 5e6e5855-ef79-2759-6773-f3a44886cb14
 document_version_independent_id: 73154754-ea03-f123-3506-9173f7472322
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/scenario-spa-app-configuration.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/scenario-spa-app-configuration
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/scenario-spa-app-configuration.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/80beb97b-18aa-44f8-9420-8f2a4cd448eb
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8c09e0ef-0fde-4b6d-bf1b-b517e4db7f80
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: dcb64b8f-0722-aa04-7f7f-3a53ba3eb11b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/scenario-spa-app-configuration.md
 ---
 
-# Configure single-page app - Microsoft identity platform | Microsoft Learn
+# Configure single-page app - Microsoft identity platform
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to workforce tenants.](../external-id/media/common/applies-to-yes.png) Workforce tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Add API connectors to self-service sign-up flows - Microsoft Entra External ID | Microsoft Learn
+description: Configure a web API to be used in a user flow.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/external-id/self-service-sign-up-add-api-connector
+platformId: 9604f763-9029-7ec5-afc8-90d4424ed394
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://aka.ms/microsoftentraexternalid
-author: csmulligan
-ms.author: cmulligan
 ms.service: entra-external-id
 ms.subservice: external
-manager: dougeby
-description: Configure a web API to be used in a user flow.
+manager: adamstoffel
 ms.topic: how-to
-ms.date: 2025-04-15T00:00:00.0000000Z
+ms.date: 2025-04-15T00:00:00Z
 ms.collection: M365-identity-device-management
 ms.custom: it-pro, sfi-image-nochange
-locale: en-us
 document_id: e8f1874e-2faf-a639-022f-af09bb4a18a0
 document_version_independent_id: 496d4a20-dc6d-fe6e-eab9-a0491f70ff99
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/external-id/self-service-sign-up-add-api-connector.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: external-id/self-service-sign-up-add-api-connector
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/external-id/self-service-sign-up-add-api-connector.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 9604f763-9029-7ec5-afc8-90d4424ed394
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/external-id/self-service-sign-up-add-api-connector.md
 ---
 
-# Add API connectors to self-service sign-up flows - Microsoft Entra External ID | Microsoft Learn
+# Add API connectors to self-service sign-up flows - Microsoft Entra External ID
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to workforce tenants.](media/common/applies-to-yes.png) Workforce tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

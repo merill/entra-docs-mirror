@@ -1,69 +1,39 @@
 ---
-layout: FAQ
 title: Frequently asked questions about telephony providers - Microsoft Entra ID | Microsoft Learn
+description: Find answers about CYOT and BYOT provider selection, supported scenarios, costs, evaluation, migration, reliability, recovery, and support in Microsoft Entra ID.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/authentication/telephony-providers-faq
-summary: >
-  <p><a id="frequently-asked-questions-about-choose-your-own-telephony-provider"></a></p>
-
-  <p>These are common questions about Choose Your Own Telephony Provider (CYOT) and Bring Your Own Telephony (BYOT) in Microsoft Entra ID. For an overview, see <a href="concept-telephony-providers">Choose your own telephony provider for SMS and voice authentication</a>. For BYOT setup, see <a href="bring-your-own-telephony-set-up">Set up SMS and voice with your own telephony provider by using APIs (BYOT)</a>.</p>
-
-  <p>This FAQ covers:</p>
-
-  <ul>
-
-  <li><a href="#provider-selection-and-availability">Provider selection and availability</a>.</li>
-
-  <li><a href="#supported-scenarios">Supported scenarios</a>.</li>
-
-  <li><a href="#costs-and-billing">Costs and billing</a>.</li>
-
-  <li><a href="#evaluation-and-migration">Evaluation and migration</a>.</li>
-
-  <li><a href="#reliability-and-recovery">Reliability and recovery</a>.</li>
-
-  <li><a href="#support">Support</a>.</li>
-
-  </ul>
+platformId: 581d556e-0098-71c3-84f3-2946c92b6c4e
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: faq
+summary: "<p><a id=\"frequently-asked-questions-about-choose-your-own-telephony-provider\"></a></p>\n<p>These are common questions about Choose Your Own Telephony Provider (CYOT) and Bring Your Own Telephony (BYOT) in Microsoft Entra ID. For an overview, see <a href=\"concept-telephony-providers\">Choose your own telephony provider for SMS and voice authentication</a>. For BYOT setup, see <a href=\"bring-your-own-telephony-set-up\">Set up SMS and voice with your own telephony provider by using APIs (BYOT)</a>.</p>\n<p>This FAQ covers:</p>\n<ul>\n<li><a href=\"#provider-selection-and-availability\">Provider selection and availability</a>.</li>\n<li><a href=\"#supported-scenarios\">Supported scenarios</a>.</li>\n<li><a href=\"#costs-and-billing\">Costs and billing</a>.</li>\n<li><a href=\"#evaluation-and-migration\">Evaluation and migration</a>.</li>\n<li><a href=\"#reliability-and-recovery\">Reliability and recovery</a>.</li>\n<li><a href=\"#support\">Support</a>.</li>\n</ul>"
+schema: FAQ
+author: tilarso
+ms.author: tilarso
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: Justinha
-ms.author: justinha
 ms.service: entra-id
 ms.subservice: authentication
-manager: dougeby
-description: Find answers about CYOT and BYOT provider selection, supported scenarios, costs, evaluation, migration, reliability, recovery, and support in Microsoft Entra ID.
+manager: tilarso
 ms.topic: faq
-ms.date: 2026-11-23T00:00:00.0000000Z
+ms.date: 2026-11-23T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 5459ec2c-0730-9fc0-1d9d-072e6c52cde2
 document_version_independent_id: 5459ec2c-0730-9fc0-1d9d-072e6c52cde2
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/authentication/telephony-providers-faq.yml
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: faq
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/authentication/telephony-providers-faq
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/authentication/telephony-providers-faq.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: 581d556e-0098-71c3-84f3-2946c92b6c4e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/authentication/telephony-providers-faq.yml
 ---
 
-# Frequently asked questions about telephony providers - Microsoft Entra ID | Microsoft Learn
+# Frequently asked questions about telephony providers - Microsoft Entra ID
 
 These are common questions about Choose Your Own Telephony Provider (CYOT) and Bring Your Own Telephony (BYOT) in Microsoft Entra ID. For an overview, see [Choose your own telephony provider for SMS and voice authentication](concept-telephony-providers). For BYOT setup, see [Set up SMS and voice with your own telephony provider by using APIs (BYOT)](bring-your-own-telephony-set-up).
 
@@ -116,6 +86,10 @@ Important
 
 Microsoft recommends phishing-resistant methods such as [passkeys](concept-authentication-passkeys-fido2). Use SMS or voice only for users with a business, regulatory, or technical need for it.
 
+### How does voice verification work with CYOT?
+
+CYOT supports one-way voice verification only. When your CYOT provider delivers the call, listen to the one-time code and enter it in the Microsoft Entra sign-in prompt. During migration, calls still delivered by Microsoft may prompt the two-way flow where you to press # on your phone keypad instead.
+
 ## Costs and billing
 
 ### How much do CYOT and BYOT cost?
@@ -130,6 +104,20 @@ For estimates, see [Estimate telephony provider and Azure hosting costs](https:/
 ### Does Microsoft charge me for SMS and voice sent through my provider?
 
 For CYOT, your provider sets SMS and voice charges under the offer you purchase in [Microsoft Security Store](https://securitystore.microsoft.com/). For BYOT, charges follow the terms you agree directly with your provider. For both options, Azure hosting costs are billed to your Azure subscription.
+
+### How can I contain SMS and voice costs?
+
+Move users to phishing-resistant authentication methods, such as [passkeys](concept-authentication-passkeys-fido2), wherever possible. Keep SMS or voice only for user populations that have a business, regulatory, or technical requirement for telephony-based authentication.
+
+- **Channel-based cost planning:**
+    1. **WhatsApp and RCS:** Consider these channels first where they are available and appropriate for your users and regions. Contact your CYOT provider to configure WhatsApp or RCS and confirm availability, coverage, commercial terms, and supported authentication scenarios.
+    2. **SMS:** Use SMS for remaining populations that need telephony-based authentication and don't use WhatsApp or RCS.
+    3. **Voice:** Use voice only where it is required and other channels aren't suitable.
+- Work with your telecom provider to enable appropriate fraud controls, destination, country, channel, usage and spending controls.
+- Configure provider alerts for unusual usage or spending.
+- Enable only the channels, scenarios, and destinations your organization requires.
+- Continuously monitor authentication results and provider usage. If usage, costs, or delivery behavior is unexpected, investigate promptly and apply the appropriate provider controls or restrictions.
+- **Costs:** CYOT costs include telecom-provider charges for SMS, voice, WhatsApp, RCS, or other delivery supported by your provider, plus Azure charges for the resources used to run the integration. Provider pricing and controls vary, so review the commercial terms and support information in the provider's [Microsoft Security Store](https://securitystore.microsoft.com/) listing.
 
 ## Evaluation and migration
 

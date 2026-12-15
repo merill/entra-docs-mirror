@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Troubleshoot Enterprise State Roaming in Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+description: Provides answers to some questions IT administrators might have about settings and app data sync.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/devices/enterprise-state-roaming-troubleshooting
+platformId: 13eb1bf6-2be3-27bb-0656-911d48d5284a
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: mipetriu
+ms.author: mipetriu
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id
 ms.subservice: devices
-manager: dougeby
-description: Provides answers to some questions IT administrators might have about settings and app data sync.
+manager: mipetriu
 ms.topic: troubleshooting
-ms.date: 2025-06-27T00:00:00.0000000Z
+ms.date: 2025-06-27T00:00:00Z
 ms.reviewer: sempofu, micrider
-locale: en-us
 document_id: af15f989-31c5-1730-869d-66531023658b
 document_version_independent_id: 72248318-2edd-8b80-5d42-45f35daba812
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/devices/enterprise-state-roaming-troubleshooting.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/devices/enterprise-state-roaming-troubleshooting
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/devices/enterprise-state-roaming-troubleshooting.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5287f575-02f0-405f-92b7-800456526b0c
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/06e86142-34c2-4b94-ab9c-9477c21f7152
-platformId: 13eb1bf6-2be3-27bb-0656-911d48d5284a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/devices/enterprise-state-roaming-troubleshooting.md
 ---
 
-# Troubleshoot Enterprise State Roaming in Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+# Troubleshoot Enterprise State Roaming in Microsoft Entra ID - Microsoft Entra ID
 
 This article provides information on how to troubleshoot and diagnose issues with Enterprise State Roaming, and provides a list of known issues.
 

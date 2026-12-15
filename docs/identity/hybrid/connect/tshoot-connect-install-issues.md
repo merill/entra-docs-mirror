@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Troubleshoot Microsoft Entra Connect install issues' - Microsoft Entra ID | Microsoft Learn
+description: This topic provides steps for how to troubleshoot issues with installing Microsoft Entra Connect.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/tshoot-connect-install-issues
+platformId: 8fa39bda-4440-2390-fdfe-ee5994a2f2d2
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: boscoMW
-ms.author: bmutunga
 ms.service: entra-id
-manager: pmwongera
-description: This topic provides steps for how to troubleshoot issues with installing Microsoft Entra Connect.
+manager: arvinh
 ms.tgt_pltfrm: na
 ms.topic: troubleshooting
-ms.date: 2025-04-09T00:00:00.0000000Z
+ms.date: 2025-04-09T00:00:00Z
 ms.subservice: hybrid-connect
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 5fd98138-68c1-7fad-84bd-bd69e923c875
 document_version_independent_id: a2f0519b-5f7c-3752-539e-ea8dfdc99e0e
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/hybrid/connect/tshoot-connect-install-issues.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/hybrid/connect/tshoot-connect-install-issues
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/hybrid/connect/tshoot-connect-install-issues.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 8fa39bda-4440-2390-fdfe-ee5994a2f2d2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/hybrid/connect/tshoot-connect-install-issues.md
 ---
 
-# Troubleshoot Microsoft Entra Connect install issues' - Microsoft Entra ID | Microsoft Learn
+# Troubleshoot Microsoft Entra Connect install issues' - Microsoft Entra ID
 
 ## **Recommended Steps**
 

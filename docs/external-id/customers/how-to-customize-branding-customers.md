@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Customize Hosted Page Branding - Microsoft Entra External ID | Microsoft Learn
+description: Customize Microsoft-hosted authentication pages in Microsoft Entra External ID with company logos, background images, colors, and sign-in text.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/external-id/customers/how-to-customize-branding-customers
+platformId: 98738a55-756d-9763-41ff-357068487810
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://aka.ms/microsoftentraexternalid
-author: csmulligan
-ms.author: cmulligan
 ms.service: entra-external-id
 ms.subservice: external
-manager: dougeby
-description: Customize Microsoft-hosted authentication pages in Microsoft Entra External ID with company logos, background images, colors, and sign-in text.
+manager: adamstoffel
 ms.topic: how-to
-ms.date: 2026-11-13T00:00:00.0000000Z
+ms.date: 2026-11-13T00:00:00Z
 ms.custom: it-pro, sfi-image-nochange, msecd-doc-authoring-1030
 ai-usage: ai-assisted
-locale: en-us
 document_id: c092d2aa-a71a-443c-9635-ea66b05fed3f
 document_version_independent_id: 39a22444-d600-57a5-5ffa-a91c052da320
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/external-id/customers/how-to-customize-branding-customers.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: external-id/customers/how-to-customize-branding-customers
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/external-id/customers/how-to-customize-branding-customers.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c77bc83e-f0b0-4b63-836e-6630e606bf7c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/97159432-14a9-4307-a469-d2f2c75f0e33
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b98eda1f-6af8-444f-bbfb-7f2366948cbc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/50565c62-5f6b-4687-be38-323113c72c2e
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: 98738a55-756d-9763-41ff-357068487810
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/external-id/customers/how-to-customize-branding-customers.md
 ---
 
-# Customize Hosted Page Branding - Microsoft Entra External ID | Microsoft Learn
+# Customize Hosted Page Branding - Microsoft Entra External ID
 
 After creating an external tenant, configure **Company branding** to customize its Microsoft-hosted authentication pages. Add background images, colors, company logos, and text to create a consistent sign-in experience across your apps. You can also manage company branding programmatically with Microsoft Graph. Before you begin, ensure you have an external tenant, a registered application, and a user flow, as described in Prerequisites.
 

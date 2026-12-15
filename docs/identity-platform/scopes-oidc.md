@@ -1,45 +1,37 @@
 ---
-layout: Conceptual
 title: Scopes and permissions in the Microsoft identity platform - Microsoft identity platform | Microsoft Learn
+description: Learn about openID connect scopes and permissions in the Microsoft identity platform endpoint.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/scopes-oidc
+platformId: ec377964-6a1e-9289-509f-dd080d24ac61
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Learn about openID connect scopes and permissions in the Microsoft identity platform endpoint.
-manager: pmwongera
-ms.date: 2025-07-24T00:00:00.0000000Z
-ms.reviewer: jawoods, ludwignick, phsignor
+manager: adamstoffel
+ms.date: 2025-07-24T00:00:00Z
 ms.topic: concept-article
 ms.custom: sfi-ropc-nochange
-locale: en-us
 document_id: 6b288484-6709-7381-7ec9-31553f473842
 document_version_independent_id: c15b9c6c-6211-1504-89c9-303b43f77d1d
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/scopes-oidc.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/scopes-oidc
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/scopes-oidc.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: ec377964-6a1e-9289-509f-dd080d24ac61
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/scopes-oidc.md
 ---
 
-# Scopes and permissions in the Microsoft identity platform - Microsoft identity platform | Microsoft Learn
+# Scopes and permissions in the Microsoft identity platform - Microsoft identity platform
 
 The Microsoft identity platform implements the [OAuth 2.0](v2-protocols) authorization protocol. OAuth 2.0 is a method through which a third-party app can access web-hosted resources on behalf of a user. Any web-hosted resource that integrates with the Microsoft identity platform has a resource identifier, or *application ID URI*.
 

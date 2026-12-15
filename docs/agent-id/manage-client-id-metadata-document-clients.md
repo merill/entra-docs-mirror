@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Manage CIMD clients in Microsoft Entra ID - Microsoft Entra Agent ID | Microsoft Learn
+description: Add, approve, find, monitor, and remove Client ID Metadata Document clients in Microsoft Entra ID.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/agent-id/manage-client-id-metadata-document-clients
+platformId: 7ab253bb-9f5f-0139-92c9-b2fd62305c2b
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: Dickson-Mwendia
-ms.author: dmwendia
 ms.service: entra-id
 ms.subservice: agent-id
-manager: pmwongera
-description: Add, approve, find, monitor, and remove Client ID Metadata Document clients in Microsoft Entra ID.
+manager: rogulati
 ms.topic: how-to
-ms.date: 2026-10-30T00:00:00.0000000Z
+ms.date: 2026-10-30T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 36a0bd43-b41b-dceb-3721-8245b0829631
 document_version_independent_id: 36a0bd43-b41b-dceb-3721-8245b0829631
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/agent-id/manage-client-id-metadata-document-clients.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: agent-id/manage-client-id-metadata-document-clients
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/agent-id/manage-client-id-metadata-document-clients.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-platformId: 7ab253bb-9f5f-0139-92c9-b2fd62305c2b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/agent-id/manage-client-id-metadata-document-clients.md
 ---
 
-# Manage CIMD clients in Microsoft Entra ID - Microsoft Entra Agent ID | Microsoft Learn
+# Manage CIMD clients in Microsoft Entra ID - Microsoft Entra Agent ID
 
 Microsoft Entra ID represents a client discovered through a Client ID Metadata Document (CIMD) as an agent identity in your tenant. You can add a trusted CIMD client in advance, grant delegated permissions, monitor its activity, and disable or delete it by using the same management surfaces used for other agent identities.
 

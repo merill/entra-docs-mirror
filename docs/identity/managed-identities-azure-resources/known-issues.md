@@ -1,47 +1,39 @@
 ---
-layout: Conceptual
 title: Known issues with managed identities - Managed identities for Azure resources | Microsoft Learn
+description: Known issues with managed identities for Azure resources.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/managed-identities-azure-resources/known-issues
+platformId: 0207afda-c816-f5cf-b711-3b9eec9b4213
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: linkhp
+ms.author: lipar
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: kengaderdus
-ms.author: kengaderdus
 ms.service: entra-id
 ms.subservice: managed-identities
-manager: dougeby
-description: Known issues with managed identities for Azure resources.
+manager: lipar
 ms.assetid: 2097381a-a7ec-4e3b-b4ff-5d2fb17403b6
 ms.topic: troubleshooting-known-issue
-ms.date: 2022-01-11T00:00:00.0000000Z
-ms.custom: 
-locale: en-us
+ms.date: 2022-01-11T00:00:00Z
 document_id: 07551795-7de9-95d5-486c-579b8332e054
 document_version_independent_id: 925ae422-7975-4ecb-eded-4c36a29a95a3
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/managed-identities-azure-resources/known-issues.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 interactive_type: azurecli
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/managed-identities-azure-resources/known-issues
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/managed-identities-azure-resources/known-issues.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 0207afda-c816-f5cf-b711-3b9eec9b4213
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/managed-identities-azure-resources/known-issues.md
 ---
 
-# Known issues with managed identities - Managed identities for Azure resources | Microsoft Learn
+# Known issues with managed identities - Managed identities for Azure resources
 
 This article discusses a couple of issues around managed identities and how to address them. Common questions about managed identities are documented in our [frequently asked questions](managed-identities-faq) article.
 

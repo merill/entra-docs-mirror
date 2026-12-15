@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: Configure Cerner Central for automatic user provisioning in Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+description: Learn how to configure Microsoft Entra ID to automatically provision users to a roster in Cerner Central.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/saas-apps/cernercentral-provisioning-tutorial
+platformId: 78b62210-02bc-2d8e-a841-af9431aaf63b
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: jeevansd
-ms.author: jeedes
 ms.reviewer: jomondi
 ms.service: entra-id
 ms.subservice: saas-apps
-manager: pmwongera
-description: Learn how to configure Microsoft Entra ID to automatically provision users to a roster in Cerner Central.
+manager: arvinh
 ms.topic: how-to
-ms.date: 2026-03-03T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-03-03T00:00:00Z
 document_id: 9d81852c-8939-2a3b-bff3-7041700b994e
 document_version_independent_id: 643bc0e1-f80c-b437-139e-4277f8f8c05d
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/saas-apps/cernercentral-provisioning-tutorial.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/saas-apps/cernercentral-provisioning-tutorial
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/saas-apps/cernercentral-provisioning-tutorial.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 78b62210-02bc-2d8e-a841-af9431aaf63b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/saas-apps/cernercentral-provisioning-tutorial.md
 ---
 
-# Configure Cerner Central for automatic user provisioning in Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+# Configure Cerner Central for automatic user provisioning in Microsoft Entra ID - Microsoft Entra ID
 
 The objective of this article is to show you the steps you need to perform in Cerner Central and Microsoft Entra ID to automatically provision and de-provision user accounts from Microsoft Entra ID to a user roster in Cerner Central.
 

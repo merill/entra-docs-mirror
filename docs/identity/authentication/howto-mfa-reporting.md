@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Sign-in event details for Microsoft Entra multifactor authentication - Microsoft Entra ID | Microsoft Learn
+description: Learn how to view sign-in activity for Microsoft Entra multifactor authentication events and status messages.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/authentication/howto-mfa-reporting
+platformId: 433ea08f-803d-8284-73b8-7b9f9c18cc79
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tilarso
+ms.author: tilarso
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: Justinha
-ms.author: justinha
 ms.service: entra-id
 ms.subservice: authentication
-manager: dougeby
-description: Learn how to view sign-in activity for Microsoft Entra multifactor authentication events and status messages.
+manager: tilarso
 ms.topic: how-to
-ms.date: 2025-06-24T00:00:00.0000000Z
+ms.date: 2025-06-24T00:00:00Z
 ms.reviewer: michmcla
 ms.custom: has-azure-ad-ps-ref, azure-ad-ref-level-one-done, sfi-image-nochange
-locale: en-us
 document_id: c695a366-7220-081a-8e04-ab84c6f201b7
 document_version_independent_id: bec85559-f35b-d6ff-4ea9-92a3d411d37f
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/authentication/howto-mfa-reporting.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/authentication/howto-mfa-reporting
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/authentication/howto-mfa-reporting.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 433ea08f-803d-8284-73b8-7b9f9c18cc79
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/authentication/howto-mfa-reporting.md
 ---
 
-# Sign-in event details for Microsoft Entra multifactor authentication - Microsoft Entra ID | Microsoft Learn
+# Sign-in event details for Microsoft Entra multifactor authentication - Microsoft Entra ID
 
 To review and understand Microsoft Entra multifactor authentication events, you can use the Microsoft Entra sign-in logs. This report shows authentication details for events when a user is prompted for multifactor authentication, and if any Conditional Access policies were in use. For detailed information on the sign-in logs, see the [overview of sign-in activity reports in Microsoft Entra ID](../monitoring-health/concept-sign-ins).
 

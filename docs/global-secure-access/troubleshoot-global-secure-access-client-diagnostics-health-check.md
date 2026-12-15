@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: 'Troubleshoot the Windows Global Secure Access client: Health check - Global Secure Access | Microsoft Learn'
+description: Troubleshoot the Global Secure Access client using the Health check tab in the Advanced diagnostics utility.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/troubleshoot-global-secure-access-client-diagnostics-health-check
+platformId: 925f56de-8ba1-edaf-fd16-f040fafa3444
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: jayrusso
 ms.service: global-secure-access
-manager: dougeby
-description: Troubleshoot the Global Secure Access client using the Health check tab in the Advanced diagnostics utility.
+manager: alexpav
 ms.topic: troubleshooting
-ms.date: 2026-11-06T00:00:00.0000000Z
+ms.date: 2026-11-06T00:00:00Z
 ms.reviewer: lirazbarak
 ms.custom: sfi-image-nochange
 ai-usage: ai-assisted
-locale: en-us
 document_id: 8bf5bcdb-7797-918c-2ba9-20f9e6e43101
 document_version_independent_id: 8bf5bcdb-7797-918c-2ba9-20f9e6e43101
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/troubleshoot-global-secure-access-client-diagnostics-health-check.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/troubleshoot-global-secure-access-client-diagnostics-health-check
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/troubleshoot-global-secure-access-client-diagnostics-health-check.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 925f56de-8ba1-edaf-fd16-f040fafa3444
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/troubleshoot-global-secure-access-client-diagnostics-health-check.md
 ---
 
-# Troubleshoot the Windows Global Secure Access client: Health check - Global Secure Access | Microsoft Learn
+# Troubleshoot the Windows Global Secure Access client: Health check - Global Secure Access
 
 This article provides troubleshooting guidance for the Global Secure Access Windows client using the **Health check** tab in the Advanced diagnostics utility.
 

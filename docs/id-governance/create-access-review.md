@@ -1,49 +1,39 @@
 ---
-layout: Conceptual
 title: Create an access review of groups and applications - Microsoft Entra ID Governance | Microsoft Learn
+description: Learn how to create an access review of group members or application access in Microsoft Entra ID.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/create-access-review
+platformId: 9022edac-0219-a2e9-7235-1c1ca44a9f3f
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: markwahl-msft
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: Learn how to create an access review of group members or application access in Microsoft Entra ID.
-editor: markwahl-msft
+manager: alfilipi
 ms.subservice: access-reviews
 ms.topic: how-to
-ms.date: 2026-03-12T00:00:00.0000000Z
+ms.date: 2026-03-12T00:00:00Z
 ms.reviewer: mwahl
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 40ed7c08-ec4d-0ebc-78e5-4115088f4968
 document_version_independent_id: 201d0876-6a55-595b-4141-055bdb3282b7
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/create-access-review.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/create-access-review
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/create-access-review.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 9022edac-0219-a2e9-7235-1c1ca44a9f3f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/create-access-review.md
 ---
 
-# Create an access review of groups and applications - Microsoft Entra ID Governance | Microsoft Learn
+# Create an access review of groups and applications - Microsoft Entra ID Governance
 
 Access to groups and applications for employees and guests changes over time. To reduce the risk associated with stale access assignments, administrators can use Microsoft Entra ID to create access reviews for group members or application access.
 

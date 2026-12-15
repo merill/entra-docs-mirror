@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Microsoft Entra Cloud Sync supported topologies and scenarios - Microsoft Entra ID | Microsoft Learn
+description: Learn about various on-premises and Microsoft Entra topologies that use Microsoft Entra Cloud Sync.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/plan-cloud-sync-topologies
+platformId: 6c94eab0-fd11-7176-46ea-e4045770c5b5
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: darshanmaiya
+ms.author: damaiya
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: omondiatieno
-ms.author: jomondi
 ms.service: entra-id
-manager: pmwongera
-description: Learn about various on-premises and Microsoft Entra topologies that use Microsoft Entra Cloud Sync.
+manager: damaiya
 ms.topic: concept-article
-ms.date: 2026-10-21T00:00:00.0000000Z
+ms.date: 2026-10-21T00:00:00Z
 ms.subservice: hybrid-cloud-sync
 ms.custom: msecd-doc-authoring-1028
 ai-usage: ai-assisted
-locale: en-us
 document_id: 793df638-faa2-8d6b-1b94-f6ac79b84368
 document_version_independent_id: 40a3d7d6-8aa5-d2db-9409-c7f5fb11724d
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/hybrid/cloud-sync/plan-cloud-sync-topologies.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/hybrid/cloud-sync/plan-cloud-sync-topologies
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/hybrid/cloud-sync/plan-cloud-sync-topologies.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 6c94eab0-fd11-7176-46ea-e4045770c5b5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/hybrid/cloud-sync/plan-cloud-sync-topologies.md
 ---
 
-# Microsoft Entra Cloud Sync supported topologies and scenarios - Microsoft Entra ID | Microsoft Learn
+# Microsoft Entra Cloud Sync supported topologies and scenarios - Microsoft Entra ID
 
 This article describes various on-premises and Microsoft Entra topologies that use Microsoft Entra Cloud Sync. This article includes only supported configurations and scenarios.
 

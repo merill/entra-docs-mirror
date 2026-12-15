@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: Increase the resilience of authentication and authorization in client applications you develop - Microsoft Entra | Microsoft Learn
+description: Learn to increasing resiliency of authentication and authorization in client application using the Microsoft identity platform
 canonicalUrl: https://learn.microsoft.com/en-us/entra/architecture/resilience-client-app
+platformId: e3f85cc0-1c98-6f85-962a-9076c2ca7ae3
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: janicericketts
-ms.author: jricketts
 ms.service: entra
-manager: martinco
-description: Learn to increasing resiliency of authentication and authorization in client application using the Microsoft identity platform
+manager: adamstoffel
 ms.topic: how-to
-ms.date: 2023-03-02T00:00:00.0000000Z
+ms.date: 2023-03-02T00:00:00Z
 ms.subservice: architecture
-locale: en-us
 document_id: d8d191ed-c137-f7c1-23d8-acb7e18dc5e2
 document_version_independent_id: 77e5127c-9e7b-7588-496b-205e015c9e6c
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/architecture/resilience-client-app.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: architecture/resilience-client-app
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/architecture/resilience-client-app.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5f286262-a4cb-47f4-92d3-dc24f172492b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1e31b9be-b6e9-4221-a20b-d1460dbd5dfa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90571f66-8410-4272-8117-79ce87fc2dcc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8d63a4c4-4889-43b4-a98e-8e50dbfdb083
-platformId: e3f85cc0-1c98-6f85-962a-9076c2ca7ae3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/architecture/resilience-client-app.md
 ---
 
-# Increase the resilience of authentication and authorization in client applications you develop - Microsoft Entra | Microsoft Learn
+# Increase the resilience of authentication and authorization in client applications you develop - Microsoft Entra
 
 Learn to build resilience into client applications that use the Microsoft identity platform and Microsoft Entra ID to sign in users, and perform actions on behalf of those users.
 

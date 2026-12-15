@@ -1,47 +1,37 @@
 ---
-layout: Conceptual
 title: Troubleshoot legacy Microsoft Entra hybrid joined devices - Microsoft Entra ID | Microsoft Learn
+description: Troubleshooting Microsoft Entra hybrid joined down-level devices.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/devices/troubleshoot-hybrid-join-windows-legacy
+platformId: 84b02f4a-da85-ad29-48d2-a5bea9ca8b10
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: mipetriu
+ms.author: mipetriu
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id
 ms.subservice: devices
-manager: dougeby
-description: Troubleshooting Microsoft Entra hybrid joined down-level devices.
+manager: mipetriu
 ms.topic: troubleshooting
-ms.date: 2025-06-27T00:00:00.0000000Z
-ms.reviewer: 
-locale: en-us
+ms.date: 2025-06-27T00:00:00Z
 document_id: 19ccc59d-2fdc-c81d-220c-db2e643431d7
 document_version_independent_id: a2224f12-fbc7-853b-0705-2037bdbec2be
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/devices/troubleshoot-hybrid-join-windows-legacy.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/devices/troubleshoot-hybrid-join-windows-legacy
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/devices/troubleshoot-hybrid-join-windows-legacy.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 84b02f4a-da85-ad29-48d2-a5bea9ca8b10
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/devices/troubleshoot-hybrid-join-windows-legacy.md
 ---
 
-# Troubleshoot legacy Microsoft Entra hybrid joined devices - Microsoft Entra ID | Microsoft Learn
+# Troubleshoot legacy Microsoft Entra hybrid joined devices - Microsoft Entra ID
 
 This article is applicable only to the following devices:
 

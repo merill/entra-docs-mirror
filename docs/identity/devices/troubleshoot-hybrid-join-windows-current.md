@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Troubleshoot Microsoft Entra hybrid joined devices - Microsoft Entra ID | Microsoft Learn
+description: This article helps you troubleshoot Microsoft Entra hybrid joined Windows 10 and Windows Server 2016 devices.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/devices/troubleshoot-hybrid-join-windows-current
+platformId: f7de82e9-38a0-2a07-3ea0-27fcaf6e3e5b
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: mipetriu
+ms.author: mipetriu
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id
 ms.subservice: devices
-manager: dougeby
-description: This article helps you troubleshoot Microsoft Entra hybrid joined Windows 10 and Windows Server 2016 devices.
+manager: mipetriu
 ms.topic: troubleshooting
-ms.date: 2026-09-01T00:00:00.0000000Z
+ms.date: 2026-09-01T00:00:00Z
 ms.reviewer: mozmaili
 ms.custom: has-adal-ref, sfi-ropc-nochange, sfi-image-nochange
-locale: en-us
 document_id: b9f81d74-8dcb-e644-9647-0d1d0817f975
 document_version_independent_id: e249cc9d-2120-8868-dbca-bc3b85f38b4b
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/devices/troubleshoot-hybrid-join-windows-current.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/devices/troubleshoot-hybrid-join-windows-current
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/devices/troubleshoot-hybrid-join-windows-current.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e0ffb20c-01c6-407b-a9bd-29111652a1dc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3904bce4-d817-48cf-85fd-b6146fca83b7
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: f7de82e9-38a0-2a07-3ea0-27fcaf6e3e5b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/devices/troubleshoot-hybrid-join-windows-current.md
 ---
 
-# Troubleshoot Microsoft Entra hybrid joined devices - Microsoft Entra ID | Microsoft Learn
+# Troubleshoot Microsoft Entra hybrid joined devices - Microsoft Entra ID
 
 This article provides troubleshooting guidance to help you resolve potential issues with devices that are running Windows 10 or newer and Windows Server 2016 or newer.
 

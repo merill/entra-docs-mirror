@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Application consent management and evaluation of consent requests - Microsoft Entra ID | Microsoft Learn
+description: Understand consent request evaluation and tenant-wide admin consent in Microsoft Entra ID. Essential guidance for administrators managing application permissions and security.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/manage-consent-requests
+platformId: c9b37b6d-0da8-a1cc-0150-123a46a202a0
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: aricrowe57
+ms.author: arcrowe
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: omondiatieno
-ms.author: jomondi
 ms.service: entra-id
 ms.subservice: enterprise-apps
-manager: dougeby
-description: Understand consent request evaluation and tenant-wide admin consent in Microsoft Entra ID. Essential guidance for administrators managing application permissions and security.
+manager: arcrowe
 ms.topic: concept-article
-ms.date: 2025-07-20T00:00:00.0000000Z
+ms.date: 2025-07-20T00:00:00Z
 ms.reviewer: phsignor
 ms.custom: enterprise-apps
-locale: en-us
 document_id: 17a52e9f-e485-bf0f-36d9-4e9061ad5a5a
 document_version_independent_id: 377c1a82-64af-4055-fd25-9f1c01ba6e06
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/enterprise-apps/manage-consent-requests.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/enterprise-apps/manage-consent-requests
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/enterprise-apps/manage-consent-requests.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: c9b37b6d-0da8-a1cc-0150-123a46a202a0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/enterprise-apps/manage-consent-requests.md
 ---
 
-# Application consent management and evaluation of consent requests - Microsoft Entra ID | Microsoft Learn
+# Application consent management and evaluation of consent requests - Microsoft Entra ID
 
 Microsoft recommends that you [restrict user consent](configure-user-consent) to allow users to consent only for apps from verified publishers, and only for permissions that you select. For apps that don't meet these criteria, the decision-making process is centralized with your organization's security and identity administrator team.
 

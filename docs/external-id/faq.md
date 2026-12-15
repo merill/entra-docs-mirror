@@ -1,49 +1,41 @@
 ---
-layout: FAQ
 title: B2B collaboration FAQs - Microsoft Entra External ID | Microsoft Learn
+description: Get answers to frequently asked questions about Microsoft Entra B2B collaboration.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/external-id/faq
-summary: >
-  <p><strong>Applies to</strong>: <img src="media/common/applies-to-yes.png" alt="Green circle with a white check mark symbol that indicates the following content applies to workforce tenants." /> Workforce tenants (<a href="/entra/external-id/tenant-configurations">learn more</a>)</p>
-
-  <p>These frequently asked questions (FAQs) about Microsoft Entra business-to-business (B2B) collaboration are periodically updated to include new topics.</p>
+platformId: b1bf21da-ac7c-2ddf-7532-c7257d376e23
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: faq
+summary: "<p><strong>Applies to</strong>: <img src=\"media/common/applies-to-yes.png\" alt=\"Green circle with a white check mark symbol that indicates the following content applies to workforce tenants.\" /> Workforce tenants (<a href=\"/entra/external-id/tenant-configurations\">learn more</a>)</p>\n<p>These frequently asked questions (FAQs) about Microsoft Entra business-to-business (B2B) collaboration are periodically updated to include new topics.</p>"
+schema: FAQ
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: csmulligan
-ms.author: cmulligan
 ms.service: entra-external-id
 ms.subservice: external
-manager: dougeby
-description: Get answers to frequently asked questions about Microsoft Entra B2B collaboration.
+manager: adamstoffel
 ms.topic: faq
-ms.date: 2026-04-17T00:00:00.0000000Z
+ms.date: 2026-04-17T00:00:00Z
 ms.custom: it-pro, has-azure-ad-ps-ref, azure-ad-ref-level-one-done
 ms.collection: M365-identity-device-management
 ai-usage: ai-assisted
-locale: en-us
 document_id: 234804b8-f87e-6e42-3589-336b308c564f
 document_version_independent_id: d6eca215-d352-50b0-994e-0077a5e54fe6
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/external-id/faq.yml
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: faq
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: external-id/faq
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/external-id/faq.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: b1bf21da-ac7c-2ddf-7532-c7257d376e23
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/external-id/faq.yml
 ---
 
-# B2B collaboration FAQs - Microsoft Entra External ID | Microsoft Learn
+# B2B collaboration FAQs - Microsoft Entra External ID
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to workforce tenants.](media/common/applies-to-yes.png) Workforce tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Sign up for premium editions - Microsoft Entra | Microsoft Learn
+description: Instructions about how to sign up for Microsoft Entra ID P1 or P2 editions.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/fundamentals/get-started-premium
+platformId: a21eac7d-2c9d-b925-521d-845a7bb92a35
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: Priyankatyagi1705
+ms.author: ptyagi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: kenwith
 ms.service: entra
 ms.subservice: fundamentals
-manager: dougeby
-description: Instructions about how to sign up for Microsoft Entra ID P1 or P2 editions.
+manager: ptyagi
 ms.topic: how-to
-ms.date: 2025-03-05T00:00:00.0000000Z
+ms.date: 2025-03-05T00:00:00Z
 ms.reviewer: piotrci
 ms.custom: it-pro, sfi-ga-nochange, sfi-image-nochange
 ms.collection: M365-identity-device-management
-locale: en-us
 document_id: 2e0e2c4f-bc2a-7107-3e33-897595d29b47
 document_version_independent_id: f1b5a7af-0f95-9b3e-7607-e0a28e5f2520
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/fundamentals/get-started-premium.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: fundamentals/get-started-premium
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/fundamentals/get-started-premium.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b8932893-874f-48e4-b2d5-5521fe75a61e
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e757ef92-a039-44aa-8ed6-705843b26fea
-platformId: a21eac7d-2c9d-b925-521d-845a7bb92a35
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/fundamentals/get-started-premium.md
 ---
 
-# Sign up for premium editions - Microsoft Entra | Microsoft Learn
+# Sign up for premium editions - Microsoft Entra
 
 ## Overview
 

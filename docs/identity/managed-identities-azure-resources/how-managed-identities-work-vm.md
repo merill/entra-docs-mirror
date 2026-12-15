@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: How managed identities for Azure resources work with Azure virtual machines - Managed identities for Azure resources | Microsoft Learn
+description: Description of managed identities for Azure resources work with Azure virtual machines.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/managed-identities-azure-resources/how-managed-identities-work-vm
+platformId: c799350f-854e-ffcb-27bc-f93258b40651
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: linkhp
+ms.author: lipar
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: kengaderdus
-ms.author: kengaderdus
 ms.service: entra-id
 ms.subservice: managed-identities
-manager: dougeby
-description: Description of managed identities for Azure resources work with Azure virtual machines.
+manager: lipar
 ms.assetid: 0232041d-b8f5-4bd2-8d11-27999ad69370
 ms.topic: concept-article
-ms.date: 2025-03-14T00:00:00.0000000Z
+ms.date: 2025-03-14T00:00:00Z
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 661841d5-c092-e4ac-197b-0c14f64144d0
 document_version_independent_id: 76d2cdc4-70c4-1cd7-bfbc-847b7c6ed6f8
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/managed-identities-azure-resources/how-managed-identities-work-vm.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/managed-identities-azure-resources/how-managed-identities-work-vm
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/managed-identities-azure-resources/how-managed-identities-work-vm.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-platformId: c799350f-854e-ffcb-27bc-f93258b40651
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/managed-identities-azure-resources/how-managed-identities-work-vm.md
 ---
 
-# How managed identities for Azure resources work with Azure virtual machines - Managed identities for Azure resources | Microsoft Learn
+# How managed identities for Azure resources work with Azure virtual machines - Managed identities for Azure resources
 
 Managed identities for Azure resources provide Azure services with an automatically managed identity in Microsoft Entra ID. You can use this identity to authenticate to any service that supports Microsoft Entra authentication, without having credentials in your code.
 

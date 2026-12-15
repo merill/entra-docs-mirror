@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Migrate to Microsoft Entra Cloud Sync with the Migration Tool - Microsoft Entra ID | Microsoft Learn
+description: Learn how to migrate from Microsoft Entra Connect Sync to Microsoft Entra Cloud Sync and validate synchronization after activation.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/migrate-connect-sync-cloud-sync-tool
+platformId: dacb2989-8912-adc8-6036-37627cdefa9a
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: srutto
+ms.author: sharonrutto
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: srutto
-ms.author: sharonrutto
 ms.service: entra-id
-manager: pmwongera
-description: Learn how to migrate from Microsoft Entra Connect Sync to Microsoft Entra Cloud Sync and validate synchronization after activation.
+manager: damaiya
 ms.subservice: hybrid-cloud-sync
 ms.topic: how-to
 ms.custom: msecd-doc-authoring-1028
-ms.date: 2026-10-21T00:00:00.0000000Z
+ms.date: 2026-10-21T00:00:00Z
 ai-usage: ai-generated
-locale: en-us
 document_id: c87834d1-af5c-2ce2-d1f6-6fb6179708a3
 document_version_independent_id: c87834d1-af5c-2ce2-d1f6-6fb6179708a3
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/hybrid/cloud-sync/migrate-connect-sync-cloud-sync-tool.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/hybrid/cloud-sync/migrate-connect-sync-cloud-sync-tool
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/hybrid/cloud-sync/migrate-connect-sync-cloud-sync-tool.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-platformId: dacb2989-8912-adc8-6036-37627cdefa9a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/hybrid/cloud-sync/migrate-connect-sync-cloud-sync-tool.md
 ---
 
-# Migrate to Microsoft Entra Cloud Sync with the Migration Tool - Microsoft Entra ID | Microsoft Learn
+# Migrate to Microsoft Entra Cloud Sync with the Migration Tool - Microsoft Entra ID
 
 Use the guided migration tool to move supported synchronization settings from Microsoft Entra Connect Sync to Microsoft Entra Cloud Sync. The tool assesses your environment, creates the required Cloud Sync configurations, and performs a preactivation Provision on Demand check. It then places Connect Sync in staging mode, activates Cloud Sync, and guides you through postactivation validation. Before you begin, review the prerequisites and supported migration scenarios.
 

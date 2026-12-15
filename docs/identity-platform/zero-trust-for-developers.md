@@ -1,47 +1,36 @@
 ---
-layout: Conceptual
 title: Increase application security using Zero Trust principles - Microsoft identity platform | Microsoft Learn
+description: Learn how using Zero Trust principles can help increase the security of your application and its data.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/zero-trust-for-developers
+platformId: bdee2894-f424-4c73-434f-aaa1926a9bd8
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Learn how using Zero Trust principles can help increase the security of your application and its data.
-manager: pmwongera
-ms.custom: 
-ms.date: 2023-01-06T00:00:00.0000000Z
-ms.reviewer: 
+manager: adamstoffel
+ms.date: 2023-01-06T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: 8d25049c-846c-81eb-eac8-16ce816e288d
 document_version_independent_id: f64eb6e5-c0db-c955-03b5-aa3a92c75871
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/zero-trust-for-developers.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/zero-trust-for-developers
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/zero-trust-for-developers.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5f286262-a4cb-47f4-92d3-dc24f172492b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1e31b9be-b6e9-4221-a20b-d1460dbd5dfa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90571f66-8410-4272-8117-79ce87fc2dcc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8d63a4c4-4889-43b4-a98e-8e50dbfdb083
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: bdee2894-f424-4c73-434f-aaa1926a9bd8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/zero-trust-for-developers.md
 ---
 
-# Increase application security using Zero Trust principles - Microsoft identity platform | Microsoft Learn
+# Increase application security using Zero Trust principles - Microsoft identity platform
 
 A secure network perimeter around the applications that are developed can't be assumed. Nearly every developed application, by design, will be accessed from outside the network perimeter. Applications can't be guaranteed to be secure when they're developed or will remain so after they're deployed. It's the responsibility of the application developer to not only maximize the security of the application, but also minimize the damage the application can cause if it's compromised.
 

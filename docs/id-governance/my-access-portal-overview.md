@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: What is the My Access portal? - Microsoft Entra - Microsoft Entra ID Governance | Microsoft Learn
+description: Learn how the My Access portal helps you request and review access, activate eligible roles, and connect to supported resources in Microsoft Entra.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/my-access-portal-overview
+platformId: 67fb7744-7e79-6f92-1a9a-c0f910bf0e3c
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: AlexFilipin
+ms.author: tamimsangrar
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: tamimsangrar
 ms.service: entra-id-governance
-manager: dougeby
-description: Learn how the My Access portal helps you request and review access, activate eligible roles, and connect to supported resources in Microsoft Entra.
+manager: alfilipi
 ms.topic: overview
-ms.date: 2026-11-17T00:00:00.0000000Z
+ms.date: 2026-11-17T00:00:00Z
 ms.custom: msecd-doc-authoring-1032
 ai-usage: ai-assisted
-locale: en-us
 document_id: d1ee0ddc-e767-7f54-3cad-7e97afb261a2
 document_version_independent_id: d1ee0ddc-e767-7f54-3cad-7e97afb261a2
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/my-access-portal-overview.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/my-access-portal-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/my-access-portal-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 67fb7744-7e79-6f92-1a9a-c0f910bf0e3c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/my-access-portal-overview.md
 ---
 
-# What is the My Access portal? - Microsoft Entra - Microsoft Entra ID Governance | Microsoft Learn
+# What is the My Access portal? - Microsoft Entra - Microsoft Entra ID Governance
 
 My Access is a web-based portal used by users to review or request access to resources within Microsoft Entra, and by Administrators to configure this access. Depending on who is using the My Access portal, a different set of actions can be taken.
 

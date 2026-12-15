@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Synchronize attributes to Microsoft Entra ID for mapping - Microsoft Entra ID | Microsoft Learn
+description: When configuring user provisioning with Microsoft Entra ID and SaaS apps, use the directory extension feature to add source attributes that aren't synchronized by default.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/app-provisioning/user-provisioning-sync-attributes-for-mapping
+platformId: 36f484f0-6eef-6b24-c915-0b79699d8bee
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: jenniferf-skc
-ms.author: jfields
 ms.service: entra-id
 ms.subservice: app-provisioning
-manager: dougeby
-description: When configuring user provisioning with Microsoft Entra ID and SaaS apps, use the directory extension feature to add source attributes that aren't synchronized by default.
+manager: arvinh
 ms.custom: no-azure-ad-ps-ref
 ms.topic: troubleshooting
-ms.date: 2025-03-04T00:00:00.0000000Z
+ms.date: 2025-03-04T00:00:00Z
 ms.reviewer: arvinh
 ai-usage: ai-assisted
-locale: en-us
 document_id: 16682434-6e6f-66e6-2fdf-f6031c01722a
 document_version_independent_id: 27b4dccc-aefc-2e34-6587-f3c58077fdfb
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/app-provisioning/user-provisioning-sync-attributes-for-mapping.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/app-provisioning/user-provisioning-sync-attributes-for-mapping
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/app-provisioning/user-provisioning-sync-attributes-for-mapping.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 36f484f0-6eef-6b24-c915-0b79699d8bee
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/app-provisioning/user-provisioning-sync-attributes-for-mapping.md
 ---
 
-# Synchronize attributes to Microsoft Entra ID for mapping - Microsoft Entra ID | Microsoft Learn
+# Synchronize attributes to Microsoft Entra ID for mapping - Microsoft Entra ID
 
 Microsoft Entra ID must contain all the data (attributes) required to create a user profile when provisioning user accounts from Microsoft Entra ID to a [SaaS app](../saas-apps/tutorial-list) or on-premises application. When customizing attribute mappings for user provisioning, you might find that the attribute you want to map doesn't appear in the **Source attribute** list in Microsoft Entra ID. This article shows you how to add the missing attribute.
 

@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Understand why a service principal was created in your tenant - Microsoft Entra ID | Microsoft Learn
+description: Learn why a Microsoft Entra service principal was created in your tenant and who or what triggered the event through new properties that have been added audit log activity.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/monitoring-health/understand-service-principal-creation-with-new-audit-log-properties
+platformId: aabf1a7c-f2cc-48aa-452d-5aa52620bb75
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: dkershaw10
+ms.author: dkershaw
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: jenniferf-skc
-ms.author: jfields
 ms.service: entra-id
 ms.subservice: monitoring-health
-manager: dougeby
-description: Learn why a Microsoft Entra service principal was created in your tenant and who or what triggered the event through new properties that have been added audit log activity.
+manager: dkershaw
 ms.topic: reference
-ms.date: 2026-01-26T00:00:00.0000000Z
+ms.date: 2026-01-26T00:00:00Z
 ms.reviewer: arishorr1
 ai-usage: ai-assisted
-locale: en-us
 document_id: dc6ee788-60fe-98c2-a944-6a6808f20d69
 document_version_independent_id: dc6ee788-60fe-98c2-a944-6a6808f20d69
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/monitoring-health/understand-service-principal-creation-with-new-audit-log-properties.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/monitoring-health/understand-service-principal-creation-with-new-audit-log-properties
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/monitoring-health/understand-service-principal-creation-with-new-audit-log-properties.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-platformId: aabf1a7c-f2cc-48aa-452d-5aa52620bb75
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/monitoring-health/understand-service-principal-creation-with-new-audit-log-properties.md
 ---
 
-# Understand why a service principal was created in your tenant - Microsoft Entra ID | Microsoft Learn
+# Understand why a service principal was created in your tenant - Microsoft Entra ID
 
 Microsoft Entra audit logs capture changes to applications, groups, users, and other directory resources. To help you understand why a Microsoft Entra service principal was created in your tenant and who or what triggered the event, new properties are being added to the **Add service principal** activity under the **ApplicationManagement** category. This article explains what is changing in the audit logs, how to find the new data, and how to interpret the different property values.
 

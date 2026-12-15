@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: 'Tutorial: Get started with Microsoft Entra Private Access labs - Global Secure Access | Microsoft Learn'
+description: Learn about Microsoft Entra Private Access labs covering connector setup, traffic forwarding, Quick Access, per-app segmentation, and more.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/tutorial-private-access-introduction
+platformId: eb021acc-d836-4e88-a1b2-f9471490378a
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: jayrusso
 ms.service: global-secure-access
-manager: dougeby
-description: Learn about Microsoft Entra Private Access labs covering connector setup, traffic forwarding, Quick Access, per-app segmentation, and more.
+manager: alexpav
 ms.topic: tutorial
-ms.date: 2026-03-11T00:00:00.0000000Z
+ms.date: 2026-03-11T00:00:00Z
 ms.subservice: entra-private-access
 ms.reviewer: jebley
 ai-usage: ai-assisted
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 6748bc95-df0e-e31d-7d0e-3a5b0e7694b2
 document_version_independent_id: 6748bc95-df0e-e31d-7d0e-3a5b0e7694b2
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/tutorial-private-access-introduction.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/tutorial-private-access-introduction
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/tutorial-private-access-introduction.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d5321f31-a36c-484d-a808-69f9088f4f84
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6032d191-3b2e-4df1-9108-c955546973aa
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: eb021acc-d836-4e88-a1b2-f9471490378a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/tutorial-private-access-introduction.md
 ---
 
-# Tutorial: Get started with Microsoft Entra Private Access labs - Global Secure Access | Microsoft Learn
+# Tutorial: Get started with Microsoft Entra Private Access labs - Global Secure Access
 
 This tutorial series offers practical, hands-on experience with Microsoft Entra Private Access, an identity-centric Zero Trust Network Access (ZTNA) solution. Microsoft Entra Private Access delivers granular access to on-premises resources without exposing the broader network, while strengthening access security through modern Microsoft Entra ID controls such as Conditional Access, Continuous Access Evaluation (CAE), Privileged Identity Management (PIM), and more.
 

@@ -1,55 +1,50 @@
 ---
-layout: Conceptual
 title: Microsoft Entra authentication overview - Microsoft Entra ID | Microsoft Learn
+description: Authentication is the process of verifying identity before granting access. Learn about the authentication methods available in Microsoft Entra ID.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/authentication/overview-authentication
+platformId: ce2f12f8-506e-b3f5-a708-974ae573b8d2
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tilarso
+ms.author: tilarso
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: tilarso
-ms.author: tilarso
 ms.service: entra-id
 ms.subservice: authentication
-manager: dougeby
-description: Authentication is the process of verifying identity before granting access. Learn about the authentication methods available in Microsoft Entra ID.
+manager: tilarso
 ms.reviewer: tilarso
 ms.topic: concept-article
-ms.custom: msecd-doc-authoring-108
-ms.date: 2026-10-08T00:00:00.0000000Z
+ms.custom: msecd-doc-authoring-1026
+ms.date: 2026-12-09T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 31d311ce-04db-267c-2519-b770e546eac0
 document_version_independent_id: c9b9b2c0-32f4-7838-be72-0c26ce483d1c
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/authentication/overview-authentication.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/authentication/overview-authentication
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/authentication/overview-authentication.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5686b492-7c45-4088-8291-ecc0458747d3
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/838f4f15-80c1-4d49-b873-501fe4ed2d28
-platformId: ce2f12f8-506e-b3f5-a708-974ae573b8d2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/authentication/overview-authentication.md
 ---
 
-# Microsoft Entra authentication overview - Microsoft Entra ID | Microsoft Learn
+# Microsoft Entra authentication overview - Microsoft Entra ID
 
 Authentication is a security process that verifies a user's identity before granting access to apps, services, devices, or networks.
 
 ## Authentication methods supported by Microsoft Entra ID
 
 The following table outlines when an authentication method can be used for primary authentication (first factor), secondary authentication with Microsoft Entra multifactor authentication (MFA), self-service password reset (SSPR), or account recovery.
+
+Important
+
+Retirement of Microsoft-provided SMS and voice authentication starts rolling out on **February 1, 2027**. Migrate existing users away from Microsoft-provided SMS and voice authentication before the retirement rollout begins, and don't enable these methods for new users. For details about the timeline and the user and administrator experiences, see [What happens when Microsoft-provided SMS and voice retire](concept-sms-voice-retirement-experience).
 
 | Method | Primary authentication | Secondary authentication | SSPR / Account recovery |
 | --- | --- | --- | --- |

@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Custom Authentication Extensions - Microsoft Entra External ID | Microsoft Learn
+description: Use Microsoft Entra External ID custom authentication extensions to customize attribute collection, email passcode delivery, and token issuance.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/external-id/customers/concept-custom-extensions
+platformId: 8d1c591b-a280-bccb-c6c9-00db6877974b
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://aka.ms/microsoftentraexternalid
-author: csmulligan
-ms.author: cmulligan
 ms.service: entra-external-id
 ms.subservice: external
-manager: dougeby
-description: Use Microsoft Entra External ID custom authentication extensions to customize attribute collection, email passcode delivery, and token issuance.
+manager: adamstoffel
 ms.topic: concept-article
-ms.date: 2026-11-13T00:00:00.0000000Z
+ms.date: 2026-11-13T00:00:00Z
 ms.custom: it-pro, msecd-doc-authoring-1030
 ai-usage: ai-assisted
-locale: en-us
 document_id: 243a8eac-13bc-1757-4ca5-e6d429b81962
 document_version_independent_id: 5e474120-15a2-c09d-2d13-1cebc6bd0e62
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/external-id/customers/concept-custom-extensions.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: external-id/customers/concept-custom-extensions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/external-id/customers/concept-custom-extensions.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c77bc83e-f0b0-4b63-836e-6630e606bf7c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b98eda1f-6af8-444f-bbfb-7f2366948cbc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 8d1c591b-a280-bccb-c6c9-00db6877974b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/external-id/customers/concept-custom-extensions.md
 ---
 
-# Custom Authentication Extensions - Microsoft Entra External ID | Microsoft Learn
+# Custom Authentication Extensions - Microsoft Entra External ID
 
 Custom authentication extensions add business logic at specific events in Microsoft Entra External ID sign-up and sign-in flows. An extension listens for an event and calls a REST API endpoint where you define a workflow action. For example, an extension can validate submitted sign-up attributes or add claims from an external system before token issuance.
 

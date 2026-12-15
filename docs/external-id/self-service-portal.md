@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Self-service sign-up portal for B2B collaboration - Microsoft Entra External ID | Microsoft Learn
+description: Learn how to customize the onboarding workflow for Microsoft Entra B2B users to fit your organization’s needs.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/external-id/self-service-portal
+platformId: 0d0c78b8-2351-2dc0-a565-bca6babc1e70
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://aka.ms/microsoftentraexternalid
-author: csmulligan
-ms.author: cmulligan
 ms.service: entra-external-id
 ms.subservice: external
-manager: dougeby
-description: Learn how to customize the onboarding workflow for Microsoft Entra B2B users to fit your organization’s needs.
+manager: adamstoffel
 ms.topic: concept-article
-ms.date: 2025-04-15T00:00:00.0000000Z
+ms.date: 2025-04-15T00:00:00Z
 ms.collection: M365-identity-device-management
-locale: en-us
 document_id: 8e8716f7-edc3-5715-cd43-149fe6a7e318
 document_version_independent_id: e6797ee1-0b48-5b83-ff32-a41acd74e0a9
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/external-id/self-service-portal.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: external-id/self-service-portal
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/external-id/self-service-portal.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c77bc83e-f0b0-4b63-836e-6630e606bf7c
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b98eda1f-6af8-444f-bbfb-7f2366948cbc
-platformId: 0d0c78b8-2351-2dc0-a565-bca6babc1e70
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/external-id/self-service-portal.md
 ---
 
-# Self-service sign-up portal for B2B collaboration - Microsoft Entra External ID | Microsoft Learn
+# Self-service sign-up portal for B2B collaboration - Microsoft Entra External ID
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to workforce tenants.](media/common/applies-to-yes.png) Workforce tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

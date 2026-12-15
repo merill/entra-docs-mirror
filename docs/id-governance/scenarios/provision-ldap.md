@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Govern provisioning to on-premises LDAP based apps | Microsoft Learn
+description: This document describes how to configure Microsoft Entra ID to provision users into an on-premises LDAP directory.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/scenarios/provision-ldap
+platformId: 33ff3373-74a8-57a2-f3cd-5c87c0a546b1
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: AlexFilipin
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: This document describes how to configure Microsoft Entra ID to provision users into an on-premises LDAP directory.
+manager: alfilipi
 ms.topic: how-to
-ms.date: 2025-04-09T00:00:00.0000000Z
+ms.date: 2025-04-09T00:00:00Z
 ms.reviewer: arvinh
-locale: en-us
 document_id: e2a2e158-8f8a-ce63-c852-c47fd9c3cf2f
 document_version_independent_id: e2a2e158-8f8a-ce63-c852-c47fd9c3cf2f
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/scenarios/provision-ldap.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/scenarios/provision-ldap
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/scenarios/provision-ldap.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 33ff3373-74a8-57a2-f3cd-5c87c0a546b1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/scenarios/provision-ldap.md
 ---
 
-# Govern provisioning to on-premises LDAP based apps | Microsoft Learn
+# Govern provisioning to on-premises LDAP based apps
 
 This document describes the steps you need to perform to automatically provision and deprovision users from Microsoft Entra ID into an LDAP directory. The document illustrates how you can provision users into AD LDS as an example LDAP directory, but you can provision into any of the supported LDAP directory servers mentioned in the following sections. Provisioning users into Active Directory Domain Services through this solution isn't supported.
 

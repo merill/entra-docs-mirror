@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Custom URL Domains - Microsoft Entra External ID | Microsoft Learn
+description: Learn when a custom URL domain is required and how it routes authentication requests for your Microsoft Entra External ID applications.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/external-id/customers/concept-custom-url-domain
+platformId: cf65403e-942e-010c-bc63-617448950715
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://aka.ms/microsoftentraexternalid
-author: csmulligan
-ms.author: cmulligan
 ms.service: entra-external-id
 ms.subservice: external
-manager: dougeby
-description: Learn when a custom URL domain is required and how it routes authentication requests for your Microsoft Entra External ID applications.
+manager: adamstoffel
 ms.topic: concept-article
-ms.date: 2026-11-17T00:00:00.0000000Z
+ms.date: 2026-11-17T00:00:00Z
 ms.custom: it-pro, sfi-image-nochange, msecd-doc-authoring-1030
 ai-usage: ai-assisted
-locale: en-us
 document_id: 921b028e-1c03-2051-0847-ffff04ceaba6
 document_version_independent_id: 921b028e-1c03-2051-0847-ffff04ceaba6
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/external-id/customers/concept-custom-url-domain.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: external-id/customers/concept-custom-url-domain
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/external-id/customers/concept-custom-url-domain.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c77bc83e-f0b0-4b63-836e-6630e606bf7c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b5e53e15-0a76-4936-b270-8b2badca62ac
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b98eda1f-6af8-444f-bbfb-7f2366948cbc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6908a4c7-0b59-4f8b-a00e-59c83ae0a04a
-platformId: cf65403e-942e-010c-bc63-617448950715
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/external-id/customers/concept-custom-url-domain.md
 ---
 
-# Custom URL Domains - Microsoft Entra External ID | Microsoft Learn
+# Custom URL Domains - Microsoft Entra External ID
 
 A custom URL domain lets you use your own authentication endpoint names in Microsoft Entra External ID.
 

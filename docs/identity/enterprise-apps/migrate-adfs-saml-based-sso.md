@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: 'SAML-based single sign-on: Configuration and Limitations - Microsoft Entra ID | Microsoft Learn'
+description: Learn concepts around configuring SAML-based SSO with Microsoft Entra ID such as user mapping, limitations, SAML certificates, token encryption, signature verification, and custom claims.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/migrate-adfs-saml-based-sso
+platformId: dec33219-0130-c624-75e1-493d8f0ab16e
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: aricrowe57
+ms.author: arcrowe
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: omondiatieno
-ms.author: jomondi
 ms.service: entra-id
 ms.subservice: enterprise-apps
-manager: dougeby
-description: Learn concepts around configuring SAML-based SSO with Microsoft Entra ID such as user mapping, limitations, SAML certificates, token encryption, signature verification, and custom claims.
+manager: arcrowe
 ms.topic: concept-article
-ms.date: 2024-08-20T00:00:00.0000000Z
+ms.date: 2024-08-20T00:00:00Z
 ms.reviewer: gasinh
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: cc6f5955-d08f-9bbb-41a3-66a609adc1e9
 document_version_independent_id: cddfea08-b4b6-ec40-2f0c-cdf4ce3de07a
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/enterprise-apps/migrate-adfs-saml-based-sso.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/enterprise-apps/migrate-adfs-saml-based-sso
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/enterprise-apps/migrate-adfs-saml-based-sso.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: dec33219-0130-c624-75e1-493d8f0ab16e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/enterprise-apps/migrate-adfs-saml-based-sso.md
 ---
 
-# SAML-based single sign-on: Configuration and Limitations - Microsoft Entra ID | Microsoft Learn
+# SAML-based single sign-on: Configuration and Limitations - Microsoft Entra ID
 
 In this article, you learn how to configure an application for SAML-based single sign-on (SSO) with Microsoft Entra ID. If focuses on configuring SAML SSO for apps that are migrated from Active Directory Federation Services (ADFS) to Microsoft Entra ID.
 

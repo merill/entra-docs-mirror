@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: Preparing for Microsoft Entra provisioning to Active Directory Lightweight Directory Services - Microsoft Entra ID | Microsoft Learn
+description: This document describes how to configure Microsoft Entra ID to provision users into Active Directory Lightweight Directory Services as an example of an LDAP directory.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/app-provisioning/on-premises-ldap-connector-prepare-directory
+platformId: 7b008e5b-e1c2-73e7-93dd-1a2505bbb9e4
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: jenniferf-skc
-ms.author: jfields
 ms.service: entra-id
 ms.subservice: app-provisioning
-manager: dougeby
-description: This document describes how to configure Microsoft Entra ID to provision users into Active Directory Lightweight Directory Services as an example of an LDAP directory.
+manager: arvinh
 ms.topic: how-to
-ms.date: 2025-04-09T00:00:00.0000000Z
+ms.date: 2025-04-09T00:00:00Z
 ms.reviewer: arvinh
-locale: en-us
 document_id: 9bed5a9b-552f-32c8-09e7-188bd24eef4c
 document_version_independent_id: 1eff6cde-23f8-719f-acea-2f014b4384ab
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/app-provisioning/on-premises-ldap-connector-prepare-directory.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/app-provisioning/on-premises-ldap-connector-prepare-directory
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/app-provisioning/on-premises-ldap-connector-prepare-directory.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: 7b008e5b-e1c2-73e7-93dd-1a2505bbb9e4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/app-provisioning/on-premises-ldap-connector-prepare-directory.md
 ---
 
-# Preparing for Microsoft Entra provisioning to Active Directory Lightweight Directory Services - Microsoft Entra ID | Microsoft Learn
+# Preparing for Microsoft Entra provisioning to Active Directory Lightweight Directory Services - Microsoft Entra ID
 
 The following documentation provides tutorial information demonstrating how to prepare an Active Directory Lightweight Directory Services (AD LDS) installation. This can be used as an example LDAP directory for troubleshooting or to demonstrate [how to provision users from Microsoft Entra ID into an LDAP directory](on-premises-ldap-connector-configure).
 

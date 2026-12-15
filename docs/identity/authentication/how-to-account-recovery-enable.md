@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Configure account recovery settings in Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+description: Enable the Account recovery policy in Microsoft Entra ID and configure actions after recovery, including Temporary Access Pass issuance and stale credential cleanup.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-account-recovery-enable
+platformId: b5e832ac-6e6a-c207-d102-2d2b247b75e9
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: rogulati
-ms.author: rogulati
 ms.service: entra-id
 ms.subservice: authentication
-manager: dougeby
-description: Enable the Account recovery policy in Microsoft Entra ID and configure actions after recovery, including Temporary Access Pass issuance and stale credential cleanup.
+manager: tilarso
 ms.reviewer: tilarso
 ms.topic: how-to
-ms.custom: sfi-ga-nochange, sfi-image-nochange, msecd-doc-authoring-108, msecd-doc-authoring-1012, msecd-doc-authoring-1026
-ms.date: 2026-11-13T00:00:00.0000000Z
+ms.custom: sfi-ga-nochange, sfi-image-nochange, msecd-doc-authoring-108
+ms.date: 2026-12-08T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 92772aeb-f24b-9749-9f52-b24aeefe235f
 document_version_independent_id: 92772aeb-f24b-9749-9f52-b24aeefe235f
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/authentication/how-to-account-recovery-enable.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/authentication/how-to-account-recovery-enable
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/authentication/how-to-account-recovery-enable.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: b5e832ac-6e6a-c207-d102-2d2b247b75e9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/authentication/how-to-account-recovery-enable.md
 ---
 
-# Configure account recovery settings in Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+# Configure account recovery settings in Microsoft Entra ID - Microsoft Entra ID
 
 Account recovery settings control whether users can recover their accounts and how they register replacement authentication methods after identity verification. Use this article to enable the tenant's Account recovery policy, choose Temporary Access Pass (TAP) issuance and stale-credential cleanup settings, and test the recovery experience.
 
@@ -59,6 +50,7 @@ Before configuring recovery settings, prepare:
 - [Verified ID](../../verified-id/verifiable-credentials-configure-tenant-quick) enabled and [Face Check](../../verified-id/using-facecheck) configured in your tenant.
 - The [Authentication Policy Administrator](../role-based-access-control/permissions-reference#authentication-policy-administrator) role to manage Account recovery settings.
 - An ID verification profile for recovery, configured in Microsoft Entra Verified ID, and a dedicated test group.
+- Eligible users in the test group. Account recovery doesn't support B2B users, invited or external guest users, or users who authenticate through federation. Review [high assurance user eligibility](../../verified-id/high-assurance#user-eligibility) before assigning the profile.
 - Microsoft Authenticator version 6.2610.7075 or later for Android, or version 6.8.58 or later for iOS, installed on users' devices.
 - Supported replacement authentication methods enabled for the users in scope. For the TAP-based path, confirm that users are enabled for the Temporary Access Pass method.
 

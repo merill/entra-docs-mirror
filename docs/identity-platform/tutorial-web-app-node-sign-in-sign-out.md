@@ -1,43 +1,36 @@
 ---
-layout: Conceptual
 title: 'Tutorial: Add add sign-in in your Node/Express.js web app by using Microsoft identity platform - Microsoft identity platform | Microsoft Learn'
+description: Learn how to add sign-in in your Node.js web app with an external tenant or workforce tenant by using Microsoft identity platform.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/tutorial-web-app-node-sign-in-sign-out
+platformId: 48b6fa31-34fb-b173-5ca9-b2f40aea32bb
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Learn how to add sign-in in your Node.js web app with an external tenant or workforce tenant by using Microsoft identity platform.
-manager: dougeby
+manager: adamstoffel
 ms.topic: tutorial
-ms.date: 2025-01-03T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-01-03T00:00:00Z
 document_id: 81b5d2d7-8a62-c053-015c-08a779cd48ad
 document_version_independent_id: 81b5d2d7-8a62-c053-015c-08a779cd48ad
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/tutorial-web-app-node-sign-in-sign-out.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/tutorial-web-app-node-sign-in-sign-out
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/tutorial-web-app-node-sign-in-sign-out.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7ebba99b-05c3-4387-8883-f7bbf6632cb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/006ab567-b18c-4cf1-9a25-c24daa46ede1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: 48b6fa31-34fb-b173-5ca9-b2f40aea32bb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/tutorial-web-app-node-sign-in-sign-out.md
 ---
 
-# Tutorial: Add add sign-in in your Node/Express.js web app by using Microsoft identity platform - Microsoft identity platform | Microsoft Learn
+# Tutorial: Add add sign-in in your Node/Express.js web app by using Microsoft identity platform - Microsoft identity platform
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to workforce tenants.](../external-id/media/common/applies-to-yes.png) Workforce tenants ![Green circle with a white check mark symbol that indicates the following content applies to external tenants.](../external-id/media/common/applies-to-yes.png) External tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

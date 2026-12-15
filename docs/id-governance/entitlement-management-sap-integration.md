@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Microsoft Entra SAP IAG integration - Microsoft Entra ID Governance | Microsoft Learn
+description: Learn how to integrate SAP Identity Access Governance (IAG) with Microsoft Entra to streamline access management.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-sap-integration
+platformId: d22ced1f-d6bc-bc63-8026-232ecf24cb97
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: AlexFilipin
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: Learn how to integrate SAP Identity Access Governance (IAG) with Microsoft Entra to streamline access management.
+manager: alfilipi
 ms.subservice: entitlement-management
 ms.topic: how-to
-ms.date: 2026-03-25T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-03-25T00:00:00Z
 document_id: 754f258e-3e95-02ad-8b20-2299f80fd720
 document_version_independent_id: 754f258e-3e95-02ad-8b20-2299f80fd720
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/entitlement-management-sap-integration.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/entitlement-management-sap-integration
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/entitlement-management-sap-integration.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f488294d-f483-456e-94e3-755f933b811b
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/02662057-0b9b-40f4-a3c7-537125b6d283
-platformId: d22ced1f-d6bc-bc63-8026-232ecf24cb97
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/entitlement-management-sap-integration.md
 ---
 
-# Microsoft Entra SAP IAG integration - Microsoft Entra ID Governance | Microsoft Learn
+# Microsoft Entra SAP IAG integration - Microsoft Entra ID Governance
 
 Microsoft Entra ID Governance integrates with SAP Identity Access Governance (IAG) to help you manage user access across both platforms. With this integration, you can include SAP business roles in Microsoft Entra access packages, streamlining the provisioning process and providing a unified access management experience.
 

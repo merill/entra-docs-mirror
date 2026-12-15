@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Choose an Authentication Approach - Microsoft Entra External ID | Microsoft Learn
+description: Compare Microsoft Entra External ID authentication approaches to choose Microsoft-hosted pages, Embedded native authentication, or Bring Your Own UX.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/external-id/customers/concept-choose-authentication-approach
+platformId: a3290c41-db73-af3a-cbf2-a07b17177110
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://aka.ms/microsoftentraexternalid
-author: csmulligan
-ms.author: cmulligan
 ms.service: entra-external-id
 ms.subservice: external
-manager: dougeby
-description: Compare Microsoft Entra External ID authentication approaches to choose Microsoft-hosted pages, Embedded native authentication, or Bring Your Own UX.
+manager: adamstoffel
 ai-usage: ai-assisted
 ms.topic: concept-article
 ms.custom: msecd-doc-authoring-1030
-ms.date: 2026-11-17T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-11-17T00:00:00Z
 document_id: 5f5d53c5-c4f6-c3ae-683c-1ff67284213e
 document_version_independent_id: 5f5d53c5-c4f6-c3ae-683c-1ff67284213e
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/external-id/customers/concept-choose-authentication-approach.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: external-id/customers/concept-choose-authentication-approach
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/external-id/customers/concept-choose-authentication-approach.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c77bc83e-f0b0-4b63-836e-6630e606bf7c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b98eda1f-6af8-444f-bbfb-7f2366948cbc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: a3290c41-db73-af3a-cbf2-a07b17177110
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/external-id/customers/concept-choose-authentication-approach.md
 ---
 
-# Choose an Authentication Approach - Microsoft Entra External ID | Microsoft Learn
+# Choose an Authentication Approach - Microsoft Entra External ID
 
 Choose how your customer-facing application presents Microsoft Entra External ID authentication. Compare where the interface runs, what your team maintains, and which capabilities you need. Different applications can use different approaches.
 

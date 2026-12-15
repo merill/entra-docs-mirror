@@ -1,41 +1,36 @@
 ---
-layout: Landing
 title: Microsoft Entra Domain Services documentation - Microsoft Entra ID | Microsoft Learn
+description: Learn how to use Microsoft Entra Domain Services to provide Kerberos or NTLM authentication to applications or join Azure VMs to a managed domain.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/domain-services/
-summary: Learn how to use Microsoft Entra Domain Services to provide Kerberos or NTLM authentication to applications or join Azure VMs to a managed domain.
+platformId: 4d4bef3e-a3cb-4f71-8e5c-7267f9468993
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: landing
+summary: Learn how to use Microsoft Entra Domain Services to provide Kerberos or NTLM authentication to applications or join Azure VMs to a managed domain.
+schema: Landing
+author: BenMannMicrosoft2
+ms.author: benmann
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: Justinha
-ms.author: justinha
 ms.service: entra-id
 ms.subservice: domain-services
-manager: dougeby
-description: Learn how to use Microsoft Entra Domain Services to provide Kerberos or NTLM authentication to applications or join Azure VMs to a managed domain.
+manager: benmann
 ms.topic: landing-page
 ms.collection: collection
-ms.date: 2023-09-23T00:00:00.0000000Z
-locale: en-us
+ms.date: 2023-09-23T00:00:00Z
 document_id: 0666b0fc-8a3a-b59e-2789-1c096115bb18
 document_version_independent_id: 13e8c2d1-71ae-eb34-1f70-dfaa3830946b
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/domain-services/index.yml
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: landing
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/domain-services/index
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/domain-services/index.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 4d4bef3e-a3cb-4f71-8e5c-7267f9468993
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/domain-services/index.yml
 ---
 
 # Microsoft Entra Domain Services documentation

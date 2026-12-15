@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Agent identities, service principals, and applications - Microsoft Entra Agent ID | Microsoft Learn
+description: Learn about agent service principals in Microsoft Entra Agent ID and how they differ from traditional service principals in authentication, permissions, and lifecycle management.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/agent-id/agent-service-principals
+platformId: 588c4294-8149-30f6-1d87-2c52cbebca3b
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: Dickson-Mwendia
-ms.author: dmwendia
 ms.service: entra-id
 ms.subservice: agent-id
-manager: pmwongera
-description: Learn about agent service principals in Microsoft Entra Agent ID and how they differ from traditional service principals in authentication, permissions, and lifecycle management.
+manager: rogulati
 ms.topic: concept-article
-ms.date: 2026-11-03T00:00:00.0000000Z
+ms.date: 2026-11-03T00:00:00Z
 ms.reviewer: dastrock
 ai-usage: ai-assisted
-locale: en-us
 document_id: 4b49d840-f823-6ede-961d-44116d0a073e
 document_version_independent_id: 4b49d840-f823-6ede-961d-44116d0a073e
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/agent-id/agent-service-principals.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: agent-id/agent-service-principals
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/agent-id/agent-service-principals.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-platformId: 588c4294-8149-30f6-1d87-2c52cbebca3b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/agent-id/agent-service-principals.md
 ---
 
-# Agent identities, service principals, and applications - Microsoft Entra Agent ID | Microsoft Learn
+# Agent identities, service principals, and applications - Microsoft Entra Agent ID
 
 Agent identities are built on the same service principal infrastructure that applications use throughout Microsoft Entra, but they're a distinct object type. Standard service principals were designed for static, deterministic workloads and operate using their own credentials directly. Agent identities support one-to-one and one-to-many blueprint relationships, require an assigned sponsor, and generate agent-specific audit entries. Multi-instance blueprints also add a delegation model where the blueprint acquires tokens on behalf of an Agent ID.
 

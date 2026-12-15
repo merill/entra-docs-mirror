@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Microsoft Entra Connect Single Object Sync  - Microsoft Entra ID | Microsoft Learn
+description: Learn how to synchronize one object from Active Directory to Microsoft Entra ID for troubleshooting.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-single-object-sync
+platformId: 320f651b-3243-f39a-9ec8-1930c8444374
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: boscoMW
-ms.author: bmutunga
 ms.service: entra-id
-manager: pmwongera
-description: Learn how to synchronize one object from Active Directory to Microsoft Entra ID for troubleshooting.
+manager: arvinh
 ms.topic: how-to
-ms.date: 2025-04-09T00:00:00.0000000Z
+ms.date: 2025-04-09T00:00:00Z
 ms.subservice: hybrid-connect
-locale: en-us
 document_id: 9897bb52-2f1d-a182-292f-b45129105a70
 document_version_independent_id: 6a6aef13-e3d3-d1bb-33ca-6faa1f339c00
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/hybrid/connect/how-to-connect-single-object-sync.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/hybrid/connect/how-to-connect-single-object-sync
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/hybrid/connect/how-to-connect-single-object-sync.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-platformId: 320f651b-3243-f39a-9ec8-1930c8444374
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/hybrid/connect/how-to-connect-single-object-sync.md
 ---
 
-# Microsoft Entra Connect Single Object Sync  - Microsoft Entra ID | Microsoft Learn
+# Microsoft Entra Connect Single Object Sync  - Microsoft Entra ID
 
 The Microsoft Entra Connect Single Object Sync tool is a PowerShell cmdlet that can be used to synchronize an individual object from Active Directory to Microsoft Entra ID. The report generated can be used to investigate and troubleshoot per object synchronization issues.
 

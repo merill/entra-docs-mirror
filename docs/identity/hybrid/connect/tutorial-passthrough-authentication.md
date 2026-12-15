@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: 'Tutorial: Use pass-through authentication for hybrid identity in a single Active Directory forest - Microsoft Entra ID | Microsoft Learn'
+description: Learn how to set up a hybrid identity environment by using pass-through authentication to integrate a Windows Server Active Directory forest with Microsoft Entra ID.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/tutorial-passthrough-authentication
+platformId: a6c76016-1651-6c24-dbcf-1d650a0ed859
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: boscoMW
-ms.author: bmutunga
 ms.service: entra-id
-manager: pmwongera
-description: Learn how to set up a hybrid identity environment by using pass-through authentication to integrate a Windows Server Active Directory forest with Microsoft Entra ID.
+manager: arvinh
 ms.topic: tutorial
-ms.date: 2025-09-29T00:00:00.0000000Z
+ms.date: 2025-09-29T00:00:00Z
 ms.subservice: hybrid-connect
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 4390fa0d-72c0-e0ec-97f6-68bcc25b169d
 document_version_independent_id: 886fbc24-4d8d-e891-9e4e-4fbb4679cd1a
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/hybrid/connect/tutorial-passthrough-authentication.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/hybrid/connect/tutorial-passthrough-authentication
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/hybrid/connect/tutorial-passthrough-authentication.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: a6c76016-1651-6c24-dbcf-1d650a0ed859
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/hybrid/connect/tutorial-passthrough-authentication.md
 ---
 
-# Tutorial: Use pass-through authentication for hybrid identity in a single Active Directory forest - Microsoft Entra ID | Microsoft Learn
+# Tutorial: Use pass-through authentication for hybrid identity in a single Active Directory forest - Microsoft Entra ID
 
 This tutorial shows you how to create a hybrid identity environment in Azure by using pass-through authentication and Windows Server Active Directory (Windows Server AD). You can use the hybrid identity environment you create for testing or to get more familiar with how hybrid identity works.
 

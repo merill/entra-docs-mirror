@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Common deployment scenarios for Microsoft Entra Domain Services - Microsoft Entra ID | Microsoft Learn
+description: Learn about some of the common scenarios and use-cases for Microsoft Entra Domain Services to provide value and meet business needs.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/domain-services/scenarios
+platformId: 9e2c4957-21cb-8757-40ef-6bbb3bc99aa5
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: BenMannMicrosoft2
+ms.author: benmann
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: Justinha
-ms.author: justinha
 ms.service: entra-id
 ms.subservice: domain-services
-manager: dougeby
-description: Learn about some of the common scenarios and use-cases for Microsoft Entra Domain Services to provide value and meet business needs.
+manager: benmann
 ms.assetid: c5216ec9-4c4f-4b7e-830b-9d70cf176b20
 ms.topic: concept-article
-ms.date: 2025-02-05T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-02-05T00:00:00Z
 document_id: 8a91a6cd-5871-d2a0-4da9-19b611c353de
 document_version_independent_id: 0f38ffd2-d32c-77af-ca06-a32899ce9fbb
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/domain-services/scenarios.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/domain-services/scenarios
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/domain-services/scenarios.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 9e2c4957-21cb-8757-40ef-6bbb3bc99aa5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/domain-services/scenarios.md
 ---
 
-# Common deployment scenarios for Microsoft Entra Domain Services - Microsoft Entra ID | Microsoft Learn
+# Common deployment scenarios for Microsoft Entra Domain Services - Microsoft Entra ID
 
 Microsoft Entra Domain Services provides managed domain services such as domain join, group policy, lightweight directory access protocol (LDAP), and Kerberos / NTLM authentication. Microsoft Entra Domain Services integrates with your existing Microsoft Entra tenant, which makes it possible for users to sign in using their existing credentials. You use these domain services without the need to deploy, manage, and patch domain controllers in the cloud, which provides a smoother lift-and-shift of on-premises resources to Azure.
 

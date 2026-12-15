@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: Get started with single sign-on - Microsoft Entra ID | Microsoft Learn
+description: This article describes how you can configure the synchronization tools to use single sign-on.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/hybrid/sso
+platformId: 3c72d12f-1791-90d2-1cb8-4c5526468f58
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: darshanmaiya
+ms.author: damaiya
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: omondiatieno
-ms.author: jomondi
 ms.service: entra-id
-manager: pmwongera
-description: This article describes how you can configure the synchronization tools to use single sign-on.
+manager: damaiya
 ms.topic: get-started
 ms.tgt_pltfrm: na
-ms.date: 2025-04-09T00:00:00.0000000Z
+ms.date: 2025-04-09T00:00:00Z
 ms.subservice: hybrid
-locale: en-us
 document_id: 5c9313af-5596-69e7-a701-0a12c89c88fd
 document_version_independent_id: 0cd45781-6c6f-0628-5c72-bcf884be3b23
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/hybrid/sso.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/hybrid/sso
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/hybrid/sso.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 3c72d12f-1791-90d2-1cb8-4c5526468f58
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/hybrid/sso.md
 ---
 
-# Get started with single sign-on - Microsoft Entra ID | Microsoft Learn
+# Get started with single sign-on - Microsoft Entra ID
 
 Setting up single sign-on, depends on which synchronization tool you're using and what your business goals are. Use the following tables to determine which features meet your target objectives.
 

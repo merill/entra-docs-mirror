@@ -1,42 +1,37 @@
 ---
-layout: Conceptual
 title: Authenticate to Microsoft Entra ID by Using Application Identity - Microsoft Entra ID | Microsoft Learn
+description: This article describes how to allow the Microsoft Entra Connect application to authenticate with Microsoft Entra ID with modern, more secure credentials.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/authenticate-application-id
+platformId: 7a21fe72-159e-14df-f283-64ede56e0371
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: boscoMW
-ms.author: bmutunga
 ms.service: entra-id
-manager: pmwongera
-description: This article describes how to allow the Microsoft Entra Connect application to authenticate with Microsoft Entra ID with modern, more secure credentials.
+manager: arvinh
 ms.topic: how-to
-ms.date: 2025-07-24T00:00:00.0000000Z
-ms.subservice: hybrid
-locale: en-us
+ms.date: 2025-07-24T00:00:00Z
+ms.subservice: hybrid-connect
 document_id: a1598194-39b4-1ced-2021-53ccf4c72260
 document_version_independent_id: a1598194-39b4-1ced-2021-53ccf4c72260
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/hybrid/connect/authenticate-application-id.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/hybrid/connect/authenticate-application-id
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/hybrid/connect/authenticate-application-id.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 7a21fe72-159e-14df-f283-64ede56e0371
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/hybrid/connect/authenticate-application-id.md
 ---
 
-# Authenticate to Microsoft Entra ID by Using Application Identity - Microsoft Entra ID | Microsoft Learn
+# Authenticate to Microsoft Entra ID by Using Application Identity - Microsoft Entra ID
 
 Microsoft Entra Connect uses the [Microsoft Entra Connector account](reference-connect-accounts-permissions#accounts-used-for-microsoft-entra-connect) to authenticate and sync identities from Active Directory to Microsoft Entra Connect. This account uses a username and password to authenticate requests.
 

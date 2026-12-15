@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Secure and govern security operations center (SOC) access in a multitenant organization with Microsoft Defender for Cloud XDR and Microsoft Entra ID Governance - Microsoft Entra ID | Microsoft Learn
+description: Learn how to provide security operations analysts access to resources across tenants.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/multi-tenant-organizations/defender-xdr-microsoft-entra-mto
+platformId: 9d1c459f-1fd3-115e-6304-41acb868157e
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: akhil-potturi
+ms.author: potturiakhil
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: kenwith
-ms.author: kenwith
 ms.reviewer: hafowler
 ms.service: entra-id
 ms.subservice: multitenant-organizations
-manager: dougeby
-description: Learn how to provide security operations analysts access to resources across tenants.
+manager: potturiakhil
 ms.topic: overview
-ms.date: 2026-03-18T00:00:00.0000000Z
+ms.date: 2026-03-18T00:00:00Z
 ms.custom: it-pro
 ai-usage: ai-assisted
-locale: en-us
 document_id: 69c7c3a8-ee91-33da-7753-aa62b09218a7
 document_version_independent_id: 69c7c3a8-ee91-33da-7753-aa62b09218a7
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/multi-tenant-organizations/defender-xdr-microsoft-entra-mto.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/multi-tenant-organizations/defender-xdr-microsoft-entra-mto
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/multi-tenant-organizations/defender-xdr-microsoft-entra-mto.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac4b7417-d4c2-43d4-94bf-f22fa1416b34
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68876bab-7da4-4e70-b295-395b3a255a1f
-platformId: 9d1c459f-1fd3-115e-6304-41acb868157e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/multi-tenant-organizations/defender-xdr-microsoft-entra-mto.md
 ---
 
-# Secure and govern security operations center (SOC) access in a multitenant organization with Microsoft Defender for Cloud XDR and Microsoft Entra ID Governance - Microsoft Entra ID | Microsoft Learn
+# Secure and govern security operations center (SOC) access in a multitenant organization with Microsoft Defender for Cloud XDR and Microsoft Entra ID Governance - Microsoft Entra ID
 
 ## Overview
 

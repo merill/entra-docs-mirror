@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: Configure cross-tenant synchronization using PowerShell or Microsoft Graph API - Microsoft Entra ID | Microsoft Learn
+description: Configure cross-tenant synchronization using Microsoft Graph PowerShell or Microsoft Graph API. Includes enabling synchronization, setting up automatic redemption, creating provisioning jobs, and testing on-demand provisioning.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/multi-tenant-organizations/cross-tenant-synchronization-configure-graph
+platformId: f273917f-e80f-8bbe-2524-894af90e5d6b
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: akhil-potturi
+ms.author: potturiakhil
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: kenwith
-ms.author: kenwith
 ms.reviewer: hafowler
 ms.service: entra-id
 ms.subservice: multitenant-organizations
-manager: dougeby
-description: Configure cross-tenant synchronization using Microsoft Graph PowerShell or Microsoft Graph API. Includes enabling synchronization, setting up automatic redemption, creating provisioning jobs, and testing on-demand provisioning.
+manager: potturiakhil
 ms.topic: how-to
-ms.date: 2026-03-25T00:00:00.0000000Z
+ms.date: 2026-03-25T00:00:00Z
 ms.custom: it-pro
 ai-usage: ai-assisted
-locale: en-us
 document_id: fde28984-3cf4-eb30-db25-9b19a02fcde6
 document_version_independent_id: c69ecd40-a94e-41b5-28da-0e8fed4d8307
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/multi-tenant-organizations/cross-tenant-synchronization-configure-graph.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/multi-tenant-organizations/cross-tenant-synchronization-configure-graph
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/multi-tenant-organizations/cross-tenant-synchronization-configure-graph.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-platformId: f273917f-e80f-8bbe-2524-894af90e5d6b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/multi-tenant-organizations/cross-tenant-synchronization-configure-graph.md
 ---
 
-# Configure cross-tenant synchronization using PowerShell or Microsoft Graph API - Microsoft Entra ID | Microsoft Learn
+# Configure cross-tenant synchronization using PowerShell or Microsoft Graph API - Microsoft Entra ID
 
 ## Overview
 

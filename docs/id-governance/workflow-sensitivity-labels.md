@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Sensitivity Labels in Lifecycle Workflows - Microsoft Entra ID Governance | Microsoft Learn
+description: This article describes sensitivity labels in Workflows, and how to see them during the task creation process.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/workflow-sensitivity-labels
+platformId: ead09300-b7aa-2587-d8c6-f6c78c929e07
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: AlexFilipin
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: This article describes sensitivity labels in Workflows, and how to see them during the task creation process.
+manager: alfilipi
 ms.subservice: lifecycle-workflows
 ms.topic: how-to
-ms.date: 2026-03-12T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-03-12T00:00:00Z
 document_id: 03baab5c-0ca6-94a8-96b5-a029ad257e06
 document_version_independent_id: 03baab5c-0ca6-94a8-96b5-a029ad257e06
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/workflow-sensitivity-labels.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/workflow-sensitivity-labels
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/workflow-sensitivity-labels.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac4b7417-d4c2-43d4-94bf-f22fa1416b34
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68876bab-7da4-4e70-b295-395b3a255a1f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: ead09300-b7aa-2587-d8c6-f6c78c929e07
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/workflow-sensitivity-labels.md
 ---
 
-# Sensitivity Labels in Lifecycle Workflows - Microsoft Entra ID Governance | Microsoft Learn
+# Sensitivity Labels in Lifecycle Workflows - Microsoft Entra ID Governance
 
 Maintaining and classifying data within your environment is an important part in maintaining a secure environment. Sensitivity labels from Microsoft Purview Information Protection let you classify and protect your organization's data, while making sure that user productivity and their ability to collaborate isn't hindered. With sensitivity labels in Lifecycle Workflows, administrators are able to quickly view the sensitivity labels of groups and teams during workflow creation, and editing.
 

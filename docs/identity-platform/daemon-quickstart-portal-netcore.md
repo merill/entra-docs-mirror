@@ -1,40 +1,35 @@
 ---
-layout: Conceptual
 title: 'Quickstart: Get token & call Microsoft Graph in a console app - Microsoft identity platform | Microsoft Learn'
+description: In this quickstart, you learn how a .NET sample app can use the client credentials flow to get a token and call Microsoft Graph.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/daemon-quickstart-portal-netcore
+platformId: abb80e4c-60fe-e67d-ee9b-77ae92ecb2fc
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: In this quickstart, you learn how a .NET sample app can use the client credentials flow to get a token and call Microsoft Graph.
+manager: adamstoffel
 ROBOTS: NOINDEX
-manager: pmwongera
-ms.custom: 
-ms.date: 2024-09-24T00:00:00.0000000Z
-ms.reviewer: jmprieur
+ms.date: 2024-09-24T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: e63d9409-5e6a-b35c-28f5-aab1e3a65b2e
 document_version_independent_id: a548137e-86c0-c241-ae16-f3fa913b8f28
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/daemon-quickstart-portal-netcore.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/daemon-quickstart-portal-netcore
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/daemon-quickstart-portal-netcore.md
-platformId: abb80e4c-60fe-e67d-ee9b-77ae92ecb2fc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/daemon-quickstart-portal-netcore.md
 ---
-
-# Quickstart: Get token & call Microsoft Graph in a console app - Microsoft identity platform | Microsoft Learn
 
 Welcome! This probably isn't the page you were expecting. While we work on a fix, this link should take you to the right article:
 

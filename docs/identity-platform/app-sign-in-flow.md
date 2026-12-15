@@ -1,47 +1,36 @@
 ---
-layout: Conceptual
 title: App sign-in flow with the Microsoft identity platform - Microsoft identity platform | Microsoft Learn
+description: Learn about the sign-in flow of web, desktop, and mobile apps in Microsoft identity platform.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/app-sign-in-flow
+platformId: 4e40e8a1-5249-5470-088b-44a71fce4929
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Learn about the sign-in flow of web, desktop, and mobile apps in Microsoft identity platform.
-manager: pmwongera
-ms.custom: 
-ms.date: 2023-08-11T00:00:00.0000000Z
-ms.reviewer: jmprieur, sureshja, ludwignick
+manager: adamstoffel
+ms.date: 2023-08-11T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: 4a584d7a-899f-30bd-af7d-c6f71265dcc1
 document_version_independent_id: 598b33f4-9ee8-8415-259b-a378aceb4dca
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/app-sign-in-flow.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/app-sign-in-flow
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/app-sign-in-flow.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7ebba99b-05c3-4387-8883-f7bbf6632cb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/006ab567-b18c-4cf1-9a25-c24daa46ede1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 4e40e8a1-5249-5470-088b-44a71fce4929
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/app-sign-in-flow.md
 ---
 
-# App sign-in flow with the Microsoft identity platform - Microsoft identity platform | Microsoft Learn
+# App sign-in flow with the Microsoft identity platform - Microsoft identity platform
 
 This topic discusses the basic sign-in flow for web, desktop, and mobile apps using Microsoft identity platform. See [Authentication flows and app scenarios](authentication-flows-app-scenarios) to learn about sign-in scenarios supported by Microsoft identity platform.
 

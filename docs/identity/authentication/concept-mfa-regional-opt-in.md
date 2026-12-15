@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Telephony Fraud Protections and Throttles - Microsoft Entra ID | Microsoft Learn
+description: Microsoft Entra ID uses heuristics and machine learning to detect and throttle suspicious telephony activity during MFA. Some regions require opt-in via support ticket due to elevated fraud risk.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/authentication/concept-mfa-regional-opt-in
+platformId: dec82fbd-66ce-2f40-4df0-cd0d1d6277f4
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tilarso
+ms.author: tilarso
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: Justinha
-ms.author: justinha
 ms.service: entra-id
 ms.subservice: authentication
-manager: dougeby
-description: Microsoft Entra ID uses heuristics and machine learning to detect and throttle suspicious telephony activity during MFA. Some regions require opt-in via support ticket due to elevated fraud risk.
+manager: tilarso
 ms.topic: concept-article
-ms.date: 2025-07-28T00:00:00.0000000Z
+ms.date: 2025-07-28T00:00:00Z
 ms.reviewer: aloom3
 ms.custom: references_regions
-locale: en-us
 document_id: 47ea4daf-1622-8db7-74ed-805d3fcb57cd
 document_version_independent_id: ac3f8801-f618-fac1-68c9-9abcf310bfc4
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/authentication/concept-mfa-regional-opt-in.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/authentication/concept-mfa-regional-opt-in
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/authentication/concept-mfa-regional-opt-in.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d6f38669-3d05-40f2-afd8-e49f7dd20884
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5686b492-7c45-4088-8291-ecc0458747d3
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/55265cca-de9b-48dc-a77a-9047cc39a575
-- https://authoring-docs-microsoft.poolparty.biz/devrel/838f4f15-80c1-4d49-b873-501fe4ed2d28
-platformId: dec82fbd-66ce-2f40-4df0-cd0d1d6277f4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/authentication/concept-mfa-regional-opt-in.md
 ---
 
-# Telephony Fraud Protections and Throttles - Microsoft Entra ID | Microsoft Learn
+# Telephony Fraud Protections and Throttles - Microsoft Entra ID
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to workforce tenants.](../../external-id/media/common/applies-to-yes.png) Workforce tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Monitor and clean up stale guest accounts - Microsoft Entra ID | Microsoft Learn
+description: Monitor and clean up stale guest accounts using access reviews
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/users/clean-up-stale-guest-accounts
+platformId: 6ff6c45c-076f-2430-7632-2b54cfc42991
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: myra-ramdenbourg
+ms.author: mramdenbourg
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: kenwith
-ms.author: kenwith
 ms.service: entra-id
 ms.subservice: users
-manager: dougeby
-description: Monitor and clean up stale guest accounts using access reviews
-ms.date: 2024-12-30T00:00:00.0000000Z
+manager: mramdenbourg
+ms.date: 2024-12-30T00:00:00Z
 ms.reviewer: gasinh
 ms.topic: how-to
 ms.custom: it-pro
-locale: en-us
 document_id: 8df9cef2-59b2-2f16-e303-da5ee0438906
 document_version_independent_id: 56067a75-5042-efcb-b530-b8de7004b2ec
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/users/clean-up-stale-guest-accounts.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/users/clean-up-stale-guest-accounts
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/users/clean-up-stale-guest-accounts.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 6ff6c45c-076f-2430-7632-2b54cfc42991
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/users/clean-up-stale-guest-accounts.md
 ---
 
-# Monitor and clean up stale guest accounts - Microsoft Entra ID | Microsoft Learn
+# Monitor and clean up stale guest accounts - Microsoft Entra ID
 
 ## Overview
 

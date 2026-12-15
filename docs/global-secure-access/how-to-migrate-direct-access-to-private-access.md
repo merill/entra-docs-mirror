@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: Migrate from DirectAccess to Microsoft Entra Private Access - Global Secure Access | Microsoft Learn
+description: Learn how to migrate client devices from DirectAccess to Microsoft Entra Private Access with a phased approach that avoids tunnel conflicts and connectivity failures.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-migrate-direct-access-to-private-access
+platformId: 71c90c76-f9fe-abdd-1dec-9397737a4962
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: jayrusso
 ms.service: global-secure-access
-manager: dougeby
-description: Learn how to migrate client devices from DirectAccess to Microsoft Entra Private Access with a phased approach that avoids tunnel conflicts and connectivity failures.
+manager: alexpav
 ms.topic: how-to
-ms.date: 2026-03-27T00:00:00.0000000Z
+ms.date: 2026-03-27T00:00:00Z
 ms.reviewer: buzaher
-locale: en-us
 document_id: f76a83e8-966e-328a-7155-56987ab1e7b6
 document_version_independent_id: f76a83e8-966e-328a-7155-56987ab1e7b6
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/how-to-migrate-direct-access-to-private-access.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/how-to-migrate-direct-access-to-private-access
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/how-to-migrate-direct-access-to-private-access.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d5321f31-a36c-484d-a808-69f9088f4f84
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6032d191-3b2e-4df1-9108-c955546973aa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 71c90c76-f9fe-abdd-1dec-9397737a4962
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/how-to-migrate-direct-access-to-private-access.md
 ---
 
-# Migrate from DirectAccess to Microsoft Entra Private Access - Global Secure Access | Microsoft Learn
+# Migrate from DirectAccess to Microsoft Entra Private Access - Global Secure Access
 
 DirectAccess provides remote connectivity to internal resources but relies on IPv6 transition technologies, requires domain-joined Windows Enterprise clients, and grants full network-level access once connected. However, these architectural constraints don't meet the needs of modern hybrid and cloud-first environments.
 

@@ -1,42 +1,37 @@
 ---
-layout: Conceptual
 title: Assign Azure Role-based access control (RBAC) Roles - Entitlement management - Microsoft Entra ID Governance | Microsoft Learn
+description: Assign Azure RBAC roles to access packages and catalogs in Microsoft Entra Entitlement Management. Learn how to manage access with least privilege principles.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-azure-role-assignments
+platformId: 3a185826-092d-eef9-67fa-a31942a54351
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: AlexFilipin
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: Assign Azure RBAC roles to access packages and catalogs in Microsoft Entra Entitlement Management. Learn how to manage access with least privilege principles.
+manager: alfilipi
 ms.subservice: entitlement-management
 ms.topic: how-to
-ms.date: 2026-04-07T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-04-07T00:00:00Z
 document_id: 506e8c4b-d163-7ed9-56aa-28944d273dee
 document_version_independent_id: 506e8c4b-d163-7ed9-56aa-28944d273dee
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/entitlement-management-azure-role-assignments.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/entitlement-management-azure-role-assignments
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/entitlement-management-azure-role-assignments.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: 3a185826-092d-eef9-67fa-a31942a54351
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/entitlement-management-azure-role-assignments.md
 ---
 
-# Assign Azure Role-based access control (RBAC) Roles - Entitlement management - Microsoft Entra ID Governance | Microsoft Learn
+# Assign Azure Role-based access control (RBAC) Roles - Entitlement management - Microsoft Entra ID Governance
 
 Entitlement Management supports access lifecycle for various resource types such as Applications, SharePoint sites, Groups, Teams, and [Microsoft Entra Roles](entitlement-management-roles). To manage access to Azure resources, You can assign access to Azure RBAC roles directly to Access packages and Catalogs.
 

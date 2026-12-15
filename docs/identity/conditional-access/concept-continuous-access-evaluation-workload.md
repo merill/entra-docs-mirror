@@ -1,51 +1,44 @@
 ---
-layout: Conceptual
 title: Continuous access evaluation for workload identities in Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+description: Learn how continuous access evaluation for workload identities enforces Conditional Access policies in real time, instantly revokes tokens, and improves security for service principals.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/conditional-access/concept-continuous-access-evaluation-workload
+platformId: 9e09c8be-7f5b-b10a-2f23-7c91e4e6a0ab
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: kenwith
-ms.author: kenwith
 ms.service: entra-id
 ms.subservice: conditional-access
-manager: dougeby
-description: Learn how continuous access evaluation for workload identities enforces Conditional Access policies in real time, instantly revokes tokens, and improves security for service principals.
+manager: adamstoffel
 ai-usage: ai-assisted
 ms.topic: concept-article
-ms.date: 2026-04-22T00:00:00.0000000Z
+ms.date: 2026-04-22T00:00:00Z
 ms.reviewer: sreyanthmora
 ms.custom:
 - ai-gen-docs-bap
 - ai-gen-title
 - ai-seo-date:08/28/2025
 - ai-gen-description
-locale: en-us
 document_id: 5400b01e-9831-79bc-6b0b-df2ad5f3d39e
 document_version_independent_id: ad6cc61e-58e6-a1af-eefa-9ed9b6496db5
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/conditional-access/concept-continuous-access-evaluation-workload.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/conditional-access/concept-continuous-access-evaluation-workload
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/conditional-access/concept-continuous-access-evaluation-workload.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-platformId: 9e09c8be-7f5b-b10a-2f23-7c91e4e6a0ab
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/conditional-access/concept-continuous-access-evaluation-workload.md
 ---
 
-# Continuous access evaluation for workload identities in Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+# Continuous access evaluation for workload identities in Microsoft Entra ID - Microsoft Entra ID
 
 Continuous access evaluation (CAE) for [workload identities](../../workload-id/workload-identities-overview) improves your organization's security by enforcing Conditional Access location and risk policies in real time. CAE instantly enforces token revocation events for workload identities, helping to prevent compromised service principals from accessing resources.
 

@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Lifecycle Workflows templates and categories - Microsoft Entra ID Governance | Microsoft Learn
+description: Explore Lifecycle Workflows templates for joiners, movers, and leavers, including identity-verification onboarding templates, triggers, and default tasks.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/lifecycle-workflow-templates
+platformId: d8f6e1bb-fb27-569a-0c39-5c486e376dea
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: rogulati
-ms.author: rogulati
 ms.service: entra-id-governance
-manager: dougeby
-description: Explore Lifecycle Workflows templates for joiners, movers, and leavers, including identity-verification onboarding templates, triggers, and default tasks.
+manager: alfilipi
 ms.subservice: lifecycle-workflows
 ms.topic: concept-article
-ms.date: 2026-11-03T00:00:00.0000000Z
+ms.date: 2026-11-03T00:00:00Z
 ms.custom: template-concept, msecd-doc-authoring-1026
 ai-usage: ai-assisted
-locale: en-us
 document_id: 0f027bcf-ac81-8dfe-13b6-d97aa2e8afdc
 document_version_independent_id: e18836de-5235-f9ee-9b10-2398b53f5fdd
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/lifecycle-workflow-templates.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/lifecycle-workflow-templates
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/lifecycle-workflow-templates.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac4b7417-d4c2-43d4-94bf-f22fa1416b34
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/19011fa1-e010-495a-a1ea-74b88af5b9b1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68876bab-7da4-4e70-b295-395b3a255a1f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3dc5b4eb-8015-403d-9d1b-ae51b20067fe
-platformId: d8f6e1bb-fb27-569a-0c39-5c486e376dea
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/lifecycle-workflow-templates.md
 ---
 
-# Lifecycle Workflows templates and categories - Microsoft Entra ID Governance | Microsoft Learn
+# Lifecycle Workflows templates and categories - Microsoft Entra ID Governance
 
 Lifecycle Workflows allows you to automate the lifecycle management process for your organization by creating workflows that contain both built-in tasks, and custom task extensions. These workflows, and the tasks within them, all fall into categories based on the Joiner-Mover-Leaver(JML) model of lifecycle management. To make this process even more efficient, Lifecycle Workflows also provide you with templates, which you can use to accelerate the setup, creation, and configuration of common lifecycle management processes. You can create workflows based on these templates as is, or you can customize them even further to match the requirements for users within your organization. In this article, you get the complete list of workflow templates, common template parameters, default template parameters for specific templates, and the list of compatible tasks for each template. For full task definitions, see [Lifecycle Workflow tasks and definitions](lifecycle-workflow-tasks).
 

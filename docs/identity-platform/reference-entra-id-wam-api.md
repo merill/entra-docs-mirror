@@ -1,45 +1,36 @@
 ---
-layout: Conceptual
 title: Microsoft Entra ID Windows Account Manager API reference - Microsoft identity platform | Microsoft Learn
+description: Comprehensive guide for the Microsoft Entra ID Windows Account Manager (WAM) API, detailing its usage, parameters, and integration in Windows applications.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/reference-entra-id-wam-api
+platformId: a320b418-885b-9f86-509f-2309ac1cf57c
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Comprehensive guide for the Microsoft Entra ID Windows Account Manager (WAM) API, detailing its usage, parameters, and integration in Windows applications.
-manager: pmwongera
+manager: adamstoffel
 ms.topic: how-to
-ms.date: 2024-03-19T00:00:00.0000000Z
-ms.reviewer: asteen
-ms.custom: 
-locale: en-us
+ms.date: 2024-03-19T00:00:00Z
 document_id: 6a9a1afb-770d-c6a5-5360-3c370498d637
 document_version_independent_id: 6a9a1afb-770d-c6a5-5360-3c370498d637
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/reference-entra-id-wam-api.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/reference-entra-id-wam-api
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/reference-entra-id-wam-api.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: a320b418-885b-9f86-509f-2309ac1cf57c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/reference-entra-id-wam-api.md
 ---
 
-# Microsoft Entra ID Windows Account Manager API reference - Microsoft identity platform | Microsoft Learn
+# Microsoft Entra ID Windows Account Manager API reference - Microsoft identity platform
 
 The Microsoft Entra ID Windows Account Manager (WAM) is a set of APIs that enable developers to integrate Windows applications. The following parameters can be utilized with MSAL on a Windows platform, facilitating the development of applications that allow users to sign-in through Microsoft Entra ID or Microsoft accounts (MSA).
 

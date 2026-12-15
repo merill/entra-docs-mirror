@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: Enable Microsoft Entra Connect cloud sync password writeback - Microsoft Entra ID | Microsoft Learn
+description: In this tutorial, you learn how to enable Microsoft Entra self-service password reset writeback using Microsoft Entra Connect cloud sync to synchronize changes back to an on-premises Active Directory Domain Services environment.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/authentication/tutorial-enable-cloud-sync-sspr-writeback
+platformId: 9a4e85a5-5f68-5a9e-2f0f-ca3e0ff5b042
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tilarso
+ms.author: tilarso
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: Justinha
-ms.author: justinha
 ms.service: entra-id
 ms.subservice: authentication
-manager: dougeby
-description: In this tutorial, you learn how to enable Microsoft Entra self-service password reset writeback using Microsoft Entra Connect cloud sync to synchronize changes back to an on-premises Active Directory Domain Services environment.
+manager: tilarso
 ms.topic: tutorial
-ms.date: 2025-03-04T00:00:00.0000000Z
+ms.date: 2025-03-04T00:00:00Z
 ms.reviewer: tilarso
-locale: en-us
 document_id: 2ca26ebb-5558-75b9-7394-862bbd22b120
 document_version_independent_id: e84b2a95-67ad-7e54-d4c7-977e01a0d3ea
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/authentication/tutorial-enable-cloud-sync-sspr-writeback.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/authentication/tutorial-enable-cloud-sync-sspr-writeback
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/authentication/tutorial-enable-cloud-sync-sspr-writeback.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 9a4e85a5-5f68-5a9e-2f0f-ca3e0ff5b042
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/authentication/tutorial-enable-cloud-sync-sspr-writeback.md
 ---
 
-# Enable Microsoft Entra Connect cloud sync password writeback - Microsoft Entra ID | Microsoft Learn
+# Enable Microsoft Entra Connect cloud sync password writeback - Microsoft Entra ID
 
 Note
 

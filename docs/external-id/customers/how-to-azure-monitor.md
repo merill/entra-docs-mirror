@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Azure Monitor in external tenants - Microsoft Entra External ID | Microsoft Learn
+description: Learn how to set up Azure Monitor in external tenants to collect and analyze data in your tenant.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/external-id/customers/how-to-azure-monitor
+platformId: 4588cd51-c8df-96d7-aace-41d13899bfbb
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://aka.ms/microsoftentraexternalid
-author: csmulligan
-ms.author: cmulligan
 ms.service: entra-external-id
 ms.subservice: external
-manager: dougeby
-description: Learn how to set up Azure Monitor in external tenants to collect and analyze data in your tenant.
+manager: adamstoffel
 ms.topic: how-to
-ms.date: 2025-10-01T00:00:00.0000000Z
+ms.date: 2025-10-01T00:00:00Z
 ms.custom: sfi-ga-nochange, sfi-image-nochange
-locale: en-us
 document_id: 335ab5bf-1075-71d8-015d-871d5ebb82c3
 document_version_independent_id: 335ab5bf-1075-71d8-015d-871d5ebb82c3
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/external-id/customers/how-to-azure-monitor.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: external-id/customers/how-to-azure-monitor
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/external-id/customers/how-to-azure-monitor.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 4588cd51-c8df-96d7-aace-41d13899bfbb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/external-id/customers/how-to-azure-monitor.md
 ---
 
-# Azure Monitor in external tenants - Microsoft Entra External ID | Microsoft Learn
+# Azure Monitor in external tenants - Microsoft Entra External ID
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to external tenants.](../media/common/applies-to-yes.png) External tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

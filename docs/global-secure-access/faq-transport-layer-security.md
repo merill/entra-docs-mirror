@@ -1,47 +1,37 @@
 ---
-layout: FAQ
 title: Transport Layer Security Inspection Frequently Asked Questions - Global Secure Access | Microsoft Learn
+description: Get answers to common questions about Transport Layer Security (TLS) inspection.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/faq-transport-layer-security
-summary: >
-  <p>This article answers frequently asked questions about Transport Layer Security inspection.</p>
+platformId: a55b9038-528a-36c4-f123-8ec22c798fd7
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: faq
+summary: <p>This article answers frequently asked questions about Transport Layer Security inspection.</p>
+schema: FAQ
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: jayrusso
 ms.service: global-secure-access
-manager: dougeby
-description: Get answers to common questions about Transport Layer Security (TLS) inspection.
+manager: alexpav
 ms.topic: faq
-ms.date: 2025-05-28T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-05-28T00:00:00Z
 document_id: c71d8d4e-caf1-36cb-2c79-9e566241f9e8
 document_version_independent_id: c71d8d4e-caf1-36cb-2c79-9e566241f9e8
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/faq-transport-layer-security.yml
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: faq
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/faq-transport-layer-security
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/faq-transport-layer-security.yml
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: a55b9038-528a-36c4-f123-8ec22c798fd7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/faq-transport-layer-security.yml
 ---
 
-# Transport Layer Security Inspection Frequently Asked Questions - Global Secure Access | Microsoft Learn
+# Transport Layer Security Inspection Frequently Asked Questions - Global Secure Access
 
 This article answers frequently asked questions about Transport Layer Security inspection.
 

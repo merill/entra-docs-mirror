@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: 'Microsoft Entra Connect: Accounts and permissions - Microsoft Entra ID | Microsoft Learn'
+description: Learn about accounts that are used and created and the permissions that are required to install and use Microsoft Entra Connect.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/reference-connect-accounts-permissions
+platformId: c3b085c0-0087-b44c-f02c-092859516a3a
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: boscoMW
-ms.author: bmutunga
 ms.service: entra-id
-manager: pmwongera
-description: Learn about accounts that are used and created and the permissions that are required to install and use Microsoft Entra Connect.
+manager: arvinh
 ms.tgt_pltfrm: na
 ms.custom: has-azure-ad-ps-ref, azure-ad-ref-level-one-done, sfi-image-nochange
 ms.topic: reference
-ms.date: 2025-04-09T00:00:00.0000000Z
+ms.date: 2025-04-09T00:00:00Z
 ms.subservice: hybrid-connect
-locale: en-us
 document_id: 50cbf657-d668-2c56-6722-fc93bf04d130
 document_version_independent_id: 16153d42-78c3-fddf-b122-7183b1f77412
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/hybrid/connect/reference-connect-accounts-permissions.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/hybrid/connect/reference-connect-accounts-permissions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/hybrid/connect/reference-connect-accounts-permissions.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: c3b085c0-0087-b44c-f02c-092859516a3a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/hybrid/connect/reference-connect-accounts-permissions.md
 ---
 
-# Microsoft Entra Connect: Accounts and permissions - Microsoft Entra ID | Microsoft Learn
+# Microsoft Entra Connect: Accounts and permissions - Microsoft Entra ID
 
 Learn about accounts that are used and created and the permissions that are required to install and use Microsoft Entra Connect.
 

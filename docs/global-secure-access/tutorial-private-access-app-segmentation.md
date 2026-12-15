@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: 'Tutorial: Per-app access segmentation - Microsoft Entra Private Access | Microsoft Learn'
+description: Learn how to transition from Quick Access to per-app segmentation by using Application Discovery to create enterprise applications with granular Conditional Access controls.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/tutorial-private-access-app-segmentation
+platformId: 58dfeef4-c8ac-d8b5-8c78-123a8e71da95
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: jayrusso
 ms.service: global-secure-access
-manager: dougeby
-description: Learn how to transition from Quick Access to per-app segmentation by using Application Discovery to create enterprise applications with granular Conditional Access controls.
+manager: alexpav
 ms.topic: tutorial
-ms.date: 2026-03-11T00:00:00.0000000Z
+ms.date: 2026-03-11T00:00:00Z
 ms.subservice: entra-private-access
 ms.reviewer: jebley
 ai-usage: ai-assisted
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: c8a1c9ca-a99a-d151-9e8f-125df5a0cb5b
 document_version_independent_id: c8a1c9ca-a99a-d151-9e8f-125df5a0cb5b
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/tutorial-private-access-app-segmentation.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/tutorial-private-access-app-segmentation
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/tutorial-private-access-app-segmentation.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d5321f31-a36c-484d-a808-69f9088f4f84
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6032d191-3b2e-4df1-9108-c955546973aa
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 58dfeef4-c8ac-d8b5-8c78-123a8e71da95
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/tutorial-private-access-app-segmentation.md
 ---
 
-# Tutorial: Per-app access segmentation - Microsoft Entra Private Access | Microsoft Learn
+# Tutorial: Per-app access segmentation - Microsoft Entra Private Access
 
 With Quick Access, you can quickly onboard to Private Access by publishing wide IP ranges and wildcard FQDNs, similar to traditional VPN solutions. However, for better security, you should transition from Quick Access to per-application segmentation. This approach allows you to set user assignments per application and target specific applications with Conditional Access policies, following the principle of least privilege.
 

@@ -1,51 +1,41 @@
 ---
-layout: FAQ
 title: Deletion and recovery of applications FAQ - Microsoft Entra ID | Microsoft Learn
+description: Find answers to frequently asked questions (FAQs) about recovering deleted apps and service principals.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/delete-recover-faq
-summary: >
-  <p>The following are some frequently asked questions (FAQs) on deletion and recovery of applications.</p>
+platformId: c8ad75bb-15c0-71da-803b-570f96eec4c9
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: faq
+summary: <p>The following are some frequently asked questions (FAQs) on deletion and recovery of applications.</p>
+schema: FAQ
+author: aricrowe57
+ms.author: arcrowe
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: omondiatieno
-ms.author: jomondi
 ms.service: entra-id
 ms.subservice: enterprise-apps
-manager: dougeby
-description: Find answers to frequently asked questions (FAQs) about recovering deleted apps and service principals.
+manager: arcrowe
 ms.topic: faq
-ms.date: 2024-02-21T00:00:00.0000000Z
+ms.date: 2024-02-21T00:00:00Z
 ms.reviewer: sureshja
 ms.collection: M365-identity-device-management
 ms.custom: enterprise-apps
-locale: en-us
 document_id: a33ad28a-a75d-7fda-df48-8f0f3791f92d
 document_version_independent_id: d4b12b27-7a46-8ef1-d3b5-55eca981724c
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/enterprise-apps/delete-recover-faq.yml
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: faq
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/enterprise-apps/delete-recover-faq
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/enterprise-apps/delete-recover-faq.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-platformId: c8ad75bb-15c0-71da-803b-570f96eec4c9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/enterprise-apps/delete-recover-faq.yml
 ---
 
-# Deletion and recovery of applications FAQ - Microsoft Entra ID | Microsoft Learn
+# Deletion and recovery of applications FAQ - Microsoft Entra ID
 
 The following are some frequently asked questions (FAQs) on deletion and recovery of applications.
 

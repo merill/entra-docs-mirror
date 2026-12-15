@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Configure a Temporary Access Pass in Microsoft Entra ID to register passwordless authentication methods - Microsoft Entra ID | Microsoft Learn
+description: Learn how to configure and enable users to register passwordless authentication methods by using a Temporary Access Pass (TAP).
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/authentication/howto-authentication-temporary-access-pass
+platformId: bbf3394b-aaf1-4f66-3c72-76ffeb547e0e
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tilarso
+ms.author: tilarso
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: Justinha
-ms.author: justinha
 ms.service: entra-id
 ms.subservice: authentication
-manager: dougeby
-description: Learn how to configure and enable users to register passwordless authentication methods by using a Temporary Access Pass (TAP).
+manager: tilarso
 ms.topic: how-to
-ms.date: 2026-03-04T00:00:00.0000000Z
+ms.date: 2026-03-04T00:00:00Z
 ms.reviewer: tilarso
 ms.custom: sfi-ga-nochange, sfi-image-nochange, msecd-doc-authoring-108
-locale: en-us
 document_id: 5eeab12d-7578-3f86-4461-10603274408b
 document_version_independent_id: f4911928-14be-ecf6-0b02-cc80871ae365
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/authentication/howto-authentication-temporary-access-pass.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/authentication/howto-authentication-temporary-access-pass
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/authentication/howto-authentication-temporary-access-pass.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: bbf3394b-aaf1-4f66-3c72-76ffeb547e0e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/authentication/howto-authentication-temporary-access-pass.md
 ---
 
-# Configure a Temporary Access Pass in Microsoft Entra ID to register passwordless authentication methods - Microsoft Entra ID | Microsoft Learn
+# Configure a Temporary Access Pass in Microsoft Entra ID to register passwordless authentication methods - Microsoft Entra ID
 
 Passwordless authentication methods like a passkey (FIDO2) let users sign in securely without a password. Common ways to bootstrap passwordless methods include:
 

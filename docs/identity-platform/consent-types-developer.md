@@ -1,46 +1,36 @@
 ---
-layout: Conceptual
 title: Developer’s Guide to Requesting Permissions and Consent in Microsoft Identity Platform - Microsoft identity platform | Microsoft Learn
+description: Learn how developers can request for permissions through consent in the Microsoft identity platform endpoint.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/consent-types-developer
+platformId: 4e37db0a-d24d-8f91-a191-7421b9dc8292
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Learn how developers can request for permissions through consent in the Microsoft identity platform endpoint.
-manager: pmwongera
-ms.date: 2025-05-21T00:00:00.0000000Z
-ms.reviewer: jawoods, ludwignick, phsignor
+manager: adamstoffel
+ms.date: 2025-05-21T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: 91786455-823e-9f22-0a58-d358d162d9c7
 document_version_independent_id: 2fad76e3-ca19-2c3e-b6bd-d50789d960a8
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/consent-types-developer.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/consent-types-developer
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/consent-types-developer.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
-platformId: 4e37db0a-d24d-8f91-a191-7421b9dc8292
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/consent-types-developer.md
 ---
 
-# Developer’s Guide to Requesting Permissions and Consent in Microsoft Identity Platform - Microsoft identity platform | Microsoft Learn
+# Developer’s Guide to Requesting Permissions and Consent in Microsoft Identity Platform - Microsoft identity platform
 
 Applications in the Microsoft identity platform rely on consent in order to gain access to necessary resources or APIs. Different types of consent are better for different application scenarios. Choosing the best approach to consent for your app enables it to be more successful with users and organizations.
 

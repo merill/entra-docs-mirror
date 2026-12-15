@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Create simpler and faster rules for dynamic membership groups - Microsoft Entra ID | Microsoft Learn
+description: Learn how to optimize your membership rules to automatically populate groups.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/users/groups-dynamic-rule-more-efficient
+platformId: f595c404-71ab-8049-6df7-97762c034f38
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: myra-ramdenbourg
+ms.author: mramdenbourg
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: kenwith
-ms.author: kenwith
 ms.service: entra-id
 ms.subservice: users
-manager: dougeby
-description: Learn how to optimize your membership rules to automatically populate groups.
+manager: mramdenbourg
 ms.topic: concept-article
-ms.date: 2025-01-15T00:00:00.0000000Z
+ms.date: 2025-01-15T00:00:00Z
 ms.reviewer: jordandahl
 ms.custom: it-pro
-locale: en-us
 document_id: a0ca9750-2f42-b2bb-18af-0fe63da855d3
 document_version_independent_id: 37a046aa-10d3-477b-448a-3b50d0ec72c1
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/users/groups-dynamic-rule-more-efficient.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/users/groups-dynamic-rule-more-efficient
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/users/groups-dynamic-rule-more-efficient.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
-platformId: f595c404-71ab-8049-6df7-97762c034f38
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/users/groups-dynamic-rule-more-efficient.md
 ---
 
-# Create simpler and faster rules for dynamic membership groups - Microsoft Entra ID | Microsoft Learn
+# Create simpler and faster rules for dynamic membership groups - Microsoft Entra ID
 
 ## Overview
 

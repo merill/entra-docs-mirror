@@ -1,45 +1,36 @@
 ---
-layout: Conceptual
 title: Azure Single Sign Out SAML Protocol - Microsoft identity platform | Microsoft Learn
+description: This article describes the Single Sign-Out SAML Protocol in Microsoft Entra ID
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/single-sign-out-saml-protocol
+platformId: 7fda2367-36b5-9042-6d83-448b7996aefb
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: This article describes the Single Sign-Out SAML Protocol in Microsoft Entra ID
-manager: pmwongera
-ms.custom: 
-ms.date: 2024-04-10T00:00:00.0000000Z
-ms.reviewer: 
+manager: adamstoffel
+ms.date: 2024-04-10T00:00:00Z
 ms.topic: reference
-locale: en-us
 document_id: 76d4eac0-25d3-b5d5-f58e-cdd1024f32b4
 document_version_independent_id: 7771f280-3701-4f88-cb9f-add968d494de
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/single-sign-out-saml-protocol.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/single-sign-out-saml-protocol
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/single-sign-out-saml-protocol.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 7fda2367-36b5-9042-6d83-448b7996aefb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/single-sign-out-saml-protocol.md
 ---
 
-# Azure Single Sign Out SAML Protocol - Microsoft identity platform | Microsoft Learn
+# Azure Single Sign Out SAML Protocol - Microsoft identity platform
 
 Microsoft Entra ID supports the SAML 2.0 web browser single sign-out profile. For single sign-out to work correctly, the **LogoutURL** for the application must be explicitly registered with Microsoft Entra ID during application registration.
 

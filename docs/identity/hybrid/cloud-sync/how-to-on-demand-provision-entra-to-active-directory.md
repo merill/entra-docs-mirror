@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: On-demand provisioning - Microsoft Entra ID to Active Directory - Microsoft Entra ID | Microsoft Learn
+description: This article describes how to use on-demand provisioning when provisioning from Microsoft Entra ID to Active Directory.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/how-to-on-demand-provision-entra-to-active-directory
+platformId: dfe09513-b06b-c5ab-2251-4b2c2315fa54
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: darshanmaiya
+ms.author: damaiya
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: omondiatieno
-ms.author: jomondi
 ms.service: entra-id
-manager: pmwongera
-description: This article describes how to use on-demand provisioning when provisioning from Microsoft Entra ID to Active Directory.
+manager: damaiya
 ms.topic: how-to
-ms.date: 2026-08-24T00:00:00.0000000Z
+ms.date: 2026-08-24T00:00:00Z
 ms.subservice: hybrid-cloud-sync
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1023
 ai-usage: ai-assisted
-locale: en-us
 document_id: 7b1f8f34-8f50-586b-550e-30501a052201
 document_version_independent_id: 7b1f8f34-8f50-586b-550e-30501a052201
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/hybrid/cloud-sync/how-to-on-demand-provision-entra-to-active-directory.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/hybrid/cloud-sync/how-to-on-demand-provision-entra-to-active-directory
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/hybrid/cloud-sync/how-to-on-demand-provision-entra-to-active-directory.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: dfe09513-b06b-c5ab-2251-4b2c2315fa54
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/hybrid/cloud-sync/how-to-on-demand-provision-entra-to-active-directory.md
 ---
 
-# On-demand provisioning - Microsoft Entra ID to Active Directory - Microsoft Entra ID | Microsoft Learn
+# On-demand provisioning - Microsoft Entra ID to Active Directory - Microsoft Entra ID
 
 Microsoft Entra Cloud Sync lets you test configuration changes by applying them to a single user or group before you enable the configuration for all in-scope objects.
 

@@ -1,46 +1,41 @@
 ---
-layout: Conceptual
 title: Use managed identities on an Azure VM for sign-inV - Managed identities for Azure resources | Microsoft Learn
+description: Step-by-step instructions and examples for using an Azure VM-managed identities for Azure resources service principal for script client sign-in and resource access.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/managed-identities-azure-resources/how-to-use-vm-sign-in
+platformId: d15c107e-8ada-b2d2-4818-761fd96877cd
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: linkhp
+ms.author: lipar
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: kengaderdus
-ms.author: kengaderdus
 ms.service: entra-id
 ms.subservice: managed-identities
-manager: dougeby
-description: Step-by-step instructions and examples for using an Azure VM-managed identities for Azure resources service principal for script client sign-in and resource access.
+manager: lipar
 ms.topic: how-to
 ms.tgt_pltfrm: na
-ms.date: 2022-01-11T00:00:00.0000000Z
+ms.date: 2022-01-11T00:00:00Z
 ms.tool: azure-cli, azure-powershell
 ms.devlang: azurecli
 ms.custom: devx-track-azurepowershell, devx-track-azurecli
-locale: en-us
 document_id: 023e532d-35be-b17f-2928-f2710dd27f90
 document_version_independent_id: 056b3221-b5f6-8ad7-76e8-6a39b5fac0d2
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/managed-identities-azure-resources/how-to-use-vm-sign-in.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/managed-identities-azure-resources/how-to-use-vm-sign-in
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/managed-identities-azure-resources/how-to-use-vm-sign-in.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: d15c107e-8ada-b2d2-4818-761fd96877cd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/managed-identities-azure-resources/how-to-use-vm-sign-in.md
 ---
 
-# Use managed identities on an Azure VM for sign-inV - Managed identities for Azure resources | Microsoft Learn
+# Use managed identities on an Azure VM for sign-inV - Managed identities for Azure resources
 
 This article provides PowerShell and CLI script examples for sign-in using managed identities for Azure resources service principal, and guidance on important topics such as error handling.
 

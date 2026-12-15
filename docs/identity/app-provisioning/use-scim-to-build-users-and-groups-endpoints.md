@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Build a SCIM endpoint for user provisioning to apps from Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+description: Learn to develop a SCIM endpoint, integrate your SCIM API with Microsoft Entra ID, and automatically provision users and groups into your cloud applications.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/app-provisioning/use-scim-to-build-users-and-groups-endpoints
+platformId: 8fc4c45c-e579-a2cc-9857-e49ddecbcae9
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: jenniferf-skc
-ms.author: jfields
 ms.service: entra-id
 ms.subservice: app-provisioning
-manager: dougeby
-description: Learn to develop a SCIM endpoint, integrate your SCIM API with Microsoft Entra ID, and automatically provision users and groups into your cloud applications.
+manager: arvinh
 ms.topic: tutorial
-ms.date: 2026-04-27T00:00:00.0000000Z
+ms.date: 2026-04-27T00:00:00Z
 ms.reviewer: arvinh
 ai-usage: ai-assisted
-locale: en-us
 document_id: b633a23e-8b4e-5f76-687b-d9c32ca482dc
 document_version_independent_id: ed365cbe-971b-6010-21fe-e9ce987eac6c
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/app-provisioning/use-scim-to-build-users-and-groups-endpoints.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/app-provisioning/use-scim-to-build-users-and-groups-endpoints
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/app-provisioning/use-scim-to-build-users-and-groups-endpoints.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7ebba99b-05c3-4387-8883-f7bbf6632cb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7696cda6-0510-47f6-8302-71bb5d2e28cf
-- https://authoring-docs-microsoft.poolparty.biz/devrel/911a44a7-2f6c-477c-810f-dc8b7d425cce
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/006ab567-b18c-4cf1-9a25-c24daa46ede1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/69c76c32-967e-4c65-b89a-74cc527db725
-- https://authoring-docs-microsoft.poolparty.biz/devrel/14f2b9d5-6f06-45a8-ac5f-313eaa351153
-platformId: 8fc4c45c-e579-a2cc-9857-e49ddecbcae9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/app-provisioning/use-scim-to-build-users-and-groups-endpoints.md
 ---
 
-# Build a SCIM endpoint for user provisioning to apps from Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+# Build a SCIM endpoint for user provisioning to apps from Microsoft Entra ID - Microsoft Entra ID
 
 This tutorial describes how to deploy the SCIM [reference code](https://aka.ms/scimreferencecode) with [Azure App Service](/en-us/azure/app-service/). Then, test the code by using a tool like cURL or by integrating with the Microsoft Entra provisioning service. The tutorial is intended for developers who want to get started with SCIM, or anyone interested in testing a [SCIM endpoint](use-scim-to-provision-users-and-groups).
 

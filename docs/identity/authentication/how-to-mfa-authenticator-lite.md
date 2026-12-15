@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Enable Authenticator Lite for Outlook mobile - Microsoft Entra ID | Microsoft Learn
+description: Learn about how you can set up Authenticator Lite for Outlook mobile to help users validate their identity.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-mfa-authenticator-lite
+platformId: c0dc5b01-e931-7d94-5fa0-fb67ee5bfbdd
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tilarso
+ms.author: tilarso
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: Justinha
-ms.author: justinha
 ms.service: entra-id
 ms.subservice: authentication
-manager: dougeby
-description: Learn about how you can set up Authenticator Lite for Outlook mobile to help users validate their identity.
+manager: tilarso
 ms.topic: how-to
-ms.date: 2025-03-04T00:00:00.0000000Z
+ms.date: 2025-03-04T00:00:00Z
 ms.reviewer: guptashi
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 02a21275-1d7a-8ddf-6cb3-14f5352c79bb
 document_version_independent_id: 329dd91b-f4a3-7bd5-61ad-6f6de1a7a025
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/authentication/how-to-mfa-authenticator-lite.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/authentication/how-to-mfa-authenticator-lite
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/authentication/how-to-mfa-authenticator-lite.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3e34b70d-bca0-4369-a01b-71d1edfd427b
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ca32b3f-fa14-46df-b09a-9c4a591d6396
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: c0dc5b01-e931-7d94-5fa0-fb67ee5bfbdd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/authentication/how-to-mfa-authenticator-lite.md
 ---
 
-# Enable Authenticator Lite for Outlook mobile - Microsoft Entra ID | Microsoft Learn
+# Enable Authenticator Lite for Outlook mobile - Microsoft Entra ID
 
 Authenticator Lite is another surface for Microsoft Entra users to complete multifactor authentication (MFA) by using push notifications or time-based one-time passcodes (TOTP) on your Android or iOS device. With Authenticator Lite, users can satisfy an MFA requirement from the convenience of a familiar app. Authenticator Lite is currently enabled in [Outlook mobile](https://www.microsoft.com/microsoft-365/outlook-mobile-for-android-and-ios).
 

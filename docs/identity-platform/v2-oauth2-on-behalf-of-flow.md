@@ -1,43 +1,37 @@
 ---
-layout: Conceptual
 title: Microsoft identity platform and OAuth2.0 On-Behalf-Of flow - Microsoft identity platform | Microsoft Learn
+description: This article describes how to use HTTP messages to implement service to service authentication using the OAuth2.0 On-Behalf-Of flow.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/v2-oauth2-on-behalf-of-flow
+platformId: 391541d7-0299-0367-9bac-5f5d1eeb0542
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: This article describes how to use HTTP messages to implement service to service authentication using the OAuth2.0 On-Behalf-Of flow.
-manager: pmwongera
-ms.date: 2025-01-04T00:00:00.0000000Z
-ms.reviewer: jmprieur, ludwignick
+manager: adamstoffel
+ms.date: 2025-01-04T00:00:00Z
 ms.topic: reference
 ms.custom: sfi-ropc-nochange, sfi-image-nochange
-locale: en-us
 document_id: 1d91ee0b-7926-c0ad-aca2-48958c81acf3
 document_version_independent_id: 9fa490aa-49e4-8034-83c2-d6c8517834da
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/v2-oauth2-on-behalf-of-flow.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/v2-oauth2-on-behalf-of-flow
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/v2-oauth2-on-behalf-of-flow.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: 391541d7-0299-0367-9bac-5f5d1eeb0542
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/v2-oauth2-on-behalf-of-flow.md
 ---
 
-# Microsoft identity platform and OAuth2.0 On-Behalf-Of flow - Microsoft identity platform | Microsoft Learn
+# Microsoft identity platform and OAuth2.0 On-Behalf-Of flow - Microsoft identity platform
 
 The on-behalf-of (OBO) flow describes the scenario of a web API using an identity other than its own to call another web API. Referred to as delegation in OAuth, the intent is to pass a user's identity and permissions through the request chain.
 

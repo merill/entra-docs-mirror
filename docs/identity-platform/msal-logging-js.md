@@ -1,45 +1,36 @@
 ---
-layout: Conceptual
 title: Logging errors and exceptions in MSAL.js - Microsoft identity platform | Microsoft Learn
+description: Learn how to log errors and exceptions in MSAL.js
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/msal-logging-js
+platformId: 48b60353-2574-e986-48fe-f5c5ea9d5ed3
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Learn how to log errors and exceptions in MSAL.js
-manager: dougeby
-ms.custom: 
-ms.date: 2023-12-19T00:00:00.0000000Z
-ms.reviewer: jmprieur
+manager: adamstoffel
+ms.date: 2023-12-19T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: 458301cb-79ae-0f32-8df3-c39ca6eabe2b
 document_version_independent_id: 8ee3b8ee-2830-d72e-d743-07586def95cc
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/msal-logging-js.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/msal-logging-js
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/msal-logging-js.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5f286262-a4cb-47f4-92d3-dc24f172492b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1e31b9be-b6e9-4221-a20b-d1460dbd5dfa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90571f66-8410-4272-8117-79ce87fc2dcc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8d63a4c4-4889-43b4-a98e-8e50dbfdb083
-platformId: 48b60353-2574-e986-48fe-f5c5ea9d5ed3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/msal-logging-js.md
 ---
 
-# Logging errors and exceptions in MSAL.js - Microsoft identity platform | Microsoft Learn
+# Logging errors and exceptions in MSAL.js - Microsoft identity platform
 
 The Microsoft Authentication Library (MSAL) apps generate log messages that can help diagnose issues. An app can configure logging with a few lines of code, and have custom control over the level of detail and whether or not personal and organizational data is logged. We recommend you create an MSAL logging implementation and provide a way for users to submit logs when they have authentication issues.
 

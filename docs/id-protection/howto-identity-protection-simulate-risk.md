@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Simulate Risk Detections in Microsoft Entra ID Protection for Enhanced Security - Microsoft Entra ID Protection | Microsoft Learn
+description: Learn how to simulate risk detections in Microsoft Entra ID Protection to enhance security. Test risk-based policies effectively.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-protection/howto-identity-protection-simulate-risk
+platformId: be20633a-a538-5524-a597-a553500a8c2e
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tilarso
+ms.author: tilarso
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: shlipsey3
-ms.author: sarahlipsey
 ms.service: entra-id-protection
-manager: dougeby
-description: Learn how to simulate risk detections in Microsoft Entra ID Protection to enhance security. Test risk-based policies effectively.
+manager: tilarso
 ms.topic: how-to
-ms.date: 2026-05-27T00:00:00.0000000Z
+ms.date: 2026-05-27T00:00:00Z
 ms.reviewer: chuqiaoshi
 ai-usage: ai-assisted
-locale: en-us
 document_id: e8fb752e-47bb-f0cd-9a2a-d7e1edb8c663
 document_version_independent_id: 11c931ea-bafa-3ac9-9dfa-efaace749c46
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-protection/howto-identity-protection-simulate-risk.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-protection/howto-identity-protection-simulate-risk
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-protection/howto-identity-protection-simulate-risk.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/079cf7bf-da09-4bd3-ab74-bd5a5da031d1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9bdc1705-9b40-49d6-8377-caa0b71fda66
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b606cead-f1a2-4925-9a71-5fbd7a0d9b81
-- https://authoring-docs-microsoft.poolparty.biz/devrel/686ed158-d915-41e9-9760-efa46ba88f6d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: be20633a-a538-5524-a597-a553500a8c2e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-protection/howto-identity-protection-simulate-risk.md
 ---
 
-# Simulate Risk Detections in Microsoft Entra ID Protection for Enhanced Security - Microsoft Entra ID Protection | Microsoft Learn
+# Simulate Risk Detections in Microsoft Entra ID Protection for Enhanced Security - Microsoft Entra ID Protection
 
 Administrators can simulate risk detections in Microsoft Entra ID Protection to populate data and test risk-based Conditional Access policies.
 

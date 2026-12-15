@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: 'Troubleshoot the macOS Global Secure Access client: Health check - Global Secure Access | Microsoft Learn'
+description: Troubleshoot the macOS Global Secure Access client using the Health check tab in the Advanced diagnostics utility.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/troubleshoot-global-secure-access-client-macos-health-check
+platformId: 00e596a3-74c1-70cf-2bcb-860c6333c855
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: jayrusso
 ms.service: global-secure-access
-manager: dougeby
-description: Troubleshoot the macOS Global Secure Access client using the Health check tab in the Advanced diagnostics utility.
+manager: alexpav
 ms.topic: troubleshooting
-ms.date: 2026-01-16T00:00:00.0000000Z
+ms.date: 2026-01-16T00:00:00Z
 ms.reviewer: LuisPFlores
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: f9dc5c93-05d1-cf8f-73c4-26494640b4f8
 document_version_independent_id: f9dc5c93-05d1-cf8f-73c4-26494640b4f8
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/troubleshoot-global-secure-access-client-macos-health-check.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/troubleshoot-global-secure-access-client-macos-health-check
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/troubleshoot-global-secure-access-client-macos-health-check.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 00e596a3-74c1-70cf-2bcb-860c6333c855
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/troubleshoot-global-secure-access-client-macos-health-check.md
 ---
 
-# Troubleshoot the macOS Global Secure Access client: Health check - Global Secure Access | Microsoft Learn
+# Troubleshoot the macOS Global Secure Access client: Health check - Global Secure Access
 
 This article provides troubleshooting guidance for the macOS Global Secure Access client using the **Health check** tab in the Advanced diagnostics utility.
 

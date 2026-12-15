@@ -1,39 +1,35 @@
 ---
-layout: Conceptual
 title: 'Quickstart: Sign in users and call Microsoft Graph in a Windows desktop app - Microsoft identity platform | Microsoft Learn'
+description: In this quickstart, learn how a Windows Presentation Foundation (WPF) application can get an access token and call an API protected by the Microsoft identity platform.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/desktop-quickstart-portal-wpf
+platformId: 7fc88054-c642-5d21-d40a-6881a18969ae
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: In this quickstart, learn how a Windows Presentation Foundation (WPF) application can get an access token and call an API protected by the Microsoft identity platform.
+manager: adamstoffel
 ROBOTS: NOINDEX
-manager: pmwongera
-ms.custom: 
-ms.date: 2022-08-18T00:00:00.0000000Z
+ms.date: 2022-08-18T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: 8bbbb19a-5be0-2a4c-9a6b-dee36af021ff
 document_version_independent_id: 85633c60-5902-3d96-da11-46b69dc81747
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/desktop-quickstart-portal-wpf.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/desktop-quickstart-portal-wpf
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/desktop-quickstart-portal-wpf.md
-platformId: 7fc88054-c642-5d21-d40a-6881a18969ae
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/desktop-quickstart-portal-wpf.md
 ---
-
-# Quickstart: Sign in users and call Microsoft Graph in a Windows desktop app - Microsoft identity platform | Microsoft Learn
 
 Welcome! This probably isn't the page you were expecting. While we work on a fix, this link should take you to the right article:
 

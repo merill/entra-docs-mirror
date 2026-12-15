@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Check the health of Microsoft Entra Domain Services - Microsoft Entra ID | Microsoft Learn
+description: Learn how to check the health of a Microsoft Entra Domain Services managed domain and understand status messages.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/domain-services/check-health
+platformId: eda63c28-8cf6-ddbd-974d-4645b7b49fdb
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: BenMannMicrosoft2
+ms.author: benmann
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: Justinha
-ms.author: justinha
 ms.service: entra-id
 ms.subservice: domain-services
-manager: dougeby
-description: Learn how to check the health of a Microsoft Entra Domain Services managed domain and understand status messages.
+manager: benmann
 ms.assetid: 8999eec3-f9da-40b3-997a-7a2587911e96
 ms.topic: how-to
-ms.date: 2025-01-21T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-01-21T00:00:00Z
 document_id: d6347876-e729-1f2b-d94b-6b8e842d9379
 document_version_independent_id: aed5ad45-5be6-4d34-4c00-79ed913f26bd
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/domain-services/check-health.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/domain-services/check-health
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/domain-services/check-health.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aebdc4a3-c54b-4eea-94e3-663d5e166f57
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1baec8e6-ab38-4b56-bb59-f6282d94f311
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: eda63c28-8cf6-ddbd-974d-4645b7b49fdb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/domain-services/check-health.md
 ---
 
-# Check the health of Microsoft Entra Domain Services - Microsoft Entra ID | Microsoft Learn
+# Check the health of Microsoft Entra Domain Services - Microsoft Entra ID
 
 Microsoft Entra Domain Services runs some background tasks to keep the managed domain healthy and up-to-date. These tasks include taking backups, applying security updates, and synchronizing data from Microsoft Entra ID. If there are issues with the Domain Services managed domain, these tasks may not successfully complete. To review and resolve any issues, you can check the health status of a managed domain using the Microsoft Entra admin center.
 

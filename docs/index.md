@@ -1,39 +1,32 @@
 ---
-layout: Hub
 title: Microsoft Entra documentation | Microsoft Learn
+description: Learn more about the Microsoft Entra family of multicloud identity and network access solutions. Find content to help solve secure access needs across your multifaceted digital landscape, protect access to any app or resource for any user, verify and secure every identity and every access request, discover permissions and govern access, and simplify user experience with intelligent real-time access controls.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/
-summary: Learn more about the Microsoft Entra family of multicloud identity and network access solutions.
+platformId: 3d096060-aa67-3c3a-688a-e534200e405c
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: hub
+summary: Learn more about the Microsoft Entra family of multicloud identity and network access solutions.
+schema: Hub
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-description: Learn more about the Microsoft Entra family of multicloud identity and network access solutions. Find content to help solve secure access needs across your multifaceted digital landscape, protect access to any app or resource for any user, verify and secure every identity and every access request, discover permissions and govern access, and simplify user experience with intelligent real-time access controls.
 ms.service: entra
 ms.topic: hub-page
-author: shlipsey3
-ms.author: sarahlipsey
-ms.date: 2025-11-10T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-11-10T00:00:00Z
 document_id: 7e590b9f-2f3b-bca0-76e1-2c0dd4d82420
 document_version_independent_id: 7e590b9f-2f3b-bca0-76e1-2c0dd4d82420
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/index.yml
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: hub
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: index
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/index.yml
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 3d096060-aa67-3c3a-688a-e534200e405c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/index.yml
 ---
 
 # Microsoft Entra documentation

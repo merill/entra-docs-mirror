@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: 'Quickstart: Add a guest user with PowerShell - Microsoft Entra External ID | Microsoft Learn'
+description: In this quickstart, you learn how to use PowerShell to send an invitation to a Microsoft Entra B2B collaboration user. You'll use the Microsoft Graph Identity Sign-ins and the Microsoft Graph Users PowerShell modules.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/external-id/b2b-quickstart-invite-powershell
+platformId: 5f88a60d-a327-5857-c6a2-afbcb633a76d
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://aka.ms/microsoftentraexternalid
-author: csmulligan
-ms.author: cmulligan
 ms.service: entra-external-id
 ms.subservice: external
-manager: dougeby
-description: In this quickstart, you learn how to use PowerShell to send an invitation to a Microsoft Entra B2B collaboration user. You'll use the Microsoft Graph Identity Sign-ins and the Microsoft Graph Users PowerShell modules.
-ms.date: 2026-04-17T00:00:00.0000000Z
+manager: adamstoffel
+ms.date: 2026-04-17T00:00:00Z
 ms.topic: quickstart
 ms.custom: it-pro, mode-api, has-azure-ad-ps-ref, azure-ad-ref-level-one-done
 ms.collection: M365-identity-device-management
 ai-usage: ai-assisted
-locale: en-us
 document_id: c7ea676e-0678-9e2d-e009-fb44587f93dd
 document_version_independent_id: 40b581da-26ea-2890-4a78-54b29f5dc610
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/external-id/b2b-quickstart-invite-powershell.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: external-id/b2b-quickstart-invite-powershell
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/external-id/b2b-quickstart-invite-powershell.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-platformId: 5f88a60d-a327-5857-c6a2-afbcb633a76d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/external-id/b2b-quickstart-invite-powershell.md
 ---
 
-# Quickstart: Add a guest user with PowerShell - Microsoft Entra External ID | Microsoft Learn
+# Quickstart: Add a guest user with PowerShell - Microsoft Entra External ID
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to workforce tenants.](media/common/applies-to-yes.png) Workforce tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

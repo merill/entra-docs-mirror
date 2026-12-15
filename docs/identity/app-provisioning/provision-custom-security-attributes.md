@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Provision custom security attributes from HR sources - Microsoft Entra ID | Microsoft Learn
+description: Learn how to provision custom security attributes from HR sources.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/app-provisioning/provision-custom-security-attributes
+platformId: f62ec327-405e-5b76-54b3-723dba17a6ff
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: jenniferf-skc
-ms.author: jfields
 ms.service: entra-id
 ms.subservice: app-provisioning
-manager: dougeby
-description: Learn how to provision custom security attributes from HR sources.
+manager: arvinh
 ms.topic: troubleshooting
-ms.date: 2025-06-24T00:00:00.0000000Z
+ms.date: 2025-06-24T00:00:00Z
 ms.reviewer: chmutali
-locale: en-us
 document_id: 81b7b6f3-ecc4-8692-43eb-430b6b0bb852
 document_version_independent_id: 81b7b6f3-ecc4-8692-43eb-430b6b0bb852
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/app-provisioning/provision-custom-security-attributes.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/app-provisioning/provision-custom-security-attributes
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/app-provisioning/provision-custom-security-attributes.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: f62ec327-405e-5b76-54b3-723dba17a6ff
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/app-provisioning/provision-custom-security-attributes.md
 ---
 
-# Provision custom security attributes from HR sources - Microsoft Entra ID | Microsoft Learn
+# Provision custom security attributes from HR sources - Microsoft Entra ID
 
 Custom security attribute provisioning enables customers to set custom security attributes automatically using Microsoft Entra inbound provisioning capabilities. With this feature, you can source values for custom security attributes from authoritative sources, such as those from HR systems. Custom security attribute provisioning supports the following sources: Workday, SAP SuccessFactors, and other integrated HR systems that use API-driven provisioning. The provisioning target is your Microsoft Entra ID tenant.
 
@@ -278,7 +271,9 @@ This sample SCIM bulk request includes custom fields under the extension `urn:ie
                     "EEOStatus":"Semi-skilled",
                     "FLSAStatus":"Non-exempt",
                     "PayGrade":"IC-Level5",
-                    "PayScaleType":"Revenue-based",				"IsRehire": false,				"EmployeeLevel": 64					
+                    "PayScaleType":"Revenue-based",
+					"IsRehire": false,
+					"EmployeeLevel": 64					
                 }
             }
         }, {
@@ -346,7 +341,9 @@ This sample SCIM bulk request includes custom fields under the extension `urn:ie
                     "EEOStatus":"Skilled",
                     "FLSAStatus":"Exempt",
                     "PayGrade":"Manager-Level2",
-                    "PayScaleType":"Profit-based",				"IsRehire": true,				"EmployeeLevel": 63
+                    "PayScaleType":"Profit-based",
+					"IsRehire": true,
+					"EmployeeLevel": 63
                 }
                 
             }

@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: Microsoft Entra Connect and Microsoft Entra Connect Health installation roadmap. - Microsoft Entra ID | Microsoft Learn
+description: This document provides an overview of the installation options and paths available for installing Microsoft Entra Connect and Connect Health.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-install-roadmap
+platformId: b5f0a4e8-df60-e8e1-41ed-48435fdae359
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: boscoMW
-ms.author: bmutunga
 ms.service: entra-id
-manager: pmwongera
-description: This document provides an overview of the installation options and paths available for installing Microsoft Entra Connect and Connect Health.
+manager: arvinh
 ms.tgt_pltfrm: na
 ms.topic: how-to
-ms.date: 2026-09-10T00:00:00.0000000Z
+ms.date: 2026-09-10T00:00:00Z
 ms.subservice: hybrid-connect
-locale: en-us
 document_id: 601beac1-1bc3-5cfe-0653-4c31917a5503
 document_version_independent_id: acd6ceee-f4b9-8b92-4b71-5e8de0ffcfde
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/hybrid/connect/how-to-connect-install-roadmap.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/hybrid/connect/how-to-connect-install-roadmap
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/hybrid/connect/how-to-connect-install-roadmap.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: b5f0a4e8-df60-e8e1-41ed-48435fdae359
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/hybrid/connect/how-to-connect-install-roadmap.md
 ---
 
-# Microsoft Entra Connect and Microsoft Entra Connect Health installation roadmap. - Microsoft Entra ID | Microsoft Learn
+# Microsoft Entra Connect and Microsoft Entra Connect Health installation roadmap. - Microsoft Entra ID
 
 ## Install Microsoft Entra Connect
 

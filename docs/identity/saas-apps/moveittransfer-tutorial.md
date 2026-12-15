@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Configure MOVEit Transfer for Single sign-on with Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+description: Learn how to configure single sign-on between Microsoft Entra ID and MOVEit Transfer - Microsoft Entra integration.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/saas-apps/moveittransfer-tutorial
+platformId: 5b97070f-dde9-5a40-ffb9-01eb71be701b
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: jeevansd
-ms.author: jeedes
 ms.reviewer: jomondi
 ms.service: entra-id
 ms.subservice: saas-apps
-manager: pmwongera
-description: Learn how to configure single sign-on between Microsoft Entra ID and MOVEit Transfer - Microsoft Entra integration.
+manager: arvinh
 ms.topic: how-to
-ms.date: 2025-03-25T00:00:00.0000000Z
+ms.date: 2025-03-25T00:00:00Z
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 99ae594b-a2d3-4e47-527f-6ee05fe7df4b
 document_version_independent_id: 1d778975-6ebf-6e37-f00e-afa823285423
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/saas-apps/moveittransfer-tutorial.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/saas-apps/moveittransfer-tutorial
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/saas-apps/moveittransfer-tutorial.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 5b97070f-dde9-5a40-ffb9-01eb71be701b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/saas-apps/moveittransfer-tutorial.md
 ---
 
-# Configure MOVEit Transfer for Single sign-on with Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+# Configure MOVEit Transfer for Single sign-on with Microsoft Entra ID - Microsoft Entra ID
 
 In this article, you learn how to integrate MOVEit Transfer - Microsoft Entra integration with Microsoft Entra ID. When you integrate MOVEit Transfer - Microsoft Entra integration with Microsoft Entra ID, you can:
 

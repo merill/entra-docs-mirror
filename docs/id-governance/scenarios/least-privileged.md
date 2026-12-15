@@ -1,43 +1,36 @@
 ---
-layout: Conceptual
 title: Understanding least privilege with Microsoft Entra ID Governance | Microsoft Learn
+description: This article describes the concept of least privilege and how it relates with Microsoft Entra ID Governance.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/scenarios/least-privileged
+platformId: 5c0a9426-e9f9-1018-77be-9033521f4b24
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: AlexFilipin
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: This article describes the concept of least privilege and how it relates with Microsoft Entra ID Governance.
+manager: alfilipi
 ms.topic: concept-article
-ms.date: 2025-04-09T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-04-09T00:00:00Z
 document_id: c4e54df5-026a-b80a-ca87-7dab82bc1991
 document_version_independent_id: c4e54df5-026a-b80a-ca87-7dab82bc1991
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/scenarios/least-privileged.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/scenarios/least-privileged
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/scenarios/least-privileged.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac4b7417-d4c2-43d4-94bf-f22fa1416b34
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68876bab-7da4-4e70-b295-395b3a255a1f
-platformId: 5c0a9426-e9f9-1018-77be-9033521f4b24
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/scenarios/least-privileged.md
 ---
 
-# Understanding least privilege with Microsoft Entra ID Governance | Microsoft Learn
+# Understanding least privilege with Microsoft Entra ID Governance
 
 One concept that needs to be addressed before under taking an identity governance strategy is the principle of least privilege (POLP). Least privilege is a principle in identity governance that involves assigning identities, including for human users, applications and agents, only the minimum level of access and permissions necessary to perform their duties. The idea is to restrict access rights so that a person, agent or application can complete their work, but also minimizing unnecessary privileges that could potentially be exploited by attackers or lead to security breaches.
 

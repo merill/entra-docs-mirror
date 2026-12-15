@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: View update and sign-in activities for Managed identities - Managed identities for Azure resources | Microsoft Learn
+description: Step-by-step instructions for viewing the activities made to managed identities, and authentications carried out by managed identities
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/managed-identities-azure-resources/how-to-view-managed-identity-activity
+platformId: 91473e36-00a9-52db-341c-77c387cc67ed
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: linkhp
+ms.author: lipar
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: kengaderdus
-ms.author: kengaderdus
 ms.service: entra-id
 ms.subservice: managed-identities
-manager: dougeby
-description: Step-by-step instructions for viewing the activities made to managed identities, and authentications carried out by managed identities
+manager: lipar
 ms.topic: how-to
 ms.tgt_pltfrm: na
-ms.date: 2024-06-05T00:00:00.0000000Z
+ms.date: 2024-06-05T00:00:00Z
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 622b29df-8106-84c8-a97c-6f228a6ca75e
 document_version_independent_id: 0da2e472-7858-29f8-72b0-856237056d00
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/managed-identities-azure-resources/how-to-view-managed-identity-activity.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/managed-identities-azure-resources/how-to-view-managed-identity-activity
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/managed-identities-azure-resources/how-to-view-managed-identity-activity.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-platformId: 91473e36-00a9-52db-341c-77c387cc67ed
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/managed-identities-azure-resources/how-to-view-managed-identity-activity.md
 ---
 
-# View update and sign-in activities for Managed identities - Managed identities for Azure resources | Microsoft Learn
+# View update and sign-in activities for Managed identities - Managed identities for Azure resources
 
 This article explains how to view updates carried out to managed identities, and sign-in attempts made by managed identities.
 

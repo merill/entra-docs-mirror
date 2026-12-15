@@ -1,47 +1,36 @@
 ---
-layout: Conceptual
 title: Increase application security with the principle of least privilege - Microsoft identity platform | Microsoft Learn
+description: Learn how the principle of least privilege can help increase the security of an application and its data.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/secure-least-privileged-access
+platformId: 34496205-e6ee-1cae-d82b-6ebdd0099117
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Learn how the principle of least privilege can help increase the security of an application and its data.
-manager: pmwongera
-ms.custom: 
-ms.date: 2023-01-06T00:00:00.0000000Z
-ms.reviewer: 
+manager: adamstoffel
+ms.date: 2023-01-06T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: 7cf9f309-75d1-c364-b400-1ab4135226c8
 document_version_independent_id: 83e7ed48-d96b-f8c0-e771-a2567446c01a
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/secure-least-privileged-access.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/secure-least-privileged-access
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/secure-least-privileged-access.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/062d60c9-ee0f-402e-a046-b4e67c3572d6
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-- https://authoring-docs-microsoft.poolparty.biz/devrel/17d3b3f6-a66e-4c69-9774-14a73c38e669
-platformId: 34496205-e6ee-1cae-d82b-6ebdd0099117
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/secure-least-privileged-access.md
 ---
 
-# Increase application security with the principle of least privilege - Microsoft identity platform | Microsoft Learn
+# Increase application security with the principle of least privilege - Microsoft identity platform
 
 The information security principle of least privilege asserts that users and applications should be granted access only to the data and operations they require to perform their jobs. Follow the guidance here to help reduce the attack surface of an application and the impact of a security breach (the *blast radius*) should one occur in a Microsoft identity platform-integrated application.
 

@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Just-in-time password migration to Microsoft Entra External ID - Microsoft Entra External ID | Microsoft Learn
+description: Learn how to migrate passwords from another identity provider to Microsoft Entra External ID using Just-In-Time (JIT) Migration.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/external-id/customers/how-to-migrate-passwords-just-in-time
+platformId: 6bfa5802-ef77-e64e-27c7-596136f2dbae
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://aka.ms/microsoftentraexternalid
-author: csmulligan
-ms.author: cmulligan
 ms.service: entra-external-id
 ms.subservice: external
-manager: dougeby
-description: Learn how to migrate passwords from another identity provider to Microsoft Entra External ID using Just-In-Time (JIT) Migration.
+manager: adamstoffel
 ai-usage: ai-assisted
 ms.topic: how-to
-ms.date: 2026-04-03T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-04-03T00:00:00Z
 document_id: 9db28c65-ea8d-a13c-0809-a55fd628a86c
 document_version_independent_id: 9db28c65-ea8d-a13c-0809-a55fd628a86c
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/external-id/customers/how-to-migrate-passwords-just-in-time.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: external-id/customers/how-to-migrate-passwords-just-in-time
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/external-id/customers/how-to-migrate-passwords-just-in-time.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c77bc83e-f0b0-4b63-836e-6630e606bf7c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b98eda1f-6af8-444f-bbfb-7f2366948cbc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-platformId: 6bfa5802-ef77-e64e-27c7-596136f2dbae
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/external-id/customers/how-to-migrate-passwords-just-in-time.md
 ---
 
-# Just-in-time password migration to Microsoft Entra External ID - Microsoft Entra External ID | Microsoft Learn
+# Just-in-time password migration to Microsoft Entra External ID - Microsoft Entra External ID
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to external tenants.](../media/common/applies-to-yes.png) External tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 
@@ -50,6 +43,8 @@ If you're an Azure AD B2C customer and haven't yet reviewed the available option
 Note
 
 If you have access to user passwords, either at rest or runtime, in your legacy system, you can also proactively populate them. For more information, see [Migrate users and credentials to External ID](how-to-migrate-users).
+
+If you also need to synchronize password resets from External ID back to your legacy provider during coexistence, see [Synchronize password resets to a legacy identity provider (Preview)](how-to-synchronize-password-resets-to-legacy-identity-provider).
 
 Important
 

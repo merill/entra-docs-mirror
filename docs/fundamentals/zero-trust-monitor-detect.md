@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Security guidance - Monitor and detect cyberthreats - Microsoft Entra | Microsoft Learn
+description: Improve your security posture with the Microsoft Entra Zero Trust assessment to monitor and detect threats.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/fundamentals/zero-trust-monitor-detect
+platformId: 7bb6988e-3562-7ab0-8a3f-e55a22f71662
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: Priyankatyagi1705
+ms.author: ptyagi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: kenwith
 ms.service: entra
 ms.subservice: fundamentals
-manager: pmwongera
-description: Improve your security posture with the Microsoft Entra Zero Trust assessment to monitor and detect threats.
+manager: ptyagi
 ms.topic: concept-article
-ms.date: 2025-09-11T00:00:00.0000000Z
+ms.date: 2025-09-11T00:00:00Z
 ms.reviewer: ramical
-locale: en-us
 document_id: fbb1688a-cf34-cf7f-91fb-8e6af8dbae12
 document_version_independent_id: fbb1688a-cf34-cf7f-91fb-8e6af8dbae12
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/fundamentals/zero-trust-monitor-detect.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: fundamentals/zero-trust-monitor-detect
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/fundamentals/zero-trust-monitor-detect.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 7bb6988e-3562-7ab0-8a3f-e55a22f71662
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/fundamentals/zero-trust-monitor-detect.md
 ---
 
-# Security guidance - Monitor and detect cyberthreats - Microsoft Entra | Microsoft Learn
+# Security guidance - Monitor and detect cyberthreats - Microsoft Entra
 
 Having robust health monitoring and threat detection capabilities is one of the six pillars of the [Secure Future Initiative](https://www.microsoft.com/trust-center/security/secure-future-initiative?msockid=2bad2df65a416adb0e5838355b3e6b95#SFI-pillars). These guidelines are designed to help you set up a comprehensive logging system for archival and analysis. We include recommendations related to the triage of risky sign-ins, risky users, and authentication methods.
 

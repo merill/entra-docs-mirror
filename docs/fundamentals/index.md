@@ -1,40 +1,35 @@
 ---
-layout: Landing
 title: Microsoft Entra fundamentals documentation - Microsoft Entra | Microsoft Learn
+description: Microsoft Entra fundamentals, such as users, groups, licenses, company branding, subscriptions, tenants, and more.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/fundamentals/
-summary: Learn about Microsoft Entra concepts and processes, such as creating a basic environment, adding users, applying licenses, and managing groups.
+platformId: a9f7f883-73df-6118-67b6-820453e65ee3
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: landing
+summary: Learn about Microsoft Entra concepts and processes, such as creating a basic environment, adding users, applying licenses, and managing groups.
+schema: Landing
+author: Priyankatyagi1705
+ms.author: ptyagi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: kenwith
 ms.service: entra
 ms.subservice: fundamentals
-manager: dougeby
-description: Microsoft Entra fundamentals, such as users, groups, licenses, company branding, subscriptions, tenants, and more.
-ms.date: 2025-08-25T00:00:00.0000000Z
+manager: ptyagi
+ms.date: 2025-08-25T00:00:00Z
 ms.topic: landing-page
-locale: en-us
 document_id: b7e77b56-663d-060e-9d66-c2c11a315c5b
 document_version_independent_id: 4696ddf5-2fdd-706b-8294-2faf0831fd91
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/fundamentals/index.yml
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: landing
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: fundamentals/index
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/fundamentals/index.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: a9f7f883-73df-6118-67b6-820453e65ee3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/fundamentals/index.yml
 ---
 
 # Microsoft Entra fundamentals documentation

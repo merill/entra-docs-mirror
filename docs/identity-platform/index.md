@@ -1,43 +1,33 @@
 ---
-layout: Hub
 title: Microsoft identity platform documentation - Microsoft identity platform | Microsoft Learn
+description: 'Use Microsoft Entra with OAuth 2.0 and OpenID Connect (OIDC) to protect the apps and web APIs you build. Learn how to sign in users and manage their access through our quickstarts, tutorials, code samples, and API reference documentation. '
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/
-summary: >
-  Use the Microsoft identity platform and our open-source authentication libraries to sign in users with Microsoft Entra accounts, Microsoft personal accounts, and social accounts like Facebook and Google. Protect your web APIs and access protected APIs like Microsoft Graph to work with your users' and organization's data.
+platformId: 0aa090fd-f61f-fdad-c23b-f2fda288f8c9
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: hub
+summary: Use the Microsoft identity platform and our open-source authentication libraries to sign in users with Microsoft Entra accounts, Microsoft personal accounts, and social accounts like Facebook and Google. Protect your web APIs and access protected APIs like Microsoft Graph to work with your users' and organization's data.
+schema: Hub
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: 'Use Microsoft Entra with OAuth 2.0 and OpenID Connect (OIDC) to protect the apps and web APIs you build. Learn how to sign in users and manage their access through our quickstarts, tutorials, code samples, and API reference documentation. '
-manager: dougeby
-ms.date: 2025-02-11T00:00:00.0000000Z
+manager: adamstoffel
+ms.date: 2025-02-11T00:00:00Z
 ms.topic: hub-page
-locale: en-us
 document_id: 039b10ff-037e-2601-382a-c623794bd411
 document_version_independent_id: afd53183-ada3-6ccc-51c3-93fb1b547054
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/index.yml
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: hub
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/index
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/index.yml
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7ebba99b-05c3-4387-8883-f7bbf6632cb8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1e31b9be-b6e9-4221-a20b-d1460dbd5dfa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/006ab567-b18c-4cf1-9a25-c24daa46ede1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8d63a4c4-4889-43b4-a98e-8e50dbfdb083
-platformId: 0aa090fd-f61f-fdad-c23b-f2fda288f8c9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/index.yml
 ---
 
 # Microsoft identity platform documentation

@@ -1,45 +1,36 @@
 ---
-layout: Conceptual
 title: 'Quickstart: Sign in users and call Microsoft Graph in a Universal Windows Platform app - Microsoft identity platform | Microsoft Learn'
+description: In this quickstart, learn how a Universal Windows Platform (UWP) application can get an access token and call an API protected by Microsoft identity platform.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/quickstart-desktop-app-uwp-sign-in
+platformId: 282e6b36-6646-de01-5fdb-688e820786b0
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: In this quickstart, learn how a Universal Windows Platform (UWP) application can get an access token and call an API protected by Microsoft identity platform.
-manager: pmwongera
-ms.custom: 
-ms.date: 2024-05-19T00:00:00.0000000Z
-ms.reviewer: jmprieur
+manager: adamstoffel
+ms.date: 2024-05-19T00:00:00Z
 ms.topic: quickstart
-locale: en-us
 document_id: 462136ef-f509-37cd-c97c-ec67a5ebe95b
 document_version_independent_id: dd6dbbc9-9d24-8b59-f7e4-9420324cb35d
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/quickstart-desktop-app-uwp-sign-in.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/quickstart-desktop-app-uwp-sign-in
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/quickstart-desktop-app-uwp-sign-in.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/caec7b7f-4941-4578-b79f-c63b1c1f5af4
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/754dea88-f800-4835-b6b5-280cb5d81e88
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 282e6b36-6646-de01-5fdb-688e820786b0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/quickstart-desktop-app-uwp-sign-in.md
 ---
 
-# Quickstart: Sign in users and call Microsoft Graph in a Universal Windows Platform app - Microsoft identity platform | Microsoft Learn
+# Quickstart: Sign in users and call Microsoft Graph in a Universal Windows Platform app - Microsoft identity platform
 
 In this quickstart, you download and run a code sample that demonstrates how a Universal Windows Platform (UWP) application can sign in users and get an access token to call the Microsoft Graph API.
 

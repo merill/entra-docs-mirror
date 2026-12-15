@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: Review recovery history in Microsoft Entra Backup and Recovery - Microsoft Entra | Microsoft Learn
+description: Learn how to review recovery operations performed in your tenant using the Recovery History page in Microsoft Entra Backup and Recovery
 canonicalUrl: https://learn.microsoft.com/en-us/entra/backup/review-recovery-history
+platformId: e98663c3-a311-ece8-284e-6432ffdffef6
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tafra00
+ms.author: tazkiaafra
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: kenwith
 ms.service: entra-id
-manager: dougeby
-description: Learn how to review recovery operations performed in your tenant using the Recovery History page in Microsoft Entra Backup and Recovery
-ms.date: 2026-03-02T00:00:00.0000000Z
+manager: tazkiaafra
+ms.date: 2026-03-02T00:00:00Z
 ms.topic: how-to
 ai-usage: ai-assisted
-locale: en-us
 document_id: 0be012e7-1972-3be1-877c-afbb4e03ceef
 document_version_independent_id: 0be012e7-1972-3be1-877c-afbb4e03ceef
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/backup/review-recovery-history.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: backup/review-recovery-history
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/backup/review-recovery-history.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aebdc4a3-c54b-4eea-94e3-663d5e166f57
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1baec8e6-ab38-4b56-bb59-f6282d94f311
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: e98663c3-a311-ece8-284e-6432ffdffef6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/backup/review-recovery-history.md
 ---
 
-# Review recovery history in Microsoft Entra Backup and Recovery - Microsoft Entra | Microsoft Learn
+# Review recovery history in Microsoft Entra Backup and Recovery - Microsoft Entra
 
 Learn how to review past recovery operations in your tenant by using the Recovery History page in Microsoft Entra Backup and Recovery.
 

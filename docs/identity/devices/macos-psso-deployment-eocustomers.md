@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Configuring macOS Platform SSO (PSSO) to meet NIST SP 800-63 and EO 14028 Requirements - Microsoft Entra ID | Microsoft Learn
+description: How to deploy macOS Platform Single Sign On (PSSO) to meet NIST SP 800-63 and EO 14028 Requirements.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/devices/macos-psso-deployment-eocustomers
+platformId: 989e5745-a595-e466-5b07-cebee2dafc3d
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: mipetriu
+ms.author: mipetriu
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id
 ms.subservice: devices
-manager: dougeby
-description: How to deploy macOS Platform Single Sign On (PSSO) to meet NIST SP 800-63 and EO 14028 Requirements.
+manager: mipetriu
 ms.topic: how-to
-ms.date: 2025-05-01T00:00:00.0000000Z
+ms.date: 2025-05-01T00:00:00Z
 ms.reviewer: jploegert
-locale: en-us
 document_id: ccfbf937-8bf9-916a-c391-5d8a48878ad4
 document_version_independent_id: ccfbf937-8bf9-916a-c391-5d8a48878ad4
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/devices/macos-psso-deployment-eocustomers.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/devices/macos-psso-deployment-eocustomers
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/devices/macos-psso-deployment-eocustomers.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: 989e5745-a595-e466-5b07-cebee2dafc3d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/devices/macos-psso-deployment-eocustomers.md
 ---
 
-# Configuring macOS Platform SSO (PSSO) to meet NIST SP 800-63 and EO 14028 Requirements - Microsoft Entra ID | Microsoft Learn
+# Configuring macOS Platform SSO (PSSO) to meet NIST SP 800-63 and EO 14028 Requirements - Microsoft Entra ID
 
 This document provides a comprehensive guidance for deploying macOS Platform Single Sign-On (PSSO) by US government agencies to meet the National Institute of Standards and Technology (NIST) Special Publication (SP) 800-63 Revision 4 and Executive Order (EO) 14028 requirements. By following the instructions and best practices outlined in this document, organizations can ensure a seamless and secure SSO experience for their macOS users.
 

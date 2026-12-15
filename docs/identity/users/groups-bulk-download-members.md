@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Bulk download group membership list - Azure portal - Microsoft Entra ID | Microsoft Learn
+description: Download group members in bulk in the Microsoft Entra admin center.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/users/groups-bulk-download-members
+platformId: 0b8a64fb-25b8-6600-fd3e-4801a0f0389a
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: myra-ramdenbourg
+ms.author: mramdenbourg
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: kenwith
-ms.author: kenwith
 ms.service: entra-id
 ms.subservice: users
-manager: dougeby
-description: Download group members in bulk in the Microsoft Entra admin center.
-ms.date: 2026-06-18T00:00:00.0000000Z
+manager: mramdenbourg
+ms.date: 2026-06-18T00:00:00Z
 ms.topic: how-to
 ms.custom: it-pro
 ms.reviewer: yuan.karppanen
-locale: en-us
 document_id: 5a414dfa-0ea9-3c4c-e5e0-7ff88dc2dfa6
 document_version_independent_id: 8c14bb9f-1acd-d55e-dd8b-ef11cb18aab5
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/users/groups-bulk-download-members.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/users/groups-bulk-download-members
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/users/groups-bulk-download-members.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 0b8a64fb-25b8-6600-fd3e-4801a0f0389a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/users/groups-bulk-download-members.md
 ---
 
-# Bulk download group membership list - Azure portal - Microsoft Entra ID | Microsoft Learn
+# Bulk download group membership list - Azure portal - Microsoft Entra ID
 
 ## Overview
 

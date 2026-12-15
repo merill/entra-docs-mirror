@@ -1,47 +1,37 @@
 ---
-layout: Conceptual
 title: Require Terms of Use at sign-in to Microsoft Admin Portals - Microsoft Entra ID | Microsoft Learn
+description: How to require terms of use acceptance before access to selected cloud apps is granted with Microsoft Entra Conditional Access.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/conditional-access/policy-all-users-require-terms-of-use
+platformId: 8f91c260-3c53-00ec-2ae6-1859817642fe
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: kenwith
-ms.author: kenwith
 ms.service: entra-id
 ms.subservice: conditional-access
-manager: dougeby
-description: How to require terms of use acceptance before access to selected cloud apps is granted with Microsoft Entra Conditional Access.
+manager: adamstoffel
 ms.topic: how-to
-ms.date: 2026-03-24T00:00:00.0000000Z
-ms.reviewer: 
-locale: en-us
+ms.date: 2026-03-24T00:00:00Z
 document_id: 30af6e66-d38a-a461-9b84-33b4e2c562ca
 document_version_independent_id: 259c3b11-817b-430d-7fc8-2cb8f7de5193
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/conditional-access/policy-all-users-require-terms-of-use.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/conditional-access/policy-all-users-require-terms-of-use
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/conditional-access/policy-all-users-require-terms-of-use.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 8f91c260-3c53-00ec-2ae6-1859817642fe
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/conditional-access/policy-all-users-require-terms-of-use.md
 ---
 
-# Require Terms of Use at sign-in to Microsoft Admin Portals - Microsoft Entra ID | Microsoft Learn
+# Require Terms of Use at sign-in to Microsoft Admin Portals - Microsoft Entra ID
 
 ## Overview
 

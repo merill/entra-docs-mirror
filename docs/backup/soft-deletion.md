@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: Soft deletion in Microsoft Entra Backup and Recovery - Microsoft Entra | Microsoft Learn
+description: Learn what soft deletion is, how it relates to Microsoft Entra Backup and Recovery, and what recovery can and can't do
 canonicalUrl: https://learn.microsoft.com/en-us/entra/backup/soft-deletion
+platformId: 715b36ff-3601-fc26-2c87-132adbb3cfbf
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tafra00
+ms.author: tazkiaafra
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: kenwith
 ms.service: entra-id
-manager: dougeby
-description: Learn what soft deletion is, how it relates to Microsoft Entra Backup and Recovery, and what recovery can and can't do
-ms.date: 2026-03-02T00:00:00.0000000Z
+manager: tazkiaafra
+ms.date: 2026-03-02T00:00:00Z
 ms.topic: concept-article
 ai-usage: ai-assisted
-locale: en-us
 document_id: 0eac9edd-b48b-0626-9213-6b74f6ad791a
 document_version_independent_id: 0eac9edd-b48b-0626-9213-6b74f6ad791a
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/backup/soft-deletion.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: backup/soft-deletion
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/backup/soft-deletion.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aebdc4a3-c54b-4eea-94e3-663d5e166f57
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1baec8e6-ab38-4b56-bb59-f6282d94f311
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 715b36ff-3601-fc26-2c87-132adbb3cfbf
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/backup/soft-deletion.md
 ---
 
-# Soft deletion in Microsoft Entra Backup and Recovery - Microsoft Entra | Microsoft Learn
+# Soft deletion in Microsoft Entra Backup and Recovery - Microsoft Entra
 
 Soft deletion is a foundational data protection capability in Microsoft Entra that helps organizations recover from accidental or malicious deletions. Instead of immediately and permanently removing an object, soft deletion places the object into a recoverable state for a limited retention period. During this time, the object can be restored with its properties and relationships intact.
 

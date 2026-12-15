@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Secure Microsoft Entra Domain Services - Microsoft Entra ID | Microsoft Learn
+description: Learn how to disable weak ciphers, old protocols, and NTLM password hash synchronization for a Microsoft Entra Domain Services managed domain.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/domain-services/secure-your-domain
+platformId: c3d5b5d0-38ab-5dc0-7bbf-4f9b2d2b7ef1
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: BenMannMicrosoft2
+ms.author: benmann
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: Justinha
-ms.author: justinha
 ms.service: entra-id
 ms.subservice: domain-services
-manager: dougeby
-description: Learn how to disable weak ciphers, old protocols, and NTLM password hash synchronization for a Microsoft Entra Domain Services managed domain.
+manager: benmann
 ms.assetid: 6b4665b5-4324-42ab-82c5-d36c01192c2a
 ms.topic: how-to
-ms.date: 2025-03-14T00:00:00.0000000Z
+ms.date: 2025-03-14T00:00:00Z
 ms.custom: has-azure-ad-ps-ref, azure-ad-ref-level-one-done
-locale: en-us
 document_id: 1ca07bf8-d285-e7ae-aaf1-a9292bbdf75c
 document_version_independent_id: 7694cb10-8eb6-397d-2cbb-4e249556b88d
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/domain-services/secure-your-domain.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/domain-services/secure-your-domain
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/domain-services/secure-your-domain.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: c3d5b5d0-38ab-5dc0-7bbf-4f9b2d2b7ef1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/domain-services/secure-your-domain.md
 ---
 
-# Secure Microsoft Entra Domain Services - Microsoft Entra ID | Microsoft Learn
+# Secure Microsoft Entra Domain Services - Microsoft Entra ID
 
 By default, Microsoft Entra Domain Services enables the use of ciphers such as NTLM v1 and TLS v1. These ciphers may be required for some legacy applications, but are considered weak and should be disabled if you don't need them. If you have on-premises hybrid connectivity using Microsoft Entra Connect, you can also disable the synchronization of NTLM password hashes.
 

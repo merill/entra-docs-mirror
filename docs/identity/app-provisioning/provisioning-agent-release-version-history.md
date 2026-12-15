@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Microsoft Entra Connect Provisioning Agent - Version release history - Microsoft Entra ID | Microsoft Learn
+description: This article lists all releases of Microsoft Entra Connect Provisioning Agent and describes new features and fixed issues.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/app-provisioning/provisioning-agent-release-version-history
+platformId: 57534474-56e0-3bce-6237-849d604306c2
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: jenniferf-skc
-ms.author: jfields
 ms.service: entra-id
 ms.subservice: app-provisioning
-manager: dougeby
-description: This article lists all releases of Microsoft Entra Connect Provisioning Agent and describes new features and fixed issues.
+manager: arvinh
 ms.topic: reference
-ms.date: 2026-04-14T00:00:00.0000000Z
+ms.date: 2026-04-14T00:00:00Z
 ms.reviewer: arvinh
 ai-usage: ai-assisted
-locale: en-us
 document_id: 2dda8f8c-500e-3c63-9133-0a7f3b8b118d
 document_version_independent_id: 26a9b4bc-5e0f-d8b9-b284-827665fa24e5
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/app-provisioning/provisioning-agent-release-version-history.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/app-provisioning/provisioning-agent-release-version-history
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/app-provisioning/provisioning-agent-release-version-history.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/5cf46315-b33f-4e99-8224-a1592697eff9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/715d24c3-3683-4219-82c5-1e3c813fb7fc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: 57534474-56e0-3bce-6237-849d604306c2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/app-provisioning/provisioning-agent-release-version-history.md
 ---
 
-# Microsoft Entra Connect Provisioning Agent - Version release history - Microsoft Entra ID | Microsoft Learn
+# Microsoft Entra Connect Provisioning Agent - Version release history - Microsoft Entra ID
 
 This article lists the versions and features of Microsoft Entra provisioning agent releases. The Microsoft Entra team regularly updates the Provisioning Agent with new features and functionality.
 

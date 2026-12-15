@@ -1,46 +1,36 @@
 ---
-layout: Conceptual
 title: Tokens and claims overview - Microsoft identity platform | Microsoft Learn
+description: Learn how Microsoft Entra tenants publish metadata for authentication and authorization endpoints, scopes, and claims.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/security-tokens
+platformId: c7c372bf-14f4-8152-67d4-631c8424be36
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Learn how Microsoft Entra tenants publish metadata for authentication and authorization endpoints, scopes, and claims.
-manager: pmwongera
-ms.date: 2025-03-21T00:00:00.0000000Z
-ms.reviewer: jmprieur, ludwignick
+manager: adamstoffel
+ms.date: 2025-03-21T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: a0cace34-34bf-32f7-c857-e4d71d535a77
 document_version_independent_id: cdbbc4ae-5894-da21-42d7-928b3674bbd1
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/security-tokens.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/security-tokens
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/security-tokens.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5f286262-a4cb-47f4-92d3-dc24f172492b
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90571f66-8410-4272-8117-79ce87fc2dcc
-platformId: c7c372bf-14f4-8152-67d4-631c8424be36
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/security-tokens.md
 ---
 
-# Tokens and claims overview - Microsoft identity platform | Microsoft Learn
+# Tokens and claims overview - Microsoft identity platform
 
 A centralized identity provider is especially useful for apps that have worldwide users who don't necessarily sign in from the enterprise's network. The Microsoft identity platform authenticates users and provides security tokens, such as access tokens, refresh tokens, and ID tokens. Security tokens allow a client application to access protected resources on a resource server.
 

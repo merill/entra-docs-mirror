@@ -1,48 +1,41 @@
 ---
-layout: Conceptual
 title: Activate your group membership or ownership in Privileged Identity Management - Microsoft Entra ID Governance | Microsoft Learn
+description: Learn how to activate eligible group membership or ownership with Microsoft Entra Privileged Identity Management (PIM).
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/groups-activate-roles
+platformId: dfc6f511-e448-447a-3144-779b9cfd2695
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tamimsangrar
+ms.author: tamimsangrar
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: tamimsangrar
 ms.service: entra-id-governance
 ms.subservice: privileged-identity-management
-manager: dougeby
-description: Learn how to activate eligible group membership or ownership with Microsoft Entra Privileged Identity Management (PIM).
+manager: tamimsangrar
 ms.topic: how-to
-ms.date: 2026-11-17T00:00:00.0000000Z
+ms.date: 2026-11-17T00:00:00Z
 ms.reviewer: ilyal
 ms.custom: pim, msecd-doc-authoring-1032
 ai-usage: ai-assisted
 zone_pivot_groups: pim-activation-portals
-locale: en-us
 document_id: 5b5337a5-a4ab-2c6b-8d86-00c907e5f951
 document_version_independent_id: 574a92d9-5f94-fc74-2ae0-cb5237db34d4
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/privileged-identity-management/groups-activate-roles.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/privileged-identity-management/groups-activate-roles
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/privileged-identity-management/groups-activate-roles.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: dfc6f511-e448-447a-3144-779b9cfd2695
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/privileged-identity-management/groups-activate-roles.md
 ---
 
-# Activate your group membership or ownership in Privileged Identity Management - Microsoft Entra ID Governance | Microsoft Learn
+# Activate your group membership or ownership in Privileged Identity Management - Microsoft Entra ID Governance
 
 You can use Privileged Identity Management (PIM) in Microsoft Entra ID to have just-in-time membership in the group or just-in-time ownership of the group.
 

@@ -1,45 +1,37 @@
 ---
-layout: Conceptual
 title: OAuth 2.0 client credentials flow on the Microsoft identity platform - Microsoft identity platform | Microsoft Learn
+description: Build web applications by using the Microsoft identity platform implementation of the OAuth 2.0 authentication protocol.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/v2-oauth2-client-creds-grant-flow
+platformId: c41aa014-b4c6-25dd-3bb7-50f6278dfe76
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Build web applications by using the Microsoft identity platform implementation of the OAuth 2.0 authentication protocol.
-manager: pmwongera
-ms.date: 2026-01-30T00:00:00.0000000Z
-ms.reviewer: jmprieur, ludwignick
+manager: adamstoffel
+ms.date: 2026-01-30T00:00:00Z
 ms.topic: reference
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: d32f55ac-acbc-292b-d1b7-ffdd257b11e1
 document_version_independent_id: ae2a266c-051b-7307-93fd-74bc521c93bf
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/v2-oauth2-client-creds-grant-flow.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/v2-oauth2-client-creds-grant-flow
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/v2-oauth2-client-creds-grant-flow.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: c41aa014-b4c6-25dd-3bb7-50f6278dfe76
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/v2-oauth2-client-creds-grant-flow.md
 ---
 
-# OAuth 2.0 client credentials flow on the Microsoft identity platform - Microsoft identity platform | Microsoft Learn
+# OAuth 2.0 client credentials flow on the Microsoft identity platform - Microsoft identity platform
 
 The OAuth 2.0 client credentials grant flow permits a web service (confidential client) to use its own credentials, instead of impersonating a user, to authenticate when calling another web service. The grant specified in [RFC 6749](https://tools.ietf.org/html/rfc6749#section-4.4), sometimes called *two-legged OAuth*, can be used to access web-hosted resources by using the identity of an application. This type is commonly used for server-to-server interactions that must run in the background, without immediate interaction with a user, and is often referred to as *daemons* or *service accounts*.
 

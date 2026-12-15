@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: On-premises password writeback with self-service password reset - Microsoft Entra ID | Microsoft Learn
+description: Learn how password change or reset events in Microsoft Entra ID can be written back to an on-premises directory environment
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/authentication/concept-sspr-writeback
+platformId: e6566d12-f1c0-1d55-5b2a-8f5e4cedd5b8
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tilarso
+ms.author: tilarso
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: Justinha
-ms.author: justinha
 ms.service: entra-id
 ms.subservice: authentication
-manager: dougeby
-description: Learn how password change or reset events in Microsoft Entra ID can be written back to an on-premises directory environment
+manager: tilarso
 ms.topic: concept-article
-ms.date: 2026-11-11T00:00:00.0000000Z
+ms.date: 2026-11-11T00:00:00Z
 ms.reviewer: tilarso
-locale: en-us
 document_id: ebc51bb0-dd9d-cb3f-3e3f-b9765b48f21d
 document_version_independent_id: d597a70e-8fb1-0e4e-8ae0-e3cd87de1118
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/authentication/concept-sspr-writeback.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/authentication/concept-sspr-writeback
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/authentication/concept-sspr-writeback.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-platformId: e6566d12-f1c0-1d55-5b2a-8f5e4cedd5b8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/authentication/concept-sspr-writeback.md
 ---
 
-# On-premises password writeback with self-service password reset - Microsoft Entra ID | Microsoft Learn
+# On-premises password writeback with self-service password reset - Microsoft Entra ID
 
 Microsoft Entra self-service password reset (SSPR) lets users reset their passwords in the cloud, but most companies also have an on-premises Active Directory Domain Services (AD DS) environment for users. Password writeback allows password changes in the cloud to be written back to an on-premises directory in real time by using either [Microsoft Entra Connect](../hybrid/whatis-hybrid-identity) or [Microsoft Entra Connect cloud sync](tutorial-enable-cloud-sync-sspr-writeback). When users change or reset their passwords using SSPR in the cloud, the updated passwords also written back to the on-premises AD DS environment.
 

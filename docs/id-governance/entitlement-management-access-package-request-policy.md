@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Change request settings for an access package in entitlement management - Microsoft Entra - Microsoft Entra ID Governance | Microsoft Learn
+description: Learn how to change request settings for an access package in entitlement management.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-access-package-request-policy
+platformId: 8f557db5-55b4-4a30-3b8a-299c7c8b2161
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: AlexFilipin
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: Learn how to change request settings for an access package in entitlement management.
+manager: alfilipi
 ms.subservice: entitlement-management
 ms.topic: how-to
-ms.date: 2025-06-26T00:00:00.0000000Z
+ms.date: 2025-06-26T00:00:00Z
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: b5c2265d-e9be-44a7-755d-3ab059151c01
 document_version_independent_id: 7a012f04-aeb5-503f-468b-bfac562a4151
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/entitlement-management-access-package-request-policy.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/entitlement-management-access-package-request-policy
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/entitlement-management-access-package-request-policy.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c77bc83e-f0b0-4b63-836e-6630e606bf7c
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b98eda1f-6af8-444f-bbfb-7f2366948cbc
-platformId: 8f557db5-55b4-4a30-3b8a-299c7c8b2161
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/entitlement-management-access-package-request-policy.md
 ---
 
-# Change request settings for an access package in entitlement management - Microsoft Entra - Microsoft Entra ID Governance | Microsoft Learn
+# Change request settings for an access package in entitlement management - Microsoft Entra - Microsoft Entra ID Governance
 
 As an access package manager, you can change the identities who can request an access package at any time by editing a policy for access package assignment requests, or adding a new policy to the access package. This article describes how to change the request settings for an existing access package assignment policy.
 

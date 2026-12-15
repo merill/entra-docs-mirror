@@ -1,49 +1,39 @@
 ---
-layout: FAQ
 title: Enterprise State Roaming FAQ - Microsoft Entra ID | Microsoft Learn
+description: Frequently asked questions about ESR
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/devices/enterprise-state-roaming-faqs
-summary: >
-  <p>This article answers some questions IT administrators might have about settings and app data sync.</p>
+platformId: 44f9c34a-4e97-bd7f-59bb-350bfb9a5de4
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: faq
+summary: <p>This article answers some questions IT administrators might have about settings and app data sync.</p>
+schema: FAQ
+author: mipetriu
+ms.author: mipetriu
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id
 ms.subservice: devices
-manager: dougeby
-description: Frequently asked questions about ESR
+manager: mipetriu
 ms.topic: faq
-ms.date: 2025-06-27T00:00:00.0000000Z
+ms.date: 2025-06-27T00:00:00Z
 ms.reviewer: sempofu, micrider
-locale: en-us
 document_id: 448e1185-6acc-5928-9932-a360230319bd
 document_version_independent_id: 1d907bdc-b1ad-fb3d-8d75-93e1da810148
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/devices/enterprise-state-roaming-faqs.yml
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: faq
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/devices/enterprise-state-roaming-faqs
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/devices/enterprise-state-roaming-faqs.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e0ffb20c-01c6-407b-a9bd-29111652a1dc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3904bce4-d817-48cf-85fd-b6146fca83b7
-platformId: 44f9c34a-4e97-bd7f-59bb-350bfb9a5de4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/devices/enterprise-state-roaming-faqs.yml
 ---
 
-# Enterprise State Roaming FAQ - Microsoft Entra ID | Microsoft Learn
+# Enterprise State Roaming FAQ - Microsoft Entra ID
 
 This article answers some questions IT administrators might have about settings and app data sync.
 

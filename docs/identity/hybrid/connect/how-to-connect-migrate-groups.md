@@ -1,42 +1,37 @@
 ---
-layout: Conceptual
 title: 'Microsoft Entra Connect: Migrate groups from one forest to another - Microsoft Entra ID | Microsoft Learn'
+description: This article describes the steps needed to successfully migrate groups from one forest to another for Microsoft Entra Connect.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-migrate-groups
+platformId: f492db12-64be-9b8a-a14d-3300c0c9fbe1
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: boscoMW
-ms.author: bmutunga
 ms.service: entra-id
-manager: pmwongera
-description: This article describes the steps needed to successfully migrate groups from one forest to another for Microsoft Entra Connect.
+manager: arvinh
 ms.topic: how-to
-ms.date: 2025-04-09T00:00:00.0000000Z
+ms.date: 2025-04-09T00:00:00Z
 ms.subservice: hybrid-connect
-locale: en-us
 document_id: 09f38b6b-f87a-121d-873a-c3473af2e626
 document_version_independent_id: 1dc80eb3-ae22-dc8a-5e7a-1aaf53a2ba87
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/hybrid/connect/how-to-connect-migrate-groups.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/hybrid/connect/how-to-connect-migrate-groups
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/hybrid/connect/how-to-connect-migrate-groups.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: f492db12-64be-9b8a-a14d-3300c0c9fbe1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/hybrid/connect/how-to-connect-migrate-groups.md
 ---
 
-# Microsoft Entra Connect: Migrate groups from one forest to another - Microsoft Entra ID | Microsoft Learn
+# Microsoft Entra Connect: Migrate groups from one forest to another - Microsoft Entra ID
 
 This article describes how to migrate groups from one forest to another so that the migrated group objects match the existing objects in the cloud.
 

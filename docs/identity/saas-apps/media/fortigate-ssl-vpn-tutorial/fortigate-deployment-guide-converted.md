@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: FortiGate deployment guide - Microsoft Entra ID | Microsoft Learn
+description: Set up and work with the Fortinet FortiGate next-generation firewall product.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/saas-apps/media/fortigate-ssl-vpn-tutorial/fortigate-deployment-guide-converted
+platformId: 2595389c-62c2-e451-105b-0c1f408ebcc5
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: jeevansd
-ms.author: jeedes
 ms.reviewer: celested
 ms.service: entra-id
 ms.subservice: saas-apps
-manager: pmwongera
-description: Set up and work with the Fortinet FortiGate next-generation firewall product.
+manager: arvinh
 ms.topic: how-to
-ms.date: 2022-11-21T00:00:00.0000000Z
+ms.date: 2022-11-21T00:00:00Z
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: cb3dfdfb-4f4e-d464-79a3-7189659c80f2
 document_version_independent_id: f2e8acf7-5622-b311-74a8-5fca8aa93aaf
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/saas-apps/media/fortigate-ssl-vpn-tutorial/fortigate-deployment-guide-converted.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/saas-apps/media/fortigate-ssl-vpn-tutorial/fortigate-deployment-guide-converted
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/saas-apps/media/fortigate-ssl-vpn-tutorial/fortigate-deployment-guide-converted.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-platformId: 2595389c-62c2-e451-105b-0c1f408ebcc5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/saas-apps/media/fortigate-ssl-vpn-tutorial/fortigate-deployment-guide-converted.md
 ---
 
-# FortiGate deployment guide - Microsoft Entra ID | Microsoft Learn
+# FortiGate deployment guide - Microsoft Entra ID
 
 Using this deployment guide, you will learn how to set up and work with the Fortinet FortiGate next-generation firewall product deployed as an Azure Virtual Machine. Additionally, you will configure the FortiGate SSL VPN Microsoft Entra Gallery App to provide VPN authentication through Microsoft Entra ID.
 

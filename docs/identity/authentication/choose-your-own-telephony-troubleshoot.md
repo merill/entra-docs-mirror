@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Troubleshoot SMS and voice with your own telephony provider - Microsoft Entra ID | Microsoft Learn
+description: Trace CYOT and BYOT SMS and voice requests with audit logs, sign-in logs, and Function App logs to identify issues and contact the right support team.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/authentication/choose-your-own-telephony-troubleshoot
+platformId: 1a61b24c-d1b3-96ac-ce83-038be39e309a
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tilarso
+ms.author: tilarso
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: Justinha
-ms.author: justinha
 ms.service: entra-id
 ms.subservice: authentication
-manager: dougeby
-description: Trace CYOT and BYOT SMS and voice requests with audit logs, sign-in logs, and Function App logs to identify issues and contact the right support team.
+manager: tilarso
 ms.topic: how-to
-ms.date: 2026-11-23T00:00:00.0000000Z
+ms.date: 2026-11-23T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1012
 ms.reviewer: xueca
-locale: en-us
 document_id: c6feb436-7002-6126-f9ac-a19f4deeb894
 document_version_independent_id: c6feb436-7002-6126-f9ac-a19f4deeb894
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/authentication/choose-your-own-telephony-troubleshoot.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/authentication/choose-your-own-telephony-troubleshoot
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/authentication/choose-your-own-telephony-troubleshoot.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 1a61b24c-d1b3-96ac-ce83-038be39e309a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/authentication/choose-your-own-telephony-troubleshoot.md
 ---
 
-# Troubleshoot SMS and voice with your own telephony provider - Microsoft Entra ID | Microsoft Learn
+# Troubleshoot SMS and voice with your own telephony provider - Microsoft Entra ID
 
 Use this article to trace SMS and voice requests end to end with Choose Your Own Telephony Provider (CYOT) or Bring Your Own Telephony (BYOT), find where a request stopped, and contact the right team to resolve it: Microsoft support, your Azure team, or your telephony provider.
 

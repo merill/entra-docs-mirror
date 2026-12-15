@@ -1,40 +1,37 @@
 ---
-layout: Conceptual
 title: 'Quickstart: ASP.NET Core web app that signs in users and calls Microsoft Graph - Microsoft identity platform | Microsoft Learn'
+description: In this quickstart, you learn how an app uses Microsoft.Identity.Web to implement Microsoft sign-in in an ASP.NET Core web app using OpenID Connect and calls Microsoft Graph.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/quickstart-v2-aspnet-core-webapp-calls-graph
+platformId: 42b1ea84-ea48-aef9-85a5-f033e3304210
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: In this quickstart, you learn how an app uses Microsoft.Identity.Web to implement Microsoft sign-in in an ASP.NET Core web app using OpenID Connect and calls Microsoft Graph.
+manager: adamstoffel
 ROBOTS: NOINDEX
-manager: pmwongera
-ms.custom: 
-ms.date: 2025-04-16T00:00:00.0000000Z
-ms.reviewer: jmprieur
+ms.date: 2025-04-16T00:00:00Z
 ms.topic: quickstart
-locale: en-us
 document_id: 9f62034e-04a1-dcf2-0f1b-4c44904eb3dd
 document_version_independent_id: 8620cd64-363f-d28f-5ac7-e3f1d046a2e6
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/quickstart-v2-aspnet-core-webapp-calls-graph.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/quickstart-v2-aspnet-core-webapp-calls-graph
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/quickstart-v2-aspnet-core-webapp-calls-graph.md
-platformId: 42b1ea84-ea48-aef9-85a5-f033e3304210
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/quickstart-v2-aspnet-core-webapp-calls-graph.md
 ---
 
-# Quickstart: ASP.NET Core web app that signs in users and calls Microsoft Graph - Microsoft identity platform | Microsoft Learn
+# Quickstart: ASP.NET Core web app that signs in users and calls Microsoft Graph - Microsoft identity platform
 
 Welcome! This probably isn't the page you were expecting. While we work on a fix, this link should take you to the right article:
 

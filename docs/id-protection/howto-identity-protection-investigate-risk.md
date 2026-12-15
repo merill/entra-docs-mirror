@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Investigate risk with Microsoft Entra ID Protection - Microsoft Entra ID Protection | Microsoft Learn
+description: Learn how to investigate risky users, detections, and sign-ins in Microsoft Entra ID Protection.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-protection/howto-identity-protection-investigate-risk
+platformId: ebdf2cf4-fc1c-981c-3951-eae31f9c828d
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tilarso
+ms.author: tilarso
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: tilarso
-ms.author: tilarso
 ms.service: entra-id-protection
-manager: dougeby
-description: Learn how to investigate risky users, detections, and sign-ins in Microsoft Entra ID Protection.
+manager: tilarso
 ms.topic: how-to
-ms.date: 2026-10-08T00:00:00.0000000Z
+ms.date: 2026-10-08T00:00:00Z
 ms.reviewer: lvandenende
 ai-usage: ai-assisted
 ms.custom: sfi-image-nochange, msecd-doc-authoring-108
-locale: en-us
 document_id: 5779b726-83b3-3242-297a-17410b372ab5
 document_version_independent_id: ff902d75-e5b4-25db-4d31-80d28808efff
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-protection/howto-identity-protection-investigate-risk.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-protection/howto-identity-protection-investigate-risk
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-protection/howto-identity-protection-investigate-risk.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/079cf7bf-da09-4bd3-ab74-bd5a5da031d1
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b606cead-f1a2-4925-9a71-5fbd7a0d9b81
-platformId: ebdf2cf4-fc1c-981c-3951-eae31f9c828d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-protection/howto-identity-protection-investigate-risk.md
 ---
 
-# Investigate risk with Microsoft Entra ID Protection - Microsoft Entra ID Protection | Microsoft Learn
+# Investigate risk with Microsoft Entra ID Protection - Microsoft Entra ID Protection
 
 Microsoft Entra ID Protection provides several [risk reports](concept-risk-reports) that can be used to investigate identity risks in your environment. Investigation of events is key to better understanding and identifying any weak points in your security strategy. ID Protection reports can be archived for storage or integrated with Security Information and Event Management (SIEM) tools for further analysis. Organizations can also take advantage of Microsoft Defender, Microsoft Sentinel, and Microsoft Graph API integrations to aggregate data with other sources.
 

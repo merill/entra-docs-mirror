@@ -1,47 +1,36 @@
 ---
-layout: Conceptual
 title: How and why apps are added to Microsoft Entra ID - Microsoft identity platform | Microsoft Learn
+description: What does it mean for an application to be added to Microsoft Entra ID and how do they get there?
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/how-applications-are-added
+platformId: d3ef1681-88ed-840c-6254-cc3d5ed51388
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: What does it mean for an application to be added to Microsoft Entra ID and how do they get there?
-manager: pmwongera
-ms.custom: 
-ms.date: 2022-10-26T00:00:00.0000000Z
-ms.reviewer: sureshja
+manager: adamstoffel
+ms.date: 2022-10-26T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: 1fe36e09-772e-1c29-cb49-fc6aa5d870d2
 document_version_independent_id: 21558fab-fddc-3b9d-e6b7-56504ff1727f
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/how-applications-are-added.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/how-applications-are-added
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/how-applications-are-added.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: d3ef1681-88ed-840c-6254-cc3d5ed51388
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/how-applications-are-added.md
 ---
 
-# How and why apps are added to Microsoft Entra ID - Microsoft identity platform | Microsoft Learn
+# How and why apps are added to Microsoft Entra ID - Microsoft identity platform
 
 There are two representations of applications in Microsoft Entra ID:
 

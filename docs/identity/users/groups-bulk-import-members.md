@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Bulk add group members by uploading a CSV file - Microsoft Entra ID | Microsoft Learn
+description: Add group members in bulk by using a comma-separated values (CSV) file.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/users/groups-bulk-import-members
+platformId: 96681177-1fc1-f21b-f49e-5e8e42c71198
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: myra-ramdenbourg
+ms.author: mramdenbourg
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: kenwith
-ms.author: kenwith
 ms.service: entra-id
 ms.subservice: users
-manager: dougeby
-description: Add group members in bulk by using a comma-separated values (CSV) file.
-ms.date: 2026-06-18T00:00:00.0000000Z
+manager: mramdenbourg
+ms.date: 2026-06-18T00:00:00Z
 ms.topic: how-to
 ai-usage: ai-assisted
 ms.custom: it-pro, sfi-image-nochange
 ms.reviewer: jeffsta
-locale: en-us
 document_id: 6d9b26a1-e401-4d6d-f37e-cceed1c04549
 document_version_independent_id: 3db7c764-4815-ee19-a229-8bad3da4a381
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/users/groups-bulk-import-members.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/users/groups-bulk-import-members
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/users/groups-bulk-import-members.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 96681177-1fc1-f21b-f49e-5e8e42c71198
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/users/groups-bulk-import-members.md
 ---
 
-# Bulk add group members by uploading a CSV file - Microsoft Entra ID | Microsoft Learn
+# Bulk add group members by uploading a CSV file - Microsoft Entra ID
 
 ## Overview
 

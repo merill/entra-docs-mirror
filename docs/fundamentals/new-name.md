@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: New name for Azure Active Directory - Microsoft Entra | Microsoft Learn
+description: Learn how we're unifying the Microsoft Entra product family and how we're renaming Azure Active Directory (Azure AD) to Microsoft Entra ID.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/fundamentals/new-name
+platformId: a18c38ed-f952-ad63-bc2e-ce5823e3a602
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: Priyankatyagi1705
+ms.author: ptyagi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: kenwith
 ms.service: entra
 ms.subservice: fundamentals
-manager: CelesteDG
-description: Learn how we're unifying the Microsoft Entra product family and how we're renaming Azure Active Directory (Azure AD) to Microsoft Entra ID.
+manager: ptyagi
 ms.topic: concept-article
-ms.date: 2025-05-07T00:00:00.0000000Z
+ms.date: 2025-05-07T00:00:00Z
 ms.reviewer: nicholepet
-locale: en-us
 document_id: 4c1e4aed-6ad2-33fa-52a6-a2ce8412bea1
 document_version_independent_id: 5a20dd96-2fb0-5178-454b-ffa08619fae5
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/fundamentals/new-name.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: fundamentals/new-name
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/fundamentals/new-name.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: a18c38ed-f952-ad63-bc2e-ce5823e3a602
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/fundamentals/new-name.md
 ---
 
-# New name for Azure Active Directory - Microsoft Entra | Microsoft Learn
+# New name for Azure Active Directory - Microsoft Entra
 
 Microsoft renamed Azure Active Directory (Azure AD) to Microsoft Entra ID to communicate the multicloud, multiplatform functionality of the products, alleviate confusion with Windows Server Active Directory, and unify the [Microsoft Entra](/en-us/entra) product family.
 

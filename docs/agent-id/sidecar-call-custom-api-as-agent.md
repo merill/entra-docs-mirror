@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Call a custom API as an agent with the Auth SDK sidecar - Microsoft Entra Agent ID | Microsoft Learn
+description: Use an app-only Agent ID token from the Auth SDK sidecar to call a custom protected API.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/agent-id/sidecar-call-custom-api-as-agent
+platformId: c16b059a-0282-7ce7-dadf-9b56d05645f2
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: Dickson-Mwendia
-ms.author: dmwendia
 ms.service: entra-id
 ms.subservice: agent-id
-manager: pmwongera
-description: Use an app-only Agent ID token from the Auth SDK sidecar to call a custom protected API.
+manager: rogulati
 ms.topic: how-to
-ms.date: 2026-11-06T00:00:00.0000000Z
+ms.date: 2026-11-06T00:00:00Z
 ai-usage: ai-assisted
 ms.reviewer: dastrock
-locale: en-us
 document_id: 7a4f6fcc-0ad9-b05c-5577-80e1853d6167
 document_version_independent_id: 7a4f6fcc-0ad9-b05c-5577-80e1853d6167
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/agent-id/sidecar-call-custom-api-as-agent.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: agent-id/sidecar-call-custom-api-as-agent
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/agent-id/sidecar-call-custom-api-as-agent.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: c16b059a-0282-7ce7-dadf-9b56d05645f2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/agent-id/sidecar-call-custom-api-as-agent.md
 ---
 
-# Call a custom API as an agent with the Auth SDK sidecar - Microsoft Entra Agent ID | Microsoft Learn
+# Call a custom API as an agent with the Auth SDK sidecar - Microsoft Entra Agent ID
 
 Use app-only access when a cloud agent performs scheduled, event-driven, or other autonomous work without a signed-in user. This article calls a custom API, but the same sidecar flow applies to Azure services and Microsoft Graph.
 

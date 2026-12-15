@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Microsoft Entra External ID credential management API reference - Microsoft identity platform | Microsoft Learn
+description: Let signed-in users manage passkeys and update passwords with the Microsoft Entra External ID credential management API.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/reference-credential-management-api
+platformId: 3d6e7e05-71f8-0909-b5ae-9e22fa174298
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: mmacy-msft
-ms.author: marshmacy
 ms.service: identity-platform
-description: Let signed-in users manage passkeys and update passwords with the Microsoft Entra External ID credential management API.
-manager: dougeby
+manager: adamstoffel
 ms.subservice: external
 ms.topic: reference
-ms.date: 2026-11-10T00:00:00.0000000Z
+ms.date: 2026-11-10T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1032
-locale: en-us
 document_id: 060f399c-8ff7-cd39-a893-b2039f17cb04
 document_version_independent_id: 060f399c-8ff7-cd39-a893-b2039f17cb04
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/reference-credential-management-api.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/reference-credential-management-api
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/reference-credential-management-api.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 3d6e7e05-71f8-0909-b5ae-9e22fa174298
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/reference-credential-management-api.md
 ---
 
-# Microsoft Entra External ID credential management API reference - Microsoft identity platform | Microsoft Learn
+# Microsoft Entra External ID credential management API reference - Microsoft identity platform
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to external tenants.](../external-id/media/common/applies-to-yes.png) External tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

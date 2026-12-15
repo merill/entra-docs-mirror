@@ -1,42 +1,37 @@
 ---
-layout: Conceptual
 title: Create a configuration monitor - Microsoft Entra ID Governance | Microsoft Learn
+description: Learn how to create a configuration monitor for your home tenant or a governed tenant in Microsoft Entra Tenant Governance.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/tenant-governance/how-to-create-monitor
+platformId: fae7c89f-eab0-366b-5396-d35031585c58
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: AlexFilipin
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: Learn how to create a configuration monitor for your home tenant or a governed tenant in Microsoft Entra Tenant Governance.
+manager: alfilipi
 ms.topic: how-to
-ms.date: 2026-11-10T00:00:00.0000000Z
+ms.date: 2026-11-10T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 2f680669-2b4e-7274-2d76-03e42e4de963
 document_version_independent_id: 2f680669-2b4e-7274-2d76-03e42e4de963
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/tenant-governance/how-to-create-monitor.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/tenant-governance/how-to-create-monitor
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/tenant-governance/how-to-create-monitor.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: fae7c89f-eab0-366b-5396-d35031585c58
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/tenant-governance/how-to-create-monitor.md
 ---
 
-# Create a configuration monitor - Microsoft Entra ID Governance | Microsoft Learn
+# Create a configuration monitor - Microsoft Entra ID Governance
 
 Configuration monitors evaluate a tenant against a configuration baseline and report configuration drift. Use a monitor when you want to track whether a tenant stays aligned with a known-good configuration.
 

@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Migrate to Microsoft Entra Cloud Sync - Microsoft Entra ID | Microsoft Learn
+description: Learn how to plan a phased migration from Microsoft Entra Connect to Microsoft Entra Cloud Sync, including device synchronization and prerequisite checks.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/migrate-azure-ad-connect-to-cloud-sync
+platformId: d786cb27-ffea-851e-2d27-7f4cfca8b112
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: darshanmaiya
+ms.author: damaiya
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: omondiatieno
-ms.author: jomondi
 ms.service: entra-id
-manager: pmwongera
-description: Learn how to plan a phased migration from Microsoft Entra Connect to Microsoft Entra Cloud Sync, including device synchronization and prerequisite checks.
+manager: damaiya
 ms.custom: no-azure-ad-ps-ref, msecd-doc-authoring-1028
 ms.topic: how-to
-ms.date: 2026-10-21T00:00:00.0000000Z
+ms.date: 2026-10-21T00:00:00Z
 ms.subservice: hybrid-cloud-sync
 ai-usage: ai-assisted
-locale: en-us
 document_id: fab65962-15ad-f425-ed08-ffe652bea4da
 document_version_independent_id: c8292ca0-1831-e004-3741-b2a535dbe520
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/hybrid/cloud-sync/migrate-azure-ad-connect-to-cloud-sync.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/hybrid/cloud-sync/migrate-azure-ad-connect-to-cloud-sync
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/hybrid/cloud-sync/migrate-azure-ad-connect-to-cloud-sync.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-platformId: d786cb27-ffea-851e-2d27-7f4cfca8b112
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/hybrid/cloud-sync/migrate-azure-ad-connect-to-cloud-sync.md
 ---
 
-# Migrate to Microsoft Entra Cloud Sync - Microsoft Entra ID | Microsoft Learn
+# Migrate to Microsoft Entra Cloud Sync - Microsoft Entra ID
 
 Microsoft Entra Cloud Sync synchronizes users, groups, and contacts from Active Directory to Microsoft Entra ID by using the Microsoft Entra provisioning agent. When device sync is enabled, Cloud Sync can also synchronize computer objects for Microsoft Entra hybrid join. Use this guide to choose a migration path from Microsoft Entra Connect Sync and plan a phased migration when a documented manual procedure applies.
 
@@ -123,7 +116,10 @@ $counter = 0
 foreach ($user in $Users) {
   $test = $User.ExtensionProperty
   $DN = $test["onPremisesDistinguishedName"]
-  if ($DN -match $OU){$counter++}
+  if ($DN -match $OU)
+	{
+	$counter++
+	}
 }
 
 Write-Host "Total Users found:" + $counter

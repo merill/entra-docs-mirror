@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Resilience through monitoring and analytics using Azure AD B2C - Microsoft Entra | Microsoft Learn
+description: Resilience through monitoring and analytics using Azure AD B2C
 canonicalUrl: https://learn.microsoft.com/en-us/entra/architecture/resilience-with-monitoring-alerting
+platformId: d5d9b014-6bbe-145f-70e0-b8ca72e0efe1
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: janicericketts
-ms.author: jricketts
 ms.service: entra
-manager: martinco
-description: Resilience through monitoring and analytics using Azure AD B2C
+manager: adamstoffel
 ms.topic: how-to
 ms.reviewer: gasinh
-ms.date: 2025-05-20T00:00:00.0000000Z
+ms.date: 2025-05-20T00:00:00Z
 ms.subservice: architecture
-locale: en-us
 document_id: 35e2198c-0061-8b0f-34f8-d52e2d8c068e
 document_version_independent_id: 63b865c8-9a18-d4ad-8bd8-21a7f23f1f13
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/architecture/resilience-with-monitoring-alerting.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: architecture/resilience-with-monitoring-alerting
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/architecture/resilience-with-monitoring-alerting.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: d5d9b014-6bbe-145f-70e0-b8ca72e0efe1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/architecture/resilience-with-monitoring-alerting.md
 ---
 
-# Resilience through monitoring and analytics using Azure AD B2C - Microsoft Entra | Microsoft Learn
+# Resilience through monitoring and analytics using Azure AD B2C - Microsoft Entra
 
 Important
 

@@ -1,47 +1,37 @@
 ---
-layout: Conceptual
 title: Security best practices for application properties - Microsoft identity platform | Microsoft Learn
+description: Learn about the best practices and general guidance for security related application properties in Microsoft Entra ID.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/security-best-practices-for-app-registration
+platformId: 9dbf05ed-6f6b-b02c-b6e3-830f2d941bb6
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Learn about the best practices and general guidance for security related application properties in Microsoft Entra ID.
-manager: pmwongera
-ms.date: 2026-10-01T00:00:00.0000000Z
-ms.reviewer: 
+manager: adamstoffel
+ms.date: 2026-10-01T00:00:00Z
 ms.topic: concept-article
 ms.custom: sfi-ropc-nochange, sfi-image-nochange
-locale: en-us
 document_id: 77cdac8c-be88-ce51-532e-0cdbc6607ca7
 document_version_independent_id: 8c657887-5cfd-e51b-244c-bfe69e2bf152
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/security-best-practices-for-app-registration.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/security-best-practices-for-app-registration
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/security-best-practices-for-app-registration.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: 9dbf05ed-6f6b-b02c-b6e3-830f2d941bb6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/security-best-practices-for-app-registration.md
 ---
 
-# Security best practices for application properties - Microsoft identity platform | Microsoft Learn
+# Security best practices for application properties - Microsoft identity platform
 
 Security is an important concept when registering an application in Microsoft Entra ID and is a critical part of its business use in the organization. Any misconfiguration of an application can result in downtime or compromise. Depending on the permissions added to an application, there can be organization-wide effects.
 

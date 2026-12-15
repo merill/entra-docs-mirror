@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: How to Use Conditions in Conditional Access Policies - Microsoft Entra ID | Microsoft Learn
+description: Explore Conditional Access conditions, including risk, device, network, and agent execution environment signals, to secure your organization's resources with tailored policies.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/conditional-access/concept-conditional-access-conditions
+platformId: 6141d2a0-2384-19c3-e815-d30491567299
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: kenwith
-ms.author: kenwith
 ms.service: entra-id
 ms.subservice: conditional-access
-manager: dougeby
-description: Explore Conditional Access conditions, including risk, device, network, and agent execution environment signals, to secure your organization's resources with tailored policies.
+manager: adamstoffel
 ms.topic: concept-article
-ms.date: 2026-06-02T00:00:00.0000000Z
+ms.date: 2026-06-02T00:00:00Z
 ms.reviewer: lhuangnorth, sandeo
 ai-usage: ai-assisted
-locale: en-us
 document_id: 625bb1b2-81fd-9804-c0b5-3cd2904decd9
 document_version_independent_id: e4468b05-200e-24ae-75e9-29fb2b3a6ddc
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/conditional-access/concept-conditional-access-conditions.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/conditional-access/concept-conditional-access-conditions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/conditional-access/concept-conditional-access-conditions.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 6141d2a0-2384-19c3-e815-d30491567299
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/conditional-access/concept-conditional-access-conditions.md
 ---
 
-# How to Use Conditions in Conditional Access Policies - Microsoft Entra ID | Microsoft Learn
+# How to Use Conditions in Conditional Access Policies - Microsoft Entra ID
 
 ## Overview
 

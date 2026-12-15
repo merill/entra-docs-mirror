@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: API-driven inbound provisioning with Azure Logic Apps - Microsoft Entra ID | Microsoft Learn
+description: Learn how to implement API-driven inbound provisioning with Azure Logic Apps.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/app-provisioning/inbound-provisioning-api-logic-apps
+platformId: 87a147a5-7cdf-4bd9-d6cb-c4b3f4071a47
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: jenniferf-skc
-ms.author: jfields
 ms.service: entra-id
 ms.subservice: app-provisioning
-manager: dougeby
-description: Learn how to implement API-driven inbound provisioning with Azure Logic Apps.
+manager: arvinh
 ms.topic: how-to
-ms.date: 2025-03-04T00:00:00.0000000Z
+ms.date: 2025-03-04T00:00:00Z
 ms.reviewer: cmmdesai
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: d4ffe69a-c715-325e-72fc-8b12205e46ae
 document_version_independent_id: e622991d-80bb-733d-2ba4-9f691a78d91b
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/app-provisioning/inbound-provisioning-api-logic-apps.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/app-provisioning/inbound-provisioning-api-logic-apps
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/app-provisioning/inbound-provisioning-api-logic-apps.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e60d1924-c4ad-4104-bd1b-973758bbac7a
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/91d5f984-ee3d-43c4-9daf-bb09a6bc4e1a
-platformId: 87a147a5-7cdf-4bd9-d6cb-c4b3f4071a47
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/app-provisioning/inbound-provisioning-api-logic-apps.md
 ---
 
-# API-driven inbound provisioning with Azure Logic Apps - Microsoft Entra ID | Microsoft Learn
+# API-driven inbound provisioning with Azure Logic Apps - Microsoft Entra ID
 
 This tutorial describes how to use Azure Logic Apps workflow to implement Microsoft Entra ID [API-driven inbound provisioning](inbound-provisioning-api-concepts). Using the steps in this tutorial, you can convert a CSV file containing HR data into a bulk request payload and send it to the Microsoft Entra provisioning [/bulkUpload](/en-us/graph/api/synchronization-synchronizationjob-post-bulkupload) API endpoint. The article also provides guidance on how the same integration pattern can be used with any system of record.
 

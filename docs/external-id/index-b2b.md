@@ -1,40 +1,35 @@
 ---
-layout: Landing
 title: External ID for business guests documentation - Microsoft Entra External ID | Microsoft Learn
+description: Microsoft Entra External ID enables secure and efficient workforce collaboration with business guests and partners.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/external-id/index-b2b
-summary: Microsoft Entra External ID is a solution for managing your external identities scenarios, including guest user access (B2B collaboration) and customer identity and access management (CIAM) for apps. Learn how to use B2B collaboration capabilities to secure and manage workforce collaboration with business guests and partners.
+platformId: 9c7cd062-ea52-6c7a-03bc-0341d2c32ede
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: landing
+summary: Microsoft Entra External ID is a solution for managing your external identities scenarios, including guest user access (B2B collaboration) and customer identity and access management (CIAM) for apps. Learn how to use B2B collaboration capabilities to secure and manage workforce collaboration with business guests and partners.
+schema: Landing
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: csmulligan
-ms.author: cmulligan
 ms.service: entra-external-id
 ms.subservice: external
-manager: dougeby
-description: Microsoft Entra External ID enables secure and efficient workforce collaboration with business guests and partners.
+manager: adamstoffel
 ms.topic: landing-page
-ms.date: 2025-04-15T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-04-15T00:00:00Z
 document_id: 1f5cf05f-a6ba-7b34-766b-e0f4e076dbb6
 document_version_independent_id: db6066bd-da2f-0e39-ac94-bd01e7eb5379
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/external-id/index-b2b.yml
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: landing
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: external-id/index-b2b
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/external-id/index-b2b.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c77bc83e-f0b0-4b63-836e-6630e606bf7c
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b98eda1f-6af8-444f-bbfb-7f2366948cbc
-platformId: 9c7cd062-ea52-6c7a-03bc-0341d2c32ede
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/external-id/index-b2b.yml
 ---
 
 # External ID for business guests documentation

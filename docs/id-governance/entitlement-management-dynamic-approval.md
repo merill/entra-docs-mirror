@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Externally determine the approval requirements for an access package using custom extensions - Microsoft Entra ID Governance | Microsoft Learn
+description: A how-to guide on dynamically determining the approval requirements for an access package externally using a custom extension.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-dynamic-approval
+platformId: ad39037f-c30d-b0c6-9cef-9660d47c234a
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: AlexFilipin
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: A how-to guide on dynamically determining the approval requirements for an access package externally using a custom extension.
+manager: alfilipi
 ms.subservice: entitlement-management
 ms.topic: how-to
-ms.date: 2026-11-24T00:00:00.0000000Z
+ms.date: 2026-11-24T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1032
-locale: en-us
 document_id: ace06300-ba01-5b4d-6ed6-619e86062c58
 document_version_independent_id: ace06300-ba01-5b4d-6ed6-619e86062c58
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/entitlement-management-dynamic-approval.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/entitlement-management-dynamic-approval
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/entitlement-management-dynamic-approval.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e60d1924-c4ad-4104-bd1b-973758bbac7a
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/91d5f984-ee3d-43c4-9daf-bb09a6bc4e1a
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: ad39037f-c30d-b0c6-9cef-9660d47c234a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/entitlement-management-dynamic-approval.md
 ---
 
-# Externally determine the approval requirements for an access package using custom extensions - Microsoft Entra ID Governance | Microsoft Learn
+# Externally determine the approval requirements for an access package using custom extensions - Microsoft Entra ID Governance
 
 In entitlement management, approvers for access package requests can either be directly assigned, or determined dynamically. Entitlement management natively supports dynamically determining approvers such as the requestors manager, their second-level manager, or a sponsor from a connected organization:
 

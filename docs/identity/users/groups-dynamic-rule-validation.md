@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Validate rules for dynamic membership groups - Microsoft Entra ID | Microsoft Learn
+description: Learn how to test members against a rule for dynamic membership groups in Microsoft Entra ID.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/users/groups-dynamic-rule-validation
+platformId: a7e4100a-ec62-0152-d3b9-75b1744f7d6a
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: myra-ramdenbourg
+ms.author: mramdenbourg
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: kenwith
-ms.author: kenwith
 ms.service: entra-id
 ms.subservice: users
-manager: dougeby
-description: Learn how to test members against a rule for dynamic membership groups in Microsoft Entra ID.
+manager: mramdenbourg
 ms.topic: how-to
-ms.date: 2024-12-19T00:00:00.0000000Z
+ms.date: 2024-12-19T00:00:00Z
 ms.reviewer: yukarppa
 ms.custom: it-pro
-locale: en-us
 document_id: 16bafb84-ba6f-71f3-c674-2a1a9cba6f83
 document_version_independent_id: f00b8319-0e21-c357-644c-dc68bd7751c9
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/users/groups-dynamic-rule-validation.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/users/groups-dynamic-rule-validation
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/users/groups-dynamic-rule-validation.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: a7e4100a-ec62-0152-d3b9-75b1744f7d6a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/users/groups-dynamic-rule-validation.md
 ---
 
-# Validate rules for dynamic membership groups - Microsoft Entra ID | Microsoft Learn
+# Validate rules for dynamic membership groups - Microsoft Entra ID
 
 ## Overview
 

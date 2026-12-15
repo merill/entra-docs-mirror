@@ -1,49 +1,39 @@
 ---
-layout: Conceptual
 title: Review access to groups & applications in access reviews - Microsoft Entra ID Governance | Microsoft Learn
+description: Learn how to review access of group members or application access in Microsoft Entra access reviews.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/perform-access-review
+platformId: c874014a-4e7c-b6e4-3406-7579d2e12197
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: markwahl-msft
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: Learn how to review access of group members or application access in Microsoft Entra access reviews.
-editor: markwahl-msft
+manager: alfilipi
 ms.subservice: access-reviews
 ms.topic: how-to
-ms.date: 2026-03-12T00:00:00.0000000Z
+ms.date: 2026-03-12T00:00:00Z
 ms.reviewer: mwahl
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 60590ca9-3b4d-925b-4d01-b7c40b02416e
 document_version_independent_id: 9b25c948-12b8-331b-1661-485dceb148a2
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/perform-access-review.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/perform-access-review
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/perform-access-review.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac4b7417-d4c2-43d4-94bf-f22fa1416b34
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68876bab-7da4-4e70-b295-395b3a255a1f
-platformId: c874014a-4e7c-b6e4-3406-7579d2e12197
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/perform-access-review.md
 ---
 
-# Review access to groups & applications in access reviews - Microsoft Entra ID Governance | Microsoft Learn
+# Review access to groups & applications in access reviews - Microsoft Entra ID Governance
 
 Microsoft Entra ID simplifies how enterprises manage access to groups and applications in Microsoft Entra ID and other Microsoft web services with a feature called access reviews. This article covers how a designated reviewer performs an access review for members of a group or users with access to an application. If you want to review access to an access package, read [Review access of an access package in entitlement management](entitlement-management-access-reviews-review-access).
 

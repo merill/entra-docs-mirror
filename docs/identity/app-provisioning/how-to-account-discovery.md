@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Discover identities in target applications with account discovery - Microsoft Entra ID | Microsoft Learn
+description: Learn how to use account discovery to find and categorize existing users and groups in target applications, match them to Microsoft Entra ID identities, and prepare for provisioning governance.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/app-provisioning/how-to-account-discovery
+platformId: ead32d4a-efa6-f1c9-3f53-e0e1bfa51d76
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: jenniferf-skc
-ms.author: jfields
 ms.service: entra-id
 ms.subservice: app-provisioning
-manager: dougeby
-description: Learn how to use account discovery to find and categorize existing users and groups in target applications, match them to Microsoft Entra ID identities, and prepare for provisioning governance.
+manager: arvinh
 ms.topic: how-to
-ms.date: 2026-08-11T00:00:00.0000000Z
+ms.date: 2026-08-11T00:00:00Z
 ms.reviewer: arvinh
 ai-usage: ai-assisted
-locale: en-us
 document_id: a9c0c050-32da-14aa-fdae-b107f553a6e5
 document_version_independent_id: a9c0c050-32da-14aa-fdae-b107f553a6e5
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/app-provisioning/how-to-account-discovery.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/app-provisioning/how-to-account-discovery
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/app-provisioning/how-to-account-discovery.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: ead32d4a-efa6-f1c9-3f53-e0e1bfa51d76
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/app-provisioning/how-to-account-discovery.md
 ---
 
-# Discover identities in target applications with account discovery - Microsoft Entra ID | Microsoft Learn
+# Discover identities in target applications with account discovery - Microsoft Entra ID
 
 When organizations adopt Microsoft Entra ID for application provisioning, target applications often already contain users and groups that were created before provisioning was configured. Account discovery uses the **Discover identities** experience to retrieve users and groups from a target application, match them to corresponding users and groups in Microsoft Entra ID, and classify the results so you can bring unmanaged identities under governance. After onboarding to provisioning, application administrators can manually create accounts in the application. The discovery report helps you identify local or orphan identities both during initial onboarding and during ongoing provisioning operations.
 
@@ -78,7 +69,7 @@ Before you can use account discovery, the following must be in place:
 
 Account discovery is enabled for all provisioning connectors except those listed below. For account discovery to work, the target application must implement SCIM pagination as described in [RFC 7644, Section 3.4.2.4](https://datatracker.ietf.org/doc/html/rfc7644#section-3.4.2.4). Discovery outcomes vary depending on whether the target application supports listing users and groups and pagination through its SCIM API. If your discovery report has zero results, verify that you configured a single direct matching attribute (no expressions) in your attribute mappings. Next, verify with the application vendor that the application supports pagination in accordance with [RFC 7644, Section 3.4.2.4](https://datatracker.ietf.org/doc/html/rfc7644#section-3.4.2.4).
 
-The following connectors and provisioning scenarios don't support user or group discovery at this time: Adobe Identity Management, Amazon Web Services (AWS), Cloud sync, Cross-tenant synchronization and cross-cloud synchronization, Freshservice, Group provisioning to Active Directory, HR provisioning (Workday, SAP SuccessFactors, HiBob, and API-driven provisioning), LinkedIn Learning, LinkedIn Sales Navigator, N-able, ServiceNow, and Snowflake.
+The following connectors and provisioning scenarios don't support user or group discovery at this time: Adobe Identity Management, Amazon Web Services (AWS), Cloud sync, Cross-tenant synchronization and cross-cloud synchronization, Freshservice, Group provisioning to Active Directory, HR provisioning (Workday, SAP SuccessFactors, HiBob, and API-driven provisioning), LinkedIn Learning, LinkedIn Sales Navigator, N-able, and ServiceNow.
 
 The following connectors and provisioning scenarios support user discovery, but don't support group discovery at this time: ECMA, Google Cloud, and Google Workspace.
 

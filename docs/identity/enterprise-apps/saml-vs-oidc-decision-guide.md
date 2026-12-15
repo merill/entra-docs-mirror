@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: 'SAML versus OpenID Connect: Choose the right SSO protocol - Microsoft Entra ID | Microsoft Learn'
+description: Compare SAML 2.0 and OpenID Connect (OIDC) protocols to choose the right approach for your application's SSO integration with Microsoft Entra ID.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/saml-vs-oidc-decision-guide
+platformId: af8dde00-a822-58c8-b2c2-848a79eac777
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: aricrowe57
+ms.author: arcrowe
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: omondiatieno
-ms.author: jomondi
 ms.service: entra-id
 ms.subservice: enterprise-apps
-manager: dougeby
-description: Compare SAML 2.0 and OpenID Connect (OIDC) protocols to choose the right approach for your application's SSO integration with Microsoft Entra ID.
+manager: arcrowe
 ms.topic: concept-article
-ms.date: 2026-06-22T00:00:00.0000000Z
+ms.date: 2026-06-22T00:00:00Z
 ms.reviewer: hkinyunyu
 ms.custom: enterprise-apps-article, msecd-doc-authoring-1013
 ai-usage: ai-assisted
-locale: en-us
 document_id: a65a4f09-5b61-0ec0-d9c3-c323afbe4446
 document_version_independent_id: a65a4f09-5b61-0ec0-d9c3-c323afbe4446
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/enterprise-apps/saml-vs-oidc-decision-guide.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/enterprise-apps/saml-vs-oidc-decision-guide
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/enterprise-apps/saml-vs-oidc-decision-guide.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: af8dde00-a822-58c8-b2c2-848a79eac777
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/enterprise-apps/saml-vs-oidc-decision-guide.md
 ---
 
-# SAML versus OpenID Connect: Choose the right SSO protocol - Microsoft Entra ID | Microsoft Learn
+# SAML versus OpenID Connect: Choose the right SSO protocol - Microsoft Entra ID
 
 To set up single sign-on (SSO) with Microsoft Entra ID, you choose between two protocols: Security Assertion Markup Language (SAML) 2.0 and OpenID Connect (OIDC). This article explains how the two protocols differ, when to use each, and how to choose for your app.
 

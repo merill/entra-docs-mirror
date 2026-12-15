@@ -1,45 +1,37 @@
 ---
-layout: Conceptual
 title: 'Tutorial: Add Shared Device Mode support to an Android device - Microsoft identity platform | Microsoft Learn'
+description: In this tutorial, learn how to add Shared Device Mode support to an Android device using the Microsoft Authenticator App or Intune
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/tutorial-mobile-android-device-shared-mode
+platformId: 351a6111-0009-d74c-88ae-55e6ee1e1a66
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: In this tutorial, learn how to add Shared Device Mode support to an Android device using the Microsoft Authenticator App or Intune
-manager: dougeby
-ms.date: 2024-08-30T00:00:00.0000000Z
+manager: adamstoffel
+ms.date: 2024-08-30T00:00:00Z
 ms.subservice: workforce
-ms.reviewer: akgoel
 ms.topic: tutorial
-locale: en-us
 document_id: c3dd31c1-bf9f-f7b5-9f84-417d5fe956c2
 document_version_independent_id: c3dd31c1-bf9f-f7b5-9f84-417d5fe956c2
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/tutorial-mobile-android-device-shared-mode.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/tutorial-mobile-android-device-shared-mode
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/tutorial-mobile-android-device-shared-mode.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5686b492-7c45-4088-8291-ecc0458747d3
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/838f4f15-80c1-4d49-b873-501fe4ed2d28
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 351a6111-0009-d74c-88ae-55e6ee1e1a66
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/tutorial-mobile-android-device-shared-mode.md
 ---
 
-# Tutorial: Add Shared Device Mode support to an Android device - Microsoft identity platform | Microsoft Learn
+# Tutorial: Add Shared Device Mode support to an Android device - Microsoft identity platform
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to workforce tenants.](../external-id/media/common/applies-to-yes.png) Workforce tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

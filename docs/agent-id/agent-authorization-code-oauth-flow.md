@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: OAuth 2.0 authorization code grant - Microsoft Entra Agent ID | Microsoft Learn
+description: Learn how public and confidential clients use the authorization code grant with Agent ID.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/agent-id/agent-authorization-code-oauth-flow
+platformId: e94c5b07-5396-19bd-6de3-56e32508d772
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: Dickson-Mwendia
-ms.author: dmwendia
 ms.service: entra-id
 ms.subservice: agent-id
-manager: pmwongera
-description: Learn how public and confidential clients use the authorization code grant with Agent ID.
+manager: rogulati
 ms.topic: reference
-ms.date: 2026-11-05T00:00:00.0000000Z
+ms.date: 2026-11-05T00:00:00Z
 ai-usage: ai-assisted
 ms.reviewer: jmprieur
-locale: en-us
 document_id: a9209d69-98dd-9705-7362-4a1933470dbd
 document_version_independent_id: a9209d69-98dd-9705-7362-4a1933470dbd
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/agent-id/agent-authorization-code-oauth-flow.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: agent-id/agent-authorization-code-oauth-flow
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/agent-id/agent-authorization-code-oauth-flow.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: e94c5b07-5396-19bd-6de3-56e32508d772
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/agent-id/agent-authorization-code-oauth-flow.md
 ---
 
-# OAuth 2.0 authorization code grant - Microsoft Entra Agent ID | Microsoft Learn
+# OAuth 2.0 authorization code grant - Microsoft Entra Agent ID
 
 The OAuth 2.0 authorization code grant signs in a user and obtains tokens with delegated permissions. The user signs in through a browser, Microsoft Entra ID returns a short-lived authorization code, and the client redeems the code at the token endpoint.
 

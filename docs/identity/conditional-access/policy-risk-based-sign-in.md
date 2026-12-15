@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: Sign-in risk-based multifactor authentication - Microsoft Entra ID | Microsoft Learn
+description: Protect your organization by implementing Conditional Access policies that address sign-in risks using Microsoft Entra ID Protection.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/conditional-access/policy-risk-based-sign-in
+platformId: 282ba9d7-8662-1be6-15da-b15cc87a31e3
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: kenwith
-ms.author: kenwith
 ms.service: entra-id
 ms.subservice: conditional-access
-manager: dougeby
-description: Protect your organization by implementing Conditional Access policies that address sign-in risks using Microsoft Entra ID Protection.
+manager: adamstoffel
 ms.topic: how-to
-ms.date: 2026-03-24T00:00:00.0000000Z
+ms.date: 2026-03-24T00:00:00Z
 ms.reviewer: lhuangnorth, cokoopma
 ms.custom: msecd-doc-authoring-108
 ai-usage: ai-assisted
-locale: en-us
 document_id: 199e51c2-d6f6-ed8f-39a2-4f395155cb50
 document_version_independent_id: 66ae328e-38b8-fe84-5ee9-976adbb99135
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/conditional-access/policy-risk-based-sign-in.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/conditional-access/policy-risk-based-sign-in
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/conditional-access/policy-risk-based-sign-in.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 282ba9d7-8662-1be6-15da-b15cc87a31e3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/conditional-access/policy-risk-based-sign-in.md
 ---
 
-# Sign-in risk-based multifactor authentication - Microsoft Entra ID | Microsoft Learn
+# Sign-in risk-based multifactor authentication - Microsoft Entra ID
 
 ## Overview
 

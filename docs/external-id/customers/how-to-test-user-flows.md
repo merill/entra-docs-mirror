@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: Test a user flow - Microsoft Entra External ID | Microsoft Learn
+description: Learn how to use the Run user flow feature to test your sign-up and sign-in user flow for your consumer and business customer apps.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/external-id/customers/how-to-test-user-flows
+platformId: b8ae29a8-3918-6cc8-4948-9b252a4f505c
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://aka.ms/microsoftentraexternalid
-author: csmulligan
-ms.author: cmulligan
 ms.service: entra-external-id
 ms.subservice: external
-manager: dougeby
-description: Learn how to use the Run user flow feature to test your sign-up and sign-in user flow for your consumer and business customer apps.
+manager: adamstoffel
 ms.topic: how-to
-ms.date: 2025-01-22T00:00:00.0000000Z
+ms.date: 2025-01-22T00:00:00Z
 ms.custom: it-pro, sfi-ropc-nochange, sfi-image-nochange
-locale: en-us
 document_id: fda34826-2505-b707-c422-2f7500e1023d
 document_version_independent_id: fda34826-2505-b707-c422-2f7500e1023d
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/external-id/customers/how-to-test-user-flows.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: external-id/customers/how-to-test-user-flows
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/external-id/customers/how-to-test-user-flows.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: b8ae29a8-3918-6cc8-4948-9b252a4f505c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/external-id/customers/how-to-test-user-flows.md
 ---
 
-# Test a user flow - Microsoft Entra External ID | Microsoft Learn
+# Test a user flow - Microsoft Entra External ID
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to external tenants.](../media/common/applies-to-yes.png) External tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

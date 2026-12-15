@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Prepare apps for Microsoft Entra COOP policy - Microsoft identity platform | Microsoft Learn
+description: Learn how to make your app compatible with Microsoft Entra Cross-Origin-Opener-Policy and manage policy enforcement while you migrate.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/how-to-prepare-app-coop-enforcement
+platformId: a576163f-96d2-3d76-65ca-d90638109c8a
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: AhmeMohamed
+ms.author: ahmemohamed
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: AhmeMohamed
-ms.author: ahmemohamed
 ms.service: identity-platform
-description: Learn how to make your app compatible with Microsoft Entra Cross-Origin-Opener-Policy and manage policy enforcement while you migrate.
-manager: pmwongera
+manager: adamstoffel
 ms.topic: how-to
 ms.custom: msecd-doc-authoring-1026
-ms.date: 2026-09-24T00:00:00.0000000Z
+ms.date: 2026-09-24T00:00:00Z
 ai-usage: ai-generated
-locale: en-us
 document_id: 7d60804e-8417-df06-0e4e-deb92770407b
 document_version_independent_id: 7d60804e-8417-df06-0e4e-deb92770407b
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/how-to-prepare-app-coop-enforcement.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/how-to-prepare-app-coop-enforcement
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/how-to-prepare-app-coop-enforcement.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: a576163f-96d2-3d76-65ca-d90638109c8a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/how-to-prepare-app-coop-enforcement.md
 ---
 
-# Prepare apps for Microsoft Entra COOP policy - Microsoft identity platform | Microsoft Learn
+# Prepare apps for Microsoft Entra COOP policy - Microsoft identity platform
 
 Cross-Origin-Opener-Policy (COOP) is a browser security rule that isolates a top-level document from cross-origin windows. This isolation prevents social engineering attacks in which a malicious page opens a legitimate application. After the application navigates to sign-in, the malicious page can hijack the sign-in flow and mislead the user about which application is being accessed.
 

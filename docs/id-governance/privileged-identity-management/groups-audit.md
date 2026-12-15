@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: Audit activity history for group assignments in Privileged Identity Management - Microsoft Entra ID Governance | Microsoft Learn
+description: View activity and audit activity history for group assignments in Privileged Identity Management (PIM).
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/groups-audit
+platformId: 3e16912f-ad2c-a3b0-f302-e941831f2cc7
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tamimsangrar
+ms.author: tamimsangrar
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: kenwith
 ms.service: entra-id-governance
 ms.subservice: privileged-identity-management
-manager: dougeby
-description: View activity and audit activity history for group assignments in Privileged Identity Management (PIM).
+manager: tamimsangrar
 ms.topic: how-to
-ms.date: 2026-11-25T00:00:00.0000000Z
+ms.date: 2026-11-25T00:00:00Z
 ms.reviewer: shaunliu
 ai-usage: ai-assisted
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1018
-locale: en-us
 document_id: dc32d928-d9e6-3270-3da1-002f2d0fa125
 document_version_independent_id: 98cb3ede-b0ad-ee32-7aa7-0399bbbcf15f
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/privileged-identity-management/groups-audit.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/privileged-identity-management/groups-audit
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/privileged-identity-management/groups-audit.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 3e16912f-ad2c-a3b0-f302-e941831f2cc7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/privileged-identity-management/groups-audit.md
 ---
 
-# Audit activity history for group assignments in Privileged Identity Management - Microsoft Entra ID Governance | Microsoft Learn
+# Audit activity history for group assignments in Privileged Identity Management - Microsoft Entra ID Governance
 
 ## Overview
 

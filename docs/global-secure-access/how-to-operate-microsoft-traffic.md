@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Operate Microsoft Entra Global Secure Access Microsoft traffic profile - Global Secure Access | Microsoft Learn
+description: Post-deployment operations guide for the Microsoft traffic profile in Global Secure Access, covering alerting, health checks, Microsoft 365 traffic optimization, and automation.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-operate-microsoft-traffic
+platformId: bf019afe-fee2-a12c-91cd-14d800b58cff
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: jayrusso
 ms.service: global-secure-access
-manager: dougeby
-description: Post-deployment operations guide for the Microsoft traffic profile in Global Secure Access, covering alerting, health checks, Microsoft 365 traffic optimization, and automation.
+manager: alexpav
 ms.topic: how-to
-ms.date: 2026-05-04T00:00:00.0000000Z
+ms.date: 2026-05-04T00:00:00Z
 ms.reviewer: jebley
 ai-usage: ai-assisted
-locale: en-us
 document_id: 16a6c274-adab-053c-2b7d-29dc6610e060
 document_version_independent_id: 16a6c274-adab-053c-2b7d-29dc6610e060
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/how-to-operate-microsoft-traffic.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/how-to-operate-microsoft-traffic
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/how-to-operate-microsoft-traffic.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: bf019afe-fee2-a12c-91cd-14d800b58cff
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/how-to-operate-microsoft-traffic.md
 ---
 
-# Operate Microsoft Entra Global Secure Access Microsoft traffic profile - Global Secure Access | Microsoft Learn
+# Operate Microsoft Entra Global Secure Access Microsoft traffic profile - Global Secure Access
 
 This guide covers day-to-day operations for the Microsoft traffic profile in Global Secure Access. The Microsoft traffic profile routes Microsoft 365 and other Microsoft service traffic through the Global Secure Access infrastructure, enabling security controls and optimized routing for Microsoft cloud services.
 

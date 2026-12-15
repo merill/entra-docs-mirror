@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Call Azure services from an agent using .NET Azure SDK - Microsoft Entra Agent ID | Microsoft Learn
+description: Call Azure services as an agent by using MicrosoftIdentityTokenCredential and the .NET Azure SDK.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/agent-id/call-api-azure-services
+platformId: 0a420050-40f1-dae3-5dd2-1dda84206ae1
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: Dickson-Mwendia
-ms.author: dmwendia
 ms.service: entra-id
 ms.subservice: agent-id
-manager: pmwongera
-description: Call Azure services as an agent by using MicrosoftIdentityTokenCredential and the .NET Azure SDK.
+manager: rogulati
 ms.topic: how-to
-ms.date: 2026-11-05T00:00:00.0000000Z
+ms.date: 2026-11-05T00:00:00Z
 ai-usage: ai-assisted
 ms.reviewer: jmprieur
-locale: en-us
 document_id: 9313e37e-fcde-9252-777a-c9e50c614768
 document_version_independent_id: 9313e37e-fcde-9252-777a-c9e50c614768
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/agent-id/call-api-azure-services.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: agent-id/call-api-azure-services
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/agent-id/call-api-azure-services.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fd7d5d12-dbbc-4585-98a0-c6a0a5324f97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/298ced0f-48c4-410b-86eb-c2214b75cbdd
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 0a420050-40f1-dae3-5dd2-1dda84206ae1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/agent-id/call-api-azure-services.md
 ---
 
-# Call Azure services from an agent using .NET Azure SDK - Microsoft Entra Agent ID | Microsoft Learn
+# Call Azure services from an agent using .NET Azure SDK - Microsoft Entra Agent ID
 
 Read blob data with the agent's own identity, without a signed-in user's delegated access. Azure services authorize the Agent ID through Azure role-based access control (Azure RBAC).
 

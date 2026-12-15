@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: Authentication flows as a condition in Conditional Access policy - Microsoft Entra ID | Microsoft Learn
+description: Learn how authentication flows provide a seamless experience across all application and device types
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/conditional-access/concept-authentication-flows
+platformId: 041c5fcb-e6f1-6cbd-83f8-dca8e1b999c1
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: kenwith
-ms.author: kenwith
 ms.service: entra-id
 ms.subservice: conditional-access
-manager: dougeby
-description: Learn how authentication flows provide a seamless experience across all application and device types
+manager: adamstoffel
 ms.topic: concept-article
-ms.date: 2026-03-24T00:00:00.0000000Z
+ms.date: 2026-03-24T00:00:00Z
 ms.reviewer: anjusingh, ludwignick
-locale: en-us
 document_id: 404392f7-be07-abb8-27c6-f3563decee4b
 document_version_independent_id: 404392f7-be07-abb8-27c6-f3563decee4b
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/conditional-access/concept-authentication-flows.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/conditional-access/concept-authentication-flows
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/conditional-access/concept-authentication-flows.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: 041c5fcb-e6f1-6cbd-83f8-dca8e1b999c1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/conditional-access/concept-authentication-flows.md
 ---
 
-# Authentication flows as a condition in Conditional Access policy - Microsoft Entra ID | Microsoft Learn
+# Authentication flows as a condition in Conditional Access policy - Microsoft Entra ID
 
 ## Overview
 

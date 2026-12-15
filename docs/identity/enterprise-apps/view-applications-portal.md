@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: 'Quickstart: View enterprise applications - Microsoft Entra ID | Microsoft Learn'
+description: Access Microsoft Entra admin center to effortlessly view and filter enterprise apps. Streamline tenant oversight and take charge now.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/view-applications-portal
+platformId: 60263845-f7ab-4b2e-f77e-d07624a876e2
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: aricrowe57
+ms.author: arcrowe
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: omondiatieno
-ms.author: jomondi
 ms.service: entra-id
 ms.subservice: enterprise-apps
-manager: dougeby
-description: Access Microsoft Entra admin center to effortlessly view and filter enterprise apps. Streamline tenant oversight and take charge now.
+manager: arcrowe
 ms.topic: quickstart
-ms.date: 2025-03-31T00:00:00.0000000Z
+ms.date: 2025-03-31T00:00:00Z
 ms.reviewer: alamaral
 ms.custom: mode-other, enterprise-apps, sfi-image-nochange
-locale: en-us
 document_id: 8620e16e-2440-1942-3d58-3ec08ee0030d
 document_version_independent_id: d0b03ffe-a8d1-74b7-d983-017241271e35
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/enterprise-apps/view-applications-portal.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/enterprise-apps/view-applications-portal
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/enterprise-apps/view-applications-portal.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 60263845-f7ab-4b2e-f77e-d07624a876e2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/enterprise-apps/view-applications-portal.md
 ---
 
-# Quickstart: View enterprise applications - Microsoft Entra ID | Microsoft Learn
+# Quickstart: View enterprise applications - Microsoft Entra ID
 
 In this quickstart, you learn how to use the Microsoft Entra admin center to search for and view the enterprise applications configured in your Microsoft Entra tenant.
 

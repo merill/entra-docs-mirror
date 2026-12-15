@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Configure SharePoint on-premises for Single sign-on with Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+description: Learn how to implement federated authentication between Microsoft Entra ID and SharePoint on-premises.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/saas-apps/sharepoint-on-premises-tutorial
+platformId: 2f5a00b3-dbb0-a89d-2859-2035575d1c97
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: jeevansd
-ms.author: jeedes
 ms.reviewer: jomondi
 ms.service: entra-id
 ms.subservice: saas-apps
-manager: pmwongera
-description: Learn how to implement federated authentication between Microsoft Entra ID and SharePoint on-premises.
+manager: arvinh
 ms.topic: how-to
-ms.date: 2025-05-20T00:00:00.0000000Z
+ms.date: 2025-05-20T00:00:00Z
 ms.custom: has-azure-ad-ps-ref, azure-ad-ref-level-one-done, sfi-image-nochange
-locale: en-us
 document_id: abc120a6-1b98-874a-1cfb-b43456f4a718
 document_version_independent_id: 1008851f-9a43-953c-e6c1-269397268c72
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/saas-apps/sharepoint-on-premises-tutorial.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/saas-apps/sharepoint-on-premises-tutorial
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/saas-apps/sharepoint-on-premises-tutorial.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 2f5a00b3-dbb0-a89d-2859-2035575d1c97
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/saas-apps/sharepoint-on-premises-tutorial.md
 ---
 
-# Configure SharePoint on-premises for Single sign-on with Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+# Configure SharePoint on-premises for Single sign-on with Microsoft Entra ID - Microsoft Entra ID
 
 ## Scenario description
 
@@ -357,18 +350,26 @@ $appDisplayName = "SharePoint corporate farm"
 $sp = Get-MgServicePrincipal -Search DisplayName:"$appDisplayName" -ConsistencyLevel eventual
 
 $oldPolicy = Get-MgServicePrincipalTokenLifetimePolicy -ServicePrincipalId $sp.Id
-if ($null -ne $oldPolicy) {# There can be only 1 TokenLifetimePolicy associated to the service principal (or 0, as by default)
+if ($null -ne $oldPolicy) {
+	# There can be only 1 TokenLifetimePolicy associated to the service principal (or 0, as by default)
     Remove-MgServicePrincipalAppManagementPolicy -AppManagementPolicyId $oldPolicy.Id -ServicePrincipalId $sp.Id
 }
 
 # Get / create a custom token lifetime policy
 $policyDisplayName = "WebPolicyScenario"
 $policy = Get-MgPolicyTokenLifetimePolicy -Filter "DisplayName eq '$policyDisplayName'"
-if ($null -eq $policy) {$params = @{	Definition = @('{"TokenLifetimePolicy":{"Version":1,"AccessTokenLifetime":"4:00:00"}}') 	DisplayName = $policyDisplayName	IsOrganizationDefault = $false}$policy = New-MgPolicyTokenLifetimePolicy -BodyParameter $params
+if ($null -eq $policy) {
+	$params = @{
+		Definition = @('{"TokenLifetimePolicy":{"Version":1,"AccessTokenLifetime":"4:00:00"}}') 
+		DisplayName = $policyDisplayName
+		IsOrganizationDefault = $false
+	}
+	$policy = New-MgPolicyTokenLifetimePolicy -BodyParameter $params
 }
 
 # Assign the token lifetime policy to an app
-$body = @{"@odata.id" = "https://graph.microsoft.com/v1.0/policies/tokenLifetimePolicies/$($policy.Id)"
+$body = @{
+	"@odata.id" = "https://graph.microsoft.com/v1.0/policies/tokenLifetimePolicies/$($policy.Id)"
 }
 Invoke-GraphRequest -Uri ('https://graph.microsoft.com/v1.0/servicePrincipals/{0}/tokenLifetimePolicies/$ref' -f $sp.Id) -Method POST -Body $body
 ```

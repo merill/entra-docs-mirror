@@ -1,45 +1,36 @@
 ---
-layout: Conceptual
 title: How the Microsoft identity platform uses the SAML protocol - Microsoft identity platform | Microsoft Learn
+description: This article provides an overview of the single sign-on and Single Sign-Out SAML profiles in Microsoft Entra ID.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/saml-protocol-reference
+platformId: 26e8a47a-56d2-819c-8a4a-779893429e6f
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: This article provides an overview of the single sign-on and Single Sign-Out SAML profiles in Microsoft Entra ID.
-manager: pmwongera
-ms.custom: 
-ms.date: 2022-11-04T00:00:00.0000000Z
-ms.reviewer: 
+manager: adamstoffel
+ms.date: 2022-11-04T00:00:00Z
 ms.topic: reference
-locale: en-us
 document_id: 45c0a575-9221-fa7c-b24f-4168bba5ff93
 document_version_independent_id: 63f035d2-beff-b005-df3e-42b8b72c6285
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/saml-protocol-reference.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/saml-protocol-reference
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/saml-protocol-reference.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 26e8a47a-56d2-819c-8a4a-779893429e6f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/saml-protocol-reference.md
 ---
 
-# How the Microsoft identity platform uses the SAML protocol - Microsoft identity platform | Microsoft Learn
+# How the Microsoft identity platform uses the SAML protocol - Microsoft identity platform
 
 The Microsoft identity platform uses the SAML 2.0 and other protocols to enable applications to provide a single sign-on (SSO) experience to their users. The [SSO](single-sign-on-saml-protocol) and [Single Sign-Out](single-sign-out-saml-protocol) SAML profiles of Microsoft Entra ID explain how SAML assertions, protocols, and bindings are used in the identity provider service.
 

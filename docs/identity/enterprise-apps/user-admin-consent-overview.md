@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Overview of user and admin consent - Microsoft Entra ID | Microsoft Learn
+description: Learn about the fundamental concepts of user and admin consent in Microsoft Entra ID.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/user-admin-consent-overview
+platformId: 827de13d-8287-c1bf-a53a-5be4a13a185a
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: aricrowe57
+ms.author: arcrowe
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: omondiatieno
-ms.author: jomondi
 ms.service: entra-id
 ms.subservice: enterprise-apps
-manager: dougeby
-description: Learn about the fundamental concepts of user and admin consent in Microsoft Entra ID.
+manager: arcrowe
 ms.topic: overview
-ms.date: 2025-03-18T00:00:00.0000000Z
+ms.date: 2025-03-18T00:00:00Z
 ms.reviewer: phsignor
 ms.collection: M365-identity-device-management
 ms.custom: enterprise-apps
-locale: en-us
 document_id: f2c3c5b1-355f-3a30-a1b1-9826ae9727dd
 document_version_independent_id: 9e19b96d-dc6e-7ffd-1eac-20494273d7a5
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/enterprise-apps/user-admin-consent-overview.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/enterprise-apps/user-admin-consent-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/enterprise-apps/user-admin-consent-overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 827de13d-8287-c1bf-a53a-5be4a13a185a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/enterprise-apps/user-admin-consent-overview.md
 ---
 
-# Overview of user and admin consent - Microsoft Entra ID | Microsoft Learn
+# Overview of user and admin consent - Microsoft Entra ID
 
 Consent is a process where users can grant permission for an application to access a protected resource. To indicate the level of access required, an application requests the API permissions it requires. For example, an application can request the permission to see a signed-in user's profile and read the contents of the user's mailbox.
 

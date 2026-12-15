@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Change Static Groups to Dynamic Membership Groups - Microsoft Entra ID | Microsoft Learn
+description: Learn how to convert existing membership groups from static to dynamic by using either the Azure portal or PowerShell cmdlets.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/users/groups-change-type
+platformId: 0a703dfd-943e-18ba-280b-c4bb49d5ec34
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: myra-ramdenbourg
+ms.author: mramdenbourg
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: kenwith
-ms.author: kenwith
 ms.service: entra-id
 ms.subservice: users
-manager: dougeby
-description: Learn how to convert existing membership groups from static to dynamic by using either the Azure portal or PowerShell cmdlets.
+manager: mramdenbourg
 ms.topic: how-to
-ms.date: 2025-07-10T00:00:00.0000000Z
+ms.date: 2025-07-10T00:00:00Z
 ms.reviewer: yukarppa
 ms.custom: it-pro, has-azure-ad-ps-ref, azure-ad-ref-level-one-done, sfi-image-nochange
-locale: en-us
 document_id: 31e6466f-2c97-2c85-98bc-6f5ed8a5b60e
 document_version_independent_id: 349f34d6-02dc-fcbe-65bd-d53e66833b98
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/users/groups-change-type.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/users/groups-change-type
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/users/groups-change-type.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/5cf46315-b33f-4e99-8224-a1592697eff9
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/715d24c3-3683-4219-82c5-1e3c813fb7fc
-platformId: 0a703dfd-943e-18ba-280b-c4bb49d5ec34
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/users/groups-change-type.md
 ---
 
-# Change Static Groups to Dynamic Membership Groups - Microsoft Entra ID | Microsoft Learn
+# Change Static Groups to Dynamic Membership Groups - Microsoft Entra ID
 
 ## Overview
 

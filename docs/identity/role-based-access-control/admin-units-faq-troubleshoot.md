@@ -1,50 +1,40 @@
 ---
-layout: FAQ
 title: Administrative units troubleshooting and FAQ - Microsoft Entra ID | Microsoft Learn
+description: Investigate administrative units to grant permissions with restricted scope in Microsoft Entra ID.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/admin-units-faq-troubleshoot
-summary: >
-  <p>For more granular administrative control in Microsoft Entra ID, you can assign users to a Microsoft Entra role with a scope that is limited to one or more administrative units. For sample PowerShell scripts for common tasks, see <a href="/powershell/azure/active-directory/working-with-administrative-units">Work with administrative units</a>.</p>
+platformId: 548c7988-dad5-0a2b-7511-38d2ce8b1dda
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: faq
+summary: <p>For more granular administrative control in Microsoft Entra ID, you can assign users to a Microsoft Entra role with a scope that is limited to one or more administrative units. For sample PowerShell scripts for common tasks, see <a href="/powershell/azure/active-directory/working-with-administrative-units">Work with administrative units</a>.</p>
+schema: FAQ
+author: dkershaw10
+ms.author: dkershaw
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: rolyon
-ms.author: rolyon
 ms.service: entra-id
 ms.subservice: role-based-access-control
-manager: pmwongera
-description: Investigate administrative units to grant permissions with restricted scope in Microsoft Entra ID.
+manager: dkershaw
 ms.topic: faq
-ms.date: 2024-10-29T00:00:00.0000000Z
+ms.date: 2024-10-29T00:00:00Z
 ms.reviewer: anandy
 ms.custom: oldportal;it-pro;
-locale: en-us
 document_id: 418cc894-26d7-ad69-79f1-058cff092bd3
 document_version_independent_id: 598ce21e-089a-6009-1841-f4b12a02ab5c
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/role-based-access-control/admin-units-faq-troubleshoot.yml
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: faq
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/role-based-access-control/admin-units-faq-troubleshoot
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/role-based-access-control/admin-units-faq-troubleshoot.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
-platformId: 548c7988-dad5-0a2b-7511-38d2ce8b1dda
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/role-based-access-control/admin-units-faq-troubleshoot.yml
 ---
 
-# Administrative units troubleshooting and FAQ - Microsoft Entra ID | Microsoft Learn
+# Administrative units troubleshooting and FAQ - Microsoft Entra ID
 
 For more granular administrative control in Microsoft Entra ID, you can assign users to a Microsoft Entra role with a scope that is limited to one or more administrative units. For sample PowerShell scripts for common tasks, see [Work with administrative units](/en-us/powershell/azure/active-directory/working-with-administrative-units).
 

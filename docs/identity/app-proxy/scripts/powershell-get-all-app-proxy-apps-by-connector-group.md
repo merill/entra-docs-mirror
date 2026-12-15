@@ -1,47 +1,39 @@
 ---
-layout: Conceptual
 title: List Microsoft Entra private network connector groups for apps - Microsoft Entra ID | Microsoft Learn
+description: PowerShell example that lists all Microsoft Entra private network connector groups with the assigned applications.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/app-proxy/scripts/powershell-get-all-app-proxy-apps-by-connector-group
+platformId: 69bdecdb-d1e4-4062-47f7-09172a15ea76
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: KaTabish
+ms.author: katabish
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: kenwith
-ms.author: kenwith
 ms.service: entra-id
 ms.subservice: app-proxy
-manager: dougeby
-description: PowerShell example that lists all Microsoft Entra private network connector groups with the assigned applications.
-ms.custom: 
+manager: katabish
 ms.topic: sample
-ms.date: 2026-03-11T00:00:00.0000000Z
+ms.date: 2026-03-11T00:00:00Z
 ms.reviewer: ashishj
 ai-usage: ai-assisted
-locale: en-us
 document_id: 885962c3-89c0-319a-b9fd-84f50d490925
 document_version_independent_id: 8fbf93ab-7fdf-13e5-7b64-c0e0e7a8cb7c
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/app-proxy/scripts/powershell-get-all-app-proxy-apps-by-connector-group.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/app-proxy/scripts/powershell-get-all-app-proxy-apps-by-connector-group
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/app-proxy/scripts/powershell-get-all-app-proxy-apps-by-connector-group.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: 69bdecdb-d1e4-4062-47f7-09172a15ea76
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/app-proxy/scripts/powershell-get-all-app-proxy-apps-by-connector-group.md
 ---
 
-# List Microsoft Entra private network connector groups for apps - Microsoft Entra ID | Microsoft Learn
+# List Microsoft Entra private network connector groups for apps - Microsoft Entra ID
 
 ## Overview
 

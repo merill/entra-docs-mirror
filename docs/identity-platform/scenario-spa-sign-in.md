@@ -1,45 +1,37 @@
 ---
-layout: Conceptual
 title: Single-page app sign-in & sign-out code - Microsoft identity platform | Microsoft Learn
+description: Learn how to build a single-page application (sign-in)
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/scenario-spa-sign-in
+platformId: 79ee7b49-0123-ff57-89fc-87968fc6e5b2
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Learn how to build a single-page application (sign-in)
-manager: pmwongera
-ms.custom: 
-ms.date: 2025-05-12T00:00:00.0000000Z
+manager: adamstoffel
+ms.date: 2025-05-12T00:00:00Z
 ms.subservice: workforce
 ms.topic: how-to
-locale: en-us
 document_id: 21db2aed-de6f-185b-bacf-ec00fbfba2bf
 document_version_independent_id: 3f09d8fe-0b80-3055-3a6d-25c1de986eef
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/scenario-spa-sign-in.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/scenario-spa-sign-in
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/scenario-spa-sign-in.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-platformId: 79ee7b49-0123-ff57-89fc-87968fc6e5b2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/scenario-spa-sign-in.md
 ---
 
-# Single-page app sign-in & sign-out code - Microsoft identity platform | Microsoft Learn
+# Single-page app sign-in & sign-out code - Microsoft identity platform
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to workforce tenants.](../external-id/media/common/applies-to-yes.png) Workforce tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

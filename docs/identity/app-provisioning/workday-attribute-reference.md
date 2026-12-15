@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Workday attribute reference for Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+description: Learn which attributes that you can fetch from Workday using XPATH queries in Microsoft Entra ID.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/app-provisioning/workday-attribute-reference
+platformId: c175ef6a-1430-ec69-e587-377fa9989aa1
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: jenniferf-skc
-ms.author: jfields
 ms.service: entra-id
 ms.subservice: app-provisioning
-manager: dougeby
-description: Learn which attributes that you can fetch from Workday using XPATH queries in Microsoft Entra ID.
+manager: arvinh
 ms.topic: reference
-ms.date: 2025-03-04T00:00:00.0000000Z
+ms.date: 2025-03-04T00:00:00Z
 ms.reviewer: arvinh
 ai-usage: ai-assisted
-locale: en-us
 document_id: 27710bf3-6226-4d04-cd85-3bdd1fb44d3d
 document_version_independent_id: b1ef7b4e-b539-4ff3-4c25-454d7e8c6836
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/app-provisioning/workday-attribute-reference.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/app-provisioning/workday-attribute-reference
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/app-provisioning/workday-attribute-reference.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8b896464-3b7d-4e1f-84b0-9bb45aeb5f64
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1d2d671-9549-46e8-918c-24349120dbf5
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: c175ef6a-1430-ec69-e587-377fa9989aa1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/app-provisioning/workday-attribute-reference.md
 ---
 
-# Workday attribute reference for Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+# Workday attribute reference for Microsoft Entra ID - Microsoft Entra ID
 
 This section provides a list of attributes that you can fetch from Workday using XPATH queries. Based on the Workday Web Services API version, you plan to use, refer to the appropriate section.
 

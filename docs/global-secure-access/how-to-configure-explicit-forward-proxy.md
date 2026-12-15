@@ -1,43 +1,36 @@
 ---
-layout: Conceptual
 title: Configure Explicit Forward Proxy - Global Secure Access | Microsoft Learn
+description: Learn how to configure Explicit Forward Proxy.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-configure-explicit-forward-proxy
+platformId: 5110ec36-fa7a-ff86-1367-01b0a02c794f
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: alexpav
 ms.service: global-secure-access
-manager: dougeby
-description: Learn how to configure Explicit Forward Proxy.
+manager: alexpav
 ms.topic: how-to
-ms.date: 2026-04-06T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-04-06T00:00:00Z
 document_id: 0400d3b7-5315-b274-6555-705aa6b16a5d
 document_version_independent_id: 0400d3b7-5315-b274-6555-705aa6b16a5d
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/how-to-configure-explicit-forward-proxy.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/how-to-configure-explicit-forward-proxy
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/how-to-configure-explicit-forward-proxy.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 5110ec36-fa7a-ff86-1367-01b0a02c794f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/how-to-configure-explicit-forward-proxy.md
 ---
 
-# Configure Explicit Forward Proxy - Global Secure Access | Microsoft Learn
+# Configure Explicit Forward Proxy - Global Secure Access
 
 With Explicit Forward Proxy, you can use the secure web and AI gateway capabilities of Microsoft Entra Internet Access without installing the Global Secure Access client. Explicit Forward Proxy works with any browser that supports proxy automatic configuration (PAC).
 

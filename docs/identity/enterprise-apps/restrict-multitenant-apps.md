@@ -1,51 +1,42 @@
 ---
-layout: Conceptual
 title: Restrict multitenant Microsoft Entra apps - Microsoft Entra ID | Microsoft Learn
+description: Require multitenant apps to explicitly list the tenants they'll operate in for increased security
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/restrict-multitenant-apps
+platformId: 044a25aa-187f-054b-33ff-08654b459188
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: aricrowe57
+ms.author: arcrowe
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: omondiatieno
-ms.author: jomondi
 ms.service: entra-id
 ms.subservice: enterprise-apps
-manager: dougeby
-description: Require multitenant apps to explicitly list the tenants they'll operate in for increased security
+manager: arcrowe
 ms.reviewer: arcrowe
-ms.date: 2026-11-24T00:00:00.0000000Z
+ms.date: 2026-11-24T00:00:00Z
 ms.topic: how-to
 ms.localizationpriority: medium
 ms.collection: RestrictedMode
 audience: admin
 ai-usage: ai-assisted
-locale: en-us
 document_id: 775335ca-e98b-5527-8e69-a8775d6aca70
 document_version_independent_id: 775335ca-e98b-5527-8e69-a8775d6aca70
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/enterprise-apps/restrict-multitenant-apps.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/enterprise-apps/restrict-multitenant-apps
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/enterprise-apps/restrict-multitenant-apps.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 044a25aa-187f-054b-33ff-08654b459188
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/enterprise-apps/restrict-multitenant-apps.md
 ---
 
-# Restrict multitenant Microsoft Entra apps - Microsoft Entra ID | Microsoft Learn
+# Restrict multitenant Microsoft Entra apps - Microsoft Entra ID
 
 Applications that accept tokens from any Microsoft Entra tenant significantly expand their attack surface. When an app doesn't explicitly restrict which tenants it can authenticate, any external tenant - including one controlled by a bad actor - can attempt to obtain tokens and interact with the app. Microsoft recommends that applications explicitly constrain the tenants they trust, limiting authentication to a defined set of known tenants. This reduces lateral movement risk and helps ensure apps are only accessed from environments they're designed to operate in.
 

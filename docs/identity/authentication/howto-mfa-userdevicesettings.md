@@ -1,48 +1,42 @@
 ---
-layout: HowTo
 title: Manage authentication methods for Microsoft Entra multifactor authentication - Microsoft Entra ID | Microsoft Learn
+description: Learn how you can configure Microsoft Entra user settings for Microsoft Entra multifactor authentication
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/authentication/howto-mfa-userdevicesettings
+platformId: af29b3b5-1b07-ae8c-2e73-652f13f65bf8
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: HowTo
+prerequisites: "[object Object]"
+schema: HowTo
+author: tilarso
+ms.author: tilarso
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: Justinha
-ms.author: justinha
 ms.service: entra-id
 ms.subservice: authentication
-manager: dougeby
-description: Learn how you can configure Microsoft Entra user settings for Microsoft Entra multifactor authentication
+manager: tilarso
 ms.reviewer: jupetter
-ms.date: 2025-02-27T00:00:00.0000000Z
+ms.date: 2025-02-27T00:00:00Z
 ms.topic: how-to
 ms.custom:
 - ge-structured-content-pilot
 - sfi-image-nochange
-locale: en-us
 document_id: 51eadd8e-b820-be21-9cb3-b52f334fb94d
 document_version_independent_id: fe358aa5-5bb6-b8f0-8ab7-ef181dc8af42
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/authentication/howto-mfa-userdevicesettings.yml
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: HowTo
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/authentication/howto-mfa-userdevicesettings
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/authentication/howto-mfa-userdevicesettings.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: af29b3b5-1b07-ae8c-2e73-652f13f65bf8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/authentication/howto-mfa-userdevicesettings.yml
 ---
 
-# Manage authentication methods for Microsoft Entra multifactor authentication - Microsoft Entra ID | Microsoft Learn
+# Manage authentication methods for Microsoft Entra multifactor authentication - Microsoft Entra ID
 
 Users in Microsoft Entra ID have two distinct sets of contact information:
 

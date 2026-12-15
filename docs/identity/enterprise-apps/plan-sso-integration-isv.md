@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Plan your SSO integration with Microsoft Entra ID (ISVs) - Microsoft Entra ID | Microsoft Learn
+description: High-level planning and decision guide for Independent Software Vendors (ISVs) preparing to integrate single sign-on (SSO) with Microsoft Entra ID.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/plan-sso-integration-isv
+platformId: 1d53cc90-e2a3-d291-8e62-073299998a8c
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: aricrowe57
+ms.author: arcrowe
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: omondiatieno
-ms.author: jomondi
 ms.service: entra-id
 ms.subservice: enterprise-apps
-manager: dougeby
-description: High-level planning and decision guide for Independent Software Vendors (ISVs) preparing to integrate single sign-on (SSO) with Microsoft Entra ID.
+manager: arcrowe
 ms.topic: concept-article
-ms.date: 2026-06-04T00:00:00.0000000Z
+ms.date: 2026-06-04T00:00:00Z
 ms.reviewer: hkinyunyu
 ms.custom: enterprise-apps-article, msecd-doc-authoring-1013
 ai-usage: ai-assisted
-locale: en-us
 document_id: 00acc64b-9798-06ae-d9d0-a372a0c5aa8e
 document_version_independent_id: 00acc64b-9798-06ae-d9d0-a372a0c5aa8e
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/enterprise-apps/plan-sso-integration-isv.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/enterprise-apps/plan-sso-integration-isv
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/enterprise-apps/plan-sso-integration-isv.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: 1d53cc90-e2a3-d291-8e62-073299998a8c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/enterprise-apps/plan-sso-integration-isv.md
 ---
 
-# Plan your SSO integration with Microsoft Entra ID (ISVs) - Microsoft Entra ID | Microsoft Learn
+# Plan your SSO integration with Microsoft Entra ID (ISVs) - Microsoft Entra ID
 
 Single sign-on (SSO) with Microsoft Entra ID takes planning. Your early decisions affect your app's architecture, customer onboarding, and long-term upkeep. This guide helps independent software vendors (ISVs) make those decisions before they build.
 

@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: System-preferred authentication in Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+description: Learn how system-preferred authentication evaluates methods to prompt users with the most secure sign-in option for both first-factor and second-factor authentication.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/authentication/concept-system-preferred-authentication
+platformId: f9078ab7-0ffa-8ba2-7330-cc11dca39548
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tilarso
+ms.author: tilarso
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: Justinha
-ms.author: justinha
 ms.service: entra-id
 ms.subservice: authentication
-manager: dougeby
-description: Learn how system-preferred authentication evaluates methods to prompt users with the most secure sign-in option for both first-factor and second-factor authentication.
+manager: tilarso
 ms.topic: overview
-ms.date: 2026-10-23T00:00:00.0000000Z
+ms.date: 2026-10-23T00:00:00Z
 ms.reviewer: msft-poulomi
 ms.custom: msecd-doc-authoring-1012
 ai-usage: ai-assisted
-locale: en-us
 document_id: e6cc51d2-5871-bf7b-32f0-8d617809a36a
 document_version_independent_id: e6cc51d2-5871-bf7b-32f0-8d617809a36a
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/authentication/concept-system-preferred-authentication.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/authentication/concept-system-preferred-authentication
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/authentication/concept-system-preferred-authentication.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/798bd9d1-9cc5-4fc7-b0e5-8699d1f6ce2a
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b5dc5f65-34a8-4bfc-9917-97d1e20c88b2
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: f9078ab7-0ffa-8ba2-7330-cc11dca39548
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/authentication/concept-system-preferred-authentication.md
 ---
 
-# System-preferred authentication in Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+# System-preferred authentication in Microsoft Entra ID - Microsoft Entra ID
 
 System-preferred authentication prompts users to sign in by using their most secure registered authentication method. For passkeys, it also considers the device and browser the user is signing in from to prioritize a passkey they can use locally. It's an important security enhancement for users who authenticate by using less secure methods like passwords or SMS.
 

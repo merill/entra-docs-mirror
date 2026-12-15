@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Microsoft agent identity platform error codes | Microsoft Learn
+description: Learn about the Agent ID, Agent Blueprint, and Agent Identity error codes.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/agent-id/error-codes
+platformId: 354cd03e-87e8-ea32-3c48-366df092a8c3
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: Dickson-Mwendia
-ms.author: dmwendia
 ms.service: entra-id
 ms.subservice: agent-id
-manager: pmwongera
-description: Learn about the Agent ID, Agent Blueprint, and Agent Identity error codes.
-ms.date: 2026-11-16T00:00:00.0000000Z
+manager: rogulati
+ms.date: 2026-11-16T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1032
 ms.reviewer: ryankabir
 ms.topic: error-reference
-locale: en-us
 document_id: faf6e85a-197b-38c9-619c-be49d94e35b1
 document_version_independent_id: faf6e85a-197b-38c9-619c-be49d94e35b1
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/agent-id/error-codes.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: agent-id/error-codes
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/agent-id/error-codes.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/96407ebd-b9e6-40db-9488-063e1af76a01
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8af61fb5-33c5-4523-b00a-7a42d7bbe9cd
-platformId: 354cd03e-87e8-ea32-3c48-366df092a8c3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/agent-id/error-codes.md
 ---
 
-# Microsoft agent identity platform error codes | Microsoft Learn
+# Microsoft agent identity platform error codes
 
 This article explains Microsoft Graph errors for agent identity objects. OAuth sign-in failures and local tooling failures use different diagnostics; use the routes below before changing a directory object or its permissions.
 

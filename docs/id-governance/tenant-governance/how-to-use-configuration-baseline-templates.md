@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Use configuration baseline templates (Preview) - Microsoft Entra ID Governance | Microsoft Learn
+description: Learn how to create, edit, version, and apply configuration baseline templates to monitors and deployments in Microsoft Entra Tenant Governance.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/tenant-governance/how-to-use-configuration-baseline-templates
+platformId: 65c05c4a-c316-9b0e-954c-5f190089924c
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: AlexFilipin
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: Learn how to create, edit, version, and apply configuration baseline templates to monitors and deployments in Microsoft Entra Tenant Governance.
+manager: alfilipi
 ms.topic: how-to
-ms.date: 2026-11-12T00:00:00.0000000Z
+ms.date: 2026-11-12T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 64b8b22b-150b-0363-1e62-c01a19d41661
 document_version_independent_id: 64b8b22b-150b-0363-1e62-c01a19d41661
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/tenant-governance/how-to-use-configuration-baseline-templates.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/tenant-governance/how-to-use-configuration-baseline-templates
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/tenant-governance/how-to-use-configuration-baseline-templates.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac4b7417-d4c2-43d4-94bf-f22fa1416b34
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68876bab-7da4-4e70-b295-395b3a255a1f
-platformId: 65c05c4a-c316-9b0e-954c-5f190089924c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/tenant-governance/how-to-use-configuration-baseline-templates.md
 ---
 
-# Use configuration baseline templates (Preview) - Microsoft Entra ID Governance | Microsoft Learn
+# Use configuration baseline templates (Preview) - Microsoft Entra ID Governance
 
 Use Configuration baseline templates to standardize baseline definitions across monitors and deployments. A template contains reusable baseline JSON; selecting it doesn't apply configuration until you create a deployment.
 

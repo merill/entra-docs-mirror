@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: What's new in Azure Active Directory application provisioning - Microsoft Entra ID | Microsoft Learn
+description: New and updated documentation for the Azure Active Directory application provisioning.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/app-provisioning/whats-new-docs
+platformId: 6107fa3e-5aa2-3c9d-29c1-5791e87ea3ee
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: jenniferf-skc
-ms.author: jfields
 ms.service: entra-id
 ms.subservice: app-provisioning
-manager: dougeby
-description: New and updated documentation for the Azure Active Directory application provisioning.
-ms.date: 2025-03-04T00:00:00.0000000Z
+manager: arvinh
+ms.date: 2025-03-04T00:00:00Z
 ms.topic: whats-new
-locale: en-us
 document_id: e25bf0ad-05ba-50ab-f088-886fb7e38bc2
 document_version_independent_id: dcb40beb-6397-80e5-4621-0ee3dce3e5de
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/app-provisioning/whats-new-docs.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/app-provisioning/whats-new-docs
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/app-provisioning/whats-new-docs.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: 6107fa3e-5aa2-3c9d-29c1-5791e87ea3ee
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/app-provisioning/whats-new-docs.md
 ---
 
-# What's new in Azure Active Directory application provisioning - Microsoft Entra ID | Microsoft Learn
+# What's new in Azure Active Directory application provisioning - Microsoft Entra ID
 
 Welcome to what's new in Azure Active Directory application provisioning documentation. This article lists new docs that have been added and those that have had significant updates in the last three months. To learn what's new with the provisioning service, see [What's new in Azure Active Directory](../../fundamentals/whats-new).
 

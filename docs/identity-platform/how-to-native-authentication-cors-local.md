@@ -1,46 +1,38 @@
 ---
-layout: Conceptual
 title: Configure a local CORS proxy for Embedded native authentication - Microsoft identity platform | Microsoft Learn
+description: Configure a loopback CORS proxy for Embedded native authentication with a custom-domain upstream and bounded request forwarding.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/how-to-native-authentication-cors-local
+platformId: 7c6cb03b-ac07-bbd5-5e79-366a0cb773dc
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Configure a loopback CORS proxy for Embedded native authentication with a custom-domain upstream and bounded request forwarding.
+manager: adamstoffel
 ms.topic: how-to
 ms.custom: msecd-doc-authoring-1030
-ms.date: 2026-11-13T00:00:00.0000000Z
+ms.date: 2026-11-13T00:00:00Z
 ai-usage: ai-generated
-locale: en-us
 document_id: ea4e1f61-53ba-452d-586d-a0001f319ab5
 document_version_independent_id: ea4e1f61-53ba-452d-586d-a0001f319ab5
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/how-to-native-authentication-cors-local.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/how-to-native-authentication-cors-local
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/how-to-native-authentication-cors-local.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/97159432-14a9-4307-a469-d2f2c75f0e33
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/50565c62-5f6b-4687-be38-323113c72c2e
-platformId: 7c6cb03b-ac07-bbd5-5e79-366a0cb773dc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/how-to-native-authentication-cors-local.md
 ---
 
-# Configure a local CORS proxy for Embedded native authentication - Microsoft identity platform | Microsoft Learn
+# Configure a local CORS proxy for Embedded native authentication - Microsoft identity platform
 
 Configure a local Cross-Origin Resource Sharing (CORS) proxy for direct API or custom-client development. Start with a configured app and your tenant's verified custom authentication domain. The examples adapt the JavaScript sample's proxy files; they don't change how the SDK handles absolute HAL links. Keep the proxy on your development computer.
 

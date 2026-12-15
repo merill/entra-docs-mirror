@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Microsoft Entra ID Governance licensing fundamentals - Microsoft Entra ID Governance | Microsoft Learn
+description: Learn about Microsoft Entra ID Governance license types, prerequisites, feature requirements, trials, and licensing for employees, guests, and agents.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/licensing-fundamentals
+platformId: b7f46b64-ee63-7e22-2d1e-cd57754f7336
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: AlexFilipin
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: Learn about Microsoft Entra ID Governance license types, prerequisites, feature requirements, trials, and licensing for employees, guests, and agents.
+manager: alfilipi
 ms.topic: concept-article
-ms.date: 2026-07-29T00:00:00.0000000Z
+ms.date: 2026-07-29T00:00:00Z
 ms.custom: msecd-doc-authoring-1018
 ai-usage: ai-assisted
-locale: en-us
 document_id: c48d98ed-5170-140d-59cc-344c755311cc
 document_version_independent_id: 0ace47ad-ae37-5b99-0bc0-63f0d05f8ed6
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/licensing-fundamentals.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/licensing-fundamentals
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/licensing-fundamentals.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac4b7417-d4c2-43d4-94bf-f22fa1416b34
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68876bab-7da4-4e70-b295-395b3a255a1f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: b7f46b64-ee63-7e22-2d1e-cd57754f7336
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/licensing-fundamentals.md
 ---
 
-# Microsoft Entra ID Governance licensing fundamentals - Microsoft Entra ID Governance | Microsoft Learn
+# Microsoft Entra ID Governance licensing fundamentals - Microsoft Entra ID Governance
 
 This article discusses Microsoft Entra ID Governance licensing for employees. It's intended for IT decision makers, IT administrators, and IT professionals who are considering Microsoft Entra ID Governance services for their organizations.
 

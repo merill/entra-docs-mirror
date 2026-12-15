@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Estimate Cost Savings for Account Recovery in Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+description: Use the cost savings estimator to compare help desk recovery costs against self-service account recovery in Microsoft Entra ID and project potential savings.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-account-recovery-cost-savings-estimator
+platformId: 0914ebd4-a5e5-b60d-e742-b0e412011835
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tilarso
+ms.author: tilarso
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: Justinha
-ms.author: justinha
 ms.service: entra-id
 ms.subservice: authentication
-manager: dougeby
-description: Use the cost savings estimator to compare help desk recovery costs against self-service account recovery in Microsoft Entra ID and project potential savings.
+manager: tilarso
 ms.topic: how-to
-ms.date: 2026-04-02T00:00:00.0000000Z
+ms.date: 2026-04-02T00:00:00Z
 ms.reviewer: tilarso
 ms.custom: sfi-ga-nochange, sfi-image-nochange, msecd-doc-authoring-1012
-locale: en-us
 document_id: f116c211-85de-90ab-0cef-6fa5263eb997
 document_version_independent_id: f116c211-85de-90ab-0cef-6fa5263eb997
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/authentication/how-to-account-recovery-cost-savings-estimator.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/authentication/how-to-account-recovery-cost-savings-estimator
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/authentication/how-to-account-recovery-cost-savings-estimator.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 0914ebd4-a5e5-b60d-e742-b0e412011835
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/authentication/how-to-account-recovery-cost-savings-estimator.md
 ---
 
-# Estimate Cost Savings for Account Recovery in Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+# Estimate Cost Savings for Account Recovery in Microsoft Entra ID - Microsoft Entra ID
 
 The cost savings estimator helps organizations understand the potential financial and productivity benefits of enabling account recovery in Microsoft Entra ID. This tool compares the cost and time impact of traditional help desk recovery versus self-service recovery, providing an estimate of:
 

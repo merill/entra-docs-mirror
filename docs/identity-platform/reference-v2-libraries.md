@@ -1,45 +1,36 @@
 ---
-layout: Conceptual
 title: Microsoft identity platform authentication libraries - Microsoft identity platform | Microsoft Learn
+description: List of client libraries and middleware compatible with the Microsoft identity platform. Use these libraries to add support for user sign-in (authentication) and protected web API access (authorization) to your applications.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/reference-v2-libraries
+platformId: 071c780b-2396-9657-4566-42b9fd19f0d3
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: List of client libraries and middleware compatible with the Microsoft identity platform. Use these libraries to add support for user sign-in (authentication) and protected web API access (authorization) to your applications.
-manager: pmwongera
-ms.custom: 
-ms.date: 2022-10-28T00:00:00.0000000Z
-ms.reviewer: jmprieur
+manager: adamstoffel
+ms.date: 2022-10-28T00:00:00Z
 ms.topic: reference
-locale: en-us
 document_id: 0b787325-589c-b5f5-f530-7f1fe12e075e
 document_version_independent_id: 6d678569-0ebe-f2ef-ecd7-69cc62b4b7be
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/reference-v2-libraries.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/reference-v2-libraries
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/reference-v2-libraries.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1e31b9be-b6e9-4221-a20b-d1460dbd5dfa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5f286262-a4cb-47f4-92d3-dc24f172492b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8d63a4c4-4889-43b4-a98e-8e50dbfdb083
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90571f66-8410-4272-8117-79ce87fc2dcc
-platformId: 071c780b-2396-9657-4566-42b9fd19f0d3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/reference-v2-libraries.md
 ---
 
-# Microsoft identity platform authentication libraries - Microsoft identity platform | Microsoft Learn
+# Microsoft identity platform authentication libraries - Microsoft identity platform
 
 The following tables show Microsoft Authentication Library support for several application types. They include links to library source code, where to get the package for your app's project, and whether the library supports user sign-in (authentication), access to protected web APIs (authorization), or both.
 

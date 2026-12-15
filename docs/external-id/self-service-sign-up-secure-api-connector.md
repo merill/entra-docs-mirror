@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Secure APIs used as API connectors in Microsoft Entra External ID self-service sign-up user flows - Microsoft Entra External ID | Microsoft Learn
+description: Secure your custom RESTful APIs used as API connectors in self-service sign-up user flows.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/external-id/self-service-sign-up-secure-api-connector
+platformId: 9341e288-7d14-5e18-b4f0-47a5eb76afd4
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://aka.ms/microsoftentraexternalid
-author: csmulligan
-ms.author: cmulligan
 ms.service: entra-external-id
 ms.subservice: external
-manager: dougeby
-description: Secure your custom RESTful APIs used as API connectors in self-service sign-up user flows.
+manager: adamstoffel
 ms.topic: how-to
-ms.date: 2025-04-15T00:00:00.0000000Z
+ms.date: 2025-04-15T00:00:00Z
 ms.collection: M365-identity-device-management
 ms.custom: it-pro, sfi-image-nochange
-locale: en-us
 document_id: 096ff804-707b-962a-93e6-b0671a150ad3
 document_version_independent_id: f4dd45b9-e704-97d1-d3e1-ac3e52c987e1
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/external-id/self-service-sign-up-secure-api-connector.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: external-id/self-service-sign-up-secure-api-connector
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/external-id/self-service-sign-up-secure-api-connector.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c77bc83e-f0b0-4b63-836e-6630e606bf7c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b98eda1f-6af8-444f-bbfb-7f2366948cbc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: 9341e288-7d14-5e18-b4f0-47a5eb76afd4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/external-id/self-service-sign-up-secure-api-connector.md
 ---
 
-# Secure APIs used as API connectors in Microsoft Entra External ID self-service sign-up user flows - Microsoft Entra External ID | Microsoft Learn
+# Secure APIs used as API connectors in Microsoft Entra External ID self-service sign-up user flows - Microsoft Entra External ID
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to workforce tenants.](media/common/applies-to-yes.png) Workforce tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

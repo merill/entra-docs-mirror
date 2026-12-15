@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Add custom approvals to self-service sign-up flows - Microsoft Entra External ID | Microsoft Learn
+description: Add API connectors for custom approval workflows in External ID self-service sign-up
 canonicalUrl: https://learn.microsoft.com/en-us/entra/external-id/self-service-sign-up-add-approvals
+platformId: 77d31a54-8a07-ab25-a1c7-a5f408eb1419
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://aka.ms/microsoftentraexternalid
-author: csmulligan
-ms.author: cmulligan
 ms.service: entra-external-id
 ms.subservice: external
-manager: dougeby
-description: Add API connectors for custom approval workflows in External ID self-service sign-up
+manager: adamstoffel
 ms.topic: how-to
-ms.date: 2025-05-20T00:00:00.0000000Z
+ms.date: 2025-05-20T00:00:00Z
 ms.collection: M365-identity-device-management
 ms.custom: it-pro, sfi-image-nochange
-locale: en-us
 document_id: 37c2b73d-8562-512a-582a-113f4153cf9b
 document_version_independent_id: 8944bf6a-c3ea-814e-92be-6a39ed0193f7
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/external-id/self-service-sign-up-add-approvals.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: external-id/self-service-sign-up-add-approvals
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/external-id/self-service-sign-up-add-approvals.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c77bc83e-f0b0-4b63-836e-6630e606bf7c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b98eda1f-6af8-444f-bbfb-7f2366948cbc
-platformId: 77d31a54-8a07-ab25-a1c7-a5f408eb1419
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/external-id/self-service-sign-up-add-approvals.md
 ---
 
-# Add custom approvals to self-service sign-up flows - Microsoft Entra External ID | Microsoft Learn
+# Add custom approvals to self-service sign-up flows - Microsoft Entra External ID
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to workforce tenants.](media/common/applies-to-yes.png) Workforce tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

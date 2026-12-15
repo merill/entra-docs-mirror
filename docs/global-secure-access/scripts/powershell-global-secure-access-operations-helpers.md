@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: PowerShell sample - Shared helper functions for Microsoft Entra Global Secure Access operations | Microsoft Learn
+description: Use shared helper functions for authentication and alert email in Global Secure Access operations automation scripts.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/scripts/powershell-global-secure-access-operations-helpers
+platformId: 7982cf5f-ea05-262b-45a0-6f6d675dcfa9
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: jayrusso
 ms.service: global-secure-access
-manager: dougeby
-description: Use shared helper functions for authentication and alert email in Global Secure Access operations automation scripts.
+manager: alexpav
 ms.topic: sample
-ms.date: 2026-06-17T00:00:00.0000000Z
+ms.date: 2026-06-17T00:00:00Z
 ms.reviewer: tdetzner
 ai-usage: ai-assisted
-locale: en-us
 document_id: 6ad3013c-21fa-c1ec-77de-38f7e11b2bd4
 document_version_independent_id: 6ad3013c-21fa-c1ec-77de-38f7e11b2bd4
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/scripts/powershell-global-secure-access-operations-helpers.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/scripts/powershell-global-secure-access-operations-helpers
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/scripts/powershell-global-secure-access-operations-helpers.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43093068-2dda-408b-b3fe-dfd705c84f78
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e453d60d-ba7e-43bc-8028-ec38e6b62512
-platformId: 7982cf5f-ea05-262b-45a0-6f6d675dcfa9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/scripts/powershell-global-secure-access-operations-helpers.md
 ---
 
-# PowerShell sample - Shared helper functions for Microsoft Entra Global Secure Access operations | Microsoft Learn
+# PowerShell sample - Shared helper functions for Microsoft Entra Global Secure Access operations
 
 This helper file provides shared authentication and alert email functions used by the Global Secure Access operations automation scripts. Download or copy this helper into the same folder as the scripts that dot-source `_GsaOpsHelpers.ps1`.
 

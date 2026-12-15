@@ -1,43 +1,36 @@
 ---
-layout: Conceptual
 title: Explicit Forward Proxy Session Management Concepts - Global Secure Access | Microsoft Learn
+description: Learn about Explicit Forward Proxy session management concepts.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/concept-explicit-forward-proxy-session-management
+platformId: 0ac98011-5b6e-decf-9b18-ddb325f98b24
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: alexpav
 ms.service: global-secure-access
-manager: dougeby
-description: Learn about Explicit Forward Proxy session management concepts.
+manager: alexpav
 ms.topic: concept-article
-ms.date: 2026-04-06T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-04-06T00:00:00Z
 document_id: e8082aa4-b293-bd19-a3ec-10209c99ad26
 document_version_independent_id: e8082aa4-b293-bd19-a3ec-10209c99ad26
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/concept-explicit-forward-proxy-session-management.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/concept-explicit-forward-proxy-session-management
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/concept-explicit-forward-proxy-session-management.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 0ac98011-5b6e-decf-9b18-ddb325f98b24
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/concept-explicit-forward-proxy-session-management.md
 ---
 
-# Explicit Forward Proxy Session Management Concepts - Global Secure Access | Microsoft Learn
+# Explicit Forward Proxy Session Management Concepts - Global Secure Access
 
 Explicit Forward Proxy uses Microsoft Entra ID authentication and authorization to validate user access before allowing network traffic. This validation method allows for adaptive policies in Microsoft Entra Conditional Access, modern credentials like passkeys, and Continuous Access Evaluation with session revocation. Classic proxy authorization methods, such as basic, digest, NTLM, or Kerberos, aren't supported.
 

@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: Add an application to a user flow - Microsoft Entra External ID | Microsoft Learn
+description: Learn how to add an application to a user flow to associate the application with a sign-up and sign-in user experience. Get guidance for updating the application configuration with application registration and tenant information.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/external-id/customers/how-to-user-flow-add-application
+platformId: 712da614-b807-db59-0f55-3eabfcc12cbd
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://aka.ms/microsoftentraexternalid
-author: csmulligan
-ms.author: cmulligan
 ms.service: entra-external-id
 ms.subservice: external
-manager: dougeby
-description: Learn how to add an application to a user flow to associate the application with a sign-up and sign-in user experience. Get guidance for updating the application configuration with application registration and tenant information.
+manager: adamstoffel
 ms.topic: how-to
-ms.date: 2025-04-14T00:00:00.0000000Z
+ms.date: 2025-04-14T00:00:00Z
 ms.custom: it-pro
-locale: en-us
 document_id: 9234f64f-dde5-c7ce-e976-0ecc7bacee32
 document_version_independent_id: c4571be1-217b-6a4e-54d7-928c2aeaa162
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/external-id/customers/how-to-user-flow-add-application.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: external-id/customers/how-to-user-flow-add-application
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/external-id/customers/how-to-user-flow-add-application.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: 712da614-b807-db59-0f55-3eabfcc12cbd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/external-id/customers/how-to-user-flow-add-application.md
 ---
 
-# Add an application to a user flow - Microsoft Entra External ID | Microsoft Learn
+# Add an application to a user flow - Microsoft Entra External ID
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to external tenants.](../media/common/applies-to-yes.png) External tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

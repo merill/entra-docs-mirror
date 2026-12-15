@@ -1,47 +1,37 @@
 ---
-layout: Conceptual
 title: Single sign-on (MSAL.js) - Microsoft identity platform | Microsoft Learn
+description: Learn about building single sign-on experiences using the Microsoft Authentication Library for JavaScript (MSAL.js).
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/msal-js-sso
+platformId: 43bbc59b-f900-1366-979d-ded2d7b01310
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Learn about building single sign-on experiences using the Microsoft Authentication Library for JavaScript (MSAL.js).
-manager: pmwongera
+manager: adamstoffel
 ms.custom: has-adal-ref
-ms.date: 2023-01-16T00:00:00.0000000Z
-ms.reviewer: 
+ms.date: 2023-01-16T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: 39418791-b741-b97c-f15d-8309f5576bad
 document_version_independent_id: 8801c50e-b3ec-5f3b-d711-68d9f2eea0ee
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/msal-js-sso.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/msal-js-sso
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/msal-js-sso.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5f286262-a4cb-47f4-92d3-dc24f172492b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1e31b9be-b6e9-4221-a20b-d1460dbd5dfa
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90571f66-8410-4272-8117-79ce87fc2dcc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8d63a4c4-4889-43b4-a98e-8e50dbfdb083
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 43bbc59b-f900-1366-979d-ded2d7b01310
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/msal-js-sso.md
 ---
 
-# Single sign-on (MSAL.js) - Microsoft identity platform | Microsoft Learn
+# Single sign-on (MSAL.js) - Microsoft identity platform
 
 Single sign-on (SSO) provides a more seamless experience by reducing the number of times a user is asked for credentials. Users enter their credentials once, and the established session can be reused by other applications on the same device without further prompting.
 

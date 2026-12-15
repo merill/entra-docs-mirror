@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Manage users or devices for an administrative unit with rules for dynamic membership groups - Microsoft Entra ID | Microsoft Learn
+description: Manage users or devices for an administrative unit with rules for dynamic membership groups in Microsoft Entra ID
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/admin-units-members-dynamic
+platformId: 57586552-3bb7-068e-d172-6910debf0fef
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: dkershaw10
+ms.author: dkershaw
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: rolyon
-ms.author: rolyon
 ms.service: entra-id
 ms.subservice: role-based-access-control
-manager: pmwongera
-description: Manage users or devices for an administrative unit with rules for dynamic membership groups in Microsoft Entra ID
+manager: dkershaw
 ms.topic: how-to
-ms.date: 2025-01-03T00:00:00.0000000Z
+ms.date: 2025-01-03T00:00:00Z
 ms.reviewer: anandy
 ms.custom: oldportal, it-pro, has-azure-ad-ps-ref, azure-ad-ref-level-one-done, sfi-image-nochange
-locale: en-us
 document_id: 72bf3d35-e81f-adae-e9ae-c0dfa5dc4848
 document_version_independent_id: 499bd02d-e05c-1ada-1541-efa0075ae205
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/role-based-access-control/admin-units-members-dynamic.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/role-based-access-control/admin-units-members-dynamic
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/role-based-access-control/admin-units-members-dynamic.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 57586552-3bb7-068e-d172-6910debf0fef
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/role-based-access-control/admin-units-members-dynamic.md
 ---
 
-# Manage users or devices for an administrative unit with rules for dynamic membership groups - Microsoft Entra ID | Microsoft Learn
+# Manage users or devices for an administrative unit with rules for dynamic membership groups - Microsoft Entra ID
 
 You can add or remove users or devices for administrative units manually. With dynamic membership groups, you can add or remove users or devices for administrative units dynamically using rules. This article describes how to create administrative units with rules for dynamic membership groups using the Microsoft Entra admin center, PowerShell, or Microsoft Graph API.
 

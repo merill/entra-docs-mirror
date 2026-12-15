@@ -1,56 +1,50 @@
 ---
-layout: Conceptual
 title: 'Microsoft Entra Connect Sync:  Changing the ADSync service account - Microsoft Entra ID | Microsoft Learn'
+description: This topic document describes the encryption key and how to abandon it after the password is changed.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-sync-change-serviceacct-pass
+platformId: 78833619-cb7d-60e7-e62f-403aff3808bd
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: boscoMW
-ms.author: bmutunga
 ms.service: entra-id
-manager: pmwongera
-description: This topic document describes the encryption key and how to abandon it after the password is changed.
+manager: arvinh
 keywords: Azure AD sync service account, password
 ms.assetid: 76b19162-8b16-4960-9e22-bd64e6675ecc
 ms.tgt_pltfrm: na
 ms.topic: how-to
-ms.date: 2025-04-09T00:00:00.0000000Z
+ms.date: 2026-12-10T00:00:00Z
 ms.subservice: hybrid-connect
-ms.custom: sfi-ga-nochange, sfi-image-nochange
-locale: en-us
+ms.custom: sfi-ga-nochange, sfi-image-nochange, msecd-doc-authoring-1033
+ai-usage: ai-assisted
 document_id: 099337ce-2b90-61a9-5a68-6bee3408154d
 document_version_independent_id: e5707bd0-6547-0156-2aab-18c427f06782
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/hybrid/connect/how-to-connect-sync-change-serviceacct-pass.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/hybrid/connect/how-to-connect-sync-change-serviceacct-pass
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/hybrid/connect/how-to-connect-sync-change-serviceacct-pass.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 78833619-cb7d-60e7-e62f-403aff3808bd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/hybrid/connect/how-to-connect-sync-change-serviceacct-pass.md
 ---
 
-# Microsoft Entra Connect Sync:  Changing the ADSync service account - Microsoft Entra ID | Microsoft Learn
+# Microsoft Entra Connect Sync:  Changing the ADSync service account - Microsoft Entra ID
 
-If you change the ADSync service account password, the Synchronization Service doesn't start correctly until you abandon the encryption key and reinitialized the ADSync service account password.
+This article describes how to abandon the encryption key and reinitialize the ADSync service account password for Microsoft Entra Connect build 1.1.443.0 or earlier.
 
 Important
 
-If you use Connect with a build from 2017 March or earlier, then you should not reset the password on the service account since Windows destroys the encryption keys for security reasons. You can't change the account to any other account without reinstalling Microsoft Entra Connect. If you upgrade to a build from 2017 April or later, then it is supported to change the password on the service account, but you can't change the account used.
+**Do not use the procedures in this article with Microsoft Entra Connect Sync builds released in April 2017 or later.** These builds handle encryption key changes automatically when you change the ADSync service account password. Using these procedures with these builds might cause unexpected synchronization behavior.
+
+If you use Microsoft Entra Connect with a build from March 2017 or earlier, don't reset the service account password because Windows destroys the encryption keys for security reasons. You can't change the account to any other account without reinstalling Microsoft Entra Connect. **For builds released in April 2017 or later, including currently supported versions, you can change the service account password, but you can't change the account used.**
 
 Microsoft Entra Connect, as part of the Synchronization Services uses an encryption key to store the passwords of the AD DS Connector account and ADSync service account. These accounts are encrypted before they're stored in the database.
 

@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Acquire tokens to call a web API using a daemon application - Microsoft identity platform | Microsoft Learn
+description: Learn how to build a daemon app that calls web APIs (acquiring tokens)
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/scenario-daemon-acquire-token
+platformId: b4c6478b-e630-42d8-eab5-6a769d6c0f51
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Learn how to build a daemon app that calls web APIs (acquiring tokens)
-ms.date: 2026-06-15T00:00:00.0000000Z
-ms.reviewer: jmprieur
+manager: adamstoffel
+ms.date: 2026-06-15T00:00:00Z
 ms.subservice: workforce
 ms.topic: how-to
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1013
-locale: en-us
 document_id: 5b2f8fc6-8048-42e9-803f-6b5f307664c9
 document_version_independent_id: 0744fa48-8797-e4fb-5ed9-6395adfc7656
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/scenario-daemon-acquire-token.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/scenario-daemon-acquire-token
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/scenario-daemon-acquire-token.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7696cda6-0510-47f6-8302-71bb5d2e28cf
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5f286262-a4cb-47f4-92d3-dc24f172492b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1e31b9be-b6e9-4221-a20b-d1460dbd5dfa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/69c76c32-967e-4c65-b89a-74cc527db725
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90571f66-8410-4272-8117-79ce87fc2dcc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8d63a4c4-4889-43b4-a98e-8e50dbfdb083
-platformId: b4c6478b-e630-42d8-eab5-6a769d6c0f51
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/scenario-daemon-acquire-token.md
 ---
 
-# Acquire tokens to call a web API using a daemon application - Microsoft identity platform | Microsoft Learn
+# Acquire tokens to call a web API using a daemon application - Microsoft identity platform
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to workforce tenants.](../external-id/media/common/applies-to-yes.png) Workforce tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

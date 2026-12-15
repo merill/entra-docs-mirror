@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: How to find your tenant ID - Microsoft Entra | Microsoft Learn
+description: Instructions about how to find your Microsoft Entra tenant ID for an existing Azure subscription.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/fundamentals/how-to-find-tenant
+platformId: 0923294f-2d2e-d604-adcf-43c36e27fc69
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: Priyankatyagi1705
+ms.author: ptyagi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: kenwith
 ms.service: entra
 ms.subservice: fundamentals
-manager: dougeby
-description: Instructions about how to find your Microsoft Entra tenant ID for an existing Azure subscription.
+manager: ptyagi
 ms.topic: how-to
-ms.date: 2025-01-14T00:00:00.0000000Z
+ms.date: 2025-01-14T00:00:00Z
 ms.reviewer: jeffsta
 ms.custom: it-pro, ge-structured-content-pilot, sfi-image-nochange
-locale: en-us
 document_id: 4a2c79bd-0887-2f50-f67e-57e580b0b5f9
 document_version_independent_id: 2d054a79-8ff1-dbe4-51da-6e99db97457b
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/fundamentals/how-to-find-tenant.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 interactive_type: azurepowershell,azurecli
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: fundamentals/how-to-find-tenant
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/fundamentals/how-to-find-tenant.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 0923294f-2d2e-d604-adcf-43c36e27fc69
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/fundamentals/how-to-find-tenant.md
 ---
 
-# How to find your tenant ID - Microsoft Entra | Microsoft Learn
+# How to find your tenant ID - Microsoft Entra
 
 ## Overview
 

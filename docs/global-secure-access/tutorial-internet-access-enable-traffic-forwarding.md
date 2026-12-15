@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: 'Tutorial: Enable Internet Access Traffic Forwarding - Global Secure Access | Microsoft Learn'
+description: Learn how to enable the Internet Access traffic forwarding profile in Microsoft Entra and verify the configuration.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/tutorial-internet-access-enable-traffic-forwarding
+platformId: 0c5ddb80-bc45-11aa-c311-411bb75aa88d
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: jayrusso
 ms.service: global-secure-access
-manager: dougeby
-description: Learn how to enable the Internet Access traffic forwarding profile in Microsoft Entra and verify the configuration.
+manager: alexpav
 ms.topic: tutorial
-ms.date: 2026-03-07T00:00:00.0000000Z
+ms.date: 2026-03-07T00:00:00Z
 ms.subservice: entra-internet-access
 ms.reviewer: jebley
 ai-usage: ai-assisted
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 8562e099-13a2-ed18-a0fe-876db78ca4ae
 document_version_independent_id: 8562e099-13a2-ed18-a0fe-876db78ca4ae
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/tutorial-internet-access-enable-traffic-forwarding.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/tutorial-internet-access-enable-traffic-forwarding
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/tutorial-internet-access-enable-traffic-forwarding.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/05a837ba-792f-460a-9e68-3842c0ffd1c0
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6640a16a-1cc5-458f-8945-86702f70af60
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 0c5ddb80-bc45-11aa-c311-411bb75aa88d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/tutorial-internet-access-enable-traffic-forwarding.md
 ---
 
-# Tutorial: Enable Internet Access Traffic Forwarding - Global Secure Access | Microsoft Learn
+# Tutorial: Enable Internet Access Traffic Forwarding - Global Secure Access
 
 The Microsoft Entra Internet Access traffic forwarding profile routes internet traffic through the Global Secure Access (GSA) client. Enabling this traffic forwarding profile allows workers to connect to the internet in a controlled and secure way. Internet Access allows organizations to discover and monitor all internet sites accessed by your users. As an administrator, you can control access to these internet sites through various policies like web content filtering policies, file scan policies, and more.
 

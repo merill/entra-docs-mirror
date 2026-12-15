@@ -1,46 +1,36 @@
 ---
-layout: Conceptual
 title: How to use Continuous Access Evaluation enabled APIs in your applications - Microsoft identity platform | Microsoft Learn
+description: Increase app security and resilience by adding support for Continuous Access Evaluation, enabling long-lived access tokens that can be revoked based on critical events and policy evaluation.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/app-resilience-continuous-access-evaluation
+platformId: ed686250-8d1f-608c-179f-45c0b7f74ff4
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Increase app security and resilience by adding support for Continuous Access Evaluation, enabling long-lived access tokens that can be revoked based on critical events and policy evaluation.
-manager: pmwongera
-ms.date: 2024-11-18T00:00:00.0000000Z
-ms.reviewer: 
+manager: adamstoffel
+ms.date: 2024-11-18T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: 1d78483b-a066-34be-4f8d-1fd5b3e43956
 document_version_independent_id: 9a6e83a8-c3ce-1e58-5955-5bae95228c42
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/app-resilience-continuous-access-evaluation.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/app-resilience-continuous-access-evaluation
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/app-resilience-continuous-access-evaluation.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5f286262-a4cb-47f4-92d3-dc24f172492b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1e31b9be-b6e9-4221-a20b-d1460dbd5dfa
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90571f66-8410-4272-8117-79ce87fc2dcc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8d63a4c4-4889-43b4-a98e-8e50dbfdb083
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: ed686250-8d1f-608c-179f-45c0b7f74ff4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/app-resilience-continuous-access-evaluation.md
 ---
 
-# How to use Continuous Access Evaluation enabled APIs in your applications - Microsoft identity platform | Microsoft Learn
+# How to use Continuous Access Evaluation enabled APIs in your applications - Microsoft identity platform
 
 [Continuous Access Evaluation (CAE)](../identity/conditional-access/concept-continuous-access-evaluation) is a Microsoft Entra feature that allows access tokens to be revoked based on [critical events](../identity/conditional-access/concept-continuous-access-evaluation#critical-event-evaluation) and [policy evaluation](../identity/conditional-access/concept-continuous-access-evaluation#conditional-access-policy-evaluation), rather than relying on token expiry based on lifetime.
 

@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Microsoft Entra External ID deployment guide for authentication and access control architecture - Microsoft Entra | Microsoft Learn
+description: Learn about authentication protocol endpoints, extension design, event handler details, and more in Microsoft Entra External ID.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/architecture/deployment-external-authentication-access-control
+platformId: 16f8fd91-1f6e-760d-fa7c-566724af49fb
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: janicericketts
-ms.author: jricketts
 ms.service: entra-external-id
-manager: martinco
-description: Learn about authentication protocol endpoints, extension design, event handler details, and more in Microsoft Entra External ID.
+manager: adamstoffel
 ms.topic: concept-article
-ms.date: 2025-05-22T00:00:00.0000000Z
+ms.date: 2025-05-22T00:00:00Z
 ms.reviewer: gasinh
-locale: en-us
 document_id: 64af8f28-3175-6430-75d9-fbe2e7329286
 document_version_independent_id: 64af8f28-3175-6430-75d9-fbe2e7329286
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/architecture/deployment-external-authentication-access-control.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: architecture/deployment-external-authentication-access-control
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/architecture/deployment-external-authentication-access-control.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c77bc83e-f0b0-4b63-836e-6630e606bf7c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b98eda1f-6af8-444f-bbfb-7f2366948cbc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 16f8fd91-1f6e-760d-fa7c-566724af49fb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/architecture/deployment-external-authentication-access-control.md
 ---
 
-# Microsoft Entra External ID deployment guide for authentication and access control architecture - Microsoft Entra | Microsoft Learn
+# Microsoft Entra External ID deployment guide for authentication and access control architecture - Microsoft Entra
 
 Authentication helps verify identity, and access control is a process of authorizing users and groups to access resources.
 

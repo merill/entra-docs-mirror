@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: 'Tutorial: Observe and enforce a built-in Microsoft Entra resource policy (preview) - Microsoft Entra ID Governance | Microsoft Learn'
+description: Continue from the resource policy quickstart to observe real requests, inspect audit events, enforce a policy, verify recovery, and clean up.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/tenant-governance/resource-policy-tutorial-portal
+platformId: 5ce38ebd-ae7f-6276-3e9a-87328a03b63e
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: AlexFilipin
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: Continue from the resource policy quickstart to observe real requests, inspect audit events, enforce a policy, verify recovery, and clean up.
+manager: alfilipi
 ms.topic: tutorial
-ms.date: 2026-11-12T00:00:00.0000000Z
+ms.date: 2026-11-12T00:00:00Z
 ms.custom: msecd-doc-authoring-1030
 ai-usage: ai-generated
-locale: en-us
 document_id: 73fd1564-a58f-768d-79d8-19ce8c96bc4f
 document_version_independent_id: 73fd1564-a58f-768d-79d8-19ce8c96bc4f
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/tenant-governance/resource-policy-tutorial-portal.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/tenant-governance/resource-policy-tutorial-portal
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/tenant-governance/resource-policy-tutorial-portal.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 5ce38ebd-ae7f-6276-3e9a-87328a03b63e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/tenant-governance/resource-policy-tutorial-portal.md
 ---
 
-# Tutorial: Observe and enforce a built-in Microsoft Entra resource policy (preview) - Microsoft Entra ID Governance | Microsoft Learn
+# Tutorial: Observe and enforce a built-in Microsoft Entra resource policy (preview) - Microsoft Entra ID Governance
 
 Continue from [Quickstart: Assign and test a built-in resource policy](resource-policy-quickstart-portal) to see how the same assignment affects real Microsoft Graph requests. Use the [Microsoft Entra admin center](https://entra.microsoft.com/) to manage the assignment and [Microsoft Graph Explorer](https://developer.microsoft.com/graph/graph-explorer) to create test applications and investigate evaluation audit events.
 

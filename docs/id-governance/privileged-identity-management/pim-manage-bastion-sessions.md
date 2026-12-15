@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Monitor and disconnect Azure Bastion sessions in PIM - Microsoft Entra ID Governance | Microsoft Learn
+description: Learn how to find active Azure Bastion sessions in Microsoft Entra Privileged Identity Management and disconnect a selected session.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/pim-manage-bastion-sessions
+platformId: beddb504-b76c-943d-2f09-442410e29d22
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tamimsangrar
+ms.author: tamimsangrar
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: tamimsangrar
-ms.author: tamimsangrar
 ms.service: entra-id-governance
 ms.subservice: privileged-identity-management
-manager: dougeby
-description: Learn how to find active Azure Bastion sessions in Microsoft Entra Privileged Identity Management and disconnect a selected session.
+manager: tamimsangrar
 ms.topic: how-to
-ms.date: 2026-11-17T00:00:00.0000000Z
+ms.date: 2026-11-17T00:00:00Z
 ms.custom: msecd-doc-authoring-1032
 ai-usage: ai-generated
-locale: en-us
 document_id: c61bd4c5-8cd3-1513-a14a-b2b6ca7558a8
 document_version_independent_id: c61bd4c5-8cd3-1513-a14a-b2b6ca7558a8
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/privileged-identity-management/pim-manage-bastion-sessions.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/privileged-identity-management/pim-manage-bastion-sessions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/privileged-identity-management/pim-manage-bastion-sessions.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7c01134-b8f3-438c-822d-13471e513908
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac4b7417-d4c2-43d4-94bf-f22fa1416b34
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/82fff6b2-939d-4e9a-8f9c-d1c41a59749b
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68876bab-7da4-4e70-b295-395b3a255a1f
-platformId: beddb504-b76c-943d-2f09-442410e29d22
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/privileged-identity-management/pim-manage-bastion-sessions.md
 ---
 
-# Monitor and disconnect Azure Bastion sessions in PIM - Microsoft Entra ID Governance | Microsoft Learn
+# Monitor and disconnect Azure Bastion sessions in PIM - Microsoft Entra ID Governance
 
 Use Microsoft Entra Privileged Identity Management (PIM) to find active Azure Bastion sessions in an Azure subscription or resource group and disconnect a selected session.
 

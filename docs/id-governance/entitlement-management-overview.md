@@ -1,44 +1,38 @@
 ---
-layout: Conceptual
 title: What is entitlement management? - Microsoft Entra ID Governance | Microsoft Learn
+description: Get an overview of entitlement management and how you can use it to manage access to groups, applications, and SharePoint Online sites for internal and external identities.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-overview
+platformId: 28dcf3fe-83a5-a344-6b3d-6332bb86f12b
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: markwahl-msft
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: Get an overview of entitlement management and how you can use it to manage access to groups, applications, and SharePoint Online sites for internal and external identities.
-editor: markwahl-msft
+manager: alfilipi
 ms.subservice: entitlement-management
 ms.topic: reference
-ms.date: 2024-11-25T00:00:00.0000000Z
+ms.date: 2024-11-25T00:00:00Z
 ms.reviewer: markwahl-msft
-locale: en-us
 document_id: 06201faf-0037-3647-4e91-bb0af80d4812
 document_version_independent_id: 1b397d76-ecfe-046e-a4c4-0fe5293bceb3
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/entitlement-management-overview.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/entitlement-management-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/entitlement-management-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 28dcf3fe-83a5-a344-6b3d-6332bb86f12b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/entitlement-management-overview.md
 ---
 
-# What is entitlement management? - Microsoft Entra ID Governance | Microsoft Learn
+# What is entitlement management? - Microsoft Entra ID Governance
 
 Entitlement management is an [identity governance](identity-governance-overview) feature that enables organizations to manage identity and access lifecycle at scale, by automating access request workflows, access assignments, reviews, and expiration.
 
@@ -92,6 +86,7 @@ Here are the types of resources you can manage identities' access to, with entit
 - Membership of SharePoint Online sites
 - API permissions, for agents with agent IDs or service principals, as part of Microsoft Entra Agent ID
 - SAP IAG business roles and other access rights, in preview
+- [Snowflake account, database, and application roles](entitlement-management-snowflake-configure), in preview
 
 You can also control access to other resources that rely upon Microsoft Entra security groups or Microsoft 365 Groups. For example:
 

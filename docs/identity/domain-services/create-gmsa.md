@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: Group managed service accounts for Microsoft Entra Domain Services - Microsoft Entra ID | Microsoft Learn
+description: Learn how to create a group managed service account (gMSA) for use with Microsoft Entra Domain Services managed domains
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/domain-services/create-gmsa
+platformId: a7f34473-a318-042b-f10f-be8b34c207df
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: BenMannMicrosoft2
+ms.author: benmann
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: Justinha
-ms.author: justinha
 ms.service: entra-id
 ms.subservice: domain-services
-manager: dougeby
-description: Learn how to create a group managed service account (gMSA) for use with Microsoft Entra Domain Services managed domains
+manager: benmann
 ms.assetid: e6faeddd-ef9e-4e23-84d6-c9b3f7d16567
 ms.topic: how-to
-ms.date: 2025-01-21T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-01-21T00:00:00Z
 document_id: 9b3cd030-2a38-998d-f8a2-b2d782d7306f
 document_version_independent_id: dade74df-5e2c-b5ce-cacc-75852a62e7e7
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/domain-services/create-gmsa.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/domain-services/create-gmsa
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/domain-services/create-gmsa.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: a7f34473-a318-042b-f10f-be8b34c207df
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/domain-services/create-gmsa.md
 ---
 
-# Group managed service accounts for Microsoft Entra Domain Services - Microsoft Entra ID | Microsoft Learn
+# Group managed service accounts for Microsoft Entra Domain Services - Microsoft Entra ID
 
 Applications and services often need an identity to authenticate themselves with other resources. For example, a web service may need to authenticate with a database service. If an application or service has multiple instances, such as a web server farm, manually creating and configuring the identities for those resources gets time consuming.
 

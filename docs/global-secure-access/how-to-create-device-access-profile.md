@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Create a Device Access profile - Microsoft Entra Private Access - Global Secure Access | Microsoft Learn
+description: Learn how to create a Device Access profile for Microsoft Entra Private Access so Windows devices can reach private resources before users sign in.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-create-device-access-profile
+platformId: 7e011af3-8e67-f0c9-9eea-9b9a740e7a0c
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: johanogh
+ms.author: johano
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: johanogh
-ms.author: johano
 ms.service: global-secure-access
-manager: dougeby
-description: Learn how to create a Device Access profile for Microsoft Entra Private Access so Windows devices can reach private resources before users sign in.
+manager: alexpav
 ms.subservice: entra-private-access
 ms.topic: how-to
-ms.date: 2026-11-16T00:00:00.0000000Z
+ms.date: 2026-11-16T00:00:00Z
 ms.custom: msecd-doc-authoring-1032
 ai-usage: ai-generated
-locale: en-us
 document_id: 843c7e11-fc29-de32-5975-1d13706acbe6
 document_version_independent_id: 843c7e11-fc29-de32-5975-1d13706acbe6
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/how-to-create-device-access-profile.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/how-to-create-device-access-profile
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/how-to-create-device-access-profile.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 7e011af3-8e67-f0c9-9eea-9b9a740e7a0c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/how-to-create-device-access-profile.md
 ---
 
-# Create a Device Access profile - Microsoft Entra Private Access - Global Secure Access | Microsoft Learn
+# Create a Device Access profile - Microsoft Entra Private Access - Global Secure Access
 
 Create a Device Access traffic forwarding profile for Microsoft Entra Private Access in Microsoft Global Secure Access. Windows devices use the profile to connect to private resources before a user signs in.
 

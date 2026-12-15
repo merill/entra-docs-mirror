@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Use partner driven integrations to provision accounts into all your applications - Microsoft Entra ID | Microsoft Learn
+description: Use partner driven integrations to provision accounts into all your applications.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/app-provisioning/partner-driven-integrations
+platformId: 20508ca0-9c35-018d-6529-4603ae1a8b8b
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: jenniferf-skc
-ms.author: jfields
 ms.service: entra-id
 ms.subservice: app-provisioning
-manager: dougeby
-description: Use partner driven integrations to provision accounts into all your applications.
+manager: arvinh
 ms.topic: overview
-ms.date: 2025-07-24T00:00:00.0000000Z
+ms.date: 2025-07-24T00:00:00Z
 ms.collection: M365-identity-device-management
-locale: en-us
 document_id: 64da82a5-4e5b-28d4-d872-1b196a3394a7
 document_version_independent_id: 721042bb-961d-d30a-c54c-4d208bfb046f
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/app-provisioning/partner-driven-integrations.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/app-provisioning/partner-driven-integrations
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/app-provisioning/partner-driven-integrations.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 20508ca0-9c35-018d-6529-4603ae1a8b8b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/app-provisioning/partner-driven-integrations.md
 ---
 
-# Use partner driven integrations to provision accounts into all your applications - Microsoft Entra ID | Microsoft Learn
+# Use partner driven integrations to provision accounts into all your applications - Microsoft Entra ID
 
 The Microsoft Entra provisioning service allows you to provision users and groups into both [SaaS](user-provisioning) and [on-premises](on-premises-scim-provisioning) applications. There are four integration paths:
 

@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Manual configuration for Microsoft Entra hybrid join - Microsoft Entra ID | Microsoft Learn
+description: Learn how to manually configure Microsoft Entra hybrid join devices.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/devices/hybrid-join-manual
+platformId: 1693ae70-62e5-eeeb-e873-6e151ff52b23
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: mipetriu
+ms.author: mipetriu
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id
 ms.subservice: devices
-manager: dougeby
-description: Learn how to manually configure Microsoft Entra hybrid join devices.
+manager: mipetriu
 ms.custom: has-azure-ad-ps-ref
 ms.topic: how-to
-ms.date: 2025-06-27T00:00:00.0000000Z
+ms.date: 2025-06-27T00:00:00Z
 ms.reviewer: sandeo
-locale: en-us
 document_id: 8c829209-9559-6ae3-b57a-8c2f109b4ab7
 document_version_independent_id: 89269c6f-76d7-5d9d-0f81-56683941054d
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/devices/hybrid-join-manual.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/devices/hybrid-join-manual
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/devices/hybrid-join-manual.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: 1693ae70-62e5-eeeb-e873-6e151ff52b23
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/devices/hybrid-join-manual.md
 ---
 
-# Manual configuration for Microsoft Entra hybrid join - Microsoft Entra ID | Microsoft Learn
+# Manual configuration for Microsoft Entra hybrid join - Microsoft Entra ID
 
 If using Microsoft Entra Connect is an option for you, see the guidance in [Configure Microsoft Entra hybrid join](how-to-hybrid-join). Using the automation in Microsoft Entra Connect, significantly simplifies the configuration of Microsoft Entra hybrid join.
 

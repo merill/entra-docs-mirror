@@ -1,46 +1,36 @@
 ---
-layout: Conceptual
 title: Call an API in a Node.js web application - Microsoft identity platform | Microsoft Learn
+description: Learn how to call a protected API in your Node.js web application using access tokens from Microsoft Entra External ID.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/how-to-web-app-node-sign-in-call-api-call-api
+platformId: acbd4ae1-31f0-dcc6-e452-69d3f99bb2f0
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Learn how to call a protected API in your Node.js web application using access tokens from Microsoft Entra External ID.
-manager: dougeby
+manager: adamstoffel
 ms.topic: how-to
-ms.date: 2025-03-16T00:00:00.0000000Z
-ms.custom: 
-locale: en-us
+ms.date: 2025-03-16T00:00:00Z
 document_id: 00975c4d-1c7f-edcd-7631-26fecd1da863
 document_version_independent_id: 00975c4d-1c7f-edcd-7631-26fecd1da863
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/how-to-web-app-node-sign-in-call-api-call-api.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/how-to-web-app-node-sign-in-call-api-call-api
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/how-to-web-app-node-sign-in-call-api-call-api.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7ebba99b-05c3-4387-8883-f7bbf6632cb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-- https://authoring-docs-microsoft.poolparty.biz/devrel/006ab567-b18c-4cf1-9a25-c24daa46ede1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-platformId: acbd4ae1-31f0-dcc6-e452-69d3f99bb2f0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/how-to-web-app-node-sign-in-call-api-call-api.md
 ---
 
-# Call an API in a Node.js web application - Microsoft identity platform | Microsoft Learn
+# Call an API in a Node.js web application - Microsoft identity platform
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to external tenants.](../external-id/media/common/applies-to-yes.png) External tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

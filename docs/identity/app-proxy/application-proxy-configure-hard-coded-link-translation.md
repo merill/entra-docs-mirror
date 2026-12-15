@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Translate links and URLs for Microsoft Entra application proxy - Microsoft Entra ID | Microsoft Learn
+description: Translate hard-coded internal URLs in on-premises applications published through Microsoft Entra application proxy. Covers Edge integration, browser extensions, and link translation settings.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/app-proxy/application-proxy-configure-hard-coded-link-translation
+platformId: 44e114b2-ae6d-9e8f-1027-f79eb6f9af60
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: KaTabish
+ms.author: katabish
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: kenwith
-ms.author: kenwith
 ms.service: entra-id
 ms.subservice: app-proxy
-manager: dougeby
-description: Translate hard-coded internal URLs in on-premises applications published through Microsoft Entra application proxy. Covers Edge integration, browser extensions, and link translation settings.
+manager: katabish
 ms.topic: how-to
-ms.date: 2026-03-25T00:00:00.0000000Z
+ms.date: 2026-03-25T00:00:00Z
 ms.reviewer: KaTabish
 ai-usage: ai-assisted
-locale: en-us
 document_id: ac477036-6a9b-d53a-f97a-ae6ab04aa08e
 document_version_independent_id: 40652157-0c0a-24e7-5e16-ae7349a9f7de
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/app-proxy/application-proxy-configure-hard-coded-link-translation.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/app-proxy/application-proxy-configure-hard-coded-link-translation
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/app-proxy/application-proxy-configure-hard-coded-link-translation.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5287f575-02f0-405f-92b7-800456526b0c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/06e86142-34c2-4b94-ab9c-9477c21f7152
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 44e114b2-ae6d-9e8f-1027-f79eb6f9af60
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/app-proxy/application-proxy-configure-hard-coded-link-translation.md
 ---
 
-# Translate links and URLs for Microsoft Entra application proxy - Microsoft Entra ID | Microsoft Learn
+# Translate links and URLs for Microsoft Entra application proxy - Microsoft Entra ID
 
 ## Overview
 

@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Configure Cloudflare WAF with Microsoft Entra External ID - Microsoft Entra External ID | Microsoft Learn
+description: Learn how to configure Cloudflare Web Application Firewall (WAF) to protect against attacks.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/external-id/customers/how-to-configure-waf-integration
+platformId: 7b4a525c-279f-12bf-3725-859c671fc745
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://aka.ms/microsoftentraexternalid
-author: csmulligan
-ms.author: cmulligan
 ms.service: entra-external-id
 ms.subservice: external
-manager: dougeby
-description: Learn how to configure Cloudflare Web Application Firewall (WAF) to protect against attacks.
+manager: adamstoffel
 ms.topic: how-to
-ms.date: 2025-11-04T00:00:00.0000000Z
+ms.date: 2025-11-04T00:00:00Z
 ms.custom: it-pro
-locale: en-us
 document_id: 7aadf7e0-ce7d-aa46-1818-524306226500
 document_version_independent_id: 7aadf7e0-ce7d-aa46-1818-524306226500
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/external-id/customers/how-to-configure-waf-integration.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: external-id/customers/how-to-configure-waf-integration
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/external-id/customers/how-to-configure-waf-integration.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e8fdebed-2921-4997-a75a-fa863723a535
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b5e53e15-0a76-4936-b270-8b2badca62ac
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c77bc83e-f0b0-4b63-836e-6630e606bf7c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf1e63a8-325f-42be-b60c-d84a95a42b1f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6908a4c7-0b59-4f8b-a00e-59c83ae0a04a
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b98eda1f-6af8-444f-bbfb-7f2366948cbc
-platformId: 7b4a525c-279f-12bf-3725-859c671fc745
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/external-id/customers/how-to-configure-waf-integration.md
 ---
 
-# Configure Cloudflare WAF with Microsoft Entra External ID - Microsoft Entra External ID | Microsoft Learn
+# Configure Cloudflare WAF with Microsoft Entra External ID - Microsoft Entra External ID
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to external tenants.](../media/common/applies-to-yes.png) External tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

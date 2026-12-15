@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: Microsoft Entra Agent ID default inactivity policy - Microsoft Entra ID Governance | Microsoft Learn
+description: Configure the default Microsoft Entra Agent ID inactivity policy to disable inactive agent identities automatically
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/agent-default-inactivity-policy
+platformId: 36819af4-dc90-2534-2a43-47169bce41fb
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: jawoods
+ms.author: jawoods
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: jawoods
-ms.author: jawoods
 ms.service: entra-id-governance
-manager: dougeby
-description: Configure the default Microsoft Entra Agent ID inactivity policy to disable inactive agent identities automatically
+manager: alfilipi
 ms.topic: how-to
-ms.date: 2026-10-13T00:00:00.0000000Z
+ms.date: 2026-10-13T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: cc89c21d-cc3b-ff53-47bd-ac68e0288157
 document_version_independent_id: cc89c21d-cc3b-ff53-47bd-ac68e0288157
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/agent-default-inactivity-policy.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/agent-default-inactivity-policy
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/agent-default-inactivity-policy.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac4b7417-d4c2-43d4-94bf-f22fa1416b34
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68876bab-7da4-4e70-b295-395b3a255a1f
-platformId: 36819af4-dc90-2534-2a43-47169bce41fb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/agent-default-inactivity-policy.md
 ---
 
-# Microsoft Entra Agent ID default inactivity policy - Microsoft Entra ID Governance | Microsoft Learn
+# Microsoft Entra Agent ID default inactivity policy - Microsoft Entra ID Governance
 
 To ensure the security and manageability of agent identities for Microsoft customers, Microsoft Entra Agent ID provides a default inactivity policy to all tenants. This policy identifies inactive agent identities, notifies relevant users, and then proceeds to disable the identity if no new activity is detected. Organizations can use this default policy to clean up inactive agent identities regardless of their licensing status.
 

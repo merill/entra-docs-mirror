@@ -1,47 +1,36 @@
 ---
-layout: Conceptual
 title: Authentication vs. authorization - Microsoft identity platform | Microsoft Learn
+description: Understand the fundamentals of authentication, authorization, and how the Microsoft identity platform simplifies these processes for developers.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/authentication-vs-authorization
+platformId: e61a0f51-7e17-cefa-ab77-8d62737dc021
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Understand the fundamentals of authentication, authorization, and how the Microsoft identity platform simplifies these processes for developers.
-manager: pmwongera
-ms.custom: 
-ms.date: 2025-03-21T00:00:00.0000000Z
-ms.reviewer: jmprieur, sureshja, ludwignick
+manager: adamstoffel
+ms.date: 2025-03-21T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: 6d1a08b2-74d4-6350-70c5-6661ef4f7ad1
 document_version_independent_id: 52059965-3709-2520-0ed0-82c22648fea2
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/authentication-vs-authorization.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/authentication-vs-authorization
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/authentication-vs-authorization.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7ebba99b-05c3-4387-8883-f7bbf6632cb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/006ab567-b18c-4cf1-9a25-c24daa46ede1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: e61a0f51-7e17-cefa-ab77-8d62737dc021
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/authentication-vs-authorization.md
 ---
 
-# Authentication vs. authorization - Microsoft identity platform | Microsoft Learn
+# Authentication vs. authorization - Microsoft identity platform
 
 This article defines authentication and authorization. It also briefly covers multifactor authentication and how you can use the Microsoft identity platform to authenticate and authorize users in your web apps, web APIs, or apps that call protected web APIs. If you see a term you aren't familiar with, try our [glossary](developer-glossary) or our [Microsoft identity platform videos](identity-videos), which cover basic concepts.
 

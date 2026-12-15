@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Microsoft identity platform OIDC extensibility reference - Microsoft identity platform | Microsoft Learn
+description: Map each Microsoft identity platform OpenID Connect (OIDC) extensibility surface to the configuration article and the Microsoft Graph API resource that programs it.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/reference-oidc-extensibility
+platformId: a78cdb4e-3b5e-40b7-9492-1dab266074fc
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Map each Microsoft identity platform OpenID Connect (OIDC) extensibility surface to the configuration article and the Microsoft Graph API resource that programs it.
+manager: adamstoffel
 ms.topic: reference
-ms.date: 2026-06-23T00:00:00.0000000Z
-ms.reviewer: jmprieur, ludwignick
+ms.date: 2026-06-23T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 79e79541-942f-e20e-58a3-3ded169246fc
 document_version_independent_id: 79e79541-942f-e20e-58a3-3ded169246fc
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/reference-oidc-extensibility.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/reference-oidc-extensibility
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/reference-oidc-extensibility.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/062d60c9-ee0f-402e-a046-b4e67c3572d6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/17d3b3f6-a66e-4c69-9774-14a73c38e669
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-platformId: a78cdb4e-3b5e-40b7-9492-1dab266074fc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/reference-oidc-extensibility.md
 ---
 
-# Microsoft identity platform OIDC extensibility reference - Microsoft identity platform | Microsoft Learn
+# Microsoft identity platform OIDC extensibility reference - Microsoft identity platform
 
 Use this reference to find every supported way to extend Microsoft identity platform OpenID Connect (OIDC) behavior. Each row links to the concept or how-to article in this repo and to the Microsoft Graph API resource that programs the surface.
 

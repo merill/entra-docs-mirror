@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Supported objects and recoverable properties in Microsoft Entra Backup and Recovery - Microsoft Entra | Microsoft Learn
+description: Learn which Microsoft Entra Backup and Recovery object types and properties are supported, and understand current limitations
 canonicalUrl: https://learn.microsoft.com/en-us/entra/backup/scope-supported-objects-limitations
+platformId: 5eee9076-9979-44f5-d1ac-c66f277d724d
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tafra00
+ms.author: tazkiaafra
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: kenwith
 ms.service: entra-id
-manager: dougeby
-description: Learn which Microsoft Entra Backup and Recovery object types and properties are supported, and understand current limitations
-ms.date: 2026-10-19T00:00:00.0000000Z
+manager: tazkiaafra
+ms.date: 2026-10-19T00:00:00Z
 ms.topic: concept-article
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1026
-locale: en-us
 document_id: 53650426-7228-3f39-090d-bed28b5db101
 document_version_independent_id: 53650426-7228-3f39-090d-bed28b5db101
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/backup/scope-supported-objects-limitations.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: backup/scope-supported-objects-limitations
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/backup/scope-supported-objects-limitations.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aebdc4a3-c54b-4eea-94e3-663d5e166f57
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1baec8e6-ab38-4b56-bb59-f6282d94f311
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-platformId: 5eee9076-9979-44f5-d1ac-c66f277d724d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/backup/scope-supported-objects-limitations.md
 ---
 
-# Supported objects and recoverable properties in Microsoft Entra Backup and Recovery - Microsoft Entra | Microsoft Learn
+# Supported objects and recoverable properties in Microsoft Entra Backup and Recovery - Microsoft Entra
 
 Microsoft Entra Backup and Recovery supports recovery for a defined set of tenant object types and selected properties on those objects.
 

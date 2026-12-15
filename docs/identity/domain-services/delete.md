@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: Delete Microsoft Entra Domain Services - Microsoft Entra ID | Microsoft Learn
+description: Learn how to disable, or delete, a Microsoft Entra Domain Services managed domain
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/domain-services/delete
+platformId: dcd51012-2ed8-78f1-2fa3-ea5dbb94c907
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: BenMannMicrosoft2
+ms.author: benmann
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: Justinha
-ms.author: justinha
 ms.service: entra-id
 ms.subservice: domain-services
-manager: dougeby
-description: Learn how to disable, or delete, a Microsoft Entra Domain Services managed domain
+manager: benmann
 ms.assetid: 89e407e1-e1e0-49d1-8b89-de11484eee46
 ms.topic: how-to
-ms.date: 2025-01-21T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-01-21T00:00:00Z
 document_id: 606df97c-361d-97d3-1195-a55243a3bd61
 document_version_independent_id: 606df97c-361d-97d3-1195-a55243a3bd61
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/domain-services/delete.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/domain-services/delete
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/domain-services/delete.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: dcd51012-2ed8-78f1-2fa3-ea5dbb94c907
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/domain-services/delete.md
 ---
 
-# Delete Microsoft Entra Domain Services - Microsoft Entra ID | Microsoft Learn
+# Delete Microsoft Entra Domain Services - Microsoft Entra ID
 
 If you no longer need a Microsoft Entra Domain Services managed domain, you can delete it. There's no way to turn off or temporarily disable a Domain Services managed domain. Deleting the managed domain doesn't delete or have any other impact on the Microsoft Entra tenant.
 

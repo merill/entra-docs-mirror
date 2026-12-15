@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: What's new in Microsoft Entra RBAC documentation - Microsoft Entra ID | Microsoft Learn
+description: Learn about the new features and documentation improvements in Microsoft Entra role-based access control (RBAC).
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/whats-new
+platformId: eb866371-c349-4492-8c90-592caad4bfca
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: dkershaw10
+ms.author: dkershaw
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: rolyon
-ms.author: rolyon
 ms.service: entra-id
 ms.subservice: role-based-access-control
-manager: pmwongera
-description: Learn about the new features and documentation improvements in Microsoft Entra role-based access control (RBAC).
+manager: dkershaw
 ms.topic: whats-new
-ms.date: 2026-07-17T00:00:00.0000000Z
+ms.date: 2026-07-17T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 9f6051ed-1345-f97b-fd86-dd687580c486
 document_version_independent_id: 9f6051ed-1345-f97b-fd86-dd687580c486
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/role-based-access-control/whats-new.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/role-based-access-control/whats-new
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/role-based-access-control/whats-new.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aebdc4a3-c54b-4eea-94e3-663d5e166f57
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1baec8e6-ab38-4b56-bb59-f6282d94f311
-platformId: eb866371-c349-4492-8c90-592caad4bfca
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/role-based-access-control/whats-new.md
 ---
 
-# What's new in Microsoft Entra RBAC documentation - Microsoft Entra ID | Microsoft Learn
+# What's new in Microsoft Entra RBAC documentation - Microsoft Entra ID
 
 This article provides information about new features and documentation improvements in Microsoft Entra role-based access control (RBAC).
 

@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Lifecycle workflow execution conditions and scheduling - Microsoft Entra ID Governance | Microsoft Learn
+description: Conceptual article about Lifecycle workflows execution conditions.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/lifecycle-workflow-execution-conditions
+platformId: 3554de14-f76e-2c2d-7093-e8b249b712c8
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: AlexFilipin
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: Conceptual article about Lifecycle workflows execution conditions.
+manager: alfilipi
 ms.subservice: lifecycle-workflows
 ms.workload: identity
 ms.topic: concept-article
-ms.date: 2026-11-10T00:00:00.0000000Z
+ms.date: 2026-11-10T00:00:00Z
 ms.custom: template-concept
 ai-usage: ai-assisted
-locale: en-us
 document_id: ca38dcce-eb09-ac58-1727-134948364daf
 document_version_independent_id: ca38dcce-eb09-ac58-1727-134948364daf
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/lifecycle-workflow-execution-conditions.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/lifecycle-workflow-execution-conditions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/lifecycle-workflow-execution-conditions.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac4b7417-d4c2-43d4-94bf-f22fa1416b34
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68876bab-7da4-4e70-b295-395b3a255a1f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 3554de14-f76e-2c2d-7093-e8b249b712c8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/lifecycle-workflow-execution-conditions.md
 ---
 
-# Lifecycle workflow execution conditions and scheduling - Microsoft Entra ID Governance | Microsoft Learn
+# Lifecycle workflow execution conditions and scheduling - Microsoft Entra ID Governance
 
 Workflows created using Lifecycle workflows allow you to automate common tasks for users based on where they fall in the joiner, mover, and leaver model of their lifecycle within your organization. These workflows are able to run in two ways, manually (on-demand) for specific users, or based on a schedule if a user meets the defined execution conditions of a workflow. These execution conditions are defined by two parts: a trigger and a scope. This article describes execution conditions, the difference between the workflow triggers and scopes, and the conditions for when a scheduled workflow runs for users.
 

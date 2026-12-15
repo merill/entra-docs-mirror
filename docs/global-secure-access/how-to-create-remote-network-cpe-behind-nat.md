@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: How to connect a remote network when your CPE is behind NAT - Microsoft Entra Global Secure Access - Global Secure Access | Microsoft Learn
+description: Configure a Global Secure Access remote network when your customer premises equipment sits behind an upstream NAT router, using IKEv2 NAT Traversal (NAT-T).
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-create-remote-network-cpe-behind-nat
+platformId: db131b36-be45-dba4-4fb8-e6d4253b561e
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: abhijeetsinha
 ms.service: global-secure-access
-manager: dougeby
-description: Configure a Global Secure Access remote network when your customer premises equipment sits behind an upstream NAT router, using IKEv2 NAT Traversal (NAT-T).
+manager: alexpav
 ms.reviewer: abhijeetsinha
 ms.topic: how-to
-ms.date: 2026-08-01T00:00:00.0000000Z
+ms.date: 2026-08-01T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: e7f260d0-8826-0aa9-2bb6-a37105d5e120
 document_version_independent_id: e7f260d0-8826-0aa9-2bb6-a37105d5e120
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/how-to-create-remote-network-cpe-behind-nat.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/how-to-create-remote-network-cpe-behind-nat
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/how-to-create-remote-network-cpe-behind-nat.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5287f575-02f0-405f-92b7-800456526b0c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/06e86142-34c2-4b94-ab9c-9477c21f7152
-- https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
-platformId: db131b36-be45-dba4-4fb8-e6d4253b561e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/how-to-create-remote-network-cpe-behind-nat.md
 ---
 
-# How to connect a remote network when your CPE is behind NAT - Microsoft Entra Global Secure Access - Global Secure Access | Microsoft Learn
+# How to connect a remote network when your CPE is behind NAT - Microsoft Entra Global Secure Access - Global Secure Access
 
 Global Secure Access (GSA) remote networks connect a branch office or site to Microsoft's Security Service Edge over an IPsec tunnel between your customer premises equipment (CPE) - a router or firewall at the site - and the nearest GSA endpoint. GSA operates in **responder** mode, so the CPE always **initiates** the connection.
 

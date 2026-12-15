@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Microsoft Entra tenant estate guidance introduction - Microsoft Entra | Microsoft Learn
+description: Learn how to compose your Microsoft Entra tenant estate from common tenant architecture patterns so that you can meet your requirements with as few tenants as possible.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/architecture/tenant-estate-guide
+platformId: 992deeea-884b-0c5e-30ce-abc39518f7e9
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: bathawes
+ms.author: beathawe
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: bathawes
-ms.author: beathawe
 ms.service: entra
-manager: martinco
-description: Learn how to compose your Microsoft Entra tenant estate from common tenant architecture patterns so that you can meet your requirements with as few tenants as possible.
+manager: adamstoffel
 ms.reviewer: ramical
 ms.subservice: architecture
 ms.topic: concept-article
-ms.date: 2026-06-22T00:00:00.0000000Z
+ms.date: 2026-06-22T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 6b87d9a0-f058-7814-2619-39350c6f6792
 document_version_independent_id: 6b87d9a0-f058-7814-2619-39350c6f6792
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/architecture/tenant-estate-guide.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: architecture/tenant-estate-guide
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/architecture/tenant-estate-guide.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 992deeea-884b-0c5e-30ce-abc39518f7e9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/architecture/tenant-estate-guide.md
 ---
 
-# Microsoft Entra tenant estate guidance introduction - Microsoft Entra | Microsoft Learn
+# Microsoft Entra tenant estate guidance introduction - Microsoft Entra
 
 Designing your Microsoft Entra **tenant estate** — the set of tenants your organization operates — means balancing security, compliance, administrative complexity, and user experience. While a single production tenant is ideal for simplicity and user experience, your specific business and technical requirements might necessitate multiple production tenants.
 

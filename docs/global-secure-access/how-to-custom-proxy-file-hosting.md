@@ -1,41 +1,36 @@
 ---
-layout: Conceptual
 title: Host custom Proxy Automatic Configuration files for Explicit Forward Proxy in Microsoft Entra Internet Access - Global Secure Access | Microsoft Learn
+description: Learn how to upload and host your own Proxy Auto-Configuration (PAC) files
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-custom-proxy-file-hosting
+platformId: c133f110-96c7-7032-df45-6cc4c449b46f
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: idMdev
-ms.author: alexpav
 ms.service: global-secure-access
-manager: dougeby
-description: Learn how to upload and host your own Proxy Auto-Configuration (PAC) files
+manager: alexpav
 ms.topic: how-to
-ms.date: 2026-06-19T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-06-19T00:00:00Z
 document_id: f168fc48-ef2d-3060-43ad-36d40cb2edbc
 document_version_independent_id: f168fc48-ef2d-3060-43ad-36d40cb2edbc
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/how-to-custom-proxy-file-hosting.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/how-to-custom-proxy-file-hosting
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/how-to-custom-proxy-file-hosting.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: c133f110-96c7-7032-df45-6cc4c449b46f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/how-to-custom-proxy-file-hosting.md
 ---
 
-# Host custom Proxy Automatic Configuration files for Explicit Forward Proxy in Microsoft Entra Internet Access - Global Secure Access | Microsoft Learn
+# Host custom Proxy Automatic Configuration files for Explicit Forward Proxy in Microsoft Entra Internet Access - Global Secure Access
 
 Important
 

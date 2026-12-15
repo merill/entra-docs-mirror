@@ -1,45 +1,37 @@
 ---
-layout: Conceptual
 title: Verify scopes and app roles protected web API - Microsoft identity platform | Microsoft Learn
+description: Verify that the API is only called by applications on behalf of users who have the right scopes and by daemon apps that have the right application roles.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/scenario-protected-web-api-verification-scope-app-roles
+platformId: 407e1858-b4e7-e227-4a71-77577f54589d
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Verify that the API is only called by applications on behalf of users who have the right scopes and by daemon apps that have the right application roles.
-manager: pmwongera
-ms.date: 2025-01-30T00:00:00.0000000Z
-ms.reviewer: jmprieur
+manager: adamstoffel
+ms.date: 2025-01-30T00:00:00Z
 ms.subservice: workforce
 ms.topic: how-to
-locale: en-us
 document_id: 14524e2e-a5c6-ef53-0643-879b63b6a9f4
 document_version_independent_id: 5b3eb1d5-300e-6e03-9e3d-9abd530b7239
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/scenario-protected-web-api-verification-scope-app-roles.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/scenario-protected-web-api-verification-scope-app-roles
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/scenario-protected-web-api-verification-scope-app-roles.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d452572f-6212-498f-9050-ca4a9e50a425
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/43ab1a66-ffe1-45dd-a4cb-6580218ef802
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a12e40b7-59a2-4437-96e2-166ce622b864
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bbc4fbf6-70c4-4d12-b47f-9360080c4977
-platformId: 407e1858-b4e7-e227-4a71-77577f54589d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/scenario-protected-web-api-verification-scope-app-roles.md
 ---
 
-# Verify scopes and app roles protected web API - Microsoft identity platform | Microsoft Learn
+# Verify scopes and app roles protected web API - Microsoft identity platform
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to workforce tenants.](../external-id/media/common/applies-to-yes.png) Workforce tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

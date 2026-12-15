@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Secure external access to Microsoft Teams, SharePoint, and OneDrive with Microsoft Entra ID - Microsoft Entra | Microsoft Learn
+description: Secure access to Microsoft 365 services as a part of your external access security plan
 canonicalUrl: https://learn.microsoft.com/en-us/entra/architecture/9-secure-access-teams-sharepoint
+platformId: fd866488-90c2-e5d5-8659-cdcfa978ee0d
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: janicericketts
-ms.author: jricketts
 ms.service: entra
-manager: martinco
-description: Secure access to Microsoft 365 services as a part of your external access security plan
+manager: adamstoffel
 ms.topic: how-to
-ms.date: 2023-02-28T00:00:00.0000000Z
+ms.date: 2023-02-28T00:00:00Z
 ms.subservice: architecture
-locale: en-us
 document_id: da9be29d-f5d8-22f4-32e5-f2c76f850214
 document_version_independent_id: 7053e636-ea15-da4b-475d-826a9eb7364a
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/architecture/9-secure-access-teams-sharepoint.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: architecture/9-secure-access-teams-sharepoint
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/architecture/9-secure-access-teams-sharepoint.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: fd866488-90c2-e5d5-8659-cdcfa978ee0d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/architecture/9-secure-access-teams-sharepoint.md
 ---
 
-# Secure external access to Microsoft Teams, SharePoint, and OneDrive with Microsoft Entra ID - Microsoft Entra | Microsoft Learn
+# Secure external access to Microsoft Teams, SharePoint, and OneDrive with Microsoft Entra ID - Microsoft Entra
 
 Use this article to determine and configure your organization's external collaboration using Microsoft Teams, OneDrive for Business, and SharePoint. A common challenge is balancing security and ease of collaboration for end users and external users. If an approved collaboration method is perceived as restrictive and onerous, end users evade the approved method. End users might email unsecured content, or set up external processes and applications, such as a personal Dropbox or OneDrive.
 

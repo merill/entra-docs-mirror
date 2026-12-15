@@ -1,46 +1,36 @@
 ---
-layout: Conceptual
 title: ID token claims reference - Microsoft identity platform | Microsoft Learn
+description: Learn the details of the claims included in ID tokens issued by the Microsoft identity platform.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/id-token-claims-reference
+platformId: 8c5d908d-a53c-49da-a295-a9f0d17e227f
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Learn the details of the claims included in ID tokens issued by the Microsoft identity platform.
-manager: pmwongera
-ms.custom: 
-ms.date: 2023-05-30T00:00:00.0000000Z
+manager: adamstoffel
+ms.date: 2023-05-30T00:00:00Z
 ms.topic: reference
-locale: en-us
 document_id: b8f7063c-025e-bb2c-5dca-24d0716cf5b0
 document_version_independent_id: de1f2885-fab9-c4b6-24b2-b2d1cae6cb6e
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/id-token-claims-reference.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/id-token-claims-reference
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/id-token-claims-reference.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-platformId: 8c5d908d-a53c-49da-a295-a9f0d17e227f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/id-token-claims-reference.md
 ---
 
-# ID token claims reference - Microsoft identity platform | Microsoft Learn
+# ID token claims reference - Microsoft identity platform
 
 ID tokens are [JSON web tokens (JWT)](https://wikipedia.org/wiki/JSON_Web_Token). The v1.0 and v2.0 ID tokens have differences in the information they carry. The version is based on the endpoint from where it was requested. While existing applications likely use the Azure AD v1.0 endpoint, new applications should use the v2.0 endpoint.
 

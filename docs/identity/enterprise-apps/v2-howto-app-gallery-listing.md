@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: Prerequisites to validate and publish your app - Microsoft Entra ID | Microsoft Learn
+description: Review the shared prerequisites for validating and publishing an application in Microsoft Entra App Gallery.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/v2-howto-app-gallery-listing
+platformId: 9446f192-2ba6-d25a-2b37-b0a31ad17886
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: aricrowe57
+ms.author: arcrowe
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: omondiatieno
-ms.author: jomondi
 ms.service: entra-id
 ms.subservice: enterprise-apps
-manager: dougeby
-description: Review the shared prerequisites for validating and publishing an application in Microsoft Entra App Gallery.
+manager: arcrowe
 ms.topic: how-to
-ms.date: 2026-09-02T00:00:00.0000000Z
+ms.date: 2026-09-02T00:00:00Z
 ms.reviewer: hkinyunyu
 ms.custom: kr2b-contr-experiment, enterprise-apps-article
 ai-usage: ai-assisted
-locale: en-us
 document_id: bc9add8e-9cd4-1f17-0429-a95ac85f4c37
 document_version_independent_id: b5bf54e4-54cd-2c94-123a-ed046c3e0a9d
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/enterprise-apps/v2-howto-app-gallery-listing.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/enterprise-apps/v2-howto-app-gallery-listing
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/enterprise-apps/v2-howto-app-gallery-listing.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 9446f192-2ba6-d25a-2b37-b0a31ad17886
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/enterprise-apps/v2-howto-app-gallery-listing.md
 ---
 
-# Prerequisites to validate and publish your app - Microsoft Entra ID | Microsoft Learn
+# Prerequisites to validate and publish your app - Microsoft Entra ID
 
 Microsoft Entra App Gallery is a catalog of thousands of applications. When Microsoft publishes your application in the gallery, customers can discover it and add it to their tenants. For more information, see [Overview of Microsoft Entra App Gallery](overview-application-gallery).
 

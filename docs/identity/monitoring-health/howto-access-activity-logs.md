@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Access activity logs in Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+description: How to choose the right method for accessing and integrating the activity logs in Microsoft Entra ID.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/monitoring-health/howto-access-activity-logs
+platformId: 13cc35e0-040e-94fb-d60b-187036b50a55
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: dkershaw10
+ms.author: dkershaw
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: jenniferf-skc
-ms.author: jfields
 ms.service: entra-id
 ms.subservice: monitoring-health
-manager: dougeby
-description: How to choose the right method for accessing and integrating the activity logs in Microsoft Entra ID.
+manager: dkershaw
 ms.topic: how-to
-ms.date: 2026-06-24T00:00:00.0000000Z
+ms.date: 2026-06-24T00:00:00Z
 ms.reviewer: egreenberg
 ms.custom: msecd-doc-authoring-1016
 ai-usage: ai-assisted
-locale: en-us
 document_id: c77413a1-9a2a-3d8d-5a40-848f94ea01f2
 document_version_independent_id: efa41301-301c-59a5-bb25-9cdbec1cb5bf
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/monitoring-health/howto-access-activity-logs.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/monitoring-health/howto-access-activity-logs
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/monitoring-health/howto-access-activity-logs.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 13cc35e0-040e-94fb-d60b-187036b50a55
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/monitoring-health/howto-access-activity-logs.md
 ---
 
-# Access activity logs in Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+# Access activity logs in Microsoft Entra ID - Microsoft Entra ID
 
 The data collected in your Microsoft Entra logs enables you to assess many aspects of your Microsoft Entra tenant. To cover a broad range of scenarios, Microsoft Entra ID provides you with several options to access your activity log data. As an IT administrator, you need to understand the intended uses cases for these options, so that you can select the right access method for your scenario.
 

@@ -1,43 +1,37 @@
 ---
-layout: Conceptual
 title: Integrate your applications for identity governance and establishing a baseline of reviewed access - Microsoft Entra ID Governance | Microsoft Learn
+description: Microsoft Entra ID Governance allows you to balance your organization's need for security and employee productivity with the right processes and visibility.  You can integrate your existing business critical third party on-premises and cloud-based applications with Microsoft Entra ID for identity governance scenarios.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/identity-governance-applications-integrate
+platformId: c276ad96-7241-f3c7-a22e-4f849444b093
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: markwahl-msft
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: Microsoft Entra ID Governance allows you to balance your organization's need for security and employee productivity with the right processes and visibility.  You can integrate your existing business critical third party on-premises and cloud-based applications with Microsoft Entra ID for identity governance scenarios.
-editor: markwahl-msft
+manager: alfilipi
 ms.topic: how-to
-ms.date: 2024-11-25T00:00:00.0000000Z
+ms.date: 2024-11-25T00:00:00Z
 ms.reviewer: markwahl-msft
-locale: en-us
 document_id: 517abae2-e8ef-3239-2ecc-43a3651740c4
 document_version_independent_id: df95debd-61fe-c33d-87d0-6118c5f228e0
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/identity-governance-applications-integrate.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/identity-governance-applications-integrate
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/identity-governance-applications-integrate.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: c276ad96-7241-f3c7-a22e-4f849444b093
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/identity-governance-applications-integrate.md
 ---
 
-# Integrate your applications for identity governance and establishing a baseline of reviewed access - Microsoft Entra ID Governance | Microsoft Learn
+# Integrate your applications for identity governance and establishing a baseline of reviewed access - Microsoft Entra ID Governance
 
 Once you've [established the policies](identity-governance-applications-define) for who should have access to an application, you can [connect your application to Microsoft Entra ID](../identity/enterprise-apps/what-is-application-management) and then [deploy the policies](identity-governance-applications-deploy) for governing access to them.
 

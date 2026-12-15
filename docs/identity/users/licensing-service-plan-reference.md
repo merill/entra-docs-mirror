@@ -1,50 +1,41 @@
 ---
-layout: Conceptual
 title: Product names and service plan identifiers for licensing - Microsoft Entra ID | Microsoft Learn
+description: Identifier map to manage Microsoft Entra ID licensing in the Microsoft 365 admin center, PowerShell, or Microsoft Graph
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/users/licensing-service-plan-reference
+platformId: 51676e02-2950-9a81-94d9-bd657951535c
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: myra-ramdenbourg
+ms.author: mramdenbourg
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: kenwith
-ms.author: kenwith
 ms.service: entra-id
 ms.subservice: users
-manager: dougeby
-description: Identifier map to manage Microsoft Entra ID licensing in the Microsoft 365 admin center, PowerShell, or Microsoft Graph
+manager: mramdenbourg
 keywords: Azure Active Directory licensing service plans
 ms.topic: reference
-ms.date: 2026-08-18T00:00:00.0000000Z
+ms.date: 2026-08-18T00:00:00Z
 ms.reviewer: shegu
 ms.custom: it-pro
 ms.collection: M365-identity-device-management
-locale: en-us
 document_id: 7c245452-161d-89a1-c026-99a0721cf071
 document_version_independent_id: 16dec59a-eb83-1837-4efd-4645e7aeaed2
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/users/licensing-service-plan-reference.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/users/licensing-service-plan-reference
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/users/licensing-service-plan-reference.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6ab06385-661e-4214-8870-bbe4071c960d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/c1641ec8-45f4-44f8-96be-791a543c4e4e
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/131ba09e-4280-4ae7-8622-1f9f1c0daad1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2433524-1328-496f-9385-a27d967008a9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 51676e02-2950-9a81-94d9-bd657951535c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/users/licensing-service-plan-reference.md
 ---
 
-# Product names and service plan identifiers for licensing - Microsoft Entra ID | Microsoft Learn
+# Product names and service plan identifiers for licensing - Microsoft Entra ID
 
 When [managing licenses in the Azure portal](https://portal.azure.com/#blade/Microsoft_AAD_IAM/LicensesMenuBlade/Products) or the [Microsoft 365 admin center](https://admin.microsoft.com), you see product names that look something like *Office 365 E3*. When you use PowerShell v1.0 cmdlets, the same product is identified using a specific but less friendly name: *ENTERPRISEPACK*. When using PowerShell v2.0 cmdlets or [Microsoft Graph](/en-us/graph/api/resources/subscribedsku), the same product is identified using a GUID value: *6fd2c87f-b296-42f0-b197-1e91e994b900*. The following table lists the most commonly used Microsoft online service products and provides their various ID values. These tables are for reference purposes in Microsoft Entra ID, part of Microsoft Entra, and are accurate only as of the date when this article was last updated. Microsoft will continue to make periodic updates to this document.
 

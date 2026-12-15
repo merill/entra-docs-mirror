@@ -1,45 +1,37 @@
 ---
-layout: Conceptual
 title: Microsoft Identity Platform Glossary - Microsoft identity platform | Microsoft Learn
+description: Learn key terms used in Microsoft identity platform documentation, Microsoft Entra admin center, and authentication SDKs like the Microsoft Authentication Library (MSAL).
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/developer-glossary
+platformId: b5dee1f7-80ca-7cb9-39af-6e63a4553c32
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Learn key terms used in Microsoft identity platform documentation, Microsoft Entra admin center, and authentication SDKs like the Microsoft Authentication Library (MSAL).
-manager: pmwongera
-ms.date: 2025-05-12T00:00:00.0000000Z
-ms.reviewer: 
+manager: adamstoffel
+ms.date: 2025-05-12T00:00:00Z
 ms.topic: glossary
 ms.custom: sfi-ga-nochange
-locale: en-us
 document_id: 7efb7b80-263b-5a15-f8f4-356354586e34
 document_version_independent_id: 643bac5c-10c6-e034-f596-fddb89cc1133
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/developer-glossary.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/developer-glossary
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/developer-glossary.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: b5dee1f7-80ca-7cb9-39af-6e63a4553c32
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/developer-glossary.md
 ---
 
-# Microsoft Identity Platform Glossary - Microsoft identity platform | Microsoft Learn
+# Microsoft Identity Platform Glossary - Microsoft identity platform
 
 This glossary explains key terms in the Microsoft Identity Platform, Microsoft Entra admin center, and Microsoft Graph API. Learn about OAuth protocols and authentication concepts to build secure applications.
 

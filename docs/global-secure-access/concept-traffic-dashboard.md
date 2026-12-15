@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Learn about the Global Secure Access Dashboard - Global Secure Access | Microsoft Learn
+description: View real-time insights on active devices, alerts, traffic patterns, and cross-tenant usage across Microsoft Entra Private Access and Internet Access services.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/concept-traffic-dashboard
+platformId: eb007faf-fcf1-0325-1aa8-362d769b26a9
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: jayrusso
 ms.service: global-secure-access
-manager: dougeby
-description: View real-time insights on active devices, alerts, traffic patterns, and cross-tenant usage across Microsoft Entra Private Access and Internet Access services.
+manager: alexpav
 ms.topic: how-to
-ms.date: 2026-04-15T00:00:00.0000000Z
+ms.date: 2026-04-15T00:00:00Z
 ms.reviewer: kerenSemel
 ai-usage: ai-assisted
-locale: en-us
 document_id: c7c28451-b367-b57e-9d20-3e37a6fcae91
 document_version_independent_id: 11fcbb5f-cdd2-7454-0ab7-128e3a4b65f2
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/concept-traffic-dashboard.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/concept-traffic-dashboard
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/concept-traffic-dashboard.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d5321f31-a36c-484d-a808-69f9088f4f84
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6032d191-3b2e-4df1-9108-c955546973aa
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: eb007faf-fcf1-0325-1aa8-362d769b26a9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/concept-traffic-dashboard.md
 ---
 
-# Learn about the Global Secure Access Dashboard - Global Secure Access | Microsoft Learn
+# Learn about the Global Secure Access Dashboard - Global Secure Access
 
 ## Overview
 

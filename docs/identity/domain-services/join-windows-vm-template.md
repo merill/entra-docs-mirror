@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Use a template to join a Windows VM to Microsoft Entra Domain Services - Microsoft Entra ID | Microsoft Learn
+description: Learn how to use Azure Resource Manager templates to join a new or existing Windows Server VM to a Microsoft Entra Domain Services managed domain.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/domain-services/join-windows-vm-template
+platformId: fb34d4a3-3f8a-b134-59c0-c463f5ca5d62
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: BenMannMicrosoft2
+ms.author: benmann
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: Justinha
-ms.author: justinha
 ms.service: entra-id
 ms.subservice: domain-services
-manager: dougeby
-description: Learn how to use Azure Resource Manager templates to join a new or existing Windows Server VM to a Microsoft Entra Domain Services managed domain.
+manager: benmann
 ms.assetid: 4eabfd8e-5509-4acd-86b5-1318147fddb5
 ms.custom: devx-track-arm-template
 ms.topic: how-to
-ms.date: 2025-02-05T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-02-05T00:00:00Z
 document_id: 2568296a-984a-5dd0-d455-96359880a5e5
 document_version_independent_id: efbc5520-001c-d721-2f98-ea241d525750
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/domain-services/join-windows-vm-template.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/domain-services/join-windows-vm-template
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/domain-services/join-windows-vm-template.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/4e834929-0ce1-4c1d-9c81-fcb14721edfb
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/75670257-a3f0-4627-9981-8046f99219e6
-platformId: fb34d4a3-3f8a-b134-59c0-c463f5ca5d62
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/domain-services/join-windows-vm-template.md
 ---
 
-# Use a template to join a Windows VM to Microsoft Entra Domain Services - Microsoft Entra ID | Microsoft Learn
+# Use a template to join a Windows VM to Microsoft Entra Domain Services - Microsoft Entra ID
 
 To automate the deployment and configuration of Azure virtual machines (VMs), you can use a Resource Manager template. These templates let you create consistent deployments each time. Extensions can also be included in templates to automatically configure a VM as part of the deployment. One useful extension joins VMs to a domain, which can be used with Microsoft Entra Domain Services managed domains.
 

@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Architecture overview - Microsoft Entra | Microsoft Learn
+description: Learn about the architecture of Microsoft Entra ID, including service design, scalability, availability, and data consistency.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/architecture/architecture
+platformId: ced85c27-b298-3fa8-3d3d-3a8c1a18a41f
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: janicericketts
-ms.author: jricketts
 ms.service: entra
-manager: martinco
-description: Learn about the architecture of Microsoft Entra ID, including service design, scalability, availability, and data consistency.
+manager: adamstoffel
 ms.topic: concept-article
-ms.date: 2026-05-07T00:00:00.0000000Z
+ms.date: 2026-05-07T00:00:00Z
 ms.reviewer: jeffsta
 ms.subservice: architecture
-locale: en-us
 document_id: aa2c5ff6-3b55-4a32-bc7d-7657fbc9d19c
 document_version_independent_id: 5a2494f8-b227-3269-f352-e7d34afc4202
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/architecture/architecture.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: architecture/architecture
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/architecture/architecture.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: ced85c27-b298-3fa8-3d3d-3a8c1a18a41f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/architecture/architecture.md
 ---
 
-# Architecture overview - Microsoft Entra | Microsoft Learn
+# Architecture overview - Microsoft Entra
 
 Microsoft Entra enables you to securely manage user access to services and resources. Included with Microsoft Entra is a family of identity management and network access capabilities. For information about Microsoft Entra features, see [What is Microsoft Entra?](../fundamentals/what-is-entra)
 

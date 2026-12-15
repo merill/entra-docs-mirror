@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: Troubleshoot application access - Global Secure Access | Microsoft Learn
+description: Learn how to troubleshoot application access problems with the Global Secure Access Windows client.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/troubleshoot-app-access
+platformId: ff6a6ce5-8f60-e408-de24-46e3a960c941
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: jayrusso
 ms.service: global-secure-access
-manager: dougeby
-description: Learn how to troubleshoot application access problems with the Global Secure Access Windows client.
+manager: alexpav
 ms.topic: troubleshooting-general
-ms.date: 2025-12-03T00:00:00.0000000Z
+ms.date: 2025-12-03T00:00:00Z
 ms.reviewer: andresc, jricketts
-locale: en-us
 document_id: 8bc81662-c731-c176-7ab3-301a7e562394
 document_version_independent_id: 8bc81662-c731-c176-7ab3-301a7e562394
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/troubleshoot-app-access.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/troubleshoot-app-access
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/troubleshoot-app-access.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: ff6a6ce5-8f60-e408-de24-46e3a960c941
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/troubleshoot-app-access.md
 ---
 
-# Troubleshoot application access - Global Secure Access | Microsoft Learn
+# Troubleshoot application access - Global Secure Access
 
 This article helps you identify and resolve application access problems with the Global Secure Access Windows client.
 

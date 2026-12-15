@@ -1,42 +1,37 @@
 ---
-layout: Conceptual
 title: macOS Platform Single Sign-on (PSSO) overview - Microsoft Entra ID | Microsoft Learn
+description: Overview of macOS Platform Single Sign On (PSSO) for Microsoft Entra ID registered devices.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/devices/macos-psso
+platformId: e7c5ac51-ea1a-ed41-d51b-ee38366f10ea
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: mipetriu
+ms.author: mipetriu
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id
 ms.subservice: devices
-manager: dougeby
-description: Overview of macOS Platform Single Sign On (PSSO) for Microsoft Entra ID registered devices.
+manager: mipetriu
 ms.topic: overview
-ms.date: 2025-06-12T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-06-12T00:00:00Z
 document_id: 482ab17c-37fb-5651-b1f6-bbd8dabbcfe1
 document_version_independent_id: 482ab17c-37fb-5651-b1f6-bbd8dabbcfe1
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/devices/macos-psso.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/devices/macos-psso
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/devices/macos-psso.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: e7c5ac51-ea1a-ed41-d51b-ee38366f10ea
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/devices/macos-psso.md
 ---
 
-# macOS Platform Single Sign-on (PSSO) overview - Microsoft Entra ID | Microsoft Learn
+# macOS Platform Single Sign-on (PSSO) overview - Microsoft Entra ID
 
 macOS Platform Single Sign-on (PSSO) is a new feature powered by Microsoft’s Enterprise SSO plug-in, Platform Credentials for macOS that enables users to sign in to Mac devices using their Microsoft Entra ID credentials. This feature provides benefits for admins by simplifying the sign-in process for users and reducing the number of passwords they need to remember. It also allows users to authenticate with Microsoft Entra ID with a smart card or hardware-bound key. This feature improves the end-user experience by not having to remember two separate passwords and diminishes the need for admins to manage the local account password.
 

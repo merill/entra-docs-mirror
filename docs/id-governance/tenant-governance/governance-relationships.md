@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Governance relationships in Tenant Governance - Microsoft Entra ID Governance | Microsoft Learn
+description: Learn about governance relationships and how they enable centralized management of tenants in Microsoft Entra Tenant Governance
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/tenant-governance/governance-relationships
+platformId: 3d7062b4-5324-6e59-10eb-b1089da3b27d
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: AlexFilipin
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: Learn about governance relationships and how they enable centralized management of tenants in Microsoft Entra Tenant Governance
+manager: alfilipi
 ms.topic: concept-article
-ms.date: 2026-11-11T00:00:00.0000000Z
+ms.date: 2026-11-11T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 7ad715f8-8020-72ca-d4df-89b1b14f5987
 document_version_independent_id: 7ad715f8-8020-72ca-d4df-89b1b14f5987
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/tenant-governance/governance-relationships.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/tenant-governance/governance-relationships
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/tenant-governance/governance-relationships.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac4b7417-d4c2-43d4-94bf-f22fa1416b34
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68876bab-7da4-4e70-b295-395b3a255a1f
-platformId: 3d7062b4-5324-6e59-10eb-b1089da3b27d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/tenant-governance/governance-relationships.md
 ---
 
-# Governance relationships in Tenant Governance - Microsoft Entra ID Governance | Microsoft Learn
+# Governance relationships in Tenant Governance - Microsoft Entra ID Governance
 
 A governance relationship establishes a directional connection between two Microsoft Entra tenants. One tenant (the *governing* tenant) governs another tenant (the *governed* tenant). These relationships enable organizations to securely manage multiple tenants at scale from a central location.
 

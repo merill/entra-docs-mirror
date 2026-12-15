@@ -1,39 +1,38 @@
 ---
-layout: Conceptual
 title: Migrate to CrossTenantAccessPolicy Microsoft Graph API v2 - Microsoft Entra External ID | Microsoft Learn
+description: Learn how to Migrate to version 2 of the CrossTenantAccessPolicy Microsoft Graph API.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/external-id/migrate-to-xtap-v2-api
+platformId: 9c325d56-a571-54c2-f789-5cb2a8ee2fa9
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://aka.ms/microsoftentraexternalid
-author: csmulligan
-ms.author: cmulligan
 ms.service: entra-external-id
 ms.subservice: external
-manager: dougeby
-description: Learn how to Migrate to version 2 of the CrossTenantAccessPolicy Microsoft Graph API.
+manager: adamstoffel
 ROBOTS: NOINDEX, NOFOLLOW
 ms.topic: how-to
-ms.date: 2025-04-24T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-04-24T00:00:00Z
 document_id: 6033d164-78e3-860e-8cb6-27e0d0f1b952
 document_version_independent_id: 6033d164-78e3-860e-8cb6-27e0d0f1b952
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/external-id/migrate-to-xtap-v2-api.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: external-id/migrate-to-xtap-v2-api
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/external-id/migrate-to-xtap-v2-api.md
-platformId: 9c325d56-a571-54c2-f789-5cb2a8ee2fa9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/external-id/migrate-to-xtap-v2-api.md
 ---
 
-# Migrate to CrossTenantAccessPolicy Microsoft Graph API v2 - Microsoft Entra External ID | Microsoft Learn
+# Migrate to CrossTenantAccessPolicy Microsoft Graph API v2 - Microsoft Entra External ID
 
 A new version of the CrossTenantAccessPolicy Microsoft Graph API is now available, which enhances the functionality and management of your policies. Any cross-tenant access policies created during the Microsoft Teams Shared Channels and Microsoft Entra External ID B2B collaboration preview must be updated to version 2. This document describes the changes to the schema supported by the Microsoft Graph API and provides the steps for migrating your policies.
 

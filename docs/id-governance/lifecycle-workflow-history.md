@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Lifecycle Workflow History - Microsoft Entra ID Governance | Microsoft Learn
+description: Conceptual article about Lifecycle Workflows reporting and history capabilities
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/lifecycle-workflow-history
+platformId: 6d3a9543-ec6f-f58a-287d-fc1b0f924fcc
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: AlexFilipin
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: Conceptual article about Lifecycle Workflows reporting and history capabilities
+manager: alfilipi
 ms.subservice: lifecycle-workflows
 ms.topic: concept-article
-ms.date: 2026-03-12T00:00:00.0000000Z
+ms.date: 2026-03-12T00:00:00Z
 ms.custom: template-concept, sfi-image-nochange
-locale: en-us
 document_id: c0d159e3-04d9-5819-6a91-f61eadf948db
 document_version_independent_id: c2187544-2d5c-1648-da3b-b3b48358a466
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/lifecycle-workflow-history.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/lifecycle-workflow-history
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/lifecycle-workflow-history.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac4b7417-d4c2-43d4-94bf-f22fa1416b34
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68876bab-7da4-4e70-b295-395b3a255a1f
-platformId: 6d3a9543-ec6f-f58a-287d-fc1b0f924fcc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/lifecycle-workflow-history.md
 ---
 
-# Lifecycle Workflow History - Microsoft Entra ID Governance | Microsoft Learn
+# Lifecycle Workflow History - Microsoft Entra ID Governance
 
 Workflows created using Lifecycle Workflows allow for the automation of lifecycle tasks for users no matter where they fall in the Joiner-Mover-Leaver (JML) model of their identity lifecycle in your organization. Making sure workflows are processed correctly is an important part of an organization's lifecycle management process. Workflows that aren't processed correctly can lead to many issues in terms of security and compliance. With Lifecycle Workflow's history features, you can specify which workflow events you want to view a history of based on users, runs, or task summaries. This reporting feature allows you to quickly see what ran for whom, and whether or not it was successful. Along with the summaries in these specific areas, you're also able to view detailed information about each specific event recorded in their respective section. You're also able to [download these reports as CSV files](download-workflow-history). In this article, you learn when you would use each of these features when getting more information about how workflows were utilized for users in your organization. For aggregate workflow information across your tenant, see: [Lifecycle workflow Insights](lifecycle-workflow-insights). For detailed information about every action Lifecycle Workflows takes, see: [Auditing Lifecycle Workflows](lifecycle-workflow-audits).
 

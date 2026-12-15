@@ -1,47 +1,37 @@
 ---
-layout: Conceptual
 title: Microsoft identity platform videos - Microsoft identity platform | Microsoft Learn
+description: A list of videos about modern authentication and the Microsoft identity platform
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/identity-videos
+platformId: 2bdaf506-8486-e8be-2ce7-1654fc95bfa2
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: A list of videos about modern authentication and the Microsoft identity platform
-manager: pmwongera
+manager: adamstoffel
 ms.custom: has-adal-ref
-ms.date: 2023-01-06T00:00:00.0000000Z
-ms.reviewer: 
+ms.date: 2023-01-06T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: b5e02ace-df3e-0bc3-67e3-21270376b30b
 document_version_independent_id: 939ef255-7080-9c8b-5ff6-091bca3f512d
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/identity-videos.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/identity-videos
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/identity-videos.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5f286262-a4cb-47f4-92d3-dc24f172492b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1e31b9be-b6e9-4221-a20b-d1460dbd5dfa
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90571f66-8410-4272-8117-79ce87fc2dcc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8d63a4c4-4889-43b4-a98e-8e50dbfdb083
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 2bdaf506-8486-e8be-2ce7-1654fc95bfa2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/identity-videos.md
 ---
 
-# Microsoft identity platform videos - Microsoft identity platform | Microsoft Learn
+# Microsoft identity platform videos - Microsoft identity platform
 
 Learn the basics of modern authentication, the Microsoft identity platform, and the Microsoft Authentication Libraries (MSAL).
 

@@ -1,42 +1,36 @@
 ---
-layout: Conceptual
 title: Retirement of service principal-less authentication - Microsoft identity platform | Microsoft Learn
+description: Learn about the mitigation steps tenant administrators should perform for the retirement of service principal-less authentication.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/retire-service-principal-less-authentication
+platformId: 483de56c-cfe8-1a59-c58d-283ab4098928
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Learn about the mitigation steps tenant administrators should perform for the retirement of service principal-less authentication.
+manager: adamstoffel
 ms.topic: how-to
-ms.date: 2025-03-30T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-03-30T00:00:00Z
 document_id: 2e453d06-1ba4-a40c-e9af-506b652e6247
 document_version_independent_id: 2e453d06-1ba4-a40c-e9af-506b652e6247
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/retire-service-principal-less-authentication.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/retire-service-principal-less-authentication
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/retire-service-principal-less-authentication.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 483de56c-cfe8-1a59-c58d-283ab4098928
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/retire-service-principal-less-authentication.md
 ---
 
-# Retirement of service principal-less authentication - Microsoft identity platform | Microsoft Learn
+# Retirement of service principal-less authentication - Microsoft identity platform
 
 From March 2026, Microsoft Entra ID will no longer support app authentication without a service principal. In this article, you'll learn how to prepare for the retirement. As a tenant administrator, you'll identify affected apps, create a service principal, and verify the changes you made.
 

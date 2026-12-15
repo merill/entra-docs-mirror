@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Microsoft Entra ID Protection scenario for mastering risk analysis for effective remediation - Microsoft Entra | Microsoft Learn
+description: Learn about improving risk analysis to identify risky users, discern risk event types, and examine risk levels for access and identity decisions.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/architecture/id-protection-guide-analyze
+platformId: e50f512a-7de0-c7c7-796a-cc38e74b68a2
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: janicericketts
-ms.author: jricketts
 ms.service: entra-id-protection
-manager: martinco
-description: Learn about improving risk analysis to identify risky users, discern risk event types, and examine risk levels for access and identity decisions.
+manager: adamstoffel
 ms.reviewer: gasinh
 ms.topic: concept-article
-ms.date: 2025-10-31T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-10-31T00:00:00Z
 document_id: 70473716-8bfb-07f9-1eb2-33b5fbd442ce
 document_version_independent_id: 70473716-8bfb-07f9-1eb2-33b5fbd442ce
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/architecture/id-protection-guide-analyze.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: architecture/id-protection-guide-analyze
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/architecture/id-protection-guide-analyze.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/079cf7bf-da09-4bd3-ab74-bd5a5da031d1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9949a35d-c893-4f91-bf98-ae940fc30f5f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b606cead-f1a2-4925-9a71-5fbd7a0d9b81
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://authoring-docs-microsoft.poolparty.biz/devrel/21f7bb14-0703-4e59-a64b-65dd13773dd3
-platformId: e50f512a-7de0-c7c7-796a-cc38e74b68a2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/architecture/id-protection-guide-analyze.md
 ---
 
-# Microsoft Entra ID Protection scenario for mastering risk analysis for effective remediation - Microsoft Entra | Microsoft Learn
+# Microsoft Entra ID Protection scenario for mastering risk analysis for effective remediation - Microsoft Entra
 
 The proof-of-concept (PoC) guidance in this series of articles helps you to learn, deploy, and test Microsoft Entra ID Protection to detect, investigate, and remediate identity-based risks.
 

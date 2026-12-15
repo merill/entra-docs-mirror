@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Service Level Agreement performance for Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+description: Learn about the service level agreement performance and attainment for authentication services in Microsoft Entra ID
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/monitoring-health/reference-sla-performance
+platformId: 84e3ccbc-f1c9-0609-8bf9-f70ecf2bc1f9
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: dkershaw10
+ms.author: dkershaw
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: jenniferf-skc
-ms.author: jfields
 ms.service: entra-id
 ms.subservice: monitoring-health
-manager: dougeby
-description: Learn about the service level agreement performance and attainment for authentication services in Microsoft Entra ID
+manager: dkershaw
 ms.topic: reference
-ms.date: 2026-01-06T00:00:00.0000000Z
+ms.date: 2026-01-06T00:00:00Z
 ms.reviewer: sarbar
-locale: en-us
 document_id: 0921f5ca-15f4-e108-8c88-f71dfc2eaf69
 document_version_independent_id: 0917b5ee-31ba-b620-f3db-fd0dcc509b9e
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/monitoring-health/reference-sla-performance.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/monitoring-health/reference-sla-performance
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/monitoring-health/reference-sla-performance.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 84e3ccbc-f1c9-0609-8bf9-f70ecf2bc1f9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/monitoring-health/reference-sla-performance.md
 ---
 
-# Service Level Agreement performance for Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+# Service Level Agreement performance for Microsoft Entra ID - Microsoft Entra ID
 
 As an identity admin, you might need to track the Microsoft Entra service-level agreement (SLA) performance to make sure Microsoft Entra ID can support your vital apps. This article shows how the Microsoft Entra service performed according to the [SLA for Microsoft Entra ID](https://azure.microsoft.com/support/legal/sla/active-directory/v1_1/).
 
@@ -81,8 +74,8 @@ The numbers in the table are a global total of Microsoft Entra authentications a
 | July | 99.999% | 99.999% | 99.999% | 99.999% | 99.999% | 99.999% |
 | August | 99.999% | 99.999% | 99.999% | 99.999% | 99.999% | 99.999% |
 | September | 99.999% | 99.998% | 99.999% | 99.999% | 99.999% | 99.999% |
-| October | 99.999% | 99.999% | 99.999% | 99.998% | 99.999% |  |
-| November | 99.998% | 99.999% | 99.999% | 99.998% | 99.999% |  |
+| October | 99.999% | 99.999% | 99.999% | 99.998% | 99.999% | 99.999% |
+| November | 99.998% | 99.999% | 99.999% | 99.998% | 99.999% | 99.999% |
 | December | 99.978% | 99.999% | 99.999% | 99.998% | 99.999% |  |
 
 \*Starting in April 2025, we updated our SLA performance calculations to provide a more complete view of the user experience with authentication availability. The new calculation includes authentication successes from Microsoft Entra's resilient infrastructure, such as when the [backup authentication system](../../architecture/backup-authentication-system) succeeds on retry. Before April 2025, these successful sign-ins weren't included in the SLA calculation. With the addition of this new calculation, the SLA performance percentages will increase. For example, the April 2025 number using the previous calculation logic would have been 99.998%. With new logic, it's 99.999%.

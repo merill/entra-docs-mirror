@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Acquire a token to call a web API using integrated Windows authentication (desktop app) - Microsoft identity platform | Microsoft Learn
+description: Learn how to build a desktop app that calls web APIs to acquire a token for the app using integrated Windows authentication
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/scenario-desktop-acquire-token-integrated-windows-authentication
+platformId: e139ac35-f90a-2772-26f1-a1b4fe484a12
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Learn how to build a desktop app that calls web APIs to acquire a token for the app using integrated Windows authentication
-manager: dougeby
-ms.date: 2022-10-07T00:00:00.0000000Z
+manager: adamstoffel
+ms.date: 2022-10-07T00:00:00Z
 ms.subservice: workforce
 ms.topic: how-to
 ms.custom: sfi-ropc-nochange
-locale: en-us
 document_id: 48a14460-d8c3-d8ed-7932-a9a234955e22
 document_version_independent_id: c456b1ef-af80-1b8d-0c15-5f50c016663f
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/scenario-desktop-acquire-token-integrated-windows-authentication.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/scenario-desktop-acquire-token-integrated-windows-authentication
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/scenario-desktop-acquire-token-integrated-windows-authentication.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: e139ac35-f90a-2772-26f1-a1b4fe484a12
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/scenario-desktop-acquire-token-integrated-windows-authentication.md
 ---
 
-# Acquire a token to call a web API using integrated Windows authentication (desktop app) - Microsoft identity platform | Microsoft Learn
+# Acquire a token to call a web API using integrated Windows authentication (desktop app) - Microsoft identity platform
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to workforce tenants.](../external-id/media/common/applies-to-yes.png) Workforce tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

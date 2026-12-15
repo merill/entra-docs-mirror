@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Configure SurveyMonkey Enterprise for Single sign-on with Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+description: Learn how to configure single sign-on between Microsoft Entra ID and SurveyMonkey Enterprise.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/saas-apps/surveymonkey-enterprise-tutorial
+platformId: 53df44d6-9d01-019f-1ffe-f033d7f0cf35
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: jeevansd
-ms.author: jeedes
 ms.reviewer: jomondi
 ms.service: entra-id
 ms.subservice: saas-apps
-manager: pmwongera
-description: Learn how to configure single sign-on between Microsoft Entra ID and SurveyMonkey Enterprise.
+manager: arvinh
 ms.topic: how-to
-ms.date: 2026-06-11T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-06-11T00:00:00Z
 document_id: e7e7d318-a113-3883-6b9f-114e8ff0f42f
 document_version_independent_id: 0ba21f87-3ad1-02d9-3217-95a918da41f8
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/saas-apps/surveymonkey-enterprise-tutorial.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/saas-apps/surveymonkey-enterprise-tutorial
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/saas-apps/surveymonkey-enterprise-tutorial.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 53df44d6-9d01-019f-1ffe-f033d7f0cf35
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/saas-apps/surveymonkey-enterprise-tutorial.md
 ---
 
-# Configure SurveyMonkey Enterprise for Single sign-on with Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+# Configure SurveyMonkey Enterprise for Single sign-on with Microsoft Entra ID - Microsoft Entra ID
 
 In this article, you learn how to integrate SurveyMonkey Enterprise with Microsoft Entra ID. When you integrate SurveyMonkey Enterprise with Microsoft Entra ID, you can:
 

@@ -1,39 +1,38 @@
 ---
-layout: Conceptual
 title: 'Quickstart: Add sign-in with Microsoft to a Java web app - Microsoft identity platform | Microsoft Learn'
+description: In this quickstart, you'll learn how to add sign-in with Microsoft to a Java web application by using OpenID Connect.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/quickstart-v2-java-webapp
+platformId: 1fc8d187-be27-872d-9890-6abe8006cc23
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: In this quickstart, you'll learn how to add sign-in with Microsoft to a Java web application by using OpenID Connect.
+manager: adamstoffel
 ROBOTS: NOINDEX
-manager: dougeby
-ms.date: 2023-11-22T00:00:00.0000000Z
+ms.date: 2023-11-22T00:00:00Z
 ms.topic: quickstart
 ms.custom: sfi-ropc-nochange
-locale: en-us
 document_id: fa2ce92f-5316-8a49-b879-2a8983066858
 document_version_independent_id: 683d4638-610c-461a-8827-46571b1935b0
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/quickstart-v2-java-webapp.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/quickstart-v2-java-webapp
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/quickstart-v2-java-webapp.md
-platformId: 1fc8d187-be27-872d-9890-6abe8006cc23
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/quickstart-v2-java-webapp.md
 ---
 
-# Quickstart: Add sign-in with Microsoft to a Java web app - Microsoft identity platform | Microsoft Learn
+# Quickstart: Add sign-in with Microsoft to a Java web app - Microsoft identity platform
 
 Welcome! This probably isn't the page you were expecting. While we work on a fix, this link should take you to the right article:
 

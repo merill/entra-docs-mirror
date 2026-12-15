@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Authentication with Microsoft Entra ID Auth SDK sidecar - Microsoft Entra Agent ID | Microsoft Learn
+description: Understand when and how to use the Microsoft Entra ID Auth SDK sidecar with agents built in frameworks other than ASP.NET Core.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/agent-id/authentication-with-auth-sdk-sidecar
+platformId: a81799e4-e453-fb65-0b87-f2c2b537ae41
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: Dickson-Mwendia
-ms.author: dmwendia
 ms.service: entra-id
 ms.subservice: agent-id
-manager: pmwongera
-description: Understand when and how to use the Microsoft Entra ID Auth SDK sidecar with agents built in frameworks other than ASP.NET Core.
+manager: rogulati
 ms.topic: concept-article
-ms.date: 2026-11-05T00:00:00.0000000Z
+ms.date: 2026-11-05T00:00:00Z
 ai-usage: ai-assisted
 ms.reviewer: dastrock
-locale: en-us
 document_id: 72318d5b-7543-0b3a-53ae-52bb6786aff2
 document_version_independent_id: 72318d5b-7543-0b3a-53ae-52bb6786aff2
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/agent-id/authentication-with-auth-sdk-sidecar.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: agent-id/authentication-with-auth-sdk-sidecar
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/agent-id/authentication-with-auth-sdk-sidecar.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d452572f-6212-498f-9050-ca4a9e50a425
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a12e40b7-59a2-4437-96e2-166ce622b864
-platformId: a81799e4-e453-fb65-0b87-f2c2b537ae41
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/agent-id/authentication-with-auth-sdk-sidecar.md
 ---
 
-# Authentication with Microsoft Entra ID Auth SDK sidecar - Microsoft Entra Agent ID | Microsoft Learn
+# Authentication with Microsoft Entra ID Auth SDK sidecar - Microsoft Entra Agent ID
 
 Use the Microsoft Entra ID Auth SDK sidecar when your cloud agent isn't built with ASP.NET Core and Microsoft.Identity.Web. The sidecar runs next to the agent, holds the blueprint credential, acquires and caches tokens, and returns authorization headers or calls downstream APIs.
 

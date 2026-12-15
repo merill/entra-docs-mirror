@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: PowerShell sample - Get the auth token for registering your Microsoft Entra private network connector through Azure, AWS, or GCP Marketplaces | Microsoft Learn
+description: PowerShell example that gets the auth token for registering your Microsoft Entra private network connector through Azure, AWS, or GCP Marketplaces.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/scripts/powershell-get-token
+platformId: 1d393655-fce0-d2dd-a34d-3c445bce1a14
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: jayrusso
 ms.service: global-secure-access
-manager: dougeby
-description: PowerShell example that gets the auth token for registering your Microsoft Entra private network connector through Azure, AWS, or GCP Marketplaces.
+manager: alexpav
 ms.topic: sample
-ms.date: 2026-03-16T00:00:00.0000000Z
+ms.date: 2026-03-16T00:00:00Z
 ms.reviewer: katabish
-locale: en-us
 document_id: a682c533-35ea-0090-0a50-875ba7fae668
 document_version_independent_id: a682c533-35ea-0090-0a50-875ba7fae668
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/scripts/powershell-get-token.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/scripts/powershell-get-token
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/scripts/powershell-get-token.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 1d393655-fce0-d2dd-a34d-3c445bce1a14
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/scripts/powershell-get-token.md
 ---
 
-# PowerShell sample - Get the auth token for registering your Microsoft Entra private network connector through Azure, AWS, or GCP Marketplaces | Microsoft Learn
+# PowerShell sample - Get the auth token for registering your Microsoft Entra private network connector through Azure, AWS, or GCP Marketplaces
 
 ## Overview
 

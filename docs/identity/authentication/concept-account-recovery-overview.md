@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Account Recovery Overview in Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+description: Account recovery in Microsoft Entra ID enables users to regain access through identity verification when all authentication methods are lost. Learn how it works.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/authentication/concept-account-recovery-overview
+platformId: 4ebc6a1c-1cd4-e5cb-f880-7435e011033f
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: rogulati
-ms.author: rogulati
 ms.service: entra-id
 ms.subservice: authentication
-manager: dougeby
-description: Account recovery in Microsoft Entra ID enables users to regain access through identity verification when all authentication methods are lost. Learn how it works.
+manager: tilarso
 ms.reviewer: tilarso
 ms.topic: concept-article
 ms.custom: sfi-ga-nochange, sfi-image-nochange, msecd-doc-authoring-1026
-ms.date: 2026-11-13T00:00:00.0000000Z
+ms.date: 2026-11-13T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 36b6bcb5-7610-311a-3928-8fab63baf0aa
 document_version_independent_id: 36b6bcb5-7610-311a-3928-8fab63baf0aa
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/authentication/concept-account-recovery-overview.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/authentication/concept-account-recovery-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/authentication/concept-account-recovery-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 4ebc6a1c-1cd4-e5cb-f880-7435e011033f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/authentication/concept-account-recovery-overview.md
 ---
 
-# Account Recovery Overview in Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+# Account Recovery Overview in Microsoft Entra ID - Microsoft Entra ID
 
 Account recovery is a Microsoft Entra ID capability that enables users to regain access to their organizational accounts when they lose all registered authentication methods — such as when a primary device is lost, stolen, or compromised. Unlike self-service password reset (SSPR), which requires users to retain at least one authentication method, account recovery re-establishes trust in a user's identity through third-party identity verification before restoring access.
 

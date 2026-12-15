@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Configure Explicit Forward Proxy HTTP Header Session Management - Global Secure Access | Microsoft Learn
+description: Learn how to configure HTTP header session management for Explicit Forward Proxy.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-configure-explicit-forward-proxy-headers
+platformId: d1d62ea7-2fe5-5b9f-df2e-b3863019954c
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: alexpav
 ms.service: global-secure-access
-manager: dougeby
-description: Learn how to configure HTTP header session management for Explicit Forward Proxy.
+manager: alexpav
 ms.topic: concept-article
-ms.date: 2026-11-13T00:00:00.0000000Z
+ms.date: 2026-11-13T00:00:00Z
 ms.custom: msecd-doc-authoring-1026
 ai-usage: ai-assisted
-locale: en-us
 document_id: b0fa0a08-f02a-3003-c641-4818f09ea9a0
 document_version_independent_id: b0fa0a08-f02a-3003-c641-4818f09ea9a0
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/how-to-configure-explicit-forward-proxy-headers.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/how-to-configure-explicit-forward-proxy-headers
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/how-to-configure-explicit-forward-proxy-headers.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: d1d62ea7-2fe5-5b9f-df2e-b3863019954c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/how-to-configure-explicit-forward-proxy-headers.md
 ---
 
-# Configure Explicit Forward Proxy HTTP Header Session Management - Global Secure Access | Microsoft Learn
+# Configure Explicit Forward Proxy HTTP Header Session Management - Global Secure Access
 
 You can configure Explicit Forward Proxy (preview) to rely on the private IP addresses of devices on your network to associate authenticated users with their devices. To use HTTP header session management with Explicit Forward Proxy, you need to securely communicate the private IP address of the device to the Explicit Forward Proxy feature.
 

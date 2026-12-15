@@ -1,43 +1,39 @@
 ---
-layout: Conceptual
 title: Acquire a token to call a web API using username and password (desktop app) - Microsoft identity platform | Microsoft Learn
+description: Understand how the username and password (ROPC) flow works in desktop apps, why it is deprecated, and how to migrate to more secure authentication flows.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/scenario-desktop-acquire-token-username-password
+platformId: 3a927295-7ed1-da63-1c4c-cebcd8ecf1e5
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Understand how the username and password (ROPC) flow works in desktop apps, why it is deprecated, and how to migrate to more secure authentication flows.
-ms.date: 2026-06-15T00:00:00.0000000Z
+manager: adamstoffel
+ms.date: 2026-06-15T00:00:00Z
 ms.subservice: workforce
 ms.topic: how-to
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1013
-locale: en-us
 document_id: c9b12d19-74ba-78f8-e972-0209908c5bc0
 document_version_independent_id: 551dc90d-fc3a-d3ec-15f9-2ed9ce898ec0
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/scenario-desktop-acquire-token-username-password.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/scenario-desktop-acquire-token-username-password
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/scenario-desktop-acquire-token-username-password.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: 3a927295-7ed1-da63-1c4c-cebcd8ecf1e5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/scenario-desktop-acquire-token-username-password.md
 ---
 
-# Acquire a token to call a web API using username and password (desktop app) - Microsoft identity platform | Microsoft Learn
+# Acquire a token to call a web API using username and password (desktop app) - Microsoft identity platform
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to workforce tenants.](../external-id/media/common/applies-to-yes.png) Workforce tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

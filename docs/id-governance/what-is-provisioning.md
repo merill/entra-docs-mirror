@@ -1,41 +1,36 @@
 ---
-layout: Conceptual
 title: What is provisioning with Microsoft Entra ID? - Microsoft Entra ID Governance | Microsoft Learn
+description: Describes overview of identity provisioning and the ILM scenarios.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/what-is-provisioning
+platformId: 2b0b8c87-c29f-eb4f-843a-4cc787f84597
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: AlexFilipin
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: Describes overview of identity provisioning and the ILM scenarios.
+manager: alfilipi
 ms.topic: overview
-ms.date: 2024-12-30T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-12-30T00:00:00Z
 document_id: 08b460bb-0ca9-e410-9101-5f463e712859
 document_version_independent_id: b04fa4ce-6090-8c20-7da8-8389da2bc410
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/what-is-provisioning.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/what-is-provisioning
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/what-is-provisioning.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 2b0b8c87-c29f-eb4f-843a-4cc787f84597
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/what-is-provisioning.md
 ---
 
-# What is provisioning with Microsoft Entra ID? - Microsoft Entra ID Governance | Microsoft Learn
+# What is provisioning with Microsoft Entra ID? - Microsoft Entra ID Governance
 
 Provisioning and deprovisioning are the processes that ensure consistency of digital identities across multiple systems. These processes are typically used as part of [identity lifecycle management](scenarios/govern-the-employee-lifecycle).
 

@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Microsoft single sign-on for Linux - Microsoft Entra ID | Microsoft Learn
+description: Overview of Microsoft single sign-on for Linux that enables Microsoft Entra ID integration and seamless authentication.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/devices/sso-linux
+platformId: cb28cf4f-58ec-115a-68ca-92fcfdc4a2f1
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: mipetriu
+ms.author: mipetriu
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id
 ms.subservice: devices
-manager: dougeby
-description: Overview of Microsoft single sign-on for Linux that enables Microsoft Entra ID integration and seamless authentication.
+manager: mipetriu
 ms.reviewer: jploegert
 ms.topic: overview
-ms.date: 2026-02-03T00:00:00.0000000Z
+ms.date: 2026-02-03T00:00:00Z
 ms.custom: linux-related-content
-locale: en-us
 document_id: e021599e-a6b6-123b-2ac5-49c059081813
 document_version_independent_id: e021599e-a6b6-123b-2ac5-49c059081813
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/devices/sso-linux.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/devices/sso-linux
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/devices/sso-linux.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1e31b9be-b6e9-4221-a20b-d1460dbd5dfa
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8d63a4c4-4889-43b4-a98e-8e50dbfdb083
-platformId: cb28cf4f-58ec-115a-68ca-92fcfdc4a2f1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/devices/sso-linux.md
 ---
 
-# Microsoft single sign-on for Linux - Microsoft Entra ID | Microsoft Learn
+# Microsoft single sign-on for Linux - Microsoft Entra ID
 
 Microsoft single sign-on (SSO) for Linux is powered by the Microsoft Identity Broker, a software component that integrates Linux devices with Microsoft Entra ID. This solution enables users to authenticate once with their Microsoft Entra ID credentials and access multiple applications and resources without repeated authentication prompts. The feature simplifies the sign-in process for users and reduces password management overhead for administrators.
 

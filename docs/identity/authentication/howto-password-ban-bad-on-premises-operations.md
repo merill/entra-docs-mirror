@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Enable on-premises Microsoft Entra Password Protection - Microsoft Entra ID | Microsoft Learn
+description: Learn how to enable Microsoft Entra Password Protection for an on-premises Active Directory Domain Services environment
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/authentication/howto-password-ban-bad-on-premises-operations
+platformId: 7c9b8d91-1463-192d-f0ff-b2c9da2156fe
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tilarso
+ms.author: tilarso
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: Justinha
-ms.author: justinha
 ms.service: entra-id
 ms.subservice: authentication
-manager: dougeby
-description: Learn how to enable Microsoft Entra Password Protection for an on-premises Active Directory Domain Services environment
+manager: tilarso
 ms.topic: how-to
-ms.date: 2025-03-04T00:00:00.0000000Z
+ms.date: 2025-03-04T00:00:00Z
 ms.reviewer: jsimmons
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 799247b7-b3f3-807f-2183-1775f47500f9
 document_version_independent_id: 8c242698-eaa1-4132-497f-e6ac336e94f6
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/authentication/howto-password-ban-bad-on-premises-operations.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/authentication/howto-password-ban-bad-on-premises-operations
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/authentication/howto-password-ban-bad-on-premises-operations.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 7c9b8d91-1463-192d-f0ff-b2c9da2156fe
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/authentication/howto-password-ban-bad-on-premises-operations.md
 ---
 
-# Enable on-premises Microsoft Entra Password Protection - Microsoft Entra ID | Microsoft Learn
+# Enable on-premises Microsoft Entra Password Protection - Microsoft Entra ID
 
 Users often create passwords that use common local words such as a school, sports team, or famous person. These passwords are easy to guess, and weak against dictionary-based attacks. To enforce strong passwords in your organization, Microsoft Entra Password Protection provides a global and custom banned password list. A password change request fails if there's a match in these banned password list.
 

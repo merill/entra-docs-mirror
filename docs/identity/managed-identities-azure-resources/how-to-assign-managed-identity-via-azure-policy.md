@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Use Azure Policy to assign managed identities (preview) - Managed identities for Azure resources | Microsoft Learn
+description: Documentation for the Azure Policy that can be used to assign managed identities to Azure resources.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/managed-identities-azure-resources/how-to-assign-managed-identity-via-azure-policy
+platformId: 9727805c-b399-4525-a5e6-34018ff701fd
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: linkhp
+ms.author: lipar
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: kengaderdus
-ms.author: kengaderdus
 ms.service: entra-id
 ms.subservice: managed-identities
-manager: dougeby
-description: Documentation for the Azure Policy that can be used to assign managed identities to Azure resources.
+manager: lipar
 ms.topic: how-to
-ms.date: 2026-05-05T00:00:00.0000000Z
+ms.date: 2026-05-05T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: c9ee3c44-16f6-e2e3-17f1-a226a9e03265
 document_version_independent_id: 984a27cc-cbfe-b31d-a335-8afd3032f905
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/managed-identities-azure-resources/how-to-assign-managed-identity-via-azure-policy.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/managed-identities-azure-resources/how-to-assign-managed-identity-via-azure-policy
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/managed-identities-azure-resources/how-to-assign-managed-identity-via-azure-policy.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/eea02214-631d-404a-92d1-5a3357c32a26
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f42c31d7-eed9-43b7-9757-54caffb53cdc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-platformId: 9727805c-b399-4525-a5e6-34018ff701fd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/managed-identities-azure-resources/how-to-assign-managed-identity-via-azure-policy.md
 ---
 
-# Use Azure Policy to assign managed identities (preview) - Managed identities for Azure resources | Microsoft Learn
+# Use Azure Policy to assign managed identities (preview) - Managed identities for Azure resources
 
 ## Overview
 

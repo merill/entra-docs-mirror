@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Add and manage admin accounts - Microsoft Entra External ID | Microsoft Learn
+description: Learn how to add and manage admin accounts in your external tenant with Microsoft Entra External ID.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/external-id/customers/how-to-manage-admin-accounts
+platformId: 1bd0f3f2-b098-1787-7a97-5b554b298f9e
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://aka.ms/microsoftentraexternalid
-author: csmulligan
-ms.author: cmulligan
 ms.service: entra-external-id
 ms.subservice: external
-manager: dougeby
-description: Learn how to add and manage admin accounts in your external tenant with Microsoft Entra External ID.
+manager: adamstoffel
 ms.topic: how-to
-ms.date: 2026-04-17T00:00:00.0000000Z
+ms.date: 2026-04-17T00:00:00Z
 ms.custom: it-pro
 ai-usage: ai-assisted
-locale: en-us
 document_id: 8c8996de-6bdb-e79b-3069-da5b20acd789
 document_version_independent_id: 0f4b7c01-da1f-119e-075b-baad7a4583fe
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/external-id/customers/how-to-manage-admin-accounts.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: external-id/customers/how-to-manage-admin-accounts
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/external-id/customers/how-to-manage-admin-accounts.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 1bd0f3f2-b098-1787-7a97-5b554b298f9e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/external-id/customers/how-to-manage-admin-accounts.md
 ---
 
-# Add and manage admin accounts - Microsoft Entra External ID | Microsoft Learn
+# Add and manage admin accounts - Microsoft Entra External ID
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to external tenants.](../media/common/applies-to-yes.png) External tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

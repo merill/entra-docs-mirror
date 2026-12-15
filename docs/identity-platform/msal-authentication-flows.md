@@ -1,43 +1,37 @@
 ---
-layout: Conceptual
 title: Authentication flow support in MSAL - Microsoft identity platform | Microsoft Learn
+description: Learn about the authentication flows supported by MSAL, such as authorization code, client credentials, and device code, to secure your apps effectively.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/msal-authentication-flows
+platformId: 5c123529-bdda-e9aa-946a-0e380f68616d
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Learn about the authentication flows supported by MSAL, such as authorization code, client credentials, and device code, to secure your apps effectively.
-manager: pmwongera
-ms.date: 2025-03-21T00:00:00.0000000Z
-ms.reviewer: 
+manager: adamstoffel
+ms.date: 2025-03-21T00:00:00Z
 ms.topic: concept-article
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 4f8c12ad-ea7f-5b0a-2322-582720ee76fc
 document_version_independent_id: 443d54f7-5ffa-444a-c757-1348fb1ca948
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/msal-authentication-flows.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/msal-authentication-flows
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/msal-authentication-flows.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: 5c123529-bdda-e9aa-946a-0e380f68616d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/msal-authentication-flows.md
 ---
 
-# Authentication flow support in MSAL - Microsoft identity platform | Microsoft Learn
+# Authentication flow support in MSAL - Microsoft identity platform
 
 The Microsoft Authentication Library (MSAL) supports several authorization grants and associated token flows for use by different application types and scenarios.
 

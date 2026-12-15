@@ -1,43 +1,36 @@
 ---
-layout: Conceptual
 title: Tutorial-Call Microsoft Graph API from a Express.js web app - Microsoft identity platform | Microsoft Learn
+description: Learn how to acquire an access token in a Node/Express.js web to read user's profile detail from Microsoft Graph API
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/tutorial-web-app-node-call-microsoft-graph-api
+platformId: 8dea31cb-82c1-9720-e813-3949e55e4ccb
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Learn how to acquire an access token in a Node/Express.js web to read user's profile detail from Microsoft Graph API
-manager: dougeby
+manager: adamstoffel
 ms.topic: tutorial
-ms.date: 2025-01-03T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-01-03T00:00:00Z
 document_id: c879b76d-2f68-f03c-e95c-3f25e2f7b062
 document_version_independent_id: c879b76d-2f68-f03c-e95c-3f25e2f7b062
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/tutorial-web-app-node-call-microsoft-graph-api.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/tutorial-web-app-node-call-microsoft-graph-api
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/tutorial-web-app-node-call-microsoft-graph-api.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7ebba99b-05c3-4387-8883-f7bbf6632cb8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-- https://authoring-docs-microsoft.poolparty.biz/devrel/006ab567-b18c-4cf1-9a25-c24daa46ede1
-platformId: 8dea31cb-82c1-9720-e813-3949e55e4ccb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/tutorial-web-app-node-call-microsoft-graph-api.md
 ---
 
-# Tutorial-Call Microsoft Graph API from a Express.js web app - Microsoft identity platform | Microsoft Learn
+# Tutorial-Call Microsoft Graph API from a Express.js web app - Microsoft identity platform
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to workforce tenants.](../external-id/media/common/applies-to-yes.png) Workforce tenants ![Green circle with a white check mark symbol that indicates the following content applies to external tenants.](../external-id/media/common/applies-to-yes.png) External tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

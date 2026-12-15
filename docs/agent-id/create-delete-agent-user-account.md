@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Create and delete an agent's user account - Microsoft Entra Agent ID | Microsoft Learn
+description: Learn how to create and delete an agent's user account using the Microsoft Graph API.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/agent-id/create-delete-agent-user-account
+platformId: 7f9e78ef-5930-b2a7-7c8e-2a4356ee13a2
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: Dickson-Mwendia
-ms.author: dmwendia
 ms.service: entra-id
 ms.subservice: agent-id
-manager: pmwongera
-description: Learn how to create and delete an agent's user account using the Microsoft Graph API.
+manager: rogulati
 ms.topic: how-to
-ms.date: 2026-10-29T00:00:00.0000000Z
+ms.date: 2026-10-29T00:00:00Z
 ms.reviewer: dastrock
-locale: en-us
 document_id: bee02d36-53ff-8a9b-5be0-5cf108bd86ca
 document_version_independent_id: bee02d36-53ff-8a9b-5be0-5cf108bd86ca
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/agent-id/create-delete-agent-user-account.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: agent-id/create-delete-agent-user-account
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/agent-id/create-delete-agent-user-account.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: 7f9e78ef-5930-b2a7-7c8e-2a4356ee13a2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/agent-id/create-delete-agent-user-account.md
 ---
 
-# Create and delete an agent's user account - Microsoft Entra Agent ID | Microsoft Learn
+# Create and delete an agent's user account - Microsoft Entra Agent ID
 
 An agent's user account is a specialized identity that lets an agent act as a digital worker—appearing to other systems as a user identity rather than a service principal. Agent user accounts aren't created automatically. You must explicitly create one and associate it with a specific agent identity.
 

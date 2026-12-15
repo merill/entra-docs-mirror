@@ -1,40 +1,37 @@
 ---
-layout: Conceptual
 title: 'Quickstart: Call an ASP.NET web API that is protected by the Microsoft identity platform - Microsoft identity platform | Microsoft Learn'
+description: In this quickstart, learn how to call an ASP.NET web API that's protected by the Microsoft identity platform from a Windows Desktop (WPF) application.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/quickstart-v2-dotnet-native-aspnet
+platformId: fa949706-398c-8151-2022-0aaaa92716c9
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: In this quickstart, learn how to call an ASP.NET web API that's protected by the Microsoft identity platform from a Windows Desktop (WPF) application.
+manager: adamstoffel
 ROBOTS: NOINDEX
-manager: pmwongera
-ms.custom: 
-ms.date: 2022-01-11T00:00:00.0000000Z
-ms.reviewer: jmprieur
+ms.date: 2022-01-11T00:00:00Z
 ms.topic: quickstart
-locale: en-us
 document_id: 3f20598f-7093-dc72-a96d-858547b176e1
 document_version_independent_id: b4433406-2a42-72ec-7d6b-2b20f9b14ce9
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/quickstart-v2-dotnet-native-aspnet.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/quickstart-v2-dotnet-native-aspnet
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/quickstart-v2-dotnet-native-aspnet.md
-platformId: fa949706-398c-8151-2022-0aaaa92716c9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/quickstart-v2-dotnet-native-aspnet.md
 ---
 
-# Quickstart: Call an ASP.NET web API that is protected by the Microsoft identity platform - Microsoft identity platform | Microsoft Learn
+# Quickstart: Call an ASP.NET web API that is protected by the Microsoft identity platform - Microsoft identity platform
 
 Welcome! This probably isn't the page you were expecting. While we work on a fix, this link should take you to the right article:
 

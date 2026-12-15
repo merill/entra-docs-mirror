@@ -1,47 +1,39 @@
 ---
-layout: Conceptual
 title: What are access reviews? - Microsoft Entra - Microsoft Entra ID Governance | Microsoft Learn
+description: Using access reviews, you can control group membership and application access to meet governance, risk management, and compliance initiatives in your organization.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/access-reviews-overview
+platformId: 141e61f0-5a16-9b4a-c595-f2e202167a33
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: markwahl-msft
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: Using access reviews, you can control group membership and application access to meet governance, risk management, and compliance initiatives in your organization.
-editor: markwahl-msft
+manager: alfilipi
 ms.subservice: access-reviews
 ms.topic: reference
-ms.date: 2026-03-12T00:00:00.0000000Z
+ms.date: 2026-03-12T00:00:00Z
 ms.reviewer: mwahl
 ms.custom: sfi-ga-nochange
-locale: en-us
 document_id: 3a8a3416-ca49-e148-89ec-aa004914eaa5
 document_version_independent_id: 6e6831f4-40ed-4058-5a6f-56cd3900460a
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/access-reviews-overview.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/access-reviews-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/access-reviews-overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 141e61f0-5a16-9b4a-c595-f2e202167a33
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/access-reviews-overview.md
 ---
 
-# What are access reviews? - Microsoft Entra - Microsoft Entra ID Governance | Microsoft Learn
+# What are access reviews? - Microsoft Entra - Microsoft Entra ID Governance
 
 Access reviews in Microsoft Entra ID, part of Microsoft Entra, enable organizations to efficiently manage group memberships, access to enterprise applications, and role assignments. User access can be reviewed regularly to make sure only the right people have continued access.
 

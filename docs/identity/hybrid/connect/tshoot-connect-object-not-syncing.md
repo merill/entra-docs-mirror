@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Troubleshoot an object that is not syncing with Microsoft Entra ID' - Microsoft Entra ID | Microsoft Learn
+description: Troubleshoot an object that is not syncing with Microsoft Entra ID.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/tshoot-connect-object-not-syncing
+platformId: 60eaa3db-9a72-9eee-911e-4c51801569ac
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: boscoMW
-ms.author: bmutunga
 ms.service: entra-id
-manager: pmwongera
-description: Troubleshoot an object that is not syncing with Microsoft Entra ID.
+manager: arvinh
 ms.tgt_pltfrm: na
 ms.custom: has-azure-ad-ps-ref, azure-ad-ref-level-one-done, sfi-image-nochange
 ms.topic: troubleshooting
-ms.date: 2025-04-09T00:00:00.0000000Z
+ms.date: 2025-04-09T00:00:00Z
 ms.subservice: hybrid-connect
-locale: en-us
 document_id: d172e58c-5d24-81cb-d959-30c943911f52
 document_version_independent_id: aeb4946f-63e1-a45b-d6be-a658c2a4f270
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/hybrid/connect/tshoot-connect-object-not-syncing.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/hybrid/connect/tshoot-connect-object-not-syncing
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/hybrid/connect/tshoot-connect-object-not-syncing.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: 60eaa3db-9a72-9eee-911e-4c51801569ac
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/hybrid/connect/tshoot-connect-object-not-syncing.md
 ---
 
-# Troubleshoot an object that is not syncing with Microsoft Entra ID' - Microsoft Entra ID | Microsoft Learn
+# Troubleshoot an object that is not syncing with Microsoft Entra ID' - Microsoft Entra ID
 
 If an object isn't syncing as expected with Microsoft Entra ID, it can be because of several reasons. If you received an error email from Microsoft Entra ID or you see the error in Microsoft Entra Connect Health, read [Troubleshooting errors during synchronization](tshoot-connect-sync-errors) instead. But if you're troubleshooting a problem where the object isn't in Microsoft Entra ID, this article is for you. It describes how to find errors in the on-premises component Microsoft Entra Connect synchronization.
 

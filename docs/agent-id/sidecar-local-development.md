@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Run the Microsoft Entra ID Auth SDK sidecar locally - Microsoft Entra Agent ID | Microsoft Learn
+description: Run the Auth SDK sidecar and sample agent locally before deploying them to a hosted environment.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/agent-id/sidecar-local-development
+platformId: 1eba242e-a5e8-280e-ee54-6e4ac2cd4bb8
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: Dickson-Mwendia
-ms.author: dmwendia
 ms.service: entra-id
 ms.subservice: agent-id
-manager: pmwongera
-description: Run the Auth SDK sidecar and sample agent locally before deploying them to a hosted environment.
+manager: rogulati
 ms.topic: how-to
-ms.date: 2026-11-06T00:00:00.0000000Z
+ms.date: 2026-11-06T00:00:00Z
 ai-usage: ai-assisted
 ms.reviewer: dastrock
-locale: en-us
 document_id: 7c97b53e-03e2-ba82-a423-3ab2f2e8031f
 document_version_independent_id: 7c97b53e-03e2-ba82-a423-3ab2f2e8031f
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/agent-id/sidecar-local-development.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: agent-id/sidecar-local-development
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/agent-id/sidecar-local-development.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 1eba242e-a5e8-280e-ee54-6e4ac2cd4bb8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/agent-id/sidecar-local-development.md
 ---
 
-# Run the Microsoft Entra ID Auth SDK sidecar locally - Microsoft Entra Agent ID | Microsoft Learn
+# Run the Microsoft Entra ID Auth SDK sidecar locally - Microsoft Entra Agent ID
 
 Use the official sidecar sample to test Agent ID authentication without placing Microsoft Entra credentials in the agent process. The sample includes an agent, the Auth SDK sidecar, and a protected weather API.
 

@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Configure SAP SuccessFactors API user - Microsoft Entra ID | Microsoft Learn
+description: Learn how to configure an API user in SAP SuccessFactors that can be used for provisioning integrations.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/app-provisioning/configure-successfactors-api-user
+platformId: 1d8552d4-d9a1-3fe2-3e0b-89a094f113c9
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: jenniferf-skc
-ms.author: jfields
 ms.service: entra-id
 ms.subservice: app-provisioning
-manager: pmwongera
-description: Learn how to configure an API user in SAP SuccessFactors that can be used for provisioning integrations.
+manager: arvinh
 ms.topic: how-to
-ms.date: 2026-05-26T00:00:00.0000000Z
+ms.date: 2026-05-26T00:00:00Z
 ms.reviewer: cmmdesai
 ms.custom: sap-successfactors, provisioning
-locale: en-us
 document_id: 3b9fe473-1a34-f26d-9a1c-23e45083482f
 document_version_independent_id: 3b9fe473-1a34-f26d-9a1c-23e45083482f
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/app-provisioning/configure-successfactors-api-user.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/app-provisioning/configure-successfactors-api-user
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/app-provisioning/configure-successfactors-api-user.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 1d8552d4-d9a1-3fe2-3e0b-89a094f113c9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/app-provisioning/configure-successfactors-api-user.md
 ---
 
-# Configure SAP SuccessFactors API user - Microsoft Entra ID | Microsoft Learn
+# Configure SAP SuccessFactors API user - Microsoft Entra ID
 
 A common requirement of all the SuccessFactors provisioning connectors is that they require credentials of a SuccessFactors account with the right permissions to invoke the SuccessFactors OData APIs. This section describes steps to create the service account in SuccessFactors and grant appropriate permissions.
 

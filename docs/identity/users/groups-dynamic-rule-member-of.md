@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Deprecated memberOf preview for dynamic membership groups - Microsoft Entra ID | Microsoft Learn
+description: Learn about the deprecated memberOf preview for dynamic membership groups in Microsoft Entra ID and find guidance for moving to MemberOf Next.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/users/groups-dynamic-rule-member-of
+platformId: 0c7cfd28-27d2-eb3f-9eca-8e6024fad234
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: myra-ramdenbourg
+ms.author: mramdenbourg
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: kenwith
-ms.author: kenwith
 ms.service: entra-id
 ms.subservice: users
-manager: dougeby
-description: Learn about the deprecated memberOf preview for dynamic membership groups in Microsoft Entra ID and find guidance for moving to MemberOf Next.
+manager: mramdenbourg
 ms.topic: concept-article
-ms.date: 2026-11-16T00:00:00.0000000Z
+ms.date: 2026-11-16T00:00:00Z
 ms.reviewer: mbhargav
 ms.custom: it-pro
 ai-usage: ai-assisted
-locale: en-us
 document_id: a30c67d5-6cc0-16f3-db2a-8244d7344aa3
 document_version_independent_id: ab230d40-68c6-3a1f-c4c3-12d4a76e42df
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/users/groups-dynamic-rule-member-of.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/users/groups-dynamic-rule-member-of
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/users/groups-dynamic-rule-member-of.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 0c7cfd28-27d2-eb3f-9eca-8e6024fad234
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/users/groups-dynamic-rule-member-of.md
 ---
 
-# Deprecated memberOf preview for dynamic membership groups - Microsoft Entra ID | Microsoft Learn
+# Deprecated memberOf preview for dynamic membership groups - Microsoft Entra ID
 
 Important
 

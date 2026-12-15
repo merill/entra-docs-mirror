@@ -1,49 +1,39 @@
 ---
-layout: FAQ
 title: Microsoft Entra multifactor authentication FAQ - Microsoft Entra ID | Microsoft Learn
+description: Frequently asked questions and answers related to Microsoft Entra multifactor authentication.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/authentication/multi-factor-authentication-faq
-summary: >
-  <p>This FAQ answers common questions about Microsoft Entra multifactor authentication and using the multifactor authentication service. It's broken down into questions about the service in general, billing models, user experiences, and troubleshooting.</p>
+platformId: 7c556e10-ff01-024d-fe74-b644c14851af
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: faq
+summary: <p>This FAQ answers common questions about Microsoft Entra multifactor authentication and using the multifactor authentication service. It's broken down into questions about the service in general, billing models, user experiences, and troubleshooting.</p>
+schema: FAQ
+author: tilarso
+ms.author: tilarso
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: Justinha
-ms.author: justinha
 ms.service: entra-id
 ms.subservice: authentication
-manager: dougeby
-description: Frequently asked questions and answers related to Microsoft Entra multifactor authentication.
+manager: tilarso
 ms.topic: faq
-ms.date: 2026-10-12T00:00:00.0000000Z
+ms.date: 2026-10-12T00:00:00Z
 ms.reviewer: jpettere
-locale: en-us
 document_id: d577f70e-9632-48ee-8e00-cead8e3cbd5b
 document_version_independent_id: 44ebe4c6-0e6a-5ce4-554c-d4ed856e09c9
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/authentication/multi-factor-authentication-faq.yml
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: faq
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/authentication/multi-factor-authentication-faq
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/authentication/multi-factor-authentication-faq.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5686b492-7c45-4088-8291-ecc0458747d3
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/838f4f15-80c1-4d49-b873-501fe4ed2d28
-platformId: 7c556e10-ff01-024d-fe74-b644c14851af
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/authentication/multi-factor-authentication-faq.yml
 ---
 
-# Microsoft Entra multifactor authentication FAQ - Microsoft Entra ID | Microsoft Learn
+# Microsoft Entra multifactor authentication FAQ - Microsoft Entra ID
 
 This FAQ answers common questions about Microsoft Entra multifactor authentication and using the multifactor authentication service. It's broken down into questions about the service in general, billing models, user experiences, and troubleshooting.
 

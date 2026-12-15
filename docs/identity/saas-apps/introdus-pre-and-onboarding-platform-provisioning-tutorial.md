@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Configure introDus Pre and Onboarding Platform for automatic user provisioning with Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+description: Learn how to automatically provision and de-provision user accounts from Microsoft Entra ID to introDus Pre and Onboarding Platform.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/saas-apps/introdus-pre-and-onboarding-platform-provisioning-tutorial
+platformId: c6fd00b7-f48b-c85a-1848-9f89a0bf933e
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: jeevansd
-ms.author: jeedes
 ms.reviewer: jomondi
 ms.service: entra-id
 ms.subservice: saas-apps
-manager: pmwongera
-description: Learn how to automatically provision and de-provision user accounts from Microsoft Entra ID to introDus Pre and Onboarding Platform.
+manager: arvinh
 ms.topic: how-to
-ms.date: 2026-03-11T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-03-11T00:00:00Z
 document_id: ff41c88b-b040-be0e-6dce-9a87aff02107
 document_version_independent_id: 5409d910-0195-f96b-7a63-4f5e6ef79fed
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/saas-apps/introdus-pre-and-onboarding-platform-provisioning-tutorial.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/saas-apps/introdus-pre-and-onboarding-platform-provisioning-tutorial
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/saas-apps/introdus-pre-and-onboarding-platform-provisioning-tutorial.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: c6fd00b7-f48b-c85a-1848-9f89a0bf933e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/saas-apps/introdus-pre-and-onboarding-platform-provisioning-tutorial.md
 ---
 
-# Configure introDus Pre and Onboarding Platform for automatic user provisioning with Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+# Configure introDus Pre and Onboarding Platform for automatic user provisioning with Microsoft Entra ID - Microsoft Entra ID
 
 This article describes the steps you need to perform in both introDus Pre and Onboarding Platform and Microsoft Entra ID to configure automatic user provisioning. When configured, Microsoft Entra ID automatically provisions and de-provisions users and groups to [introDus Pre and Onboarding Platform](https://introdus.dk/) using the Microsoft Entra provisioning service. For important details on what this service does, how it works, and frequently asked questions, see [Automate user provisioning and deprovisioning to SaaS applications with Microsoft Entra ID](../app-provisioning/user-provisioning).
 

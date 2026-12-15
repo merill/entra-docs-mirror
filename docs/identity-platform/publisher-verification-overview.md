@@ -1,42 +1,36 @@
 ---
-layout: Conceptual
 title: Publisher verification overview - Microsoft identity platform | Microsoft Learn
+description: Learn about benefits, program requirements, and frequently asked questions in the publisher verification program for the Microsoft identity platform.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/publisher-verification-overview
+platformId: 5cc0626f-4b32-b6f5-9f45-b0d0c1e1c17b
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Learn about benefits, program requirements, and frequently asked questions in the publisher verification program for the Microsoft identity platform.
-manager: dougeby
-ms.date: 2024-08-13T00:00:00.0000000Z
-ms.reviewer: 
+manager: adamstoffel
+ms.date: 2024-08-13T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: f83478f0-0faa-2e10-37f2-819ad2351445
 document_version_independent_id: 3ffd5b35-a3d7-5dca-dc8b-acec1d85ec3c
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/publisher-verification-overview.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/publisher-verification-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/publisher-verification-overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 5cc0626f-4b32-b6f5-9f45-b0d0c1e1c17b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/publisher-verification-overview.md
 ---
 
-# Publisher verification overview - Microsoft identity platform | Microsoft Learn
+# Publisher verification overview - Microsoft identity platform
 
 Publisher verification gives app users and organization admins information about the authenticity of the developer's organization, who publishes an app that integrates with the Microsoft identity platform.
 

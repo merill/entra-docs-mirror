@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Use custom attribute triggers in lifecycle workflows - Microsoft Entra ID Governance | Microsoft Learn
+description: This article discusses how to use Custom Attribute Triggers as an attribute change trigger within a workflow in Lifecycle Workflows.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/workflow-custom-triggers
+platformId: 6d8288de-5c5c-034b-1db7-4e4f971403bd
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: AlexFilipin
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: This article discusses how to use Custom Attribute Triggers as an attribute change trigger within a workflow in Lifecycle Workflows.
+manager: alfilipi
 ms.subservice: lifecycle-workflows
 ms.topic: how-to
-ms.date: 2026-03-12T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-03-12T00:00:00Z
 document_id: 816e2c75-b6f2-be66-e47a-d00e2e61c873
 document_version_independent_id: 816e2c75-b6f2-be66-e47a-d00e2e61c873
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/workflow-custom-triggers.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/workflow-custom-triggers
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/workflow-custom-triggers.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac4b7417-d4c2-43d4-94bf-f22fa1416b34
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68876bab-7da4-4e70-b295-395b3a255a1f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 6d8288de-5c5c-034b-1db7-4e4f971403bd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/workflow-custom-triggers.md
 ---
 
-# Use custom attribute triggers in lifecycle workflows - Microsoft Entra ID Governance | Microsoft Learn
+# Use custom attribute triggers in lifecycle workflows - Microsoft Entra ID Governance
 
 Lifecycle Workflows allows you to trigger workflows to run automatically for users that meet the execution conditions of the workflow. There are many default attributes that you can use to trigger workflows, but sometimes you might require triggering a workflow based on a specific attribute not offered by default. Using custom attribute triggers, you can trigger a workflow to run for users based on when they move within your organization based on:
 

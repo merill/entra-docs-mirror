@@ -1,42 +1,37 @@
 ---
-layout: Conceptual
 title: Access packages for agent identities in Microsoft Entra - Microsoft Entra Agent ID | Microsoft Learn
+description: This article explains how access packages provide governance for agent identity access to resources.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/agent-id/agent-access-packages
+platformId: 1dfc34cf-e157-18bc-d3b0-5c6f2f5ed500
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: Dickson-Mwendia
-ms.author: dmwendia
 ms.service: entra-id
 ms.subservice: agent-id
-manager: pmwongera
-description: This article explains how access packages provide governance for agent identity access to resources.
-ms.date: 2026-05-01T00:00:00.0000000Z
+manager: rogulati
+ms.date: 2026-05-01T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: ae0bba18-ca23-6088-df5c-b2cc55b61c60
 document_version_independent_id: ae0bba18-ca23-6088-df5c-b2cc55b61c60
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/agent-id/agent-access-packages.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: agent-id/agent-access-packages
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/agent-id/agent-access-packages.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 1dfc34cf-e157-18bc-d3b0-5c6f2f5ed500
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/agent-id/agent-access-packages.md
 ---
 
-# Access packages for agent identities in Microsoft Entra - Microsoft Entra Agent ID | Microsoft Learn
+# Access packages for agent identities in Microsoft Entra - Microsoft Entra Agent ID
 
 Microsoft Entra entitlement management provides access packages as a governance mechanism. Access packages ensure that agent access assignments are intentional, auditable, and time-bound. Access packages represent a structured approach to managing agent identity permissions, contrasting with ad-hoc permission assignments that might lack appropriate governance controls. Access packages enable standardized access for many AI Agents with the same access needs, for example, a fleet of customer support AI Agents. Through access packages, organizations can establish consistent governance practices for agent identity, agent's user account, and service principal access to resources. For more information, see [Governing agent identities](/en-us/entra/id-governance/agent-id-governance-overview).
 

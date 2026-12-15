@@ -1,39 +1,35 @@
 ---
-layout: Conceptual
 title: 'Quickstart: ASP.NET web app that signs in users - Microsoft identity platform | Microsoft Learn'
+description: Download and run a code sample that shows how an ASP.NET web app can sign in Microsoft Entra users.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/web-app-quickstart-portal-aspnet
+platformId: 6eeb175a-837b-05ec-3046-294bdbeaceab
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Download and run a code sample that shows how an ASP.NET web app can sign in Microsoft Entra users.
+manager: adamstoffel
 ROBOTS: NOINDEX
-manager: dougeby
-ms.custom: 
-ms.date: 2022-08-16T00:00:00.0000000Z
+ms.date: 2022-08-16T00:00:00Z
 ms.topic: quickstart
-locale: en-us
 document_id: 994fc21f-cd21-8925-6933-302ff935bea4
 document_version_independent_id: 27ab381f-24b4-bc5b-c935-f7303d24049d
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/web-app-quickstart-portal-aspnet.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/web-app-quickstart-portal-aspnet
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/web-app-quickstart-portal-aspnet.md
-platformId: 6eeb175a-837b-05ec-3046-294bdbeaceab
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/web-app-quickstart-portal-aspnet.md
 ---
-
-# Quickstart: ASP.NET web app that signs in users - Microsoft identity platform | Microsoft Learn
 
 Welcome! This probably isn't the page you were expecting. While we work on a fix, this link should take you to the right article:
 

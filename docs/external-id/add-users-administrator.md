@@ -1,50 +1,42 @@
 ---
-layout: HowTo
 title: Add B2B collaboration users - Microsoft Entra External ID | Microsoft Learn
+description: Learn how to add B2B collaboration users in the Microsoft Entra admin center. Invite guest users to the directory, groups, or applications, and manage their access to resources.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/external-id/add-users-administrator
+platformId: 95ecd834-12c3-3582-7019-cb59425df8e3
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: HowTo
+prerequisites: "[object Object]"
+schema: HowTo
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: csmulligan
-ms.author: cmulligan
 ms.service: entra-external-id
 ms.subservice: external
-manager: dougeby
-description: Learn how to add B2B collaboration users in the Microsoft Entra admin center. Invite guest users to the directory, groups, or applications, and manage their access to resources.
-ms.date: 2026-03-20T00:00:00.0000000Z
+manager: adamstoffel
+ms.date: 2026-03-20T00:00:00Z
 ms.topic: how-to
 ms.collection: M365-identity-device-management
 ms.custom:
 - ge-structured-content-pilot
 - sfi-image-nochange
-locale: en-us
 document_id: 751889da-f001-117f-d525-3b27d467edf2
 document_version_independent_id: ce46adec-de86-7c34-45ba-d735cba76d2d
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/external-id/add-users-administrator.yml
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: HowTo
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: external-id/add-users-administrator
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/external-id/add-users-administrator.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c77bc83e-f0b0-4b63-836e-6630e606bf7c
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b98eda1f-6af8-444f-bbfb-7f2366948cbc
-platformId: 95ecd834-12c3-3582-7019-cb59425df8e3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/external-id/add-users-administrator.yml
 ---
 
-# Add B2B collaboration users - Microsoft Entra External ID | Microsoft Learn
+# Add B2B collaboration users - Microsoft Entra External ID
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to workforce tenants.](media/common/applies-to-yes.png) Workforce tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

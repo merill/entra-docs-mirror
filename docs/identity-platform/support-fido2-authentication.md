@@ -1,45 +1,36 @@
 ---
-layout: Conceptual
 title: Support passwordless authentication with FIDO2 keys in apps you develop - Microsoft identity platform | Microsoft Learn
+description: This deployment guide explains how to support passwordless authentication with FIDO2 security keys in the applications you develop
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/support-fido2-authentication
+platformId: bb0e6133-c8dc-2a14-a0a7-1aebac8e1548
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: This deployment guide explains how to support passwordless authentication with FIDO2 security keys in the applications you develop
-ms.date: 2021-01-29T00:00:00.0000000Z
-ms.reviewer: 
+manager: adamstoffel
+ms.date: 2021-01-29T00:00:00Z
 ms.topic: reference
-locale: en-us
 document_id: 6f22cc9c-eabe-842d-1606-9725ddd69d73
 document_version_independent_id: b0bcebe2-07f0-2bd9-3e26-eb5553d9838a
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/support-fido2-authentication.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/support-fido2-authentication
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/support-fido2-authentication.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5f286262-a4cb-47f4-92d3-dc24f172492b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1e31b9be-b6e9-4221-a20b-d1460dbd5dfa
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90571f66-8410-4272-8117-79ce87fc2dcc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8d63a4c4-4889-43b4-a98e-8e50dbfdb083
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: bb0e6133-c8dc-2a14-a0a7-1aebac8e1548
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/support-fido2-authentication.md
 ---
 
-# Support passwordless authentication with FIDO2 keys in apps you develop - Microsoft identity platform | Microsoft Learn
+# Support passwordless authentication with FIDO2 keys in apps you develop - Microsoft identity platform
 
 These configurations and best practices will help you avoid common scenarios that block [FIDO2 passwordless authentication](../identity/authentication/concept-authentication-passkeys-fido2) from being available to users of your applications.
 

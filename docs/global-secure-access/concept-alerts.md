@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Learn about Global Secure Access Alerts - Global Secure Access | Microsoft Learn
+description: Learn how Global Secure Access alerts notify you about security issues and operational concerns, helping to strengthen your organization's security posture.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/concept-alerts
+platformId: 92379fa6-adf1-3dce-de03-70a872e99c2b
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: jayrusso
 ms.service: global-secure-access
-manager: dougeby
-description: Learn how Global Secure Access alerts notify you about security issues and operational concerns, helping to strengthen your organization's security posture.
+manager: alexpav
 ms.topic: overview
-ms.date: 2025-12-08T00:00:00.0000000Z
+ms.date: 2025-12-08T00:00:00Z
 ms.reviewer: kerenSemel
 ai-usage: ai-assisted
-locale: en-us
 document_id: e92d7b11-2351-5158-13de-350e195cb151
 document_version_independent_id: e92d7b11-2351-5158-13de-350e195cb151
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/concept-alerts.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/concept-alerts
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/concept-alerts.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-platformId: 92379fa6-adf1-3dce-de03-70a872e99c2b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/concept-alerts.md
 ---
 
-# Learn about Global Secure Access Alerts - Global Secure Access | Microsoft Learn
+# Learn about Global Secure Access Alerts - Global Secure Access
 
 Global Secure Access alerts provide real-time notifications about potential security issues and operational concerns within your organization's network. Alerts include details about severity, related MITRE techniques, provider information, and related entities.
 

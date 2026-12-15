@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Emergency rotation of the AD FS certificates - Microsoft Entra ID | Microsoft Learn
+description: This article explains how to revoke and update AD FS certificates immediately.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-emergency-ad-fs-certificate-rotation
+platformId: 2ce2ea8f-6f0c-ec58-3e12-f11f27302bde
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: boscoMW
-ms.author: bmutunga
 ms.service: entra-id
-manager: pmwongera
-description: This article explains how to revoke and update AD FS certificates immediately.
+manager: arvinh
 ms.custom: no-azure-ad-ps-ref
 ms.topic: how-to
-ms.date: 2025-09-18T00:00:00.0000000Z
+ms.date: 2025-09-18T00:00:00Z
 ms.subservice: hybrid-connect
-locale: en-us
 document_id: d07e307c-6490-c054-d29f-38c760253f78
 document_version_independent_id: 7327bf78-d008-3b5b-2f7c-70b84c25e9d8
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/hybrid/connect/how-to-connect-emergency-ad-fs-certificate-rotation.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/hybrid/connect/how-to-connect-emergency-ad-fs-certificate-rotation
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/hybrid/connect/how-to-connect-emergency-ad-fs-certificate-rotation.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 2ce2ea8f-6f0c-ec58-3e12-f11f27302bde
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/hybrid/connect/how-to-connect-emergency-ad-fs-certificate-rotation.md
 ---
 
-# Emergency rotation of the AD FS certificates - Microsoft Entra ID | Microsoft Learn
+# Emergency rotation of the AD FS certificates - Microsoft Entra ID
 
 If you need to rotate the Active Directory Federation Services (AD FS) certificates immediately, you can follow the steps in this article.
 

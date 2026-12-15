@@ -1,42 +1,37 @@
 ---
-layout: Conceptual
 title: Create a custom authentication extension for account recovery claim validation - Microsoft identity platform | Microsoft Learn
+description: Learn how to set up a custom authentication extension that validates Verified ID claims during Microsoft Entra account recovery using an Azure Function and REST API.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/tutorial-custom-authentication-extension-account-recovery
+platformId: ed419f3c-189b-5bd5-6157-489d8a6a718b
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Learn how to set up a custom authentication extension that validates Verified ID claims during Microsoft Entra account recovery using an Azure Function and REST API.
-ms.date: 2026-04-22T00:00:00.0000000Z
-ms.reviewer: rohulati
+manager: adamstoffel
+ms.date: 2026-04-22T00:00:00Z
 ms.topic: how-to
 ai-usage: ai-assisted
-locale: en-us
 document_id: 985e7c12-6b38-c743-730f-0d91ee4725e7
 document_version_independent_id: 985e7c12-6b38-c743-730f-0d91ee4725e7
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/tutorial-custom-authentication-extension-account-recovery.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/tutorial-custom-authentication-extension-account-recovery
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/tutorial-custom-authentication-extension-account-recovery.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-platformId: ed419f3c-189b-5bd5-6157-489d8a6a718b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/tutorial-custom-authentication-extension-account-recovery.md
 ---
 
-# Create a custom authentication extension for account recovery claim validation - Microsoft identity platform | Microsoft Learn
+# Create a custom authentication extension for account recovery claim validation - Microsoft identity platform
 
 This article describes how to set up a custom authentication extension that validates Verified ID claims during Microsoft Entra account recovery. In the account recovery flow, event listeners can be used to extend the claim validation process:
 

@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Secure private application access with Privileged Identity Management and Global Secure Access - Global Secure Access | Microsoft Learn
+description: Add just-in-time privileged access for critical servers and applications using Privileged Identity Management (PIM) with Microsoft Entra Private Access.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-configure-global-access-with-pim
+platformId: 55937cc6-7470-3b42-648e-0202978622a2
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: jayrusso
 ms.service: global-secure-access
-manager: dougeby
-description: Add just-in-time privileged access for critical servers and applications using Privileged Identity Management (PIM) with Microsoft Entra Private Access.
+manager: alexpav
 ms.subservice: entra-private-access
 ms.topic: how-to
-ms.date: 2026-03-25T00:00:00.0000000Z
+ms.date: 2026-03-25T00:00:00Z
 ms.reviewer: katabish
 ai-usage: ai-assisted
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 14fa7ecd-8db7-6ffb-9427-6c649e0b2954
 document_version_independent_id: 14fa7ecd-8db7-6ffb-9427-6c649e0b2954
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/how-to-configure-global-access-with-pim.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/how-to-configure-global-access-with-pim
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/how-to-configure-global-access-with-pim.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d5321f31-a36c-484d-a808-69f9088f4f84
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6032d191-3b2e-4df1-9108-c955546973aa
-platformId: 55937cc6-7470-3b42-648e-0202978622a2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/how-to-configure-global-access-with-pim.md
 ---
 
-# Secure private application access with Privileged Identity Management and Global Secure Access - Global Secure Access | Microsoft Learn
+# Secure private application access with Privileged Identity Management and Global Secure Access - Global Secure Access
 
 ## Overview
 

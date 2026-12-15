@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Configure execution limits for Lifecycle Workflows - Microsoft Entra ID Governance | Microsoft Learn
+description: Learn how to set tenant-wide and workflow-specific execution limits and manage quarantined workflows in Lifecycle Workflows to prevent large-scale impact.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/lifecycle-workflow-execution-limits
+platformId: bfd27b2d-4ece-e5ef-1f60-23de0549803b
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: AlexFilipin
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: Learn how to set tenant-wide and workflow-specific execution limits and manage quarantined workflows in Lifecycle Workflows to prevent large-scale impact.
+manager: alfilipi
 ms.subservice: lifecycle-workflows
 ms.topic: how-to
 ms.custom: msecd-doc-authoring-1015
-ms.date: 2026-06-23T00:00:00.0000000Z
+ms.date: 2026-06-23T00:00:00Z
 ai-usage: ai-generated
-locale: en-us
 document_id: 1cbbacdd-c40b-8ef0-a249-b06f33cc820b
 document_version_independent_id: 1cbbacdd-c40b-8ef0-a249-b06f33cc820b
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/lifecycle-workflow-execution-limits.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/lifecycle-workflow-execution-limits
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/lifecycle-workflow-execution-limits.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac4b7417-d4c2-43d4-94bf-f22fa1416b34
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68876bab-7da4-4e70-b295-395b3a255a1f
-platformId: bfd27b2d-4ece-e5ef-1f60-23de0549803b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/lifecycle-workflow-execution-limits.md
 ---
 
-# Configure execution limits for Lifecycle Workflows - Microsoft Entra ID Governance | Microsoft Learn
+# Configure execution limits for Lifecycle Workflows - Microsoft Entra ID Governance
 
 Lifecycle Workflows lets you run your workflows with confidence by using built-in guardrails. You can set tenant-wide or per-workflow execution limits and require admin approval to resume execution after a limit is reached. These limits protect your organization from large-scale impact caused by misconfigurations.
 

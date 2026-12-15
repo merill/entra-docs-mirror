@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Update and retire Microsoft Entra resource policies (preview) - Microsoft Entra ID Governance | Microsoft Learn
+description: Publish a new policy version, try it alongside an enforced version, switch enforcement, roll back, and delete or restore resource policies.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/tenant-governance/resource-policy-lifecycle
+platformId: d0a46c79-d69b-1c66-c2c7-af84b518594b
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: AlexFilipin
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: Publish a new policy version, try it alongside an enforced version, switch enforcement, roll back, and delete or restore resource policies.
+manager: alfilipi
 ms.topic: how-to
-ms.date: 2026-11-11T00:00:00.0000000Z
+ms.date: 2026-11-11T00:00:00Z
 ai-usage: ai-generated
-locale: en-us
 document_id: dafb28b9-6b33-1e6e-d4c8-f88ab81332b4
 document_version_independent_id: dafb28b9-6b33-1e6e-d4c8-f88ab81332b4
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/tenant-governance/resource-policy-lifecycle.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/tenant-governance/resource-policy-lifecycle
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/tenant-governance/resource-policy-lifecycle.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac4b7417-d4c2-43d4-94bf-f22fa1416b34
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68876bab-7da4-4e70-b295-395b3a255a1f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: d0a46c79-d69b-1c66-c2c7-af84b518594b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/tenant-governance/resource-policy-lifecycle.md
 ---
 
-# Update and retire Microsoft Entra resource policies (preview) - Microsoft Entra ID Governance | Microsoft Learn
+# Update and retire Microsoft Entra resource policies (preview) - Microsoft Entra ID Governance
 
 Use this article to update an assigned policy, roll back, or delete and restore policies. Assess a new version through a separate report-only assignment while the existing version stays enforced.
 

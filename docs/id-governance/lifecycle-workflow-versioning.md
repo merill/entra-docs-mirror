@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Workflow Versioning - Microsoft Entra ID Governance | Microsoft Learn
+description: An article discussing Lifecycle workflow versioning and history
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/lifecycle-workflow-versioning
+platformId: 9e741176-59a9-ed4e-d5b5-553cd27bae30
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: AlexFilipin
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: An article discussing Lifecycle workflow versioning and history
+manager: alfilipi
 ms.subservice: lifecycle-workflows
 ms.topic: concept-article
-ms.date: 2026-03-12T00:00:00.0000000Z
+ms.date: 2026-03-12T00:00:00Z
 ms.custom: template-concept, sfi-image-nochange
-locale: en-us
 document_id: e3f63875-570b-1fa3-9964-073a64a45e2d
 document_version_independent_id: 810ba499-79ad-7e10-fa7e-3807e8b84ecc
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/lifecycle-workflow-versioning.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/lifecycle-workflow-versioning
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/lifecycle-workflow-versioning.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac4b7417-d4c2-43d4-94bf-f22fa1416b34
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68876bab-7da4-4e70-b295-395b3a255a1f
-platformId: 9e741176-59a9-ed4e-d5b5-553cd27bae30
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/lifecycle-workflow-versioning.md
 ---
 
-# Workflow Versioning - Microsoft Entra ID Governance | Microsoft Learn
+# Workflow Versioning - Microsoft Entra ID Governance
 
 Workflows created using Lifecycle Workflows can be updated as needed to satisfy organizational requirements in terms of auditing the lifecycle of users in your organization. To manage updates in workflows, Lifecycle Workflows introduce the concept of workflow versioning. Workflow versions are new versions of existing workflows, triggered by updating execution conditions or their tasks. Workflow versions can change the actions or even scope of an existing workflow. Understanding how workflow versioning is handled during the workflow update process allows you to strategically set up workflows so that workflows tasks, and conditions, are always relevant for users processed by a workflow.
 

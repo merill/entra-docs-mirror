@@ -1,45 +1,36 @@
 ---
-layout: Conceptual
 title: 'Tutorial: Call a protected ASP.NET Core web API - Microsoft identity platform | Microsoft Learn'
+description: Learn how to call a web API whose endpoints are protected using the Microsoft identity platform
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/tutorial-web-api-dotnet-core-call-protected-api
+platformId: eb9a272a-411a-0aec-1cd8-13ab07461007
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Learn how to call a web API whose endpoints are protected using the Microsoft identity platform
-manager: dougeby
-ms.date: 2025-03-18T00:00:00.0000000Z
+manager: adamstoffel
+ms.date: 2025-03-18T00:00:00Z
 ms.topic: tutorial
-locale: en-us
 document_id: c84160fd-ccb2-715b-8568-a3272e1c5777
 document_version_independent_id: c84160fd-ccb2-715b-8568-a3272e1c5777
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/tutorial-web-api-dotnet-core-call-protected-api.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/tutorial-web-api-dotnet-core-call-protected-api
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/tutorial-web-api-dotnet-core-call-protected-api.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d452572f-6212-498f-9050-ca4a9e50a425
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a12e40b7-59a2-4437-96e2-166ce622b864
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: eb9a272a-411a-0aec-1cd8-13ab07461007
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/tutorial-web-api-dotnet-core-call-protected-api.md
 ---
 
-# Tutorial: Call a protected ASP.NET Core web API - Microsoft identity platform | Microsoft Learn
+# Tutorial: Call a protected ASP.NET Core web API - Microsoft identity platform
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to workforce tenants.](../external-id/media/common/applies-to-yes.png) Workforce tenants ![Green circle with a white check mark symbol that indicates the following content applies to external tenants.](../external-id/media/common/applies-to-yes.png) External tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

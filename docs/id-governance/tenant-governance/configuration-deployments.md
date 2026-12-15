@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Configuration deployments (Preview) - Microsoft Entra ID Governance | Microsoft Learn
+description: Learn how configuration deployments apply baseline settings to home and governed tenants in Microsoft Entra Tenant Governance.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/tenant-governance/configuration-deployments
+platformId: 3c401296-a534-30b1-75e3-5dfcda97e98c
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: AlexFilipin
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: Learn how configuration deployments apply baseline settings to home and governed tenants in Microsoft Entra Tenant Governance.
+manager: alfilipi
 ms.topic: concept-article
-ms.date: 2026-11-17T00:00:00.0000000Z
+ms.date: 2026-12-11T00:00:00Z
 ai-usage: ai-generated
-locale: en-us
 document_id: f658efb8-5d81-4922-06d7-4fdc46f5d338
 document_version_independent_id: f658efb8-5d81-4922-06d7-4fdc46f5d338
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/tenant-governance/configuration-deployments.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/tenant-governance/configuration-deployments
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/tenant-governance/configuration-deployments.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac4b7417-d4c2-43d4-94bf-f22fa1416b34
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68876bab-7da4-4e70-b295-395b3a255a1f
-platformId: 3c401296-a534-30b1-75e3-5dfcda97e98c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/tenant-governance/configuration-deployments.md
 ---
 
-# Configuration deployments (Preview) - Microsoft Entra ID Governance | Microsoft Learn
+# Configuration deployments (Preview) - Microsoft Entra ID Governance
 
 A configuration deployment applies baseline-defined settings to a target tenant. Use Configuration deployments to apply baseline-defined configuration to the home tenant or governed tenants.
 
@@ -52,36 +43,7 @@ The deployment list shows the source template, target tenant, and status for eac
 
 ## Supported resources
 
-Configuration deployments currently support only the following 23 resource types: 15 Microsoft Entra resources and 8 Exchange resources. This list doesn't apply to resource support for snapshots or monitoring.
-
-### Microsoft Entra resources (15)
-
-- `microsoft.entra.conditionalaccesspolicy`
-- `microsoft.entra.namedlocationpolicy`
-- `microsoft.entra.authorizationpolicy`
-- `microsoft.entra.authenticationmethodpolicy`
-- `microsoft.entra.authenticationmethodpolicyemail`
-- `microsoft.entra.authenticationmethodpolicyfido2`
-- `microsoft.entra.authenticationmethodpolicysms`
-- `microsoft.entra.authenticationmethodpolicyvoice`
-- `microsoft.entra.authenticationmethodpolicyx509`
-- `microsoft.entra.crosstenantaccesspolicyconfigurationdefault`
-- `microsoft.entra.crosstenantaccesspolicyconfigurationpartner`
-- `microsoft.entra.externalidentitypolicy`
-- `microsoft.entra.roledefinition`
-- `microsoft.entra.securitydefaults`
-- `microsoft.entra.tenantdetails`
-
-### Exchange resources (8)
-
-- `microsoft.exchange.accepteddomain`
-- `microsoft.exchange.antiphishpolicy`
-- `microsoft.exchange.casmailboxplan`
-- `microsoft.exchange.hostedcontentfilterpolicy`
-- `microsoft.exchange.mailboxplan`
-- `microsoft.exchange.malwarefilterpolicy`
-- `microsoft.exchange.owamailboxpolicy`
-- `microsoft.exchange.safelinkspolicy`
+For the list of supported resources for configuration deployments, see [Supported resources for remediation and applyOnce (preview)](/en-us/graph/utcm-remediation-applyonce-resources).
 
 ## Baseline and target tenant
 

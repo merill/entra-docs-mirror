@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Identity verification integration for Microsoft Entra External ID - Microsoft Entra External ID | Microsoft Learn
+description: Compare identity verification patterns for Microsoft Entra External ID apps, including Verified ID credentials, direct REST API claims, and OIDC federation.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/external-id/customers/identity-verification-integration
+platformId: e08603b2-4781-d7ed-66b4-0da16541829f
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://aka.ms/microsoftentraexternalid
-author: rogulati
-ms.author: rogulati
 ms.service: entra-external-id
 ms.subservice: external
-manager: dougeby
-description: Compare identity verification patterns for Microsoft Entra External ID apps, including Verified ID credentials, direct REST API claims, and OIDC federation.
+manager: adamstoffel
 ms.topic: concept-article
 ms.custom: msecd-doc-authoring-1026
-ms.date: 2026-10-20T00:00:00.0000000Z
+ms.date: 2026-10-20T00:00:00Z
 ai-usage: ai-generated
-locale: en-us
 document_id: 273daf9f-ac01-18e8-3c14-929dd89cac19
 document_version_independent_id: 273daf9f-ac01-18e8-3c14-929dd89cac19
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/external-id/customers/identity-verification-integration.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: external-id/customers/identity-verification-integration
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/external-id/customers/identity-verification-integration.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c77bc83e-f0b0-4b63-836e-6630e606bf7c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5686b492-7c45-4088-8291-ecc0458747d3
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b98eda1f-6af8-444f-bbfb-7f2366948cbc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/838f4f15-80c1-4d49-b873-501fe4ed2d28
-platformId: e08603b2-4781-d7ed-66b4-0da16541829f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/external-id/customers/identity-verification-integration.md
 ---
 
-# Identity verification integration for Microsoft Entra External ID - Microsoft Entra External ID | Microsoft Learn
+# Identity verification integration for Microsoft Entra External ID - Microsoft Entra External ID
 
 Identity verification establishes who a person is, rather than only authenticating their account. Applications that use Microsoft Entra External ID can integrate with an identity verification (IDV) partner to verify a user's identity through government-issued document checks and biometric or liveness checks. These checks can support onboarding, account recovery, and high-risk transactions.
 

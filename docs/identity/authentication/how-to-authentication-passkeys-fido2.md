@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: How to enable passkeys (FIDO2) in Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+description: Learn how to enable passkeys (FIDO2) in Microsoft Entra ID.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-authentication-passkeys-fido2
+platformId: d85313f4-f449-6e98-70d6-43fe440241a9
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tilarso
+ms.author: tilarso
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: Justinha
-ms.author: justinha
 ms.service: entra-id
 ms.subservice: authentication
-manager: dougeby
-description: Learn how to enable passkeys (FIDO2) in Microsoft Entra ID.
+manager: tilarso
 ms.topic: how-to
-ms.date: 2026-11-22T00:00:00.0000000Z
+ms.date: 2026-11-22T00:00:00Z
 ms.reviewer: kimhana
 ms.custom: sfi-ga-nochange, sfi-image-nochange, msecd-doc-authoring-1030
-locale: en-us
 document_id: 0530e4a1-2143-8e4d-1c83-2f0e334e9693
 document_version_independent_id: 0530e4a1-2143-8e4d-1c83-2f0e334e9693
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/authentication/how-to-authentication-passkeys-fido2.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/authentication/how-to-authentication-passkeys-fido2
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/authentication/how-to-authentication-passkeys-fido2.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5686b492-7c45-4088-8291-ecc0458747d3
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/838f4f15-80c1-4d49-b873-501fe4ed2d28
-platformId: d85313f4-f449-6e98-70d6-43fe440241a9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/authentication/how-to-authentication-passkeys-fido2.md
 ---
 
-# How to enable passkeys (FIDO2) in Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+# How to enable passkeys (FIDO2) in Microsoft Entra ID - Microsoft Entra ID
 
 For enterprises that use passwords today, passkeys (FIDO2) provide a seamless way for workers to authenticate without entering a username or password. Passkeys (FIDO2) provide improved productivity for workers, and have better security.
 

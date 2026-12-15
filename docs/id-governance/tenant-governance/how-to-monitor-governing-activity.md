@@ -1,41 +1,36 @@
 ---
-layout: Conceptual
 title: Monitor governing tenant admin activity in a governed tenant - Microsoft Entra ID Governance | Microsoft Learn
+description: Learn how to monitor and audit governing tenant administrator activity in your governed tenant using sign-in and audit logs
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/tenant-governance/how-to-monitor-governing-activity
+platformId: c52d5db2-2110-30fd-1e61-74c6e37d7c38
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: AlexFilipin
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: Learn how to monitor and audit governing tenant administrator activity in your governed tenant using sign-in and audit logs
+manager: alfilipi
 ms.topic: how-to
-ms.date: 2026-03-10T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-03-10T00:00:00Z
 document_id: 648bfc41-570b-62d8-1e72-e7a71a46c44d
 document_version_independent_id: 648bfc41-570b-62d8-1e72-e7a71a46c44d
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/tenant-governance/how-to-monitor-governing-activity.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/tenant-governance/how-to-monitor-governing-activity
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/tenant-governance/how-to-monitor-governing-activity.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: c52d5db2-2110-30fd-1e61-74c6e37d7c38
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/tenant-governance/how-to-monitor-governing-activity.md
 ---
 
-# Monitor governing tenant admin activity in a governed tenant - Microsoft Entra ID Governance | Microsoft Learn
+# Monitor governing tenant admin activity in a governed tenant - Microsoft Entra ID Governance
 
 After you establish a governance relationship between a governing tenant and a governed tenant, administrators from the governing tenant can sign in to the governed tenant using their governing tenant credentials through granular delegated admin privileges (GDAP). As a governed tenant admin, monitor these activities through sign-in logs and audit logs. This monitoring helps maintain security visibility and ensures that governing tenant admins operate within their authorized scope.
 

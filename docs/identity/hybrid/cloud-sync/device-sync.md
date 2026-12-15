@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Configure device sync with Microsoft Entra Cloud Sync - Microsoft Entra ID | Microsoft Learn
+description: Learn how to configure Microsoft Entra Cloud Sync to synchronize Active Directory computer objects to Microsoft Entra ID.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/device-sync
+platformId: fbfcd873-108e-425e-a72e-e1aebbaecf6d
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: mmacy-msft
+ms.author: marshmacy
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: mmacy-msft
-ms.author: marshmacy
 ms.service: entra-id
-manager: pmwongera
-description: Learn how to configure Microsoft Entra Cloud Sync to synchronize Active Directory computer objects to Microsoft Entra ID.
+manager: damaiya
 ms.subservice: hybrid-cloud-sync
 ms.topic: how-to
 ms.custom: msecd-doc-authoring-1028
-ms.date: 2026-10-21T00:00:00.0000000Z
+ms.date: 2026-10-21T00:00:00Z
 ai-usage: ai-generated
-locale: en-us
 document_id: b3a89813-8f46-fe2f-b131-9e6f39810921
 document_version_independent_id: b3a89813-8f46-fe2f-b131-9e6f39810921
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/hybrid/cloud-sync/device-sync.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/hybrid/cloud-sync/device-sync
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/hybrid/cloud-sync/device-sync.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: fbfcd873-108e-425e-a72e-e1aebbaecf6d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/hybrid/cloud-sync/device-sync.md
 ---
 
-# Configure device sync with Microsoft Entra Cloud Sync - Microsoft Entra ID | Microsoft Learn
+# Configure device sync with Microsoft Entra Cloud Sync - Microsoft Entra ID
 
 Device sync lets you synchronize computer objects from Active Directory (AD) to Microsoft Entra ID by using the `AD2AADDeviceSync` job in an **AD to Microsoft Entra ID** Cloud Sync configuration. After synchronization, the devices can become Microsoft Entra hybrid joined.
 

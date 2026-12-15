@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Security guidance - Protect tenants and isolate production systems - Microsoft Entra | Microsoft Learn
+description: Improve your security posture with the Microsoft Entra Zero Trust assessment to protect tenants and isolate production systems.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/fundamentals/zero-trust-protect-tenants
+platformId: bc2c7099-c877-65b6-3883-07834b5ba5ff
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: Priyankatyagi1705
+ms.author: ptyagi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: kenwith
 ms.service: entra
 ms.subservice: fundamentals
-manager: pmwongera
-description: Improve your security posture with the Microsoft Entra Zero Trust assessment to protect tenants and isolate production systems.
+manager: ptyagi
 ms.topic: concept-article
-ms.date: 2026-10-01T00:00:00.0000000Z
+ms.date: 2026-10-01T00:00:00Z
 ms.reviewer: ramical
-locale: en-us
 document_id: 46b60345-f79e-9619-309d-5a400467d24e
 document_version_independent_id: 46b60345-f79e-9619-309d-5a400467d24e
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/fundamentals/zero-trust-protect-tenants.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: fundamentals/zero-trust-protect-tenants
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/fundamentals/zero-trust-protect-tenants.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/062d60c9-ee0f-402e-a046-b4e67c3572d6
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://authoring-docs-microsoft.poolparty.biz/devrel/17d3b3f6-a66e-4c69-9774-14a73c38e669
-platformId: bc2c7099-c877-65b6-3883-07834b5ba5ff
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/fundamentals/zero-trust-protect-tenants.md
 ---
 
-# Security guidance - Protect tenants and isolate production systems - Microsoft Entra | Microsoft Learn
+# Security guidance - Protect tenants and isolate production systems - Microsoft Entra
 
 Protecting your tenant and isolating production systems is about setting tenant boundaries and keeping your production systems isolated from test and pre-production environments. Lateral movement was a critical concern from the [Secure Future Initiative](https://www.microsoft.com/trust-center/security/secure-future-initiative?msockid=2bad2df65a416adb0e5838355b3e6b95#SFI-pillars).
 

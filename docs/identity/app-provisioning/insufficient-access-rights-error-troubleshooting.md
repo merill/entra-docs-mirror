@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Troubleshoot insufficient access rights error - Microsoft Entra ID | Microsoft Learn
+description: Learn how to troubleshoot InsufficientAccessRights error when provisioning to on-premises Active Directory.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/app-provisioning/insufficient-access-rights-error-troubleshooting
+platformId: 44e7c3d5-b0c7-90c8-ab42-832c217a93a6
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: jenniferf-skc
-ms.author: jfields
 ms.service: entra-id
 ms.subservice: app-provisioning
-manager: dougeby
-description: Learn how to troubleshoot InsufficientAccessRights error when provisioning to on-premises Active Directory.
+manager: arvinh
 ms.topic: troubleshooting
 ms.workload: identity
-ms.date: 2025-03-04T00:00:00.0000000Z
+ms.date: 2025-03-04T00:00:00Z
 ms.reviewer: chmutali
-locale: en-us
 document_id: 9e2eb880-c639-54da-dfb3-33dca58d564b
 document_version_independent_id: cf555201-de7e-1318-1358-ec681e7d7e7d
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/app-provisioning/insufficient-access-rights-error-troubleshooting.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/app-provisioning/insufficient-access-rights-error-troubleshooting
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/app-provisioning/insufficient-access-rights-error-troubleshooting.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-platformId: 44e7c3d5-b0c7-90c8-ab42-832c217a93a6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/app-provisioning/insufficient-access-rights-error-troubleshooting.md
 ---
 
-# Troubleshoot insufficient access rights error - Microsoft Entra ID | Microsoft Learn
+# Troubleshoot insufficient access rights error - Microsoft Entra ID
 
 ## Issue
 

@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Configure TextExpander for Single sign-on with Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+description: Learn how to configure single sign-on between Microsoft Entra ID and TextExpander.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/saas-apps/textexpander-tutorial
+platformId: d3719920-b727-f73b-4033-24ca30606e51
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: jeevansd
-ms.author: jeedes
 ms.reviewer: jomondi
 ms.service: entra-id
 ms.subservice: saas-apps
-manager: pmwongera
-description: Learn how to configure single sign-on between Microsoft Entra ID and TextExpander.
+manager: arvinh
 ms.topic: how-to
-ms.date: 2025-05-20T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-05-20T00:00:00Z
 document_id: 9aa05353-14b5-00e0-cd8f-fe1a0e69fbf3
 document_version_independent_id: 09e3264d-d521-a6bb-8e55-b094dedf53e1
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/saas-apps/textexpander-tutorial.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/saas-apps/textexpander-tutorial
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/saas-apps/textexpander-tutorial.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: d3719920-b727-f73b-4033-24ca30606e51
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/saas-apps/textexpander-tutorial.md
 ---
 
-# Configure TextExpander for Single sign-on with Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+# Configure TextExpander for Single sign-on with Microsoft Entra ID - Microsoft Entra ID
 
 In this article, you learn how to integrate TextExpander with Microsoft Entra ID. When you integrate TextExpander with Microsoft Entra ID, you can:
 

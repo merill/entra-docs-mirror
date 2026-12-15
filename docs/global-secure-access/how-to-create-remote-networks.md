@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: How to Create Remote Networks - Global Secure Access | Microsoft Learn
+description: Learn how to create remote networks, for remote locations such as branch offices, for Global Secure Access.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-create-remote-networks
+platformId: daffe440-36a7-cdc1-aa59-a847f0d0c7d9
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: jayrusso
 ms.service: global-secure-access
-manager: dougeby
-description: Learn how to create remote networks, for remote locations such as branch offices, for Global Secure Access.
+manager: alexpav
 ms.topic: how-to
-ms.date: 2026-04-15T00:00:00.0000000Z
+ms.date: 2026-04-15T00:00:00Z
 ms.reviewer: abhijeetsinha
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 0122c559-94d6-ce59-ff5c-423663b03dfa
 document_version_independent_id: eb82f9e3-6a80-a989-9c77-8c146382f037
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/how-to-create-remote-networks.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/how-to-create-remote-networks
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/how-to-create-remote-networks.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-platformId: daffe440-36a7-cdc1-aa59-a847f0d0c7d9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/how-to-create-remote-networks.md
 ---
 
-# How to Create Remote Networks - Global Secure Access | Microsoft Learn
+# How to Create Remote Networks - Global Secure Access
 
 Remote networks are remote locations, such as a branch office, or networks that require internet connectivity. Setting up remote networks connects your users in remote locations to Global Secure Access. Once you configure a remote network, you can assign a traffic forwarding profile to manage your corporate network traffic. Global Secure Access provides remote network connectivity so you can apply network security policies to your outbound traffic.
 

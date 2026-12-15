@@ -1,41 +1,36 @@
 ---
-layout: Conceptual
 title: Proxy Automatic Configuration (PAC) - Global Secure Access | Microsoft Learn
+description: Learn about Explicit Forward Proxy PAC file concepts.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/concept-proxy-automatic-configuration-files
+platformId: 8c7b2c48-889f-c10e-a63d-6a48586ebefd
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: alexpav
 ms.service: global-secure-access
-manager: dougeby
-description: Learn about Explicit Forward Proxy PAC file concepts.
+manager: alexpav
 ms.topic: concept-article
-ms.date: 2026-04-06T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-04-06T00:00:00Z
 document_id: 88047c8b-8bcd-f279-6fbc-130a78a06831
 document_version_independent_id: 88047c8b-8bcd-f279-6fbc-130a78a06831
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/concept-proxy-automatic-configuration-files.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/concept-proxy-automatic-configuration-files
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/concept-proxy-automatic-configuration-files.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-platformId: 8c7b2c48-889f-c10e-a63d-6a48586ebefd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/concept-proxy-automatic-configuration-files.md
 ---
 
-# Proxy Automatic Configuration (PAC) - Global Secure Access | Microsoft Learn
+# Proxy Automatic Configuration (PAC) - Global Secure Access
 
 A proxy automatic configuration (PAC) file is a mechanism for automatically determining which proxy server a web browser or application should use for a request. PAC files are an integral part of Explicit Forward Proxy configuration, where they enable flexible and dynamic traffic-steering decisions. In the context of Global Secure Access, PAC files are similar to the traffic forwarding policies of the Global Secure Access client.
 

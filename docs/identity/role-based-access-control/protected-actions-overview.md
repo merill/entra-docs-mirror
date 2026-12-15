@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: What are protected actions in Microsoft Entra ID? - Microsoft Entra ID | Microsoft Learn
+description: Learn about protected actions in Microsoft Entra ID.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/protected-actions-overview
+platformId: 0041e4e6-8925-df42-27f3-3fd4ec2e7620
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: dkershaw10
+ms.author: dkershaw
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: rolyon
-ms.author: rolyon
 ms.service: entra-id
 ms.subservice: role-based-access-control
-manager: pmwongera
-description: Learn about protected actions in Microsoft Entra ID.
+manager: dkershaw
 ms.custom: no-azure-ad-ps-ref
 ms.topic: concept-article
-ms.date: 2025-11-03T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-11-03T00:00:00Z
 document_id: d4a7f368-8cac-e863-313f-fd0d31ce5131
 document_version_independent_id: d83373ca-cd23-6c4a-d15f-88d03f8930a0
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/role-based-access-control/protected-actions-overview.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/role-based-access-control/protected-actions-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/role-based-access-control/protected-actions-overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 0041e4e6-8925-df42-27f3-3fd4ec2e7620
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/role-based-access-control/protected-actions-overview.md
 ---
 
-# What are protected actions in Microsoft Entra ID? - Microsoft Entra ID | Microsoft Learn
+# What are protected actions in Microsoft Entra ID? - Microsoft Entra ID
 
 Protected actions in Microsoft Entra ID are permissions that have been assigned [Conditional Access policies](../conditional-access/overview). When a user attempts to perform a protected action, they must first satisfy the Conditional Access policies assigned to the required permissions. For example, to allow administrators to update Conditional Access policies, you can require that they first satisfy the [Phishing-resistant MFA](../authentication/concept-authentication-strengths#built-in-authentication-strengths) policy.
 

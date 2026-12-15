@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Test Microsoft Entra provisioning (Preview) - Microsoft Entra ID | Microsoft Learn
+description: Test Microsoft Entra ID to Active Directory provisioning on demand, review default properties, and enable or manage the configuration.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/how-to-test-and-enable-provisioning-entra-to-active-directory
+platformId: dd11b10d-dbd8-7f08-1fa7-184dd1848386
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: dhanyahk
+ms.author: dhanyahk
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: dhanyahk
-ms.author: dhanyahk
 ms.service: entra-id
-manager: pmwongera
+manager: damaiya
 ms.reviewer: marshmacy
-description: Test Microsoft Entra ID to Active Directory provisioning on demand, review default properties, and enable or manage the configuration.
 ms.topic: how-to
-ms.date: 2026-08-26T00:00:00.0000000Z
+ms.date: 2026-08-26T00:00:00Z
 ms.subservice: hybrid-cloud-sync
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1023
 ai-usage: ai-assisted
-locale: en-us
 document_id: 349d85ca-ddbb-0cfd-b54a-3b9d1e04650b
 document_version_independent_id: 349d85ca-ddbb-0cfd-b54a-3b9d1e04650b
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/hybrid/cloud-sync/how-to-test-and-enable-provisioning-entra-to-active-directory.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/hybrid/cloud-sync/how-to-test-and-enable-provisioning-entra-to-active-directory
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/hybrid/cloud-sync/how-to-test-and-enable-provisioning-entra-to-active-directory.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: dd11b10d-dbd8-7f08-1fa7-184dd1848386
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/hybrid/cloud-sync/how-to-test-and-enable-provisioning-entra-to-active-directory.md
 ---
 
-# Test Microsoft Entra provisioning (Preview) - Microsoft Entra ID | Microsoft Learn
+# Test Microsoft Entra provisioning (Preview) - Microsoft Entra ID
 
 After you configure scoping filters and attribute mappings, test the configuration, review default properties, and enable it. These steps are the same for all deployment options: users only, groups only, or users and groups.
 

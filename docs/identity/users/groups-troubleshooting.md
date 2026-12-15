@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Fix problems with dynamic membership groups - Microsoft Entra ID | Microsoft Learn
+description: Troubleshooting tips for dynamic membership groups in Microsoft Entra ID
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/users/groups-troubleshooting
+platformId: f40a8e70-bb9b-0644-6d5f-524a7e35aee3
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: myra-ramdenbourg
+ms.author: mramdenbourg
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: kenwith
-ms.author: kenwith
 ms.service: entra-id
 ms.subservice: users
-manager: dougeby
-description: Troubleshooting tips for dynamic membership groups in Microsoft Entra ID
+manager: mramdenbourg
 ms.topic: troubleshooting
-ms.date: 2025-01-15T00:00:00.0000000Z
+ms.date: 2025-01-15T00:00:00Z
 ms.reviewer: yukarppa
 ms.custom: it-pro
-locale: en-us
 document_id: a360d153-0892-fd9f-83e5-a4128fbfb557
 document_version_independent_id: d996e375-9dbc-db5a-c639-7da7616bc3bb
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/users/groups-troubleshooting.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/users/groups-troubleshooting
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/users/groups-troubleshooting.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: f40a8e70-bb9b-0644-6d5f-524a7e35aee3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/users/groups-troubleshooting.md
 ---
 
-# Fix problems with dynamic membership groups - Microsoft Entra ID | Microsoft Learn
+# Fix problems with dynamic membership groups - Microsoft Entra ID
 
 ## Overview
 

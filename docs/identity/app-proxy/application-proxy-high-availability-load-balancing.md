@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: High availability and load balancing in Microsoft Entra application proxy - Microsoft Entra ID | Microsoft Learn
+description: How traffic distribution works with your application proxy deployment. Includes tips for how to optimize connector performance and use load balancing for back-end servers.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/app-proxy/application-proxy-high-availability-load-balancing
+platformId: f77e18ab-db26-232e-eb9b-98a6ff9866f4
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: KaTabish
+ms.author: katabish
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: kenwith
-ms.author: kenwith
 ms.service: entra-id
 ms.subservice: app-proxy
-manager: dougeby
-description: How traffic distribution works with your application proxy deployment. Includes tips for how to optimize connector performance and use load balancing for back-end servers.
+manager: katabish
 ms.topic: concept-article
-ms.date: 2026-03-11T00:00:00.0000000Z
+ms.date: 2026-03-11T00:00:00Z
 ms.reviewer: KaTabish
 ai-usage: ai-assisted
-locale: en-us
 document_id: d2b0891e-1805-5d91-bc69-3ec1b7ffd69f
 document_version_independent_id: cfb34c83-a26f-2171-b7f9-8a5c904e5189
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/app-proxy/application-proxy-high-availability-load-balancing.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/app-proxy/application-proxy-high-availability-load-balancing
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/app-proxy/application-proxy-high-availability-load-balancing.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f98c9a19-e481-4f15-8047-76b641e6ed57
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f5685781-a4fd-40f1-8126-59abde4643bf
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: f77e18ab-db26-232e-eb9b-98a6ff9866f4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/app-proxy/application-proxy-high-availability-load-balancing.md
 ---
 
-# High availability and load balancing in Microsoft Entra application proxy - Microsoft Entra ID | Microsoft Learn
+# High availability and load balancing in Microsoft Entra application proxy - Microsoft Entra ID
 
 ## Overview
 

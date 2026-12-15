@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Call Microsoft Graph as an agent with ASP.NET Core - Microsoft Entra Agent ID | Microsoft Learn
+description: Configure GraphServiceClient to call Microsoft Graph with an app-only token for an agent identity.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/agent-id/call-api-microsoft-graph
+platformId: 0c5388c7-4acb-7659-ab1a-f4e7a48f750a
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: Dickson-Mwendia
-ms.author: dmwendia
 ms.service: entra-id
 ms.subservice: agent-id
-manager: pmwongera
-description: Configure GraphServiceClient to call Microsoft Graph with an app-only token for an agent identity.
+manager: rogulati
 ms.topic: how-to
-ms.date: 2026-11-05T00:00:00.0000000Z
+ms.date: 2026-11-05T00:00:00Z
 ai-usage: ai-assisted
 ms.reviewer: jmprieur
-locale: en-us
 document_id: 80830347-872a-b5f7-134f-c5dc1b0cd84b
 document_version_independent_id: 80830347-872a-b5f7-134f-c5dc1b0cd84b
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/agent-id/call-api-microsoft-graph.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: agent-id/call-api-microsoft-graph
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/agent-id/call-api-microsoft-graph.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-platformId: 0c5388c7-4acb-7659-ab1a-f4e7a48f750a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/agent-id/call-api-microsoft-graph.md
 ---
 
-# Call Microsoft Graph as an agent with ASP.NET Core - Microsoft Entra Agent ID | Microsoft Learn
+# Call Microsoft Graph as an agent with ASP.NET Core - Microsoft Entra Agent ID
 
 List directory users with the agent's application permissions, not the inbound caller's delegated access.
 

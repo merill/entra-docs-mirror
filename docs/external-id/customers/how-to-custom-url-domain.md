@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: How to enable custom URL domains for External ID - Microsoft Entra External ID | Microsoft Learn
+description: Learn how to set up custom URL domains to personalize the authentication sign-in endpoints for the external customers and consumers of your app.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/external-id/customers/how-to-custom-url-domain
+platformId: ac644cc4-34d8-1e6f-9f32-cf6d4c58075b
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://aka.ms/microsoftentraexternalid
-author: csmulligan
-ms.author: cmulligan
 ms.service: entra-external-id
 ms.subservice: external
-manager: dougeby
-description: Learn how to set up custom URL domains to personalize the authentication sign-in endpoints for the external customers and consumers of your app.
+manager: adamstoffel
 ms.topic: how-to
-ms.date: 2024-12-03T00:00:00.0000000Z
+ms.date: 2024-12-03T00:00:00Z
 ms.custom: it-pro, sfi-image-nochange
-locale: en-us
 document_id: 8cda1fb8-7f4a-2d26-0eab-e05f8d1662d8
 document_version_independent_id: 8cda1fb8-7f4a-2d26-0eab-e05f8d1662d8
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/external-id/customers/how-to-custom-url-domain.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: external-id/customers/how-to-custom-url-domain
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/external-id/customers/how-to-custom-url-domain.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b5e53e15-0a76-4936-b270-8b2badca62ac
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c77bc83e-f0b0-4b63-836e-6630e606bf7c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6908a4c7-0b59-4f8b-a00e-59c83ae0a04a
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b98eda1f-6af8-444f-bbfb-7f2366948cbc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: ac644cc4-34d8-1e6f-9f32-cf6d4c58075b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/external-id/customers/how-to-custom-url-domain.md
 ---
 
-# How to enable custom URL domains for External ID - Microsoft Entra External ID | Microsoft Learn
+# How to enable custom URL domains for External ID - Microsoft Entra External ID
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to external tenants.](../media/common/applies-to-yes.png) External tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Microsoft Entra on-premises application provisioning architecture - Microsoft Entra ID | Microsoft Learn
+description: Presents an overview of on-premises application provisioning architecture.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/app-provisioning/on-premises-application-provisioning-architecture
+platformId: 1ef959ae-39d3-30f3-3a0a-a4545ab11c5e
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: jenniferf-skc
-ms.author: jfields
 ms.service: entra-id
 ms.subservice: app-provisioning
-manager: dougeby
-description: Presents an overview of on-premises application provisioning architecture.
+manager: arvinh
 ms.topic: overview
-ms.date: 2026-05-05T00:00:00.0000000Z
+ms.date: 2026-05-05T00:00:00Z
 ms.collection: M365-identity-device-management
 ai-usage: ai-assisted
-locale: en-us
 document_id: 96fab37f-5881-5403-8e9a-7668ec9e6b96
 document_version_independent_id: 0e0c99cd-afac-4f40-c3dd-ef1fc8e6f8e5
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/app-provisioning/on-premises-application-provisioning-architecture.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/app-provisioning/on-premises-application-provisioning-architecture
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/app-provisioning/on-premises-application-provisioning-architecture.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fecfc034-c4c2-43e6-be47-948bd4addcea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/16cf36da-59bd-4744-91e9-295292c63e5e
-platformId: 1ef959ae-39d3-30f3-3a0a-a4545ab11c5e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/app-provisioning/on-premises-application-provisioning-architecture.md
 ---
 
-# Microsoft Entra on-premises application provisioning architecture - Microsoft Entra ID | Microsoft Learn
+# Microsoft Entra on-premises application provisioning architecture - Microsoft Entra ID
 
 ## Overview
 

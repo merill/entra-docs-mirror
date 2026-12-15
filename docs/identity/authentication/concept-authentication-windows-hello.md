@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Windows Hello for Business authentication method in Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+description: Learn about using Windows Hello for Business authentication in Microsoft Entra ID to help improve and secure sign-in events
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-windows-hello
+platformId: 2eae4c9a-0f80-6a63-f3fd-6a268fbfacaa
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tilarso
+ms.author: tilarso
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: Justinha
-ms.author: justinha
 ms.service: entra-id
 ms.subservice: authentication
-manager: dougeby
-description: Learn about using Windows Hello for Business authentication in Microsoft Entra ID to help improve and secure sign-in events
+manager: tilarso
 ms.topic: concept-article
-ms.date: 2025-11-01T00:00:00.0000000Z
+ms.date: 2025-11-01T00:00:00Z
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: a17fdd05-4960-f773-25e2-50a017c20987
 document_version_independent_id: a17fdd05-4960-f773-25e2-50a017c20987
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/authentication/concept-authentication-windows-hello.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/authentication/concept-authentication-windows-hello
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/authentication/concept-authentication-windows-hello.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/798bd9d1-9cc5-4fc7-b0e5-8699d1f6ce2a
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b5dc5f65-34a8-4bfc-9917-97d1e20c88b2
-platformId: 2eae4c9a-0f80-6a63-f3fd-6a268fbfacaa
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/authentication/concept-authentication-windows-hello.md
 ---
 
-# Windows Hello for Business authentication method in Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+# Windows Hello for Business authentication method in Microsoft Entra ID - Microsoft Entra ID
 
 Windows Hello for Business is ideal for information workers that have their own designated Windows PC. The biometric and PIN credentials are directly tied to the user's PC, which prevents access from anyone other than the owner. With public key infrastructure (PKI) integration and built-in support for single sign-on (SSO), Windows Hello for Business provides a convenient method for seamlessly accessing corporate resources on-premises and in the cloud.
 

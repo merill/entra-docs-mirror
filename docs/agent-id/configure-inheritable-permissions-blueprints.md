@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Configure inheritable permissions for agent identity blueprints | Microsoft Learn
+description: Learn how to configure delegated permission scope inheritance for agent identity blueprints by using the Microsoft Graph beta API.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/agent-id/configure-inheritable-permissions-blueprints
+platformId: b5aa0f1e-d1c8-6d4f-cf74-9839dff92f6e
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: Dickson-Mwendia
-ms.author: dmwendia
 ms.service: entra-id
 ms.subservice: agent-id
-manager: pmwongera
-description: Learn how to configure delegated permission scope inheritance for agent identity blueprints by using the Microsoft Graph beta API.
+manager: rogulati
 ms.topic: how-to
-ms.date: 2026-11-06T00:00:00.0000000Z
+ms.date: 2026-11-06T00:00:00Z
 ms.reviewer: ergreenl
 ai-usage: ai-assisted
-locale: en-us
 document_id: 39610f42-4c35-c50f-a1cd-f8cf07b0525d
 document_version_independent_id: 39610f42-4c35-c50f-a1cd-f8cf07b0525d
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/agent-id/configure-inheritable-permissions-blueprints.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: agent-id/configure-inheritable-permissions-blueprints
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/agent-id/configure-inheritable-permissions-blueprints.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: b5aa0f1e-d1c8-6d4f-cf74-9839dff92f6e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/agent-id/configure-inheritable-permissions-blueprints.md
 ---
 
-# Configure inheritable permissions for agent identity blueprints | Microsoft Learn
+# Configure inheritable permissions for agent identity blueprints
 
 Configure inheritable permissions on an agent identity blueprint to specify which delegated scopes can be inherited by agent identities. A scope is eligible for inheritance only when the resource app is configured as inheritable and the scope is granted to the blueprint principal.
 

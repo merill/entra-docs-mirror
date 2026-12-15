@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Configure Microsoft Entra SAML token encryption - Microsoft Entra ID | Microsoft Learn
+description: Learn how to configure Microsoft Entra SAML token encryption.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/howto-saml-token-encryption
+platformId: 20183b28-20b2-e882-c103-1668da94f461
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: aricrowe57
+ms.author: arcrowe
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: omondiatieno
-ms.author: jomondi
 ms.service: entra-id
 ms.subservice: enterprise-apps
-manager: dougeby
-description: Learn how to configure Microsoft Entra SAML token encryption.
+manager: arcrowe
 ms.topic: how-to
-ms.date: 2025-03-06T00:00:00.0000000Z
+ms.date: 2025-03-06T00:00:00Z
 ms.reviewer: alamaral
 ms.collection: M365-identity-device-management
 ms.custom: enterprise-apps, no-azure-ad-ps-ref, sfi-image-nochange
-locale: en-us
 document_id: 3fd17e26-7599-156e-45c3-d5ddf4e6beec
 document_version_independent_id: 4f16d406-eb62-07c0-efde-1ec4b301a0e5
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/enterprise-apps/howto-saml-token-encryption.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/enterprise-apps/howto-saml-token-encryption
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/enterprise-apps/howto-saml-token-encryption.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 20183b28-20b2-e882-c103-1668da94f461
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/enterprise-apps/howto-saml-token-encryption.md
 ---
 
-# Configure Microsoft Entra SAML token encryption - Microsoft Entra ID | Microsoft Learn
+# Configure Microsoft Entra SAML token encryption - Microsoft Entra ID
 
 Note
 

@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Customize emails sent from workflow tasks - Microsoft Entra ID Governance | Microsoft Learn
+description: Get a step-by-step guide for customizing emails that you send by using tasks within lifecycle workflows.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/customize-workflow-email
+platformId: e042b256-ceab-4d13-15f6-668c2ad8746a
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: AlexFilipin
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: Get a step-by-step guide for customizing emails that you send by using tasks within lifecycle workflows.
+manager: alfilipi
 ms.subservice: lifecycle-workflows
 ms.topic: how-to
-ms.date: 2026-03-12T00:00:00.0000000Z
+ms.date: 2026-03-12T00:00:00Z
 ms.custom: template-how-to
-locale: en-us
 document_id: 95bb0ec5-549b-84e2-dacc-959cb107c086
 document_version_independent_id: a650dabd-5a1d-a773-f6b4-10429523d0a4
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/customize-workflow-email.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/customize-workflow-email
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/customize-workflow-email.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c6f99e62-1cf6-4b71-af9b-649b05f80cce
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac4b7417-d4c2-43d4-94bf-f22fa1416b34
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3f56b378-07a9-4fa1-afe8-9889fdc77628
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68876bab-7da4-4e70-b295-395b3a255a1f
-platformId: e042b256-ceab-4d13-15f6-668c2ad8746a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/customize-workflow-email.md
 ---
 
-# Customize emails sent from workflow tasks - Microsoft Entra ID Governance | Microsoft Learn
+# Customize emails sent from workflow tasks - Microsoft Entra ID Governance
 
 Lifecycle workflows provide several tasks that send email notifications. You can customize email notifications to suit the needs of a specific workflow. For a list of these tasks, see [Lifecycle workflow built-in tasks](lifecycle-workflow-tasks).
 

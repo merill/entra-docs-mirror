@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Microsoft Entra ID Governance operations reference guide - Microsoft Entra | Microsoft Learn
+description: This operations reference guide describes the checks and actions you should take to secure governance management
 canonicalUrl: https://learn.microsoft.com/en-us/entra/architecture/ops-guide-govern
+platformId: 1d87e76f-ed14-e5b0-049a-48ac503e457e
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: janicericketts
-ms.author: jricketts
 ms.service: entra
-manager: martinco
-description: This operations reference guide describes the checks and actions you should take to secure governance management
+manager: adamstoffel
 ms.topic: best-practice
-ms.date: 2024-08-25T00:00:00.0000000Z
+ms.date: 2024-08-25T00:00:00Z
 ms.reviewer: martinco
 ms.subservice: architecture
-locale: en-us
 document_id: 0d94b849-74d8-eb5f-4689-2f3365708844
 document_version_independent_id: 3444f378-215a-573f-2c62-c2b69e6c43a4
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/architecture/ops-guide-govern.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: architecture/ops-guide-govern
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/architecture/ops-guide-govern.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 1d87e76f-ed14-e5b0-049a-48ac503e457e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/architecture/ops-guide-govern.md
 ---
 
-# Microsoft Entra ID Governance operations reference guide - Microsoft Entra | Microsoft Learn
+# Microsoft Entra ID Governance operations reference guide - Microsoft Entra
 
 This section of the [Microsoft Entra operations reference guide](ops-guide-intro) describes the checks and actions you should take to assess and attest the access granted nonprivileged and privileged identities, audit, and control changes to the environment.
 

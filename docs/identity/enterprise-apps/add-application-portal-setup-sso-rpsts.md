@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Enable single sign-on for an enterprise application with a relying party security token service - Microsoft Entra ID | Microsoft Learn
+description: Enable single sign-on for an enterprise application that has a relying party security token service in Microsoft Entra ID.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/add-application-portal-setup-sso-rpsts
+platformId: 95a2e6d7-221f-51f6-2f21-42e257e35f36
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: aricrowe57
+ms.author: arcrowe
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: omondiatieno
-ms.author: jomondi
 ms.service: entra-id
 ms.subservice: enterprise-apps
-manager: dougeby
-description: Enable single sign-on for an enterprise application that has a relying party security token service in Microsoft Entra ID.
+manager: arcrowe
 ms.topic: how-to
-ms.date: 2025-02-01T00:00:00.0000000Z
+ms.date: 2025-02-01T00:00:00Z
 ms.reviewer: ergreenl, mwahl
 ms.custom: mode-other, enterprise-apps
-locale: en-us
 document_id: be89b0a9-7ecb-02b8-cd1d-8ed8600115a5
 document_version_independent_id: be89b0a9-7ecb-02b8-cd1d-8ed8600115a5
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/enterprise-apps/add-application-portal-setup-sso-rpsts.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/enterprise-apps/add-application-portal-setup-sso-rpsts
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/enterprise-apps/add-application-portal-setup-sso-rpsts.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 95a2e6d7-221f-51f6-2f21-42e257e35f36
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/enterprise-apps/add-application-portal-setup-sso-rpsts.md
 ---
 
-# Enable single sign-on for an enterprise application with a relying party security token service - Microsoft Entra ID | Microsoft Learn
+# Enable single sign-on for an enterprise application with a relying party security token service - Microsoft Entra ID
 
 In this article, you use the Microsoft Entra admin center to enable single sign-on (SSO) for an enterprise application which is dependent upon a relying party security token service (STS). The relying party STS supports the Security Assertion Markup Language (SAML), and can be integrated with Microsoft Entra as an enterprise application. After you configure SSO, your users can sign in to the application by using their Microsoft Entra credentials.
 

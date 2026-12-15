@@ -1,43 +1,36 @@
 ---
-layout: Conceptual
 title: Configure an app's publisher domain - Microsoft identity platform | Microsoft Learn
+description: Learn how to configure an app's publisher domain to let users know where their information is being sent.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/howto-configure-publisher-domain
+platformId: 56a83435-b8c5-b9bb-0f0a-ce7ec9906645
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Learn how to configure an app's publisher domain to let users know where their information is being sent.
-manager: dougeby
-ms.custom: 
-ms.date: 2023-04-27T00:00:00.0000000Z
-ms.reviewer: 
+manager: adamstoffel
+ms.date: 2023-04-27T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 61edea45-b5d6-05b3-33c3-2265ef8cb309
 document_version_independent_id: c7d5813c-5cf1-44c3-88ff-3c194d3e44ad
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/howto-configure-publisher-domain.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/howto-configure-publisher-domain
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/howto-configure-publisher-domain.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d56bfe0c-ecd5-4d90-854f-35482bbb1314
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/02e99b71-5808-477b-9387-4c6efa24e46b
-platformId: 56a83435-b8c5-b9bb-0f0a-ce7ec9906645
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/howto-configure-publisher-domain.md
 ---
 
-# Configure an app's publisher domain - Microsoft identity platform | Microsoft Learn
+# Configure an app's publisher domain - Microsoft identity platform
 
 An app’s publisher domain informs users where their information is being sent. The publisher domain also acts as an input or prerequisite for [publisher verification](publisher-verification-overview). Depending on when the app was registered and the status of the Publisher Verification, it would be displayed directly to the user on the [application's consent prompt](application-consent-experience). An application’s publisher domain is displayed to users (depending on the state of Publisher Verification) on the consent UX to let users know where their information is being sent for trustworthiness.
 

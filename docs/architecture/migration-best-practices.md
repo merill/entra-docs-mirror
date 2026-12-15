@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Best practices to migrate applications and authentication to Microsoft Entra ID - Microsoft Entra | Microsoft Learn
+description: Learn best practices to migrate Active Directory Federation Service (AD FS) to cloud authentication in Microsoft Entra ID.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/architecture/migration-best-practices
+platformId: c132e00e-1d23-2ab6-22ae-b3dce7bd276c
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: janicericketts
-ms.author: jricketts
 ms.service: entra
-manager: martinco
-description: Learn best practices to migrate Active Directory Federation Service (AD FS) to cloud authentication in Microsoft Entra ID.
+manager: adamstoffel
 ms.topic: best-practice
-ms.date: 2023-02-14T00:00:00.0000000Z
+ms.date: 2023-02-14T00:00:00Z
 ms.reviewer: gasinh
 ms.subservice: architecture
-locale: en-us
 document_id: 01f22f2a-65cb-53c2-6d2b-be549d32aab5
 document_version_independent_id: 01f22f2a-65cb-53c2-6d2b-be549d32aab5
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/architecture/migration-best-practices.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: architecture/migration-best-practices
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/architecture/migration-best-practices.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: c132e00e-1d23-2ab6-22ae-b3dce7bd276c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/architecture/migration-best-practices.md
 ---
 
-# Best practices to migrate applications and authentication to Microsoft Entra ID - Microsoft Entra | Microsoft Learn
+# Best practices to migrate applications and authentication to Microsoft Entra ID - Microsoft Entra
 
 You've heard that [Azure Active Directory is now Microsoft Entra ID](https://www.microsoft.com/security/business/identity-access/microsoft-entra-id) and you're thinking it's a good time to migrate your Active Directory Federation Service (AD FS) [to cloud authentication (AuthN) in Microsoft Entra ID](/en-us/azure/active-directory/hybrid/connect/migrate-from-federation-to-cloud-authentication). As you review your options, see our extensive [resources to migrate apps to Microsoft Entra ID](/en-us/azure/active-directory/manage-apps/migration-resources), and best practices.
 

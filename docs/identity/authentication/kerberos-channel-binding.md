@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Enable channel binding for Kerberos sign-in - Microsoft Entra ID | Microsoft Learn
+description: Learn how channel binding protects Kerberos-based sign-in to Microsoft Entra ID, prepare your clients and network, and configure enforcement with Microsoft Graph.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/authentication/kerberos-channel-binding
+platformId: f259f2d7-dbc0-0a67-2c47-ff35bf3a75fc
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tilarso
+ms.author: tilarso
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: Justinha
-ms.author: justinha
 ms.service: entra-id
 ms.subservice: authentication
-manager: dougeby
-description: Learn how channel binding protects Kerberos-based sign-in to Microsoft Entra ID, prepare your clients and network, and configure enforcement with Microsoft Graph.
+manager: tilarso
 ms.topic: how-to
-ms.date: 2026-12-01T00:00:00.0000000Z
+ms.date: 2026-12-01T00:00:00Z
 ai-usage: ai-generated
-locale: en-us
 document_id: b91a895b-e215-bfc2-84fd-99e690f9fadb
 document_version_independent_id: b91a895b-e215-bfc2-84fd-99e690f9fadb
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/authentication/kerberos-channel-binding.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/authentication/kerberos-channel-binding
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/authentication/kerberos-channel-binding.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: f259f2d7-dbc0-0a67-2c47-ff35bf3a75fc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/authentication/kerberos-channel-binding.md
 ---
 
-# Enable channel binding for Kerberos sign-in - Microsoft Entra ID | Microsoft Learn
+# Enable channel binding for Kerberos sign-in - Microsoft Entra ID
 
 Channel binding helps protect Kerberos-based sign-in to Microsoft Entra ID against authentication relay attacks. Use the authentication feature toggle policy in Microsoft Graph to configure channel binding for your tenant.
 

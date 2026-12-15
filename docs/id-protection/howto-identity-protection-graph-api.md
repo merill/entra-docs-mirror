@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Microsoft Graph PowerShell SDK and Microsoft Entra ID Protection - Microsoft Entra ID Protection | Microsoft Learn
+description: Query Microsoft Graph risk detections and associated information from Microsoft Entra ID
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-protection/howto-identity-protection-graph-api
+platformId: 74a3bc2f-4c12-38fb-f00d-b4b7e6779612
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tilarso
+ms.author: tilarso
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: shlipsey3
-ms.author: sarahlipsey
 ms.service: entra-id-protection
-manager: dougeby
-description: Query Microsoft Graph risk detections and associated information from Microsoft Entra ID
+manager: tilarso
 ms.topic: how-to
-ms.date: 2025-05-27T00:00:00.0000000Z
+ms.date: 2025-05-27T00:00:00Z
 ms.reviewer: chuqiaoshi
-locale: en-us
 document_id: 5a1b0992-84f5-43f1-6b18-b690dde9753b
 document_version_independent_id: db4234aa-2047-33db-6c8a-19a7b732074b
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-protection/howto-identity-protection-graph-api.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-protection/howto-identity-protection-graph-api
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-protection/howto-identity-protection-graph-api.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/079cf7bf-da09-4bd3-ab74-bd5a5da031d1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/5cf46315-b33f-4e99-8224-a1592697eff9
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b606cead-f1a2-4925-9a71-5fbd7a0d9b81
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/715d24c3-3683-4219-82c5-1e3c813fb7fc
-platformId: 74a3bc2f-4c12-38fb-f00d-b4b7e6779612
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-protection/howto-identity-protection-graph-api.md
 ---
 
-# Microsoft Graph PowerShell SDK and Microsoft Entra ID Protection - Microsoft Entra ID Protection | Microsoft Learn
+# Microsoft Graph PowerShell SDK and Microsoft Entra ID Protection - Microsoft Entra ID Protection
 
 Microsoft Graph is the Microsoft unified API endpoint and the home of [Microsoft Entra ID Protection](overview-identity-protection) APIs. This article shows you how to use the [Microsoft Graph PowerShell SDK](/en-us/powershell/microsoftgraph/get-started) to manage risky users with PowerShell. Organizations that want to query the Microsoft Graph APIs directly can use the article, [Tutorial: Identify and remediate risks using Microsoft Graph APIs](/en-us/graph/tutorial-riskdetection-api) to begin that journey.
 

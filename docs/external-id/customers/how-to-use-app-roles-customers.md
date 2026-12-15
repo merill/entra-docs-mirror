@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Using role-based access control for apps - Microsoft Entra External ID | Microsoft Learn
+description: Learn how to define application roles for your consumer and business customer applications and assign those roles to users and groups in external tenants.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/external-id/customers/how-to-use-app-roles-customers
+platformId: 54c23c9d-0a3c-6941-2b56-6ff9486ef226
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://aka.ms/microsoftentraexternalid
-author: csmulligan
-ms.author: cmulligan
 ms.service: entra-external-id
 ms.subservice: external
-manager: dougeby
-description: Learn how to define application roles for your consumer and business customer applications and assign those roles to users and groups in external tenants.
+manager: adamstoffel
 ms.topic: how-to
-ms.date: 2026-04-17T00:00:00.0000000Z
+ms.date: 2026-04-17T00:00:00Z
 ms.custom: it-pro, sfi-ga-nochange
 ai-usage: ai-assisted
-locale: en-us
 document_id: 699022c2-5402-9b4a-e369-183d9caa01c8
 document_version_independent_id: 2e3b1ad6-f27f-c00c-ac0f-e6440eecbcf8
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/external-id/customers/how-to-use-app-roles-customers.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: external-id/customers/how-to-use-app-roles-customers
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/external-id/customers/how-to-use-app-roles-customers.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c77bc83e-f0b0-4b63-836e-6630e606bf7c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b98eda1f-6af8-444f-bbfb-7f2366948cbc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 54c23c9d-0a3c-6941-2b56-6ff9486ef226
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/external-id/customers/how-to-use-app-roles-customers.md
 ---
 
-# Using role-based access control for apps - Microsoft Entra External ID | Microsoft Learn
+# Using role-based access control for apps - Microsoft Entra External ID
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to external tenants.](../media/common/applies-to-yes.png) External tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

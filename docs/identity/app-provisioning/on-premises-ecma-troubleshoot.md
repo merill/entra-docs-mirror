@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Troubleshooting issues with provisioning to on-premises applications - Microsoft Entra ID | Microsoft Learn
+description: Describes how to troubleshoot various issues you might encounter when you install and use the ECMA Connector Host.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/app-provisioning/on-premises-ecma-troubleshoot
+platformId: b445cdc3-37eb-f44e-98f2-268fa517ed38
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: jenniferf-skc
-ms.author: jfields
 ms.service: entra-id
 ms.subservice: app-provisioning
-manager: dougeby
-description: Describes how to troubleshoot various issues you might encounter when you install and use the ECMA Connector Host.
+manager: arvinh
 ms.topic: troubleshooting
-ms.date: 2025-04-09T00:00:00.0000000Z
+ms.date: 2025-04-09T00:00:00Z
 ms.collection: M365-identity-device-management
-locale: en-us
 document_id: eff3dbe7-d9c9-63ea-d771-d30cb485b8b6
 document_version_independent_id: 218fc0d7-4f7b-d45b-0a11-fe5e1b45dc43
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/app-provisioning/on-premises-ecma-troubleshoot.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/app-provisioning/on-premises-ecma-troubleshoot
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/app-provisioning/on-premises-ecma-troubleshoot.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: b445cdc3-37eb-f44e-98f2-268fa517ed38
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/app-provisioning/on-premises-ecma-troubleshoot.md
 ---
 
-# Troubleshooting issues with provisioning to on-premises applications - Microsoft Entra ID | Microsoft Learn
+# Troubleshooting issues with provisioning to on-premises applications - Microsoft Entra ID
 
 ## Troubleshoot test connection issues
 

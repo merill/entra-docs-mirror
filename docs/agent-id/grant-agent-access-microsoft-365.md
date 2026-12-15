@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Grant delegated permissions to an agent identity | Microsoft Learn
+description: Request or grant consent for OAuth scopes used by an agent to call APIs on behalf of a signed-in user.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/agent-id/grant-agent-access-microsoft-365
+platformId: cc4c86a7-7c91-3c51-5077-bb02e266e351
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: Dickson-Mwendia
-ms.author: dmwendia
 ms.service: entra-id
 ms.subservice: agent-id
-manager: pmwongera
-description: Request or grant consent for OAuth scopes used by an agent to call APIs on behalf of a signed-in user.
+manager: rogulati
 ms.topic: how-to
-ms.date: 2026-11-06T00:00:00.0000000Z
+ms.date: 2026-11-06T00:00:00Z
 ai-usage: ai-assisted
 ms.reviewer: ergreenl
-locale: en-us
 document_id: 206d3b06-6dbd-8e1c-f007-fee7c8e37131
 document_version_independent_id: 206d3b06-6dbd-8e1c-f007-fee7c8e37131
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/agent-id/grant-agent-access-microsoft-365.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: agent-id/grant-agent-access-microsoft-365
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/agent-id/grant-agent-access-microsoft-365.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: cc4c86a7-7c91-3c51-5077-bb02e266e351
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/agent-id/grant-agent-access-microsoft-365.md
 ---
 
-# Grant delegated permissions to an agent identity | Microsoft Learn
+# Grant delegated permissions to an agent identity
 
 Delegated permissions, also called OAuth scopes, let an agent call a downstream API on behalf of a signed-in user. Each scope defines an operation the agent can perform with that user's access. Consent records whether a user or administrator approved the requested scopes for the agent identity.
 

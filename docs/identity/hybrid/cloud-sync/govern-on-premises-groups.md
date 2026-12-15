@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Govern on-premises Active Directory Domain Services (Kerberos) application access with groups from the cloud - Microsoft Entra ID | Microsoft Learn
+description: This article provides an overview of how to use cloud sync to govern on-premises application access using groups.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/govern-on-premises-groups
+platformId: b7344483-33c4-2aef-780c-d1efc82693b8
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: darshanmaiya
+ms.author: damaiya
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: omondiatieno
-ms.author: jomondi
 ms.service: entra-id
-manager: pmwongera
-description: This article provides an overview of how to use cloud sync to govern on-premises application access using groups.
-ms.date: 2025-09-04T00:00:00.0000000Z
+manager: damaiya
+ms.date: 2025-09-04T00:00:00Z
 ms.topic: concept-article
 ms.subservice: hybrid-cloud-sync
-locale: en-us
 document_id: 8924730f-61cc-4e29-7db1-df43dc75d939
 document_version_independent_id: 8924730f-61cc-4e29-7db1-df43dc75d939
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/hybrid/cloud-sync/govern-on-premises-groups.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/hybrid/cloud-sync/govern-on-premises-groups
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/hybrid/cloud-sync/govern-on-premises-groups.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: b7344483-33c4-2aef-780c-d1efc82693b8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/hybrid/cloud-sync/govern-on-premises-groups.md
 ---
 
-# Govern on-premises Active Directory Domain Services (Kerberos) application access with groups from the cloud - Microsoft Entra ID | Microsoft Learn
+# Govern on-premises Active Directory Domain Services (Kerberos) application access with groups from the cloud - Microsoft Entra ID
 
 Important
 

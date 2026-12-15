@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Search and filter groups members and owners (preview) - Microsoft Entra ID | Microsoft Learn
+description: Search and filter groups members and owners in Microsoft Entra.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/users/groups-members-owners-search
+platformId: 0cceae6d-41a6-7749-16af-944e82255656
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: myra-ramdenbourg
+ms.author: mramdenbourg
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: kenwith
-ms.author: kenwith
 ms.service: entra-id
 ms.subservice: users
-manager: dougeby
-description: Search and filter groups members and owners in Microsoft Entra.
+manager: mramdenbourg
 ms.topic: how-to
-ms.date: 2025-09-04T00:00:00.0000000Z
+ms.date: 2025-09-04T00:00:00Z
 ms.reviewer: Mohit
 ms.custom: it-pro, sfi-image-nochange
-locale: en-us
 document_id: 6864fd99-6f1f-a4db-931e-b5dfc915fec8
 document_version_independent_id: 76c2f17c-011d-c0a5-b163-7399cce97701
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/users/groups-members-owners-search.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/users/groups-members-owners-search
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/users/groups-members-owners-search.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-platformId: 0cceae6d-41a6-7749-16af-944e82255656
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/users/groups-members-owners-search.md
 ---
 
-# Search and filter groups members and owners (preview) - Microsoft Entra ID | Microsoft Learn
+# Search and filter groups members and owners (preview) - Microsoft Entra ID
 
 ## Overview
 

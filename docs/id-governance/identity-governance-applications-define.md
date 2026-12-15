@@ -1,45 +1,37 @@
 ---
-layout: Conceptual
 title: Define organizational policies for governing access to applications in your environment - Microsoft Entra ID Governance | Microsoft Learn
+description: Microsoft Entra ID Governance allows you to balance your organization's need for security and employee productivity with the right processes and visibility. You can define policies for how users should obtain access to your business critical applications integrated with Microsoft Entra ID Governance.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/identity-governance-applications-define
+platformId: 91605c02-13c8-ae95-ee6f-1312d8229e15
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: markwahl-msft
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: Microsoft Entra ID Governance allows you to balance your organization's need for security and employee productivity with the right processes and visibility. You can define policies for how users should obtain access to your business critical applications integrated with Microsoft Entra ID Governance.
-editor: markwahl-msft
+manager: alfilipi
 ms.topic: how-to
-ms.date: 2024-12-10T00:00:00.0000000Z
+ms.date: 2024-12-10T00:00:00Z
 ms.reviewer: markwahl-msft
-locale: en-us
 document_id: b0ff1f12-204c-0e8e-046a-b4349e573154
 document_version_independent_id: acb7adac-7ab2-4c6b-11d0-c7af2ea5a2c6
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/identity-governance-applications-define.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/identity-governance-applications-define
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/identity-governance-applications-define.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac4b7417-d4c2-43d4-94bf-f22fa1416b34
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68876bab-7da4-4e70-b295-395b3a255a1f
-platformId: 91605c02-13c8-ae95-ee6f-1312d8229e15
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/identity-governance-applications-define.md
 ---
 
-# Define organizational policies for governing access to applications in your environment - Microsoft Entra ID Governance | Microsoft Learn
+# Define organizational policies for governing access to applications in your environment - Microsoft Entra ID Governance
 
 Once you've identified one or more applications that you want to use Microsoft Entra ID to [govern access](identity-governance-applications-prepare), write down the organization's policies for determining which users should have access, and any other constraints that the system should provide.
 

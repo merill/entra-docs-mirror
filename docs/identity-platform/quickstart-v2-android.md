@@ -1,39 +1,37 @@
 ---
-layout: Conceptual
 title: 'Quickstart: Add sign in with Microsoft to an Android app - Microsoft identity platform | Microsoft Learn'
+description: In this quickstart, learn how Android applications can call an API that requires access tokens issued by the Microsoft identity platform.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/quickstart-v2-android
+platformId: 5fa85f9a-8841-978d-5fd5-6a9caf5bd507
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: In this quickstart, learn how Android applications can call an API that requires access tokens issued by the Microsoft identity platform.
+manager: adamstoffel
 ROBOTS: NOINDEX
-manager: pmwongera
-ms.custom: 
-ms.date: 2022-01-14T00:00:00.0000000Z
+ms.date: 2022-01-14T00:00:00Z
 ms.topic: quickstart
-locale: en-us
 document_id: ae07d114-c399-29bb-ea3c-40fab750eed4
 document_version_independent_id: 38428448-dbff-0155-23ad-6cfb6115183a
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/quickstart-v2-android.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/quickstart-v2-android
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/quickstart-v2-android.md
-platformId: 5fa85f9a-8841-978d-5fd5-6a9caf5bd507
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/quickstart-v2-android.md
 ---
 
-# Quickstart: Add sign in with Microsoft to an Android app - Microsoft identity platform | Microsoft Learn
+# Quickstart: Add sign in with Microsoft to an Android app - Microsoft identity platform
 
 Welcome! This probably isn't the page you were expecting. We're currently working on a fix, but for now, please use the link below - it should take you to the right article:
 

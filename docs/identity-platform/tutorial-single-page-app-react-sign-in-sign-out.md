@@ -1,41 +1,36 @@
 ---
-layout: Conceptual
 title: 'Tutorial: Sign in and sign out of a React single-page app (SPA) - Microsoft identity platform | Microsoft Learn'
+description: Learn how to test sign-in and sign-out in a React single-page app (SPA) using the Microsoft identity platform.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/tutorial-single-page-app-react-sign-in-sign-out
+platformId: 1a2c8ded-03ba-2c0d-adef-569c7003b471
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Learn how to test sign-in and sign-out in a React single-page app (SPA) using the Microsoft identity platform.
-manager: pmwongera
-ms.date: 2023-09-25T00:00:00.0000000Z
+manager: adamstoffel
+ms.date: 2023-09-25T00:00:00Z
 ms.topic: tutorial
-locale: en-us
 document_id: 7c1bf2af-c440-a366-cf60-8843b29b42f8
 document_version_independent_id: 7c1bf2af-c440-a366-cf60-8843b29b42f8
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/tutorial-single-page-app-react-sign-in-sign-out.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/tutorial-single-page-app-react-sign-in-sign-out
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/tutorial-single-page-app-react-sign-in-sign-out.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 1a2c8ded-03ba-2c0d-adef-569c7003b471
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/tutorial-single-page-app-react-sign-in-sign-out.md
 ---
 
-# Tutorial: Sign in and sign out of a React single-page app (SPA) - Microsoft identity platform | Microsoft Learn
+# Tutorial: Sign in and sign out of a React single-page app (SPA) - Microsoft identity platform
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to workforce tenants.](../external-id/media/common/applies-to-yes.png) Workforce tenants ![Green circle with a white check mark symbol that indicates the following content applies to external tenants.](../external-id/media/common/applies-to-yes.png) External tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Configure Secure Web and AI Gateway for Microsoft Copilot Studio agents - Global Secure Access | Microsoft Learn
+description: Learn how to configure Secure Web and AI Gateway for Microsoft Copilot Studio agents using Global Secure Access.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-secure-web-ai-gateway-agents
+platformId: 3ff1afc6-dffb-47d3-9489-16c81a0babf0
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: jayrusso
 ms.service: global-secure-access
-manager: dougeby
-description: Learn how to configure Secure Web and AI Gateway for Microsoft Copilot Studio agents using Global Secure Access.
+manager: alexpav
 ms.topic: how-to
-ms.date: 2025-11-03T00:00:00.0000000Z
+ms.date: 2025-11-03T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: d3b4cd39-9c1a-2605-decb-62f5359deea5
 document_version_independent_id: d3b4cd39-9c1a-2605-decb-62f5359deea5
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/how-to-secure-web-ai-gateway-agents.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/how-to-secure-web-ai-gateway-agents
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/how-to-secure-web-ai-gateway-agents.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e6f942e8-55a7-4c86-b8e3-7456508ea850
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c389ea6b-b6a0-46df-93a1-1e21f25e19e7
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f1834696-48d6-470d-966b-6ee418881596
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/19ada1b6-705b-4ed7-aad0-bffd1bd03dfa
-platformId: 3ff1afc6-dffb-47d3-9489-16c81a0babf0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/how-to-secure-web-ai-gateway-agents.md
 ---
 
-# Configure Secure Web and AI Gateway for Microsoft Copilot Studio agents - Global Secure Access | Microsoft Learn
+# Configure Secure Web and AI Gateway for Microsoft Copilot Studio agents - Global Secure Access
 
 Global Secure Access network controls enable you to implement granular access controls for Microsoft Copilot Studio agents. You can apply network security policies including web content filtering, threat intelligence filtering and network file filtering to agent traffic. This capability provides similar security controls for agents that you use for other traffic types in your organization.
 

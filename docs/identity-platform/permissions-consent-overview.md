@@ -1,47 +1,36 @@
 ---
-layout: Conceptual
 title: Overview of permissions and consent in the Microsoft identity platform - Microsoft identity platform | Microsoft Learn
+description: Learn the foundational concepts and scenarios around consent and permissions in the Microsoft identity platform
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/permissions-consent-overview
+platformId: e1452d80-024f-468b-c21b-0b7c43183065
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Learn the foundational concepts and scenarios around consent and permissions in the Microsoft identity platform
-manager: pmwongera
-ms.custom: 
-ms.date: 2025-03-18T00:00:00.0000000Z
-ms.reviewer: jawoods, ludwignick, phsignor
+manager: adamstoffel
+ms.date: 2025-03-18T00:00:00Z
 ms.topic: overview
-locale: en-us
 document_id: cf54efe2-d8db-ec17-a062-5bd4428a4dff
 document_version_independent_id: 0f701df5-cd9a-4dda-25f3-f928fa9962e5
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/permissions-consent-overview.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/permissions-consent-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/permissions-consent-overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: e1452d80-024f-468b-c21b-0b7c43183065
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/permissions-consent-overview.md
 ---
 
-# Overview of permissions and consent in the Microsoft identity platform - Microsoft identity platform | Microsoft Learn
+# Overview of permissions and consent in the Microsoft identity platform - Microsoft identity platform
 
 In the Microsoft identity platform, understanding permissions and consent is crucial for developing secure applications that require access to protected resources. This article provides an overview of the foundational concepts and scenarios related to permissions and consent, helping application developers request the necessary authorizations from users and administrators. By understanding these concepts, you can ensure your applications only request the access they need, fostering trust and security.
 

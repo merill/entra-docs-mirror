@@ -1,45 +1,36 @@
 ---
-layout: Conceptual
 title: Application types for the Microsoft identity platform - Microsoft identity platform | Microsoft Learn
+description: The types of apps and scenarios supported by the Microsoft identity platform.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/v2-app-types
+platformId: b3f39a3c-7499-42b9-6ec4-3e955ed346c9
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: The types of apps and scenarios supported by the Microsoft identity platform.
-manager: pmwongera
-ms.custom: 
-ms.date: 2025-01-04T00:00:00.0000000Z
-ms.reviewer: jmprieur, ludwignick
+manager: adamstoffel
+ms.date: 2025-01-04T00:00:00Z
 ms.topic: reference
-locale: en-us
 document_id: 93b72ec1-f195-8899-2d36-b8f376462b15
 document_version_independent_id: c563d713-d1a3-dedf-5e36-9aa6ebc13ff9
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/v2-app-types.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/v2-app-types
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/v2-app-types.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7ebba99b-05c3-4387-8883-f7bbf6632cb8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/006ab567-b18c-4cf1-9a25-c24daa46ede1
-platformId: b3f39a3c-7499-42b9-6ec4-3e955ed346c9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/v2-app-types.md
 ---
 
-# Application types for the Microsoft identity platform - Microsoft identity platform | Microsoft Learn
+# Application types for the Microsoft identity platform - Microsoft identity platform
 
 The Microsoft identity platform supports authentication for various modern app architectures, all of them based on industry-standard protocols [OAuth 2.0 or OpenID Connect](v2-protocols). This article describes the types of apps that you can build by using Microsoft identity platform, regardless of your preferred language or platform. The information is designed to help you understand high-level scenarios before you start working with the code in the [application scenarios](authentication-flows-app-scenarios#application-types).
 

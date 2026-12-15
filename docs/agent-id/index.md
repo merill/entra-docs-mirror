@@ -1,42 +1,34 @@
 ---
-layout: Hub
 title: Microsoft Entra Agent ID documentation | Microsoft Learn
+description: Build, secure, and manage agent identities with Microsoft Entra Agent ID. Integrate AI agents with enterprise workflows, apply Zero Trust principles, and govern agent access at scale.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/agent-id/
-summary: >
-  Secure access for AI agents with enterprise-grade access management, protection, and governance. Integrate AI agents with enterprise workflows, apply Zero Trust principles, and govern agent access at scale using the identity and network access capabilities of Microsoft Entra.
+platformId: c829696b-3a47-5692-522d-1ddcfbc7d237
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: hub
+summary: Secure access for AI agents with enterprise-grade access management, protection, and governance. Integrate AI agents with enterprise workflows, apply Zero Trust principles, and govern agent access at scale using the identity and network access capabilities of Microsoft Entra.
+schema: Hub
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: Dickson-Mwendia
-ms.author: dmwendia
 ms.service: entra-id
 ms.subservice: agent-id
-manager: pmwongera
-description: Build, secure, and manage agent identities with Microsoft Entra Agent ID. Integrate AI agents with enterprise workflows, apply Zero Trust principles, and govern agent access at scale.
+manager: rogulati
 ms.topic: marketing-hub
-ms.date: 2026-06-19T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-06-19T00:00:00Z
 document_id: ec1e292a-cb28-ff9d-f3c8-089d37b0660e
 document_version_independent_id: ec1e292a-cb28-ff9d-f3c8-089d37b0660e
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/agent-id/index.yml
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: hub
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: agent-id/index
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/agent-id/index.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: c829696b-3a47-5692-522d-1ddcfbc7d237
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/agent-id/index.yml
 ---
 
 # Microsoft Entra Agent ID documentation

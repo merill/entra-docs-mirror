@@ -1,48 +1,41 @@
 ---
-layout: Conceptual
 title: Register passkeys in Authenticator on Android and iOS devices - Microsoft Entra ID | Microsoft Learn
+description: Learn how to register passkeys in Microsoft Authenticator on Android and iOS. Sign in to the app, use Security info, or register cross-device.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-register-passkey-authenticator
+platformId: 835c2960-7147-782f-4570-cf55c5790968
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tilarso
+ms.author: tilarso
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: Justinha
-ms.author: justinha
 ms.service: entra-id
 ms.subservice: authentication
-manager: dougeby
-description: Learn how to register passkeys in Microsoft Authenticator on Android and iOS. Sign in to the app, use Security info, or register cross-device.
+manager: tilarso
 ms.topic: how-to
-ms.date: 2026-07-05T00:00:00.0000000Z
+ms.date: 2026-07-05T00:00:00Z
 ms.reviewer: hanki77, tilarso
 ms.collection: M365-identity-device-management
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1013
 ai-usage: ai-assisted
-locale: en-us
 document_id: bf0a2fcb-d5f4-6916-eb36-e84776a8b6c4
 document_version_independent_id: bf0a2fcb-d5f4-6916-eb36-e84776a8b6c4
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/authentication/how-to-register-passkey-authenticator.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/authentication/how-to-register-passkey-authenticator
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/authentication/how-to-register-passkey-authenticator.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5686b492-7c45-4088-8291-ecc0458747d3
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/838f4f15-80c1-4d49-b873-501fe4ed2d28
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: 835c2960-7147-782f-4570-cf55c5790968
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/authentication/how-to-register-passkey-authenticator.md
 ---
 
-# Register passkeys in Authenticator on Android and iOS devices - Microsoft Entra ID | Microsoft Learn
+# Register passkeys in Authenticator on Android and iOS devices - Microsoft Entra ID
 
 This article shows how to register a passkey in Microsoft Authenticator on your iOS or Android device.
 

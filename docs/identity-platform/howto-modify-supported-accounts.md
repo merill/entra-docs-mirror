@@ -1,43 +1,36 @@
 ---
-layout: Conceptual
 title: 'How to: Change the account types supported by an application - Microsoft identity platform | Microsoft Learn'
+description: In this how-to, you configure an application registered with the Microsoft identity platform to change who, or what accounts, can access the application.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/howto-modify-supported-accounts
+platformId: ca8f6c63-e00c-9ce0-3374-3a5fb1a5148f
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: In this how-to, you configure an application registered with the Microsoft identity platform to change who, or what accounts, can access the application.
-manager: pmwongera
-ms.custom: 
-ms.date: 2023-09-15T00:00:00.0000000Z
-ms.reviewer: sureshja
+manager: adamstoffel
+ms.date: 2023-09-15T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 63b31cc2-b6a1-a7b4-985c-072fab9ac083
 document_version_independent_id: 36e85b2b-6c57-9485-ac5f-f0cfc5c98485
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/howto-modify-supported-accounts.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/howto-modify-supported-accounts
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/howto-modify-supported-accounts.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: ca8f6c63-e00c-9ce0-3374-3a5fb1a5148f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/howto-modify-supported-accounts.md
 ---
 
-# How to: Change the account types supported by an application - Microsoft identity platform | Microsoft Learn
+# How to: Change the account types supported by an application - Microsoft identity platform
 
 When you registered your application with the Microsoft identity platform, you specified who--which account types--can access it. For example, you might've specified accounts only in your organization, which is a *single-tenant* app. Or, you might've specified accounts in any organization (including yours), which is a *multi-tenant* app.
 

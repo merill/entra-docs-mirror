@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: Conditional Access - Require approved app or app protection policy - Microsoft Entra ID | Microsoft Learn
+description: Create a custom Conditional Access policy require approved app or app protection policy
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/conditional-access/policy-all-users-approved-app-or-app-protection
+platformId: f4fca17e-01ba-443d-281b-98fee471ab7d
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: kenwith
-ms.author: kenwith
 ms.service: entra-id
 ms.subservice: conditional-access
-manager: dougeby
-description: Create a custom Conditional Access policy require approved app or app protection policy
+manager: adamstoffel
 ms.reviewer: lhuangnorth
-ms.date: 2026-11-16T00:00:00.0000000Z
+ms.date: 2026-11-16T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 14348ba7-48f0-1862-ebec-0fc3640e587d
 document_version_independent_id: 8188cee4-3f28-6014-f3be-1ee9e9b183b6
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/conditional-access/policy-all-users-approved-app-or-app-protection.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/conditional-access/policy-all-users-approved-app-or-app-protection
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/conditional-access/policy-all-users-approved-app-or-app-protection.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: f4fca17e-01ba-443d-281b-98fee471ab7d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/conditional-access/policy-all-users-approved-app-or-app-protection.md
 ---
 
-# Conditional Access - Require approved app or app protection policy - Microsoft Entra ID | Microsoft Learn
+# Conditional Access - Require approved app or app protection policy - Microsoft Entra ID
 
 ## Overview
 

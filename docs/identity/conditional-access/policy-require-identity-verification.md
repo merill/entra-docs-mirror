@@ -1,48 +1,45 @@
 ---
-layout: Conceptual
 title: Conditional Access Identity Verification - Microsoft Entra ID | Microsoft Learn
+description: Configure and test Conditional Access identity verification policies for resource access, onboarding, account recovery, and risk-based scenarios.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/conditional-access/policy-require-identity-verification
+platformId: 8b818172-9a47-7e90-610c-8f418b3acf98
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tilarso
+ms.author: tilarso
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: tilarso
-ms.author: tilarso
 ms.service: entra-id
 ms.subservice: conditional-access
-manager: dougeby
-description: Configure and test Conditional Access identity verification policies for resource access, onboarding, account recovery, and risk-based scenarios.
+manager: adamstoffel
 ms.topic: how-to
-ms.date: 2026-11-11T00:00:00.0000000Z
+ms.date: 2026-12-08T00:00:00Z
 ms.custom: msecd-doc-authoring-108
 ai-usage: ai-generated
-locale: en-us
 document_id: f2a1fc96-28a2-5bcd-70a9-a737d43c2ba7
 document_version_independent_id: f2a1fc96-28a2-5bcd-70a9-a737d43c2ba7
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/conditional-access/policy-require-identity-verification.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/conditional-access/policy-require-identity-verification
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/conditional-access/policy-require-identity-verification.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 8b818172-9a47-7e90-610c-8f418b3acf98
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/conditional-access/policy-require-identity-verification.md
 ---
 
-# Conditional Access Identity Verification - Microsoft Entra ID | Microsoft Learn
+# Conditional Access Identity Verification - Microsoft Entra ID
 
 Use Conditional Access to require identity verification for protected resource access or to add security to onboarding and account recovery. Choose the policy's scenario, configure an eligible verification profile, and test the user journey and policy outcome before rollout.
 
 ## Prerequisites
+
+During preview, these identity verification journeys don't support invited or external guest users, including B2B collaboration guests, or users who authenticate through federation. Scope identity verification policies to [eligible users](../../verified-id/high-assurance#user-eligibility). Keep existing resource-access protections for unsupported users; don't exclude them from unrelated policies to work around this limitation.
 
 Prepare the following before configuring a pilot:
 

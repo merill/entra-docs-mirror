@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Lifecycle Workflows tasks and definitions - Microsoft Entra ID Governance | Microsoft Learn
+description: Review Lifecycle Workflows task definitions, prerequisites, and Microsoft Graph parameters, including identity-verification onboarding tasks in preview.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/lifecycle-workflow-tasks
+platformId: 74168b8a-e3bc-b86d-2995-c4ee10212312
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: rogulati
-ms.author: rogulati
 ms.service: entra-id-governance
-manager: dougeby
-description: Review Lifecycle Workflows task definitions, prerequisites, and Microsoft Graph parameters, including identity-verification onboarding tasks in preview.
+manager: alfilipi
 ms.subservice: lifecycle-workflows
 ms.topic: concept-article
-ms.date: 2026-11-09T00:00:00.0000000Z
+ms.date: 2026-11-09T00:00:00Z
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1026
 ai-usage: ai-assisted
-locale: en-us
 document_id: cc50f310-4a67-35b9-cd54-6427d8f31a4e
 document_version_independent_id: bc95146e-c700-3679-4081-dcf0b8c8d174
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/lifecycle-workflow-tasks.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/lifecycle-workflow-tasks
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/lifecycle-workflow-tasks.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-platformId: 74168b8a-e3bc-b86d-2995-c4ee10212312
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/lifecycle-workflow-tasks.md
 ---
 
-# Lifecycle Workflows tasks and definitions - Microsoft Entra ID Governance | Microsoft Learn
+# Lifecycle Workflows tasks and definitions - Microsoft Entra ID Governance
 
 Lifecycle Workflows come with many pre-configured tasks that are designed to automate common lifecycle management scenarios. These built-in tasks can be utilized to make customized workflows to suit your organization's needs. These tasks can be configured within seconds to create new workflows. These tasks also have categories based on the Joiner-Mover-Leaver model so that they can be easily placed into workflows based on need. In this article, you get the complete list of tasks, information on common parameters each task has, and a list of unique parameters needed for each specific task.
 

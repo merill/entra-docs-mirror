@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Create and review difference reports in Microsoft Entra Backup and Recovery - Microsoft Entra | Microsoft Learn
+description: Learn how to create and review difference reports to compare your tenant with a backup in Microsoft Entra Backup and Recovery
 canonicalUrl: https://learn.microsoft.com/en-us/entra/backup/create-review-difference-reports
+platformId: 5101bcdf-def6-87da-06b1-0c4b4924048e
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tafra00
+ms.author: tazkiaafra
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: kenwith
 ms.service: entra-id
-manager: dougeby
-description: Learn how to create and review difference reports to compare your tenant with a backup in Microsoft Entra Backup and Recovery
-ms.date: 2026-10-19T00:00:00.0000000Z
+manager: tazkiaafra
+ms.date: 2026-10-19T00:00:00Z
 ms.topic: how-to
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1026
-locale: en-us
 document_id: 0d9e944f-8257-5541-f407-d9e8fe4f169f
 document_version_independent_id: 0d9e944f-8257-5541-f407-d9e8fe4f169f
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/backup/create-review-difference-reports.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: backup/create-review-difference-reports
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/backup/create-review-difference-reports.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aebdc4a3-c54b-4eea-94e3-663d5e166f57
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1baec8e6-ab38-4b56-bb59-f6282d94f311
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 5101bcdf-def6-87da-06b1-0c4b4924048e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/backup/create-review-difference-reports.md
 ---
 
-# Create and review difference reports in Microsoft Entra Backup and Recovery - Microsoft Entra | Microsoft Learn
+# Create and review difference reports in Microsoft Entra Backup and Recovery - Microsoft Entra
 
 A difference report compares the current state of your tenant with a selected backup and highlights what changed.
 

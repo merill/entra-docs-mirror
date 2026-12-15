@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Enable Azure DS Domain Services using a template - Microsoft Entra ID | Microsoft Learn
+description: Learn how to configure and enable Microsoft Entra Domain Services using an Azure Resource Manager template.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/domain-services/template-create-instance
+platformId: a5925e65-7d5c-c133-2e70-77ff38f3f1b3
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: BenMannMicrosoft2
+ms.author: benmann
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: Justinha
-ms.author: justinha
 ms.service: entra-id
 ms.subservice: domain-services
-manager: dougeby
-description: Learn how to configure and enable Microsoft Entra Domain Services using an Azure Resource Manager template.
+manager: benmann
 ms.custom: devx-track-arm-template, has-azure-ad-ps-ref, azure-ad-ref-level-one-done
 ms.topic: sample
-ms.date: 2025-02-19T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-02-19T00:00:00Z
 document_id: 912419aa-f5cd-160d-722a-9e1834fe7ad7
 document_version_independent_id: dbc3b6c9-2edd-a73f-2b4a-4d17f68ed2f5
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/domain-services/template-create-instance.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/domain-services/template-create-instance
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/domain-services/template-create-instance.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: a5925e65-7d5c-c133-2e70-77ff38f3f1b3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/domain-services/template-create-instance.md
 ---
 
-# Enable Azure DS Domain Services using a template - Microsoft Entra ID | Microsoft Learn
+# Enable Azure DS Domain Services using a template - Microsoft Entra ID
 
 Microsoft Entra Domain Services provides managed domain services such as domain join, group policy, LDAP, Kerberos/NTLM authentication that is fully compatible with Windows Server Active Directory. You consume these domain services without deploying, managing, and patching domain controllers yourself. Domain Services integrates with your existing Microsoft Entra tenant. This integration lets users sign in using their corporate credentials, and you can use existing groups and user accounts to secure access to resources.
 

@@ -1,52 +1,44 @@
 ---
-layout: FAQ
 title: Microsoft Entra monitoring and health FAQ - Microsoft Entra ID | Microsoft Learn
+description: Frequently asked questions around Microsoft Entra monitoring and health, including logs and reports.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/monitoring-health/reports-faq
-summary: >
-  <p>This article includes answers to frequently asked questions about Microsoft Entra monitoring and health. For more information, see <a href="overview-monitoring-health">Microsoft Entra monitoring and health overview</a>.</p>
+platformId: d0cc2201-098f-85aa-cf38-8cab908a88e1
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: faq
+summary: <p>This article includes answers to frequently asked questions about Microsoft Entra monitoring and health. For more information, see <a href="overview-monitoring-health">Microsoft Entra monitoring and health overview</a>.</p>
+schema: FAQ
+author: dkershaw10
+ms.author: dkershaw
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: jenniferf-skc
-ms.author: jfields
 ms.service: entra-id
 ms.subservice: monitoring-health
-manager: pmwongera
-description: Frequently asked questions around Microsoft Entra monitoring and health, including logs and reports.
+manager: dkershaw
 ms.topic: faq
-ms.date: 2025-05-06T00:00:00.0000000Z
+ms.date: 2025-05-06T00:00:00Z
 ms.reviewer: egreenberg14
-locale: en-us
 document_id: 1173368b-bb64-132c-c393-db6fccfa8bd0
 document_version_independent_id: e52171df-c02c-9f7a-1b6a-462b243e61c1
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/monitoring-health/reports-faq.yml
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: faq
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/monitoring-health/reports-faq
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/monitoring-health/reports-faq.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
 2PlusCloud:
 - Azure
 - M365
-platformId: d0cc2201-098f-85aa-cf38-8cab908a88e1
+- Azure
+- M365
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/monitoring-health/reports-faq.yml
 ---
 
-# Microsoft Entra monitoring and health FAQ - Microsoft Entra ID | Microsoft Learn
+# Microsoft Entra monitoring and health FAQ - Microsoft Entra ID
 
 This article includes answers to frequently asked questions about Microsoft Entra monitoring and health. For more information, see [Microsoft Entra monitoring and health overview](overview-monitoring-health).
 

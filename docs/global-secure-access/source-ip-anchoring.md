@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Source IP anchoring with Global Secure Access - Global Secure Access | Microsoft Learn
+description: Configure Microsoft Entra Private Access to tunnel specific application traffic through a private network for application's network-based access control policy.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/source-ip-anchoring
+platformId: 371cd5d5-6541-5d4d-4f0a-4c87d8ea4f49
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: jayrusso
 ms.service: global-secure-access
-manager: dougeby
-description: Configure Microsoft Entra Private Access to tunnel specific application traffic through a private network for application's network-based access control policy.
+manager: alexpav
 ms.reviewer: jebley, jricketts
 ms.subservice: entra-internet-access
 ms.topic: how-to
-ms.date: 2026-02-21T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-02-21T00:00:00Z
 document_id: 13205baf-cb33-20c8-4cf6-f975387ee1d7
 document_version_independent_id: 13205baf-cb33-20c8-4cf6-f975387ee1d7
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/source-ip-anchoring.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/source-ip-anchoring
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/source-ip-anchoring.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d5321f31-a36c-484d-a808-69f9088f4f84
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6032d191-3b2e-4df1-9108-c955546973aa
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 371cd5d5-6541-5d4d-4f0a-4c87d8ea4f49
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/source-ip-anchoring.md
 ---
 
-# Source IP anchoring with Global Secure Access - Global Secure Access | Microsoft Learn
+# Source IP anchoring with Global Secure Access - Global Secure Access
 
 Organizations with Software-as-a-Service (SaaS) or Line-of-Business (LOB) applications might enforce specific network locations before allowing access. One approach is to use Microsoft Entra Private Access to route specific web application traffic with a privately controlled network. This approach allows you to enforce specific egress IPs that only your organization uses. This article describes how to configure Microsoft Entra Private Access to tunnel specific application traffic through a private network to satisfy an application's network-based access control policy.
 

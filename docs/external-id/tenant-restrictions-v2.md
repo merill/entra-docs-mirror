@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: Configure Tenant Restrictions - Microsoft Entra ID - Microsoft Entra External ID | Microsoft Learn
+description: Use tenant restrictions to control the types of external accounts that users can use on your networks and the devices that you manage.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/external-id/tenant-restrictions-v2
+platformId: 2b236274-6ee3-c966-6d26-7b85e38c9515
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://aka.ms/microsoftentraexternalid
-author: csmulligan
-ms.author: cmulligan
 ms.service: entra-external-id
 ms.subservice: external
-manager: dougeby
-description: Use tenant restrictions to control the types of external accounts that users can use on your networks and the devices that you manage.
+manager: adamstoffel
 ms.topic: how-to
-ms.date: 2026-11-23T00:00:00.0000000Z
+ms.date: 2026-11-23T00:00:00Z
 ms.collection: M365-identity-device-management
 ms.custom: it-pro, sfi-image-nochange
 ai-usage: ai-assisted
-locale: en-us
 document_id: 18542d7f-4faa-5a87-aa08-45f1b4117f51
 document_version_independent_id: ef879213-0fe2-8cd8-1211-6e2fea8273f9
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/external-id/tenant-restrictions-v2.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: external-id/tenant-restrictions-v2
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/external-id/tenant-restrictions-v2.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 2b236274-6ee3-c966-6d26-7b85e38c9515
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/external-id/tenant-restrictions-v2.md
 ---
 
-# Configure Tenant Restrictions - Microsoft Entra ID - Microsoft Entra External ID | Microsoft Learn
+# Configure Tenant Restrictions - Microsoft Entra ID - Microsoft Entra External ID
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to workforce tenants.](media/common/applies-to-yes.png) Workforce tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

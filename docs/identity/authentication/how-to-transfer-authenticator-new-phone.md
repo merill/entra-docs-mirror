@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Transfer Microsoft Authenticator to a new phone - Microsoft Entra ID | Microsoft Learn
+description: Learn how to back up and restore Microsoft Authenticator account entries when you switch to a new phone, including passkey setup steps.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-transfer-authenticator-new-phone
+platformId: f846d81e-7e99-2d98-8c14-8b607da3ff97
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tilarso
+ms.author: tilarso
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: Justinha
-ms.author: justinha
 ms.service: entra-id
 ms.subservice: authentication
-manager: dougeby
-description: Learn how to back up and restore Microsoft Authenticator account entries when you switch to a new phone, including passkey setup steps.
+manager: tilarso
 ms.topic: how-to
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ms.reviewer: matursca
 ms.collection: M365-identity-device-management
-locale: en-us
 document_id: d665d2b8-e591-a79e-f3db-f7a5d1384fe7
 document_version_independent_id: d665d2b8-e591-a79e-f3db-f7a5d1384fe7
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/authentication/how-to-transfer-authenticator-new-phone.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/authentication/how-to-transfer-authenticator-new-phone
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/authentication/how-to-transfer-authenticator-new-phone.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5686b492-7c45-4088-8291-ecc0458747d3
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aebdc4a3-c54b-4eea-94e3-663d5e166f57
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/838f4f15-80c1-4d49-b873-501fe4ed2d28
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1baec8e6-ab38-4b56-bb59-f6282d94f311
-platformId: f846d81e-7e99-2d98-8c14-8b607da3ff97
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/authentication/how-to-transfer-authenticator-new-phone.md
 ---
 
-# Transfer Microsoft Authenticator to a new phone - Microsoft Entra ID | Microsoft Learn
+# Transfer Microsoft Authenticator to a new phone - Microsoft Entra ID
 
 Microsoft Authenticator helps make sign-in more secure and convenient by supporting multifactor authentication, verification codes, passwordless sign-in, and passkeys. When you get a new phone, you can recover supported account entries and continue using secure sign-in methods by backing up and restoring these methods. Work or school accounts require additional sign-in and setup steps after restore. Complete the transfer before you erase, trade in, or recycle your old phone.
 

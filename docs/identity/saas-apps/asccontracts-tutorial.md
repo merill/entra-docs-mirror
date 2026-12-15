@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Configure ASC Contracts for Single sign-on with Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+description: Learn how to configure single sign-on between Microsoft Entra ID and ASC Contracts.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/saas-apps/asccontracts-tutorial
+platformId: 6fee6020-c169-8d61-ad18-57c151579fad
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: jeevansd
-ms.author: jeedes
 ms.reviewer: jomondi
 ms.service: entra-id
 ms.subservice: saas-apps
-manager: pmwongera
-description: Learn how to configure single sign-on between Microsoft Entra ID and ASC Contracts.
+manager: arvinh
 ms.topic: how-to
-ms.date: 2025-03-25T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-03-25T00:00:00Z
 document_id: 1522258f-3f3b-82c9-89d2-f70ee2adaa21
 document_version_independent_id: 814bef58-7f1b-2399-819a-e4bbaa4bd7d4
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/saas-apps/asccontracts-tutorial.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/saas-apps/asccontracts-tutorial
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/saas-apps/asccontracts-tutorial.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/73d288b3-5f0b-439f-9063-286cbe262b41
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/7b0c94d5-593e-4a2e-9007-2f991aa523ef
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 6fee6020-c169-8d61-ad18-57c151579fad
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/saas-apps/asccontracts-tutorial.md
 ---
 
-# Configure ASC Contracts for Single sign-on with Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+# Configure ASC Contracts for Single sign-on with Microsoft Entra ID - Microsoft Entra ID
 
 In this article, you learn how to integrate ASC Contracts with Microsoft Entra ID. When you integrate ASC Contracts with Microsoft Entra ID, you can:
 

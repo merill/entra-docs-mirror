@@ -1,43 +1,37 @@
 ---
-layout: Conceptual
 title: Microsoft identity platform and OAuth 2.0 implicit grant flow - Microsoft identity platform | Microsoft Learn
+description: Secure single-page apps using Microsoft identity platform implicit flow.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/v2-oauth2-implicit-grant-flow
+platformId: 1a9ea4b8-5632-394a-7e46-d8f24c30590a
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Secure single-page apps using Microsoft identity platform implicit flow.
-manager: pmwongera
-ms.date: 2025-01-04T00:00:00.0000000Z
-ms.reviewer: jmprieur, ludwignick
+manager: adamstoffel
+ms.date: 2025-01-04T00:00:00Z
 ms.topic: reference
 ms.custom: sfi-ropc-nochange
-locale: en-us
 document_id: d87a7ece-a04f-fa31-902a-17f9cb6eec23
 document_version_independent_id: b7f1cadb-a7da-e017-3a24-5e0cb487b6b4
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/v2-oauth2-implicit-grant-flow.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/v2-oauth2-implicit-grant-flow
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/v2-oauth2-implicit-grant-flow.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: 1a9ea4b8-5632-394a-7e46-d8f24c30590a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/v2-oauth2-implicit-grant-flow.md
 ---
 
-# Microsoft identity platform and OAuth 2.0 implicit grant flow - Microsoft identity platform | Microsoft Learn
+# Microsoft identity platform and OAuth 2.0 implicit grant flow - Microsoft identity platform
 
 The Microsoft identity platform supports the OAuth 2.0 implicit grant flow as described in the [OAuth 2.0 Specification](https://tools.ietf.org/html/rfc6749#section-4.2). The defining characteristic of the implicit grant is that tokens (ID tokens or access tokens) are returned directly from the /authorize endpoint instead of the /token endpoint. This is often used as part of the [authorization code flow](v2-oauth2-auth-code-flow), in what is called the "hybrid flow" - retrieving the ID token on the /authorize request along with an authorization code.
 

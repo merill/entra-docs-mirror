@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: SuccessFactors Expression Mapping Functions for Microsoft Entra ID Provisioning - Microsoft Entra ID | Microsoft Learn
+description: A comprehensive guide to commonly used expression mapping functions when configuring SuccessFactors to Microsoft Entra ID user provisioning. These functions help transform and map data from SuccessFactors to create appropriate user attributes in Microsoft Entra ID.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/app-provisioning/successfactors-expression-mapping-functions-guide
+platformId: f60916ac-01e5-f123-d1e3-a8f17f5c45c9
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: jenniferf-skc
-ms.author: jfields
 ms.service: entra-id
 ms.subservice: app-provisioning
-manager: dougeby
-description: A comprehensive guide to commonly used expression mapping functions when configuring SuccessFactors to Microsoft Entra ID user provisioning. These functions help transform and map data from SuccessFactors to create appropriate user attributes in Microsoft Entra ID.
+manager: arvinh
 ms.topic: reference
-ms.date: 2025-08-12T00:00:00.0000000Z
+ms.date: 2025-08-12T00:00:00Z
 ms.reviewer: chmutali
 ai-usage: ai-assisted
-locale: en-us
 document_id: 2a90e2fe-792b-4e4f-2a34-f7623d749df7
 document_version_independent_id: 2a90e2fe-792b-4e4f-2a34-f7623d749df7
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/app-provisioning/successfactors-expression-mapping-functions-guide.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/app-provisioning/successfactors-expression-mapping-functions-guide
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/app-provisioning/successfactors-expression-mapping-functions-guide.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8b896464-3b7d-4e1f-84b0-9bb45aeb5f64
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1d2d671-9549-46e8-918c-24349120dbf5
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-platformId: f60916ac-01e5-f123-d1e3-a8f17f5c45c9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/app-provisioning/successfactors-expression-mapping-functions-guide.md
 ---
 
-# SuccessFactors Expression Mapping Functions for Microsoft Entra ID Provisioning - Microsoft Entra ID | Microsoft Learn
+# SuccessFactors Expression Mapping Functions for Microsoft Entra ID Provisioning - Microsoft Entra ID
 
 This article provides a comprehensive guide to commonly used expression mapping functions when configuring SuccessFactors to Microsoft Entra ID user provisioning. These functions help transform and map data from SuccessFactors to create appropriate user attributes in Microsoft Entra ID.
 

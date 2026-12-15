@@ -1,42 +1,37 @@
 ---
-layout: Conceptual
 title: Microsoft Entra ID Governance deployment guide to assign employee access - Microsoft Entra | Microsoft Learn
+description: Learn how to assign employee access to resources in Microsoft Entra ID Governance.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/architecture/governance-deployment-employee-access
+platformId: cbfba2e8-ff65-f002-a44e-b6c67340ed5c
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: janicericketts
-ms.author: jricketts
 ms.service: entra-id-governance
-manager: martinco
-description: Learn how to assign employee access to resources in Microsoft Entra ID Governance.
+manager: adamstoffel
 ms.topic: concept-article
-ms.date: 2025-04-17T00:00:00.0000000Z
+ms.date: 2025-04-17T00:00:00Z
 ms.reviewer: gasinh
-locale: en-us
 document_id: f43d3a5c-6206-ffd9-8bd0-f30251db2437
 document_version_independent_id: f43d3a5c-6206-ffd9-8bd0-f30251db2437
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/architecture/governance-deployment-employee-access.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: architecture/governance-deployment-employee-access
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/architecture/governance-deployment-employee-access.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: cbfba2e8-ff65-f002-a44e-b6c67340ed5c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/architecture/governance-deployment-employee-access.md
 ---
 
-# Microsoft Entra ID Governance deployment guide to assign employee access - Microsoft Entra | Microsoft Learn
+# Microsoft Entra ID Governance deployment guide to assign employee access - Microsoft Entra
 
 Deployment scenarios are guidance on how to combine and test Microsoft Security products and services. Learn how capabilities work together to improve productivity, strengthen security, and more easily meet compliance and regulatory requirements.
 

@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: Admin Control for SSO prompts  - Microsoft Entra ID | Microsoft Learn
+description: IT administrators can now automatically accept SSO permissions on managed Windows devices using a supported registry setting.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/devices/sso-admin-control
+platformId: a9317547-dbca-5233-4aad-5f4e8ae33baf
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ploegert
+ms.author: jploegert
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: ploegert
-ms.author: jploegert
 ms.service: entra-id
 ms.subservice: devices
-manager: asteen
-description: IT administrators can now automatically accept SSO permissions on managed Windows devices using a supported registry setting.
+manager: mipetriu
 ms.topic: article
-ms.date: 2026-07-14T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-07-14T00:00:00Z
 document_id: 62883dfe-1032-e768-aaf2-91ebd7039261
 document_version_independent_id: 62883dfe-1032-e768-aaf2-91ebd7039261
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/devices/sso-admin-control.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/devices/sso-admin-control
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/devices/sso-admin-control.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: a9317547-dbca-5233-4aad-5f4e8ae33baf
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/devices/sso-admin-control.md
 ---
 
-# Admin Control for SSO prompts  - Microsoft Entra ID | Microsoft Learn
+# Admin Control for SSO prompts  - Microsoft Entra ID
 
 IT administrators can now **automatically accept SSO permissions** on managed Windows devices using a supported registry setting. In this context, SSO, or single sign-on, refers to using the Microsoft credentials from a user’s Windows sign-in to access other Microsoft apps and services without any prompts. This new capability is available beginning with the **July 2026 monthly security update** for Windows 11, version 24H2 and 25H2 via the [2026—KB5101650](https://support.microsoft.com/en-us/servicing/os/windows-11/2026/07/july-14-2026-kb5101650-os-builds-26200-8875-and-26100-8875) security update.
 

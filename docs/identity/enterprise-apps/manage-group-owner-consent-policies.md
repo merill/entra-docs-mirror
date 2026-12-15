@@ -1,45 +1,39 @@
 ---
-layout: Conceptual
 title: Manage app consent policies for group owners - Microsoft Entra ID | Microsoft Learn
+description: Learn how to manage built-in and custom app consent policies for group owner to control when consent can be granted.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/manage-group-owner-consent-policies
+platformId: 675af0bb-30f5-9997-9300-46654aeeb832
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: aricrowe57
+ms.author: arcrowe
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: omondiatieno
-ms.author: jomondi
 ms.service: entra-id
 ms.subservice: enterprise-apps
-manager: dougeby
-description: Learn how to manage built-in and custom app consent policies for group owner to control when consent can be granted.
+manager: arcrowe
 ms.topic: how-to
-ms.date: 2025-05-16T00:00:00.0000000Z
+ms.date: 2025-05-16T00:00:00Z
 ms.reviewer: phsignor, yuhko
-ms.custom: 
 zone_pivot_groups: enterprise-apps-minus-portal-aad
-locale: en-us
 document_id: 600912e5-f95a-b092-5ae4-31f5b8c4269d
 document_version_independent_id: b230156e-54be-e96d-7deb-6b68125d280a
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/enterprise-apps/manage-group-owner-consent-policies.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/enterprise-apps/manage-group-owner-consent-policies
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/enterprise-apps/manage-group-owner-consent-policies.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-platformId: 675af0bb-30f5-9997-9300-46654aeeb832
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/enterprise-apps/manage-group-owner-consent-policies.md
 ---
 
-# Manage app consent policies for group owners - Microsoft Entra ID | Microsoft Learn
+# Manage app consent policies for group owners - Microsoft Entra ID
 
 App consent policies are a way to manage the permissions that apps have to access data in your organization. They're used to control what apps users can consent to and to ensure that apps meet certain criteria before they can access data. These policies help organizations maintain control over their data and ensure that it's being accessed only by trusted apps.
 

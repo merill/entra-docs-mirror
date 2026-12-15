@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: What's new for Microsoft Entra Verified ID - Microsoft Entra Verified ID | Microsoft Learn
+description: Explore recent Microsoft Entra Verified ID features, improvements, and service changes so you can plan updates and use new capabilities.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/verified-id/whats-new
+platformId: 6559ce41-bc1e-b645-e8ce-2572b2f4fcad
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: kenwith
 ms.service: entra-verified-id
-manager: dougeby
-description: Explore recent Microsoft Entra Verified ID features, improvements, and service changes so you can plan updates and use new capabilities.
+manager: rogulati
 ms.topic: whats-new
-ms.date: 2026-11-26T00:00:00.0000000Z
+ms.date: 2026-11-26T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: references_regions, msecd-doc-authoring-1026
-locale: en-us
 document_id: 1311adbe-3bf0-c64a-1610-3fe2efb68a2c
 document_version_independent_id: 18d221fb-22cc-fad2-8a8d-f5c8dbae04c5
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/verified-id/whats-new.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: verified-id/whats-new
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/verified-id/whats-new.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/19011fa1-e010-495a-a1ea-74b88af5b9b1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3dc5b4eb-8015-403d-9d1b-ae51b20067fe
-platformId: 6559ce41-bc1e-b645-e8ce-2572b2f4fcad
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/verified-id/whats-new.md
 ---
 
-# What's new for Microsoft Entra Verified ID - Microsoft Entra Verified ID | Microsoft Learn
+# What's new for Microsoft Entra Verified ID - Microsoft Entra Verified ID
 
 ## Overview
 

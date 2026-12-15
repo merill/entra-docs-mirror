@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: How to access an Azure Storage account behind Azure Private Link using Microsoft Entra Private Access - Global Secure Access | Microsoft Learn
+description: Configure Microsoft Entra Private Access to securely connect remote users to Azure Storage accounts through Azure Private Link. Covers prerequisites, Quick Access application setup, and connectivity verification.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-use-private-link-with-private-access
+platformId: f38a9f82-bdf4-0bfc-7b45-a95c5d6983f4
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: jayrusso
 ms.service: global-secure-access
-manager: dougeby
-description: Configure Microsoft Entra Private Access to securely connect remote users to Azure Storage accounts through Azure Private Link. Covers prerequisites, Quick Access application setup, and connectivity verification.
+manager: alexpav
 ms.topic: how-to
-ms.date: 2026-03-25T00:00:00.0000000Z
+ms.date: 2026-03-25T00:00:00Z
 ms.subservice: entra-private-access
 ms.reviewer: katabish
 ai-usage: ai-assisted
-locale: en-us
 document_id: 489b8c82-8a6d-25fc-a95a-bd36b612c01d
 document_version_independent_id: 489b8c82-8a6d-25fc-a95a-bd36b612c01d
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/how-to-use-private-link-with-private-access.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/how-to-use-private-link-with-private-access
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/how-to-use-private-link-with-private-access.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/16cd61cd-9ecf-429b-b494-91576c41f8e4
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d5321f31-a36c-484d-a808-69f9088f4f84
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a9a12e3a-5d9d-4197-ad96-b826bc774b60
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/c4bdb33a-5524-4b66-b162-03f5621d7902
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6032d191-3b2e-4df1-9108-c955546973aa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6dfd60ec-b0d6-48ef-9c74-057162ea03fb
-platformId: f38a9f82-bdf4-0bfc-7b45-a95c5d6983f4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/how-to-use-private-link-with-private-access.md
 ---
 
-# How to access an Azure Storage account behind Azure Private Link using Microsoft Entra Private Access - Global Secure Access | Microsoft Learn
+# How to access an Azure Storage account behind Azure Private Link using Microsoft Entra Private Access - Global Secure Access
 
 ## Overview
 

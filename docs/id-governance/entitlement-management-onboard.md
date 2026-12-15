@@ -1,48 +1,38 @@
 ---
-layout: Conceptual
 title: Onboard external users with entitlement management - Microsoft Entra ID Governance | Microsoft Learn
+description: Learn how to simplify approving access to applications and resources for onboarding external users to your organization.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-onboard
+platformId: c9afe215-3c01-1c84-d2c8-5e04b6c37e6d
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: markwahl-msft
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: Learn how to simplify approving access to applications and resources for onboarding external users to your organization.
-editor: markwahl-msft
+manager: alfilipi
 ms.subservice: entitlement-management
 ms.topic: concept-article
-ms.date: 2025-10-07T00:00:00.0000000Z
+ms.date: 2025-10-07T00:00:00Z
 ms.reviewer: mwahl
-locale: en-us
 document_id: 3a3b3d12-f625-0599-87e0-9faed328df46
 document_version_independent_id: 3a3b3d12-f625-0599-87e0-9faed328df46
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/entitlement-management-onboard.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/entitlement-management-onboard
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/entitlement-management-onboard.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/97159432-14a9-4307-a469-d2f2c75f0e33
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/50565c62-5f6b-4687-be38-323113c72c2e
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-platformId: c9afe215-3c01-1c84-d2c8-5e04b6c37e6d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/entitlement-management-onboard.md
 ---
 
-# Onboard external users with entitlement management - Microsoft Entra ID Governance | Microsoft Learn
+# Onboard external users with entitlement management - Microsoft Entra ID Governance
 
 External user onboarding processes often involve collecting information about the users to guide decisions about whether to grant access, or how to set up their account properly for the apps and resources they use. For example, before granting an external user access to a particular team, you might want them to share their role in their organization, so the approver knows whether the team is right for them. You could need to set the location attribute for external users, the same way you do with employees, because they're using a specific application.
 

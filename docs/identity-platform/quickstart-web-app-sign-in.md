@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Quickstart - Sign in users in a sample web app - Microsoft identity platform | Microsoft Learn
+description: Web app quickstart that shows how to configure a sample web app that signs in employees in workforce tenant or customers in external tenant
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/quickstart-web-app-sign-in
+platformId: 0867793a-cbe6-b8e1-c0bf-01089c45f77c
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Web app quickstart that shows how to configure a sample web app that signs in employees in workforce tenant or customers in external tenant
-manager: dougeby
+manager: adamstoffel
 ms.topic: quickstart
-ms.date: 2025-03-10T00:00:00.0000000Z
+ms.date: 2025-03-10T00:00:00Z
 zone_pivot_groups: entra-tenants
-locale: en-us
 document_id: f427debd-10c0-e08a-ad8e-c9271afddc9e
 document_version_independent_id: f427debd-10c0-e08a-ad8e-c9271afddc9e
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/quickstart-web-app-sign-in.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/quickstart-web-app-sign-in
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/quickstart-web-app-sign-in.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7ebba99b-05c3-4387-8883-f7bbf6632cb8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d452572f-6212-498f-9050-ca4a9e50a425
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/006ab567-b18c-4cf1-9a25-c24daa46ede1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a12e40b7-59a2-4437-96e2-166ce622b864
-platformId: 0867793a-cbe6-b8e1-c0bf-01089c45f77c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/quickstart-web-app-sign-in.md
 ---
 
-# Quickstart - Sign in users in a sample web app - Microsoft identity platform | Microsoft Learn
+# Quickstart - Sign in users in a sample web app - Microsoft identity platform
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to workforce tenants.](../external-id/media/common/applies-to-yes.png) Workforce tenants ![Green circle with a white check mark symbol that indicates the following content applies to external tenants.](../external-id/media/common/applies-to-yes.png) External tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Microsoft Entra Private Access sign-in every time (preview) - Global Secure Access | Microsoft Learn
+description: Understand sign-in every time for Microsoft Entra Private Access, its Conditional Access dependency, and its five-minute reauthentication window.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/concept-private-access-sign-in-every-time
+platformId: dbc7b432-f971-61e0-e107-cd29dc5e5f3d
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: alexpav
 ms.service: global-secure-access
-manager: dougeby
-description: Understand sign-in every time for Microsoft Entra Private Access, its Conditional Access dependency, and its five-minute reauthentication window.
+manager: alexpav
 ms.topic: concept-article
 ms.subservice: entra-private-access
-ms.date: 2026-11-01T00:00:00.0000000Z
+ms.date: 2026-11-01T00:00:00Z
 ms.custom: msecd-doc-authoring-1026
 ai-usage: ai-generated
-locale: en-us
 document_id: 6f3e0ba2-7614-f37b-1655-0838f00b0742
 document_version_independent_id: 6f3e0ba2-7614-f37b-1655-0838f00b0742
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/concept-private-access-sign-in-every-time.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/concept-private-access-sign-in-every-time
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/concept-private-access-sign-in-every-time.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d5321f31-a36c-484d-a808-69f9088f4f84
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6032d191-3b2e-4df1-9108-c955546973aa
-platformId: dbc7b432-f971-61e0-e107-cd29dc5e5f3d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/concept-private-access-sign-in-every-time.md
 ---
 
-# Microsoft Entra Private Access sign-in every time (preview) - Global Secure Access | Microsoft Learn
+# Microsoft Entra Private Access sign-in every time (preview) - Global Secure Access
 
 Sign-in every time (preview) is a Microsoft Entra Private Access feature that uses Conditional Access to require reauthentication when users access sensitive private applications.
 

@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: Microsoft Entra Private Network Connector Groups - Global Secure Access | Microsoft Learn
+description: Learn how Microsoft Entra private network connector groups work, and how Microsoft Entra Private Access and application proxy use them.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/concept-connector-groups
+platformId: dbcb680b-ae05-92a7-c427-e78cfbe20576
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: jayrusso
 ms.service: global-secure-access
-manager: dougeby
-description: Learn how Microsoft Entra private network connector groups work, and how Microsoft Entra Private Access and application proxy use them.
+manager: alexpav
 ms.topic: concept-article
-ms.date: 2026-04-29T00:00:00.0000000Z
+ms.date: 2026-04-29T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: dae6b9b3-65e9-9e43-0195-ebe0a819e637
 document_version_independent_id: dae6b9b3-65e9-9e43-0195-ebe0a819e637
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/concept-connector-groups.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/concept-connector-groups
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/concept-connector-groups.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: dbcb680b-ae05-92a7-c427-e78cfbe20576
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/concept-connector-groups.md
 ---
 
-# Microsoft Entra Private Network Connector Groups - Global Secure Access | Microsoft Learn
+# Microsoft Entra Private Network Connector Groups - Global Secure Access
 
 ## Overview
 
@@ -119,13 +112,9 @@ Random is the default traffic routing method. New requests for a Global Secure A
 
 Session persistence, also called session affinity, consistently routes every request from a given user and device to the same connector within a group for the duration of a session. This approach is useful for applications that rely on connector egress IP for authentication and access control lists (ACLs). It ensures continuity and reduces the need for repeated authentication or data retrieval.
 
-### Performance (preview)
+### Performance
 
 Performance ensures user traffic is automatically routed to the connector with the lowest network latency, measured by Round-Trip Time (RTT). This ensures that users are served by the connector that can deliver the fastest response, which is particularly beneficial in deployments with geographically distributed connectors and end users.
-
-Note
-
-Performance mode is currently in preview. For more information, see the [Microsoft Entra preview terms](https://azure.microsoft.com/support/legal/preview-supplemental-terms/).
 
 Tip
 

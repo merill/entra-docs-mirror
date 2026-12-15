@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Configure Azure Databricks for automatic user provisioning with Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+description: Learn how to configure Microsoft Entra ID to automatically provision and de-provision user accounts to Azure Databricks using SCIM.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/saas-apps/azure-databricks-provisioning-tutorial
+platformId: 0893882d-a81b-d047-b984-d89478ce74bc
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: jeevansd
-ms.author: jeedes
 ms.reviewer: jomondi
 ms.service: entra-id
 ms.subservice: saas-apps
-manager: pmwongera
-description: Learn how to configure Microsoft Entra ID to automatically provision and de-provision user accounts to Azure Databricks using SCIM.
+manager: arvinh
 ms.topic: how-to
-ms.date: 2026-07-22T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-07-22T00:00:00Z
 document_id: a2d938d9-5efe-74f8-e03b-b191ee46960c
 document_version_independent_id: a2d938d9-5efe-74f8-e03b-b191ee46960c
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/saas-apps/azure-databricks-provisioning-tutorial.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/saas-apps/azure-databricks-provisioning-tutorial
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/saas-apps/azure-databricks-provisioning-tutorial.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/545d40c6-c50c-444b-b422-1c707eeab28e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b908d601-32e8-445a-b044-a507b5d1689e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 0893882d-a81b-d047-b984-d89478ce74bc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/saas-apps/azure-databricks-provisioning-tutorial.md
 ---
 
-# Configure Azure Databricks for automatic user provisioning with Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+# Configure Azure Databricks for automatic user provisioning with Microsoft Entra ID - Microsoft Entra ID
 
 This article describes how to set up SCIM provisioning to the Azure Databricks account using Microsoft Entra ID.
 

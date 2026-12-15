@@ -1,40 +1,35 @@
 ---
-layout: Landing
 title: Microsoft Entra External ID in external tenants documentation - Microsoft Entra External ID | Microsoft Learn
+description: Microsoft Entra External ID is a customer identity access management (CIAM) solution that lets you create secure, customized sign-in experiences for your external-facing apps and services.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/external-id/customers/
-summary: Microsoft Entra External ID is a customer identity access management (CIAM) solution that lets you create secure, customized sign-in experiences for your external-facing apps and services.
+platformId: f5934493-d45e-8e71-8676-4812b142bc2e
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: landing
+summary: Microsoft Entra External ID is a customer identity access management (CIAM) solution that lets you create secure, customized sign-in experiences for your external-facing apps and services.
+schema: Landing
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: csmulligan
-ms.author: cmulligan
 ms.service: entra-external-id
 ms.subservice: external
-manager: dougeby
-description: Microsoft Entra External ID is a customer identity access management (CIAM) solution that lets you create secure, customized sign-in experiences for your external-facing apps and services.
+manager: adamstoffel
 ms.topic: landing-page
-ms.date: 2025-02-06T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-02-06T00:00:00Z
 document_id: 57c64789-21b1-13ab-f038-95023616f372
 document_version_independent_id: 1d6b9268-b9aa-3de6-fe89-6b12b2ecf395
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/external-id/customers/index.yml
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: landing
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: external-id/customers/index
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/external-id/customers/index.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c77bc83e-f0b0-4b63-836e-6630e606bf7c
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b98eda1f-6af8-444f-bbfb-7f2366948cbc
-platformId: f5934493-d45e-8e71-8676-4812b142bc2e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/external-id/customers/index.yml
 ---
 
 # Microsoft Entra External ID in external tenants documentation

@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Build resilience in external user authentication with Microsoft Entra ID - Microsoft Entra | Microsoft Learn
+description: A guide for IT admins and architects to building resilient authentication for external users
 canonicalUrl: https://learn.microsoft.com/en-us/entra/architecture/resilience-b2b-authentication
+platformId: 8cd52cf0-51d7-830e-bf08-aa0bcebea4c2
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: janicericketts
-ms.author: jricketts
 ms.service: entra
-manager: martinco
-description: A guide for IT admins and architects to building resilient authentication for external users
+manager: adamstoffel
 ms.topic: concept-article
-ms.date: 2022-11-16T00:00:00.0000000Z
+ms.date: 2022-11-16T00:00:00Z
 ms.subservice: architecture
-locale: en-us
 document_id: 126351bd-99c0-0e07-cf40-572b138c05f4
 document_version_independent_id: c2e0acce-466b-b8e0-bafe-50d6f97d8a25
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/architecture/resilience-b2b-authentication.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: architecture/resilience-b2b-authentication
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/architecture/resilience-b2b-authentication.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c77bc83e-f0b0-4b63-836e-6630e606bf7c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b98eda1f-6af8-444f-bbfb-7f2366948cbc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 8cd52cf0-51d7-830e-bf08-aa0bcebea4c2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/architecture/resilience-b2b-authentication.md
 ---
 
-# Build resilience in external user authentication with Microsoft Entra ID - Microsoft Entra | Microsoft Learn
+# Build resilience in external user authentication with Microsoft Entra ID - Microsoft Entra
 
 [Microsoft Entra B2B collaboration](../external-id/what-is-b2b) (Microsoft Entra B2B) is a feature of [External Identities](../external-id/external-collaboration-settings-configure) that enables collaboration with other organizations and individuals. It enables the secure onboarding of guest users into your Microsoft Entra tenant without having to manage their credentials. External users bring their identity and credentials with them from an external identity provider (IdP) so they don't have to remember a new credential.
 

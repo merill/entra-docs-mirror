@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: Password Policy Overview and Frequently Asked Questions - Microsoft Entra ID | Microsoft Learn
+description: This document explains password policies in a clear and easy-to-understand way.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/authentication/tutorial-password-policy-overview-frequently-asked-questions
+platformId: ca44847b-7949-67d3-6676-97e9f3772b17
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tilarso
+ms.author: tilarso
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: Justinha
-ms.author: justinha
 ms.service: entra-id
 ms.subservice: authentication
-manager: dougeby
-description: This document explains password policies in a clear and easy-to-understand way.
+manager: tilarso
 ms.topic: faq
-ms.date: 2026-04-15T00:00:00.0000000Z
+ms.date: 2026-04-15T00:00:00Z
 adobe-target: true
-locale: en-us
 document_id: b0961e60-ddc0-83d9-763a-dda6680ccd2f
 document_version_independent_id: b0961e60-ddc0-83d9-763a-dda6680ccd2f
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/authentication/tutorial-password-policy-overview-frequently-asked-questions.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/authentication/tutorial-password-policy-overview-frequently-asked-questions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/authentication/tutorial-password-policy-overview-frequently-asked-questions.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: ca44847b-7949-67d3-6676-97e9f3772b17
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/authentication/tutorial-password-policy-overview-frequently-asked-questions.md
 ---
 
-# Password Policy Overview and Frequently Asked Questions - Microsoft Entra ID | Microsoft Learn
+# Password Policy Overview and Frequently Asked Questions - Microsoft Entra ID
 
 This document provides answers to frequently asked questions about password policies and password expiration, with a focus on how these policies apply to different user types in Microsoft Entra ID.
 

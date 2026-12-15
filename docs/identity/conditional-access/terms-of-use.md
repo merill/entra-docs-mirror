@@ -1,19 +1,21 @@
 ---
-layout: Conceptual
 title: Set Up Microsoft Entra Terms of Use with Conditional Access - Microsoft Entra ID | Microsoft Learn
+description: Set up Microsoft Entra terms of use with Conditional Access to require policy acceptance before resource access. Complete guide with prerequisites, step-by-step configuration, and troubleshooting tips.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/conditional-access/terms-of-use
+platformId: 58af2e9b-9e79-128a-4925-bb292f8f3380
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: kenwith
-ms.author: kenwith
 ms.service: entra-id
 ms.subservice: conditional-access
-manager: dougeby
-description: Set up Microsoft Entra terms of use with Conditional Access to require policy acceptance before resource access. Complete guide with prerequisites, step-by-step configuration, and troubleshooting tips.
+manager: adamstoffel
 ms.topic: how-to
-ms.date: 2026-03-24T00:00:00.0000000Z
+ms.date: 2026-03-24T00:00:00Z
 ms.reviewer: siz
 ms.custom:
 - sfi-image-nochange
@@ -21,33 +23,22 @@ ms.custom:
 - ai-gen-title
 - ai-seo-date:07/21/2025
 - ai-gen-description
-locale: en-us
 document_id: 618ca851-56c8-5ba1-35de-a7b8e7af8aa2
 document_version_independent_id: 5facc663-2e29-65ad-f208-982150351b22
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/conditional-access/terms-of-use.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/conditional-access/terms-of-use
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/conditional-access/terms-of-use.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c6f99e62-1cf6-4b71-af9b-649b05f80cce
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3f56b378-07a9-4fa1-afe8-9889fdc77628
-platformId: 58af2e9b-9e79-128a-4925-bb292f8f3380
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/conditional-access/terms-of-use.md
 ---
 
-# Set Up Microsoft Entra Terms of Use with Conditional Access - Microsoft Entra ID | Microsoft Learn
+# Set Up Microsoft Entra Terms of Use with Conditional Access - Microsoft Entra ID
 
 ## Overview
 

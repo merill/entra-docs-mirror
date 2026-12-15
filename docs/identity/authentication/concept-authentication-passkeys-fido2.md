@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Passkeys (FIDO2) authentication method in Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+description: Learn about using passkey (FIDO2) authentication in Microsoft Entra ID to help improve and secure sign-in events
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-passkeys-fido2
+platformId: fede46fb-d104-ec55-24a7-8beddec8e0f8
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tilarso
+ms.author: tilarso
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: tilarso
-ms.author: tilarso
 ms.service: entra-id
 ms.subservice: authentication
-manager: dougeby
-description: Learn about using passkey (FIDO2) authentication in Microsoft Entra ID to help improve and secure sign-in events
+manager: tilarso
 ms.topic: concept-article
-ms.date: 2026-11-10T00:00:00.0000000Z
+ms.date: 2026-11-10T00:00:00Z
 ms.reviewer: kimhana
 ms.custom: sfi-image-nochange, msecd-doc-authoring-108
 ai-usage: ai-assisted
-locale: en-us
 document_id: 1c2894e5-9f2c-2581-3f9f-02808d6a6241
 document_version_independent_id: 1c2894e5-9f2c-2581-3f9f-02808d6a6241
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/authentication/concept-authentication-passkeys-fido2.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/authentication/concept-authentication-passkeys-fido2
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/authentication/concept-authentication-passkeys-fido2.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: fede46fb-d104-ec55-24a7-8beddec8e0f8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/authentication/concept-authentication-passkeys-fido2.md
 ---
 
-# Passkeys (FIDO2) authentication method in Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+# Passkeys (FIDO2) authentication method in Microsoft Entra ID - Microsoft Entra ID
 
 Remote phishing attacks are on the rise. These attacks aim to steal or relay identity proofs—such as passwords, SMS codes, or email one-time passcodes—without physical access to the user’s device. Attackers often use social engineering, credential harvesting, or downgrade techniques to bypass stronger protections like passkeys or security keys. With AI-driven attack toolkits, these threats are becoming more sophisticated and scalable.
 

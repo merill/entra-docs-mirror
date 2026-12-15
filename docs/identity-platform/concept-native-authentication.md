@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Embedded native authentication overview - Microsoft identity platform | Microsoft Learn
+description: Understand how Embedded native authentication gives your application control of the interface while Microsoft Entra External ID controls authentication.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/concept-native-authentication
+platformId: 512d2d52-7152-fe30-f8bd-cccc6c99140e
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: adamstoffel
-ms.author: adamstoffel
 ms.service: identity-platform
-description: Understand how Embedded native authentication gives your application control of the interface while Microsoft Entra External ID controls authentication.
-manager: dougeby
+manager: adamstoffel
 ms.subservice: external
 ms.topic: overview
-ms.date: 2026-11-17T00:00:00.0000000Z
+ms.date: 2026-11-17T00:00:00Z
 ms.custom: msecd-doc-authoring-1030
 ai-usage: ai-assisted
-locale: en-us
 document_id: 82b9a249-1fd3-f098-b2bf-9ca0a0f7c3fe
 document_version_independent_id: 82b9a249-1fd3-f098-b2bf-9ca0a0f7c3fe
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/concept-native-authentication.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/concept-native-authentication
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/concept-native-authentication.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c77bc83e-f0b0-4b63-836e-6630e606bf7c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b98eda1f-6af8-444f-bbfb-7f2366948cbc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 512d2d52-7152-fe30-f8bd-cccc6c99140e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/concept-native-authentication.md
 ---
 
-# Embedded native authentication overview - Microsoft identity platform | Microsoft Learn
+# Embedded native authentication overview - Microsoft identity platform
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to external tenants.](../external-id/media/common/applies-to-yes.png) External tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

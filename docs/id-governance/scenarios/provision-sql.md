@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Govern provisioning cloud users into on-premises SQL based applications using the ECMA Connector host | Microsoft Learn
+description: This document describes how you can govern on-premises uses by provisioning them into SQL based applications using the ECMA Connector host
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/scenarios/provision-sql
+platformId: e417db93-f4b0-204c-d670-ea7e123d01ae
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: AlexFilipin
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: This document describes how you can govern on-premises uses by provisioning them into SQL based applications using the ECMA Connector host
+manager: alfilipi
 ms.topic: how-to
-ms.date: 2025-04-09T00:00:00.0000000Z
+ms.date: 2025-04-09T00:00:00Z
 ms.reviewer: arvinh
-locale: en-us
 document_id: 26e96d06-6796-ad82-38ee-51d8a88979fb
 document_version_independent_id: 26e96d06-6796-ad82-38ee-51d8a88979fb
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/scenarios/provision-sql.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/scenarios/provision-sql
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/scenarios/provision-sql.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cbe4ca68-43ac-4375-aba5-5945a6394c20
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ced846cc-6a3c-4c8f-9dfb-3de0e90e2742
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: e417db93-f4b0-204c-d670-ea7e123d01ae
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/scenarios/provision-sql.md
 ---
 
-# Govern provisioning cloud users into on-premises SQL based applications using the ECMA Connector host | Microsoft Learn
+# Govern provisioning cloud users into on-premises SQL based applications using the ECMA Connector host
 
 The following documentation provides configuration and tutorial information demonstrating how the generic SQL connector and the Extensible Connectivity(ECMA) host can be used with a SQL Server.
 
@@ -523,7 +514,14 @@ GO
 SET QUOTED_IDENTIFIER ON
 GO
 
-CREATE TABLE [dbo].[Employees]([ContosoLogin] [nvarchar](128) NULL,[FirstName] [nvarchar](50) NOT NULL,[LastName] [nvarchar](50) NOT NULL,[Email] [nvarchar](128) NULL,[InternalGUID] [uniqueidentifier] NULL,[AzureID] [uniqueidentifier] NULL,[textID] [nvarchar](128) NULL
+CREATE TABLE [dbo].[Employees](
+	[ContosoLogin] [nvarchar](128) NULL,
+	[FirstName] [nvarchar](50) NOT NULL,
+	[LastName] [nvarchar](50) NOT NULL,
+	[Email] [nvarchar](128) NULL,
+	[InternalGUID] [uniqueidentifier] NULL,
+	[AzureID] [uniqueidentifier] NULL,
+	[textID] [nvarchar](128) NULL
 ) ON [PRIMARY]
 GO
 

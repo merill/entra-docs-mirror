@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Plan a Lifecycle Workflow deployment - Microsoft Entra ID Governance | Microsoft Learn
+description: Planning guide for a successful Lifecycle Workflow deployment.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/lifecycle-workflows-deployment
+platformId: f16efcae-1795-ab85-7b89-aa339a8be1e0
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: AlexFilipin
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: Planning guide for a successful Lifecycle Workflow deployment.
+manager: alfilipi
 ms.subservice: lifecycle-workflows
 ms.topic: how-to
-ms.date: 2026-03-12T00:00:00.0000000Z
+ms.date: 2026-03-12T00:00:00Z
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 689cd530-37e1-4d36-abe4-d50d34c02dca
 document_version_independent_id: b80d449a-f318-003c-08e7-08cef0602437
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/lifecycle-workflows-deployment.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/lifecycle-workflows-deployment
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/lifecycle-workflows-deployment.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: f16efcae-1795-ab85-7b89-aa339a8be1e0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/lifecycle-workflows-deployment.md
 ---
 
-# Plan a Lifecycle Workflow deployment - Microsoft Entra ID Governance | Microsoft Learn
+# Plan a Lifecycle Workflow deployment - Microsoft Entra ID Governance
 
 [Lifecycle Workflows](what-are-lifecycle-workflows) help your organization to manage Microsoft Entra users by increasing automation. With Lifecycle Workflows, you can:
 

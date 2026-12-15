@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Plan a Microsoft Entra access reviews deployment - Microsoft Entra ID Governance | Microsoft Learn
+description: Planning guide for a successful access reviews deployment.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/deploy-access-reviews
+platformId: 339834d8-7758-500a-45e6-262c207597ae
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: AlexFilipin
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: Planning guide for a successful access reviews deployment.
+manager: alfilipi
 ms.subservice: access-reviews
 ms.topic: how-to
-ms.date: 2026-03-12T00:00:00.0000000Z
+ms.date: 2026-03-12T00:00:00Z
 ms.reviewer: markwahl-msft
 ms.custom: sfi-ga-nochange
-locale: en-us
 document_id: e0ef2933-eafc-37d6-63fc-03f1fde1c12a
 document_version_independent_id: f38c5d66-21f9-2793-e03c-a24959fb4bfc
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/deploy-access-reviews.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/deploy-access-reviews
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/deploy-access-reviews.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 339834d8-7758-500a-45e6-262c207597ae
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/deploy-access-reviews.md
 ---
 
-# Plan a Microsoft Entra access reviews deployment - Microsoft Entra ID Governance | Microsoft Learn
+# Plan a Microsoft Entra access reviews deployment - Microsoft Entra ID Governance
 
 [Microsoft Entra access reviews](access-reviews-overview) help your organization keep the enterprise more secure by managing its [resource access lifecycle](identity-governance-overview). With access reviews, you can:
 

@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Introduction to Microsoft Global Secure Access Deployment Guide - Microsoft Entra | Microsoft Learn
+description: Learn how to deploy Microsoft Global Secure Access for Microsoft Entra Private Access, Microsoft Entra Internet Access, and Microsoft Traffic
 canonicalUrl: https://learn.microsoft.com/en-us/entra/architecture/gsa-deployment-guide-intro
+platformId: 3e8adde5-8ebb-06ff-a1e7-0b3930138fa1
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: janicericketts
-ms.author: jricketts
 ms.service: global-secure-access
-manager: martinco
-description: Learn how to deploy Microsoft Global Secure Access for Microsoft Entra Private Access, Microsoft Entra Internet Access, and Microsoft Traffic
+manager: adamstoffel
 customer intent: As a Microsoft Partner, I want to deploy Microsoft Global Secure Access for Microsoft Entra Private Access, Microsoft Entra Internet Access, and Microsoft Traffic as a Proof of Concept in my production or test environment.
 ms.topic: concept-article
-ms.date: 2025-01-06T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-01-06T00:00:00Z
 document_id: d1024d2e-2ca4-2702-86ed-037717ed8e84
 document_version_independent_id: d1024d2e-2ca4-2702-86ed-037717ed8e84
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/architecture/gsa-deployment-guide-intro.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: architecture/gsa-deployment-guide-intro
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/architecture/gsa-deployment-guide-intro.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/05a837ba-792f-460a-9e68-3842c0ffd1c0
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d5321f31-a36c-484d-a808-69f9088f4f84
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6640a16a-1cc5-458f-8945-86702f70af60
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6032d191-3b2e-4df1-9108-c955546973aa
-platformId: 3e8adde5-8ebb-06ff-a1e7-0b3930138fa1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/architecture/gsa-deployment-guide-intro.md
 ---
 
-# Introduction to Microsoft Global Secure Access Deployment Guide - Microsoft Entra | Microsoft Learn
+# Introduction to Microsoft Global Secure Access Deployment Guide - Microsoft Entra
 
 [Microsoft Global Secure Access](../global-secure-access/overview-what-is-global-secure-access) is a key component of a successful [Secure Access Service Edge](https://www.microsoft.com/security/business/security-101/what-is-sase) (SASE) strategy. It features [Microsoft Entra Internet Access](../global-secure-access/concept-internet-access), [Microsoft Entra Private Access](../global-secure-access/concept-private-access), and [Microsoft Traffic](../global-secure-access/concept-microsoft-traffic-profile). It uses Microsoft's vast private wide area network and your investment in Conditional Access policies to help you to secure your corporate data at the network level.
 

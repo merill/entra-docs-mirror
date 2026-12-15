@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Track and investigate identity activities with linkable identifiers in Microsoft Entra - Microsoft Entra ID | Microsoft Learn
+description: Discover how linkable identifiers like session IDs and unique token identifiers in Microsoft Entra help track and investigate identity-related activities, enhancing security and transparency.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-authentication-track-linkable-identifiers
+platformId: aabf30ce-30ca-c937-53e0-462ca2884658
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tilarso
+ms.author: tilarso
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: Justinha
-ms.author: justinha
 ms.service: entra-id
 ms.subservice: hybrid
-manager: dougeby
-description: Discover how linkable identifiers like session IDs and unique token identifiers in Microsoft Entra help track and investigate identity-related activities, enhancing security and transparency.
+manager: tilarso
 ms.topic: how-to
-ms.date: 2026-09-02T00:00:00.0000000Z
+ms.date: 2026-09-02T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-106
 ms.reviewer: vranganathan
-locale: en-us
 document_id: 9929a509-b731-bf26-1fde-a7274d6a2913
 document_version_independent_id: 9929a509-b731-bf26-1fde-a7274d6a2913
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/authentication/how-to-authentication-track-linkable-identifiers.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/authentication/how-to-authentication-track-linkable-identifiers
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/authentication/how-to-authentication-track-linkable-identifiers.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-platformId: aabf30ce-30ca-c937-53e0-462ca2884658
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/authentication/how-to-authentication-track-linkable-identifiers.md
 ---
 
-# Track and investigate identity activities with linkable identifiers in Microsoft Entra - Microsoft Entra ID | Microsoft Learn
+# Track and investigate identity activities with linkable identifiers in Microsoft Entra - Microsoft Entra ID
 
 Microsoft embeds specific identifiers in all access tokens that enable the correlation of activities back to a single root authentication event. These linkable identifiers are surfaced in customer-facing logs to support threat hunters and security analysts in investigating and mitigating identity-based attacks. By using these identifiers, security professionals can more effectively trace, analyze, and respond to malicious activity across sessions and tokens, enhancing both the transparency and security of the environment.
 

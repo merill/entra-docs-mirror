@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Join a Windows Server VM to a Microsoft Entra Domain Services managed domain - Microsoft Entra ID | Microsoft Learn
+description: In this tutorial, learn how to join a Windows Server virtual machine to a Microsoft Entra Domain Services managed domain.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/domain-services/join-windows-vm
+platformId: a4390e0d-2d4d-3e2b-a1bc-935bc9266a3e
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: BenMannMicrosoft2
+ms.author: benmann
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: Justinha
-ms.author: justinha
 ms.service: entra-id
 ms.subservice: domain-services
-manager: dougeby
-description: In this tutorial, learn how to join a Windows Server virtual machine to a Microsoft Entra Domain Services managed domain.
+manager: benmann
 ms.topic: tutorial
-ms.date: 2025-02-05T00:00:00.0000000Z
+ms.date: 2025-02-05T00:00:00Z
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 038b3b50-317c-c0c1-cbee-c69f3f828f84
 document_version_independent_id: 93810ce3-0817-c221-beb4-35de3f40d43e
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/domain-services/join-windows-vm.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/domain-services/join-windows-vm
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/domain-services/join-windows-vm.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/20ed8455-bc18-4537-87a4-83784e7b2a39
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9a7f703b-30bb-4d62-9eb4-97213f571849
-platformId: a4390e0d-2d4d-3e2b-a1bc-935bc9266a3e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/domain-services/join-windows-vm.md
 ---
 
-# Join a Windows Server VM to a Microsoft Entra Domain Services managed domain - Microsoft Entra ID | Microsoft Learn
+# Join a Windows Server VM to a Microsoft Entra Domain Services managed domain - Microsoft Entra ID
 
 Microsoft Entra Domain Services provides managed domain services such as domain join, group policy, LDAP, Kerberos/NTLM authentication that is fully compatible with Windows Server Active Directory. With a Domain Services managed domain, you can provide domain join features and management to virtual machines (VMs) in Azure. This tutorial shows you how to create a Windows Server VM then join it to a managed domain.
 

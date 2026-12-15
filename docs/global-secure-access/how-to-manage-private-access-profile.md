@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Manage Private Access traffic forwarding profiles - Global Secure Access | Microsoft Learn
+description: Configure and manage default and custom Private Access traffic forwarding profiles in Global Secure Access.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-manage-private-access-profile
+platformId: b9749676-2afe-2f13-6497-7597a70a5bbc
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: jayrusso
 ms.service: global-secure-access
-manager: dougeby
-description: Configure and manage default and custom Private Access traffic forwarding profiles in Global Secure Access.
+manager: alexpav
 ms.topic: how-to
-ms.date: 2026-09-20T00:00:00.0000000Z
+ms.date: 2026-09-20T00:00:00Z
 ms.subservice: entra-private-access
 ms.reviewer: katabish
 ai-usage: ai-assisted
-locale: en-us
 document_id: 44fd3ef8-5f5e-e7c8-48cc-2507dfc8833b
 document_version_independent_id: 4bf4651c-3780-799f-6fef-9577f547a25c
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/how-to-manage-private-access-profile.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/how-to-manage-private-access-profile
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/how-to-manage-private-access-profile.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: b9749676-2afe-2f13-6497-7597a70a5bbc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/how-to-manage-private-access-profile.md
 ---
 
-# Manage Private Access traffic forwarding profiles - Global Secure Access | Microsoft Learn
+# Manage Private Access traffic forwarding profiles - Global Secure Access
 
 ## Overview
 

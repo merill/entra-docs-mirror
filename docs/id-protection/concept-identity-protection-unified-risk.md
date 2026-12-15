@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Unified user risk signals in Microsoft Entra ID Protection - Microsoft Entra ID Protection | Microsoft Learn
+description: Learn how unified user risk signals correlate identity risk across Microsoft Entra ID Protection and Microsoft Defender to calculate compounded user risk.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-protection/concept-identity-protection-unified-risk
+platformId: 6fdc1d93-3bcc-a5b0-fb1a-aa8b0ad83e7c
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tilarso
+ms.author: tilarso
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: shlipsey3
-ms.author: sarahlipsey
 ms.service: entra-id-protection
-manager: dougeby
-description: Learn how unified user risk signals correlate identity risk across Microsoft Entra ID Protection and Microsoft Defender to calculate compounded user risk.
+manager: tilarso
 ms.topic: concept-article
-ms.date: 2026-06-30T00:00:00.0000000Z
+ms.date: 2026-06-30T00:00:00Z
 ms.reviewer: sandeo
 ms.custom: msecd-doc-authoring-scenarios
 ai-usage: ai-assisted
-locale: en-us
 document_id: 2ab78544-8018-d090-c083-95b59012ebcd
 document_version_independent_id: 2ab78544-8018-d090-c083-95b59012ebcd
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-protection/concept-identity-protection-unified-risk.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-protection/concept-identity-protection-unified-risk
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-protection/concept-identity-protection-unified-risk.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/079cf7bf-da09-4bd3-ab74-bd5a5da031d1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b606cead-f1a2-4925-9a71-5fbd7a0d9b81
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 6fdc1d93-3bcc-a5b0-fb1a-aa8b0ad83e7c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-protection/concept-identity-protection-unified-risk.md
 ---
 
-# Unified user risk signals in Microsoft Entra ID Protection - Microsoft Entra ID Protection | Microsoft Learn
+# Unified user risk signals in Microsoft Entra ID Protection - Microsoft Entra ID Protection
 
 Microsoft Entra ID Protection enhances user risk assessment by aggregating correlated risk signals from Microsoft Entra ID Protection, Microsoft Defender, and other Microsoft security products. Instead of evaluating alerts in isolation, unified user risk signals correlate identity-related signals across products and evaluate them together within the same time window. This compounded approach detects coordinated or stealthy attacks that individual alerts might miss.
 

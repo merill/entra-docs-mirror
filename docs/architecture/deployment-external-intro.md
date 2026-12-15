@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Introduction to Microsoft Entra External ID deployment guide - Microsoft Entra | Microsoft Learn
+description: Learn how to plan, design, implement, and operate Microsoft Entra External ID tenants.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/architecture/deployment-external-intro
+platformId: 32b6bf68-d6d7-6b5f-5049-07625c2a8d54
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: janicericketts
-ms.author: jricketts
 ms.service: entra-external-id
-manager: martinco
-description: Learn how to plan, design, implement, and operate Microsoft Entra External ID tenants.
+manager: adamstoffel
 ms.topic: concept-article
-ms.date: 2025-03-10T00:00:00.0000000Z
+ms.date: 2025-03-10T00:00:00Z
 ms.reviewer: gasinh
-locale: en-us
 document_id: b7d5992d-6b8b-30c0-5c87-34f45d36686b
 document_version_independent_id: b7d5992d-6b8b-30c0-5c87-34f45d36686b
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/architecture/deployment-external-intro.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: architecture/deployment-external-intro
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/architecture/deployment-external-intro.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c77bc83e-f0b0-4b63-836e-6630e606bf7c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b98eda1f-6af8-444f-bbfb-7f2366948cbc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 32b6bf68-d6d7-6b5f-5049-07625c2a8d54
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/architecture/deployment-external-intro.md
 ---
 
-# Introduction to Microsoft Entra External ID deployment guide - Microsoft Entra | Microsoft Learn
+# Introduction to Microsoft Entra External ID deployment guide - Microsoft Entra
 
 This document is intended for identity architects and engineering leadership in security and identity teams. It assumes readers understand customer identity and access management (CIAM) capabilities and relevant business use cases. Use this guide to help plan, design, implement, and operate [Microsoft Entra External ID](../external-id/external-identities-overview) tenants.
 

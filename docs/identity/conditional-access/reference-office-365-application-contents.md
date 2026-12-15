@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Office 365 App in Conditional Access reference - Microsoft Entra ID | Microsoft Learn
+description: What are all of the services included in the Office 365 app in Microsoft Entra Conditional Access
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/conditional-access/reference-office-365-application-contents
+platformId: dbe2925a-6c77-4f80-cbaa-28b4ebbeaded
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: kenwith
-ms.author: kenwith
 ms.service: entra-id
 ms.subservice: conditional-access
-manager: dougeby
-description: What are all of the services included in the Office 365 app in Microsoft Entra Conditional Access
+manager: adamstoffel
 ms.topic: reference
-ms.date: 2026-06-05T00:00:00.0000000Z
+ms.date: 2026-06-05T00:00:00Z
 ms.reviewer: kvenkit
 ai-usage: ai-assisted
-locale: en-us
 document_id: c83d2402-0113-e453-e103-a1abc4876531
 document_version_independent_id: d638de2c-15f1-546d-05c0-06e3d7e62287
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/conditional-access/reference-office-365-application-contents.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/conditional-access/reference-office-365-application-contents
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/conditional-access/reference-office-365-application-contents.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6ab06385-661e-4214-8870-bbe4071c960d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/131ba09e-4280-4ae7-8622-1f9f1c0daad1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: dbe2925a-6c77-4f80-cbaa-28b4ebbeaded
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/conditional-access/reference-office-365-application-contents.md
 ---
 
-# Office 365 App in Conditional Access reference - Microsoft Entra ID | Microsoft Learn
+# Office 365 App in Conditional Access reference - Microsoft Entra ID
 
 Microsoft 365 offers cloud-based productivity and collaboration services like Exchange, SharePoint, and Microsoft Teams. In Conditional Access, the Microsoft 365 suite of applications appears under **Office 365**. These cloud services are deeply integrated, which means some apps like Microsoft Teams depend on others like SharePoint or Exchange.
 

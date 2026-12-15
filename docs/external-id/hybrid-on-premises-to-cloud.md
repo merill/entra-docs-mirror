@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Sync local partner accounts to cloud as B2B users - Microsoft Entra External ID | Microsoft Learn
+description: Give locally managed external partners access to both local and cloud resources using the same credentials with Microsoft Entra B2B collaboration.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/external-id/hybrid-on-premises-to-cloud
+platformId: 28d138a0-d869-fd85-380e-243bc2ee8c87
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://aka.ms/microsoftentraexternalid
-author: csmulligan
-ms.author: cmulligan
 ms.service: entra-external-id
 ms.subservice: external
-manager: dougeby
-description: Give locally managed external partners access to both local and cloud resources using the same credentials with Microsoft Entra B2B collaboration.
+manager: adamstoffel
 ms.topic: how-to
-ms.date: 2026-04-24T00:00:00.0000000Z
+ms.date: 2026-04-24T00:00:00Z
 ms.custom: it-pro
 ms.collection: M365-identity-device-management
 ai-usage: ai-assisted
-locale: en-us
 document_id: 57db217b-bfef-ec10-3a7d-72169cc4acb0
 document_version_independent_id: e054a542-1597-2f4f-d802-3a6d7de84a9d
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/external-id/hybrid-on-premises-to-cloud.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: external-id/hybrid-on-premises-to-cloud
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/external-id/hybrid-on-premises-to-cloud.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c77bc83e-f0b0-4b63-836e-6630e606bf7c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b98eda1f-6af8-444f-bbfb-7f2366948cbc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 28d138a0-d869-fd85-380e-243bc2ee8c87
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/external-id/hybrid-on-premises-to-cloud.md
 ---
 
-# Sync local partner accounts to cloud as B2B users - Microsoft Entra External ID | Microsoft Learn
+# Sync local partner accounts to cloud as B2B users - Microsoft Entra External ID
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to workforce tenants.](media/common/applies-to-yes.png) Workforce tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

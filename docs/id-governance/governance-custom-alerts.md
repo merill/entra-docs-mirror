@@ -1,46 +1,36 @@
 ---
-layout: Conceptual
 title: Identity Governance custom alerts - Microsoft Entra ID Governance | Microsoft Learn
+description: This article shows how to create custom alerts with Microsoft Entra ID Governance
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/governance-custom-alerts
+platformId: a586c4d3-337c-0251-3327-b43944e3f027
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: AlexFilipin
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: This article shows how to create custom alerts with Microsoft Entra ID Governance
+manager: alfilipi
 ms.topic: how-to
-ms.date: 2025-12-03T00:00:00.0000000Z
-ms.custom: 
-locale: en-us
+ms.date: 2025-12-03T00:00:00Z
 document_id: 824c2b8a-b31c-9891-e0f9-6d6b651f83da
 document_version_independent_id: 824c2b8a-b31c-9891-e0f9-6d6b651f83da
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/governance-custom-alerts.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/governance-custom-alerts
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/governance-custom-alerts.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac4b7417-d4c2-43d4-94bf-f22fa1416b34
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68876bab-7da4-4e70-b295-395b3a255a1f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: a586c4d3-337c-0251-3327-b43944e3f027
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/governance-custom-alerts.md
 ---
 
-# Identity Governance custom alerts - Microsoft Entra ID Governance | Microsoft Learn
+# Identity Governance custom alerts - Microsoft Entra ID Governance
 
 Microsoft Entra ID Governance makes it easy to alert people in your organization when they need to take action (ex: approve a request for access to a resource) or when a business process isn't functioning properly (ex: new hires aren't getting provisioned).
 

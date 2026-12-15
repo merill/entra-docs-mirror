@@ -1,44 +1,38 @@
 ---
-layout: Conceptual
 title: Request an access package - entitlement management - Microsoft Entra ID Governance | Microsoft Learn
+description: Learn how to use the My Access portal to request access to an access package in Microsoft Entra entitlement management.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-request-access
+platformId: 48f7fbe1-075d-8b22-3233-97e3cae0a68c
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: mamtakumar
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: Learn how to use the My Access portal to request access to an access package in Microsoft Entra entitlement management.
-editor: mamtakumar
+manager: alfilipi
 ms.subservice: entitlement-management
 ms.topic: how-to
-ms.date: 2026-12-02T00:00:00.0000000Z
+ms.date: 2026-12-02T00:00:00Z
 ms.reviewer: mamkumar
-locale: en-us
 document_id: 52f03984-fb13-e5b4-7033-19375ad86f32
 document_version_independent_id: 67387f31-273f-1f56-0133-a4c425d6fc49
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/entitlement-management-request-access.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/entitlement-management-request-access
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/entitlement-management-request-access.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 48f7fbe1-075d-8b22-3233-97e3cae0a68c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/entitlement-management-request-access.md
 ---
 
-# Request an access package - entitlement management - Microsoft Entra ID Governance | Microsoft Learn
+# Request an access package - entitlement management - Microsoft Entra ID Governance
 
 With entitlement management, an access package enables a one-time setup of resources and policies that automatically administers access for the life of the access package.
 

@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Single-instance OAuth (preview) | Microsoft Learn
+description: Understand direct authentication with a single-instance Agent ID and find the local, ASP.NET Core, and sidecar walkthroughs.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/agent-id/authenticate-single-instance-agent
+platformId: 31df8532-5c0f-aecd-1897-745844275024
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: Dickson-Mwendia
-ms.author: dmwendia
 ms.service: entra-id
 ms.subservice: agent-id
-manager: pmwongera
-description: Understand direct authentication with a single-instance Agent ID and find the local, ASP.NET Core, and sidecar walkthroughs.
+manager: rogulati
 ms.topic: concept-article
-ms.date: 2026-11-06T00:00:00.0000000Z
+ms.date: 2026-11-06T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 2e5981c8-aec2-5af9-419f-9d2aa29cead0
 document_version_independent_id: 2e5981c8-aec2-5af9-419f-9d2aa29cead0
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/agent-id/authenticate-single-instance-agent.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: agent-id/authenticate-single-instance-agent
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/agent-id/authenticate-single-instance-agent.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d452572f-6212-498f-9050-ca4a9e50a425
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a12e40b7-59a2-4437-96e2-166ce622b864
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 31df8532-5c0f-aecd-1897-745844275024
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/agent-id/authenticate-single-instance-agent.md
 ---
 
-# Single-instance OAuth (preview) | Microsoft Learn
+# Single-instance OAuth (preview)
 
 A single-instance Agent ID (preview) authenticates directly with the client ID it shares with its blueprint. It uses the same authentication-library APIs as a regular application. It doesn't acquire an intermediate blueprint impersonation token or send `fmi_path`.
 

@@ -1,40 +1,37 @@
 ---
-layout: Conceptual
 title: 'Quickstart: Sign in users in JavaScript Angular single-page apps (SPA) with auth code and call Microsoft Graph - Microsoft identity platform | Microsoft Learn'
+description: In this quickstart, learn how a JavaScript Angular single-page application (SPA) can sign in users of personal accounts, work accounts, and school accounts by using the authorization code flow and call Microsoft Graph.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/quickstart-v2-javascript-auth-code-angular
+platformId: 7453b9bd-ea66-ff6f-e670-10e4addde28f
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: In this quickstart, learn how a JavaScript Angular single-page application (SPA) can sign in users of personal accounts, work accounts, and school accounts by using the authorization code flow and call Microsoft Graph.
+manager: adamstoffel
 ROBOTS: NOINDEX
-manager: pmwongera
-ms.custom: 
-ms.date: 2024-02-27T00:00:00.0000000Z
-ms.reviewer: 
+ms.date: 2024-02-27T00:00:00Z
 ms.topic: quickstart
-locale: en-us
 document_id: f8b05193-2138-2983-2901-e6768ffb0d06
 document_version_independent_id: da8e4407-bdfe-ea36-abfd-af94a1b6eaea
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/quickstart-v2-javascript-auth-code-angular.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/quickstart-v2-javascript-auth-code-angular
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/quickstart-v2-javascript-auth-code-angular.md
-platformId: 7453b9bd-ea66-ff6f-e670-10e4addde28f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/quickstart-v2-javascript-auth-code-angular.md
 ---
 
-# Quickstart: Sign in users in JavaScript Angular single-page apps (SPA) with auth code and call Microsoft Graph - Microsoft identity platform | Microsoft Learn
+# Quickstart: Sign in users in JavaScript Angular single-page apps (SPA) with auth code and call Microsoft Graph - Microsoft identity platform
 
 Welcome! This probably isn't the page you were expecting. While we work on a fix, this link should take you to the right article:
 

@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: User provisioning requirements for Microsoft Entra App Gallery - Microsoft Entra ID | Microsoft Learn
+description: Review the SCIM requirements for publishing a user provisioning integration in Microsoft Entra App Gallery.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/app-gallery-user-provisioning-requirements
+platformId: 96bff3e8-6c9e-230e-15a5-d46352e2eec6
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: HildaK-pm
+ms.author: hkinyunyu
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: HildaK-pm
-ms.author: hkinyunyu
 ms.service: entra-id
 ms.subservice: enterprise-apps
-manager: msteele
-description: Review the SCIM requirements for publishing a user provisioning integration in Microsoft Entra App Gallery.
+manager: arcrowe
 ms.topic: concept-article
-ms.date: 2026-08-26T00:00:00.0000000Z
+ms.date: 2026-08-26T00:00:00Z
 ms.reviewer: hkinyunyu
 ms.custom: enterprise-apps-article, msecd-doc-authoring-1013
 ai-usage: ai-assisted
-locale: en-us
 document_id: 84ccdc4a-d381-1241-be44-44afcb3f75dd
 document_version_independent_id: 84ccdc4a-d381-1241-be44-44afcb3f75dd
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/enterprise-apps/app-gallery-user-provisioning-requirements.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/enterprise-apps/app-gallery-user-provisioning-requirements
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/enterprise-apps/app-gallery-user-provisioning-requirements.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 96bff3e8-6c9e-230e-15a5-d46352e2eec6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/enterprise-apps/app-gallery-user-provisioning-requirements.md
 ---
 
-# User provisioning requirements for Microsoft Entra App Gallery - Microsoft Entra ID | Microsoft Learn
+# User provisioning requirements for Microsoft Entra App Gallery - Microsoft Entra ID
 
 Review these requirements before you validate and publish an application that supports user provisioning in Microsoft Entra App Gallery. For requirements that apply to every submission, see [Prerequisites to validate and publish your app](v2-howto-app-gallery-listing).
 

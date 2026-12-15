@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Learn about the agent's user account in Microsoft Entra Agent ID - Microsoft Entra Agent ID | Microsoft Learn
+description: Learn when an agent needs its own user account, how the account relates to its parent agent identity, and which authentication and access restrictions apply.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/agent-id/agent-users
+platformId: 08ac836b-0804-f6ed-cad5-5d379348b4de
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: Dickson-Mwendia
-ms.author: dmwendia
 ms.service: entra-id
 ms.subservice: agent-id
-manager: pmwongera
-description: Learn when an agent needs its own user account, how the account relates to its parent agent identity, and which authentication and access restrictions apply.
-ms.date: 2026-11-06T00:00:00.0000000Z
+manager: rogulati
+ms.date: 2026-11-06T00:00:00Z
 ai-usage: ai-assisted
 ms.topic: concept-article
 ms.reviewer: yukarppa
-locale: en-us
 document_id: 9be4db6d-b056-61c8-2c2d-627f4616d1e8
 document_version_independent_id: 9be4db6d-b056-61c8-2c2d-627f4616d1e8
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/agent-id/agent-users.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: agent-id/agent-users
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/agent-id/agent-users.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-platformId: 08ac836b-0804-f6ed-cad5-5d379348b4de
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/agent-id/agent-users.md
 ---
 
-# Learn about the agent's user account in Microsoft Entra Agent ID - Microsoft Entra Agent ID | Microsoft Learn
+# Learn about the agent's user account in Microsoft Entra Agent ID - Microsoft Entra Agent ID
 
 Create an agent's user account only when the agent needs its own user identity to access a resource. This optional account belongs to a parent agent identity; it isn't the human user who signs in to an agent. If your agent instead calls an API on behalf of a signed-in human, use [user-delegated access](aspnet-core-call-custom-api-as-user).
 

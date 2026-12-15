@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Client libraries for managed identity authentication - Managed identities for Azure resources | Microsoft Learn
+description: Get to know the client libraries that you can use to authenticate your apps using managed identities for Azure resources.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/managed-identities-azure-resources/reference-managed-identity-libraries
+platformId: dca4bef7-bce6-594c-edce-7aa6a1f650e2
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: linkhp
+ms.author: lipar
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: kengaderdus
-ms.author: kengaderdus
 ms.service: entra-id
 ms.subservice: managed-identities
-manager: dougeby
-description: Get to know the client libraries that you can use to authenticate your apps using managed identities for Azure resources.
+manager: lipar
 ms.topic: reference
-ms.date: 2024-11-11T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-11-11T00:00:00Z
 document_id: 82664149-a942-8048-d78c-5696a033a269
 document_version_independent_id: 82664149-a942-8048-d78c-5696a033a269
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/managed-identities-azure-resources/reference-managed-identity-libraries.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/managed-identities-azure-resources/reference-managed-identity-libraries
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/managed-identities-azure-resources/reference-managed-identity-libraries.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5f286262-a4cb-47f4-92d3-dc24f172492b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1e31b9be-b6e9-4221-a20b-d1460dbd5dfa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90571f66-8410-4272-8117-79ce87fc2dcc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8d63a4c4-4889-43b4-a98e-8e50dbfdb083
-platformId: dca4bef7-bce6-594c-edce-7aa6a1f650e2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/managed-identities-azure-resources/reference-managed-identity-libraries.md
 ---
 
-# Client libraries for managed identity authentication - Managed identities for Azure resources | Microsoft Learn
+# Client libraries for managed identity authentication - Managed identities for Azure resources
 
 This document provides an overview of the client libraries available for authenticating your applications using managed identities for Azure resources. These libraries include the Azure Identity libraries and Microsoft Authentication Libraries (MSAL).
 

@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Regional opt-in for MFA telephony verification with external tenants (preview) - Microsoft Entra External ID | Microsoft Learn
+description: To protect customers, some regions require you to enable the country codes to receive SMS telephony verification for Microsoft Entra External ID external tenants.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/external-id/customers/how-to-region-code-opt-in
+platformId: 93ec87cc-4dbe-146d-86f0-5f993db75144
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://aka.ms/microsoftentraexternalid
-author: csmulligan
-ms.author: cmulligan
 ms.service: entra-external-id
 ms.subservice: external
-manager: dougeby
-description: To protect customers, some regions require you to enable the country codes to receive SMS telephony verification for Microsoft Entra External ID external tenants.
+manager: adamstoffel
 ms.topic: how-to
-ms.date: 2026-04-17T00:00:00.0000000Z
+ms.date: 2026-04-17T00:00:00Z
 ms.reviewer: aloom3
 ms.custom: it-pro, references_regions
 ai-usage: ai-assisted
-locale: en-us
 document_id: e6cc4405-f59f-08c8-b1fe-fff4b407a61c
 document_version_independent_id: e6cc4405-f59f-08c8-b1fe-fff4b407a61c
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/external-id/customers/how-to-region-code-opt-in.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: external-id/customers/how-to-region-code-opt-in
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/external-id/customers/how-to-region-code-opt-in.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c77bc83e-f0b0-4b63-836e-6630e606bf7c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b98eda1f-6af8-444f-bbfb-7f2366948cbc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-platformId: 93ec87cc-4dbe-146d-86f0-5f993db75144
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/external-id/customers/how-to-region-code-opt-in.md
 ---
 
-# Regional opt-in for MFA telephony verification with external tenants (preview) - Microsoft Entra External ID | Microsoft Learn
+# Regional opt-in for MFA telephony verification with external tenants (preview) - Microsoft Entra External ID
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to external tenants.](../media/common/applies-to-yes.png) External tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

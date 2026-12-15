@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Sign in with passkeys in Microsoft Entra External ID - Microsoft Entra External ID | Microsoft Learn
+description: Learn how to enable passkeys (FIDO2) for phishing-resistant, passwordless sign-in in your consumer and business customer apps using Microsoft Entra External ID.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/external-id/customers/how-to-sign-in-with-passkey
+platformId: a2081e83-a62a-63d4-4777-7ed0d01082c9
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: mmacy-msft
+ms.author: marshmacy
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://aka.ms/microsoftentraexternalid
-author: mmacy-msft
-ms.author: marshmacy
 ms.service: entra-external-id
 ms.subservice: external
-manager: dougeby
-description: Learn how to enable passkeys (FIDO2) for phishing-resistant, passwordless sign-in in your consumer and business customer apps using Microsoft Entra External ID.
+manager: adamstoffel
 ms.topic: how-to
-ms.date: 2026-11-11T00:00:00.0000000Z
+ms.date: 2026-11-11T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: it-pro, msecd-doc-authoring-1030
-locale: en-us
 document_id: 75188927-8167-29db-2f03-e3d3eb3d8bf8
 document_version_independent_id: 75188927-8167-29db-2f03-e3d3eb3d8bf8
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/external-id/customers/how-to-sign-in-with-passkey.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: external-id/customers/how-to-sign-in-with-passkey
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/external-id/customers/how-to-sign-in-with-passkey.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c77bc83e-f0b0-4b63-836e-6630e606bf7c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2624a017-7337-44fa-9494-a407bb0e59fa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/54918a83-0404-4863-9c91-715186c1f582
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b98eda1f-6af8-444f-bbfb-7f2366948cbc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a438284e-c3c3-4c36-ab0b-aa7c244b912c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b26f5f7a-0913-4a95-8337-ed7543902f2d
-platformId: a2081e83-a62a-63d4-4777-7ed0d01082c9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/external-id/customers/how-to-sign-in-with-passkey.md
 ---
 
-# Sign in with passkeys in Microsoft Entra External ID - Microsoft Entra External ID | Microsoft Learn
+# Sign in with passkeys in Microsoft Entra External ID - Microsoft Entra External ID
 
 Passkeys give customers a phishing-resistant way to sign in to consumer applications built on Microsoft Entra External ID. Customers can use face, fingerprint, PIN, or a security key instead of remembering passwords or entering one-time codes.
 

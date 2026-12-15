@@ -1,43 +1,36 @@
 ---
-layout: Conceptual
 title: 'Tutorial: Call Microsoft Graph API from a Python Flask web app - Microsoft identity platform | Microsoft Learn'
+description: Call Microsoft Graph API from a Python Flask web app
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/tutorial-web-app-python-flask-call-microsoft-graph-api
+platformId: 71a44b74-ede5-3c3c-4473-410acc5ea3d1
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Call Microsoft Graph API from a Python Flask web app
-manager: pmwongera
-ms.date: 2025-02-24T00:00:00.0000000Z
+manager: adamstoffel
+ms.date: 2025-02-24T00:00:00Z
 ms.topic: tutorial
-locale: en-us
 document_id: a84263dd-b504-c9c2-dd37-3e94c935ae49
 document_version_independent_id: a84263dd-b504-c9c2-dd37-3e94c935ae49
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/tutorial-web-app-python-flask-call-microsoft-graph-api.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/tutorial-web-app-python-flask-call-microsoft-graph-api
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/tutorial-web-app-python-flask-call-microsoft-graph-api.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7ebba99b-05c3-4387-8883-f7bbf6632cb8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-- https://authoring-docs-microsoft.poolparty.biz/devrel/006ab567-b18c-4cf1-9a25-c24daa46ede1
-platformId: 71a44b74-ede5-3c3c-4473-410acc5ea3d1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/tutorial-web-app-python-flask-call-microsoft-graph-api.md
 ---
 
-# Tutorial: Call Microsoft Graph API from a Python Flask web app - Microsoft identity platform | Microsoft Learn
+# Tutorial: Call Microsoft Graph API from a Python Flask web app - Microsoft identity platform
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to workforce tenants.](../external-id/media/common/applies-to-yes.png) Workforce tenants ![Green circle with a white check mark symbol that indicates the following content applies to external tenants.](../external-id/media/common/applies-to-yes.png) External tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

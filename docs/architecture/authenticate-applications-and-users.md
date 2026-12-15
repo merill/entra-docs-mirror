@@ -1,42 +1,37 @@
 ---
-layout: Conceptual
 title: Authenticate applications and users with Microsoft Entra ID - Microsoft Entra | Microsoft Learn
+description: How applications can use Microsoft Entra ID to authenticate users and applications.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/architecture/authenticate-applications-and-users
+platformId: da56703e-053b-69b5-eda0-5e90693a9c64
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: janicericketts
-ms.author: jricketts
 ms.service: entra
-manager: martinco
-description: How applications can use Microsoft Entra ID to authenticate users and applications.
+manager: adamstoffel
 customer-intent: I'm an independent software developer, and I want to learn how to use Microsoft Entra ID to authenticate users and applications.
 ms.topic: concept-article
-ms.date: 2024-03-14T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-03-14T00:00:00Z
 document_id: 5b9a237c-0fea-ce82-06ee-c3db28645ffc
 document_version_independent_id: 5b9a237c-0fea-ce82-06ee-c3db28645ffc
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/architecture/authenticate-applications-and-users.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: architecture/authenticate-applications-and-users
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/architecture/authenticate-applications-and-users.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: da56703e-053b-69b5-eda0-5e90693a9c64
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/architecture/authenticate-applications-and-users.md
 ---
 
-# Authenticate applications and users with Microsoft Entra ID - Microsoft Entra | Microsoft Learn
+# Authenticate applications and users with Microsoft Entra ID - Microsoft Entra
 
 A primary Microsoft Entra ID function for apps is authentication, the process in which users declare their identity with a personal identifier, like a username or email address. Proof of the identity is provided. The proof could be a password, multifactor authentication artifact, a biometric, or passwordless consent.
 

@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: Add Your Work or School Account to a macOS Device - Microsoft Entra ID | Microsoft Learn
+description: Learn how to add your work or school account to a macOS device for seamless access to organizational resources, enhanced security, and device management.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/devices/macos-get-started
+platformId: 4faf05b8-2bf1-0cfc-8596-274093ad46e8
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: mipetriu
+ms.author: mipetriu
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id
 ms.subservice: devices
-manager: dougeby
-description: Learn how to add your work or school account to a macOS device for seamless access to organizational resources, enhanced security, and device management.
+manager: mipetriu
 ms.topic: how-to
-ms.date: 2026-01-22T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-01-22T00:00:00Z
 document_id: ab17d593-e864-27db-36b4-c5e3a3c8555a
 document_version_independent_id: ab17d593-e864-27db-36b4-c5e3a3c8555a
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/devices/macos-get-started.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/devices/macos-get-started
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/devices/macos-get-started.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5287f575-02f0-405f-92b7-800456526b0c
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/06e86142-34c2-4b94-ab9c-9477c21f7152
-platformId: 4faf05b8-2bf1-0cfc-8596-274093ad46e8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/devices/macos-get-started.md
 ---
 
-# Add Your Work or School Account to a macOS Device - Microsoft Entra ID | Microsoft Learn
+# Add Your Work or School Account to a macOS Device - Microsoft Entra ID
 
 Adding a work or school account to macOS is a straightforward process that enhances your access to organizational resources and services. This article provides an overview and answers to some Frequently Asked Questions (FAQs) about adding a work or school account to your macOS device using browsers such as Microsoft Edge or Google Chrome.
 

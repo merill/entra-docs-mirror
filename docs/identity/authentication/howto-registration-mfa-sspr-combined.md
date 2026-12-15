@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: Combined Security Information Registration - Microsoft Entra ID | Microsoft Learn
+description: Learn how to simplify the user experience with combined Microsoft Entra multifactor authentication and self-service password reset registration.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/authentication/howto-registration-mfa-sspr-combined
+platformId: 3b1c0c9b-439e-28dd-4c72-b881a0dc4e3c
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tilarso
+ms.author: tilarso
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: Justinha
-ms.author: justinha
 ms.service: entra-id
 ms.subservice: authentication
-manager: dougeby
-description: Learn how to simplify the user experience with combined Microsoft Entra multifactor authentication and self-service password reset registration.
+manager: tilarso
 ms.topic: how-to
-ms.date: 2025-03-04T00:00:00.0000000Z
+ms.date: 2025-03-04T00:00:00Z
 ms.reviewer: tilarso
-locale: en-us
 document_id: 12802c79-252a-3284-d0dc-e805a9516ae7
 document_version_independent_id: 89652951-8794-7124-e684-273b3f501e1f
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/authentication/howto-registration-mfa-sspr-combined.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/authentication/howto-registration-mfa-sspr-combined
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/authentication/howto-registration-mfa-sspr-combined.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 3b1c0c9b-439e-28dd-4c72-b881a0dc4e3c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/authentication/howto-registration-mfa-sspr-combined.md
 ---
 
-# Combined Security Information Registration - Microsoft Entra ID | Microsoft Learn
+# Combined Security Information Registration - Microsoft Entra ID
 
 Before combined registration was introduced, users registered authentication methods for Microsoft Entra multifactor authentication (MFA) and self-service password reset (SSPR) separately. Users were confused that similar methods were used for Microsoft Entra MFA and SSPR, but they had to register for both features. Now, with combined registration, users can register once and get the benefits of both Microsoft Entra MFA and SSPR.
 

@@ -1,50 +1,41 @@
 ---
-layout: Conceptual
 title: Enable and support passkeys in Authenticator for Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+description: Learn about Authenticator-specific requirements, configuration, and troubleshooting for passkeys in Microsoft Authenticator for Microsoft Entra ID.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-enable-authenticator-passkey
+platformId: f75c3195-7aa0-d709-9c87-771fd5225741
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: shivani-gupta7
+ms.author: guptashi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: shivani-gupta7
-ms.author: guptashi
 ms.service: entra-id
 ms.subservice: authentication
-manager: dougeby
-description: Learn about Authenticator-specific requirements, configuration, and troubleshooting for passkeys in Microsoft Authenticator for Microsoft Entra ID.
+manager: tilarso
 ms.topic: how-to
-ms.date: 2026-11-18T00:00:00.0000000Z
+ms.date: 2026-11-18T00:00:00Z
 ms.reviewer: mjsantani, guptashi
 ms.collection: M365-identity-device-management
 ms.custom: sfi-ga-nochange, sfi-image-nochange, msecd-doc-authoring-108
 ai-usage: ai-assisted
-locale: en-us
 document_id: 80c33300-fb5d-d2ac-b684-1de963c45bc6
 document_version_independent_id: 80c33300-fb5d-d2ac-b684-1de963c45bc6
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/authentication/how-to-enable-authenticator-passkey.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/authentication/how-to-enable-authenticator-passkey
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/authentication/how-to-enable-authenticator-passkey.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5686b492-7c45-4088-8291-ecc0458747d3
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/838f4f15-80c1-4d49-b873-501fe4ed2d28
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: f75c3195-7aa0-d709-9c87-771fd5225741
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/authentication/how-to-enable-authenticator-passkey.md
 ---
 
-# Enable and support passkeys in Authenticator for Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+# Enable and support passkeys in Authenticator for Microsoft Entra ID - Microsoft Entra ID
 
 This article covers Authenticator-specific requirements and configuration for passkeys in Microsoft Authenticator for Microsoft Entra ID.
 
@@ -227,11 +218,11 @@ Here are some workarounds:
     | Policy result | Users who can't sign in with a passkey in Authenticator are directed to the **My Sign-ins** wizard mode. After registration, they're asked to sign in to Authenticator on their mobile device. | Users who sign in to Authenticator with a TAP or another allowed method can register a passkey directly in Authenticator. No loop occurs because the user meets the authentication requirements. |
 
     ^1^For users to register new sign-in methods, your grant control for the mobile policy needs to match your Conditional Access policy to register [Security info](https://mysignins.microsoft.com/security-info).
-- You can exclude the **Microsoft Authenticator Credential Registration** resource from the Conditional Access policy. To use this resource for passkey registration, you must also opt in users by using the Microsoft Graph API.
+- [Available for testing starting Jan 30, 2027] You can exclude the **Microsoft Authenticator Credential Registration** resource from the Conditional Access policy. To use this resource for passkey registration, you must also opt in users by using the Microsoft Graph API.
 
     Note
 
-    The Microsoft Authenticator Credential Registration resource will be available in Jan 2027. Before you can exclude the resource from a Conditional Access policy, you must provision the Microsoft Authenticator Credential Registration enterprise application in your tenant.
+    The Microsoft Authenticator Credential Registration resource will be available in Jan 2027. It won't be available for testing until Jan 30, 2027. Before you can exclude the resource from a Conditional Access policy, you must provision the Microsoft Authenticator Credential Registration enterprise application in your tenant.
 
     1. As a **Cloud Application Administrator** or **Application Administrator**, manually provision the **Microsoft Authenticator Credential Registration** app by using one of the [supported methods for creating an enterprise application from a multitenant app](../enterprise-apps/create-service-principal-cross-tenant?pivots=ms-graph). Use the following details:
 

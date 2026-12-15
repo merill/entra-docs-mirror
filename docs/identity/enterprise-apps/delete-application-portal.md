@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Delete an enterprise application - Microsoft Entra ID | Microsoft Learn
+description: Delete an enterprise application in Microsoft Entra ID.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/delete-application-portal
+platformId: 4d61c759-b7ed-1373-34ec-de22ee281bc0
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: aricrowe57
+ms.author: arcrowe
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: omondiatieno
-ms.author: jomondi
 ms.service: entra-id
 ms.subservice: enterprise-apps
-manager: dougeby
-description: Delete an enterprise application in Microsoft Entra ID.
+manager: arcrowe
 ms.topic: how-to
-ms.date: 2025-03-06T00:00:00.0000000Z
+ms.date: 2025-03-06T00:00:00Z
 ms.reviewer: sureshja
 zone_pivot_groups: enterprise-apps-all
 ms.custom: enterprise-apps, no-azure-ad-ps-ref, sfi-image-nochange
-locale: en-us
 document_id: 855b5bca-25b0-952a-9fa8-404903df8076
 document_version_independent_id: 5e312a51-df80-815f-3ef9-aa9733013b1f
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/enterprise-apps/delete-application-portal.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/enterprise-apps/delete-application-portal
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/enterprise-apps/delete-application-portal.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 4d61c759-b7ed-1373-34ec-de22ee281bc0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/enterprise-apps/delete-application-portal.md
 ---
 
-# Delete an enterprise application - Microsoft Entra ID | Microsoft Learn
+# Delete an enterprise application - Microsoft Entra ID
 
 In this article, you learn how to delete an enterprise application that was added to your Microsoft Entra tenant.
 

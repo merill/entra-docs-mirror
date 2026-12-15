@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Authentication transfer as a condition to secure mobile users - Microsoft Entra ID | Microsoft Learn
+description: Learn how authentication transfer connects users to apps across desktop and mobile devices, including supported apps, end-user experience, limitations, and troubleshooting.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/conditional-access/concept-authentication-transfer
+platformId: 9fc1df5b-e786-87f7-7e8c-31ad48910f12
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: kenwith
-ms.author: kenwith
 ms.service: entra-id
 ms.subservice: conditional-access
-manager: dougeby
-description: Learn how authentication transfer connects users to apps across desktop and mobile devices, including supported apps, end-user experience, limitations, and troubleshooting.
+manager: adamstoffel
 ai-usage: ai-assisted
 ms.topic: concept-article
-ms.date: 2026-04-22T00:00:00.0000000Z
+ms.date: 2026-04-22T00:00:00Z
 ms.reviewer: anjusingh, ludwignick
-locale: en-us
 document_id: 850851c2-f0cc-6245-a884-4887ea6010d8
 document_version_independent_id: 850851c2-f0cc-6245-a884-4887ea6010d8
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/conditional-access/concept-authentication-transfer.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/conditional-access/concept-authentication-transfer
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/conditional-access/concept-authentication-transfer.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 9fc1df5b-e786-87f7-7e8c-31ad48910f12
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/conditional-access/concept-authentication-transfer.md
 ---
 
-# Authentication transfer as a condition to secure mobile users - Microsoft Entra ID | Microsoft Learn
+# Authentication transfer as a condition to secure mobile users - Microsoft Entra ID
 
 Authentication transfer is an authentication flow that simplifies cross-device sign-in from PC to mobile for Microsoft apps. Users can use a QR code in an authenticated Microsoft app on their PC to sign in to the same app on a mobile device without reentering credentials. Authentication transfer increases user engagement by connecting users on multiple platforms.
 

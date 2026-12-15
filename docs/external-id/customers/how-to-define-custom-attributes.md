@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Define Custom User Attributes - Microsoft Entra External ID | Microsoft Learn
+description: Learn how to define custom user attributes in Microsoft Entra External ID and add them to user flows to collect customer information during sign-up.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/external-id/customers/how-to-define-custom-attributes
+platformId: 0a635b4d-c29d-89cb-55a9-5eaebdc95edd
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://aka.ms/microsoftentraexternalid
-author: csmulligan
-ms.author: cmulligan
 ms.service: entra-external-id
 ms.subservice: external
-manager: dougeby
-description: Learn how to define custom user attributes in Microsoft Entra External ID and add them to user flows to collect customer information during sign-up.
+manager: adamstoffel
 ms.topic: how-to
-ms.date: 2026-11-11T00:00:00.0000000Z
+ms.date: 2026-11-11T00:00:00Z
 ms.custom: it-pro, sfi-image-nochange, msecd-doc-authoring-1030
 ai-usage: ai-assisted
-locale: en-us
 document_id: 14bfe426-f69b-e7ce-d2c9-e67cd0c86e8a
 document_version_independent_id: 9ee885d3-a6b2-0db6-3685-28f9ec2440e2
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/external-id/customers/how-to-define-custom-attributes.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: external-id/customers/how-to-define-custom-attributes
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/external-id/customers/how-to-define-custom-attributes.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c77bc83e-f0b0-4b63-836e-6630e606bf7c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b98eda1f-6af8-444f-bbfb-7f2366948cbc
-platformId: 0a635b4d-c29d-89cb-55a9-5eaebdc95edd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/external-id/customers/how-to-define-custom-attributes.md
 ---
 
-# Define Custom User Attributes - Microsoft Entra External ID | Microsoft Learn
+# Define Custom User Attributes - Microsoft Entra External ID
 
 Define custom user attributes in your external tenant, then add them to a sign-up user flow to collect the information your app needs.
 

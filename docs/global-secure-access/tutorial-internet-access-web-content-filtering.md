@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: 'Tutorial: Configure Web Content Filtering with the Baseline Profile - Global Secure Access | Microsoft Learn'
+description: Learn how to create a web content filtering policy and assign it to the baseline security profile in Microsoft Entra Internet Access.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/tutorial-internet-access-web-content-filtering
+platformId: 61d3ec6b-e898-6e39-d4d4-5a3b263be6e3
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: jayrusso
 ms.service: global-secure-access
-manager: dougeby
-description: Learn how to create a web content filtering policy and assign it to the baseline security profile in Microsoft Entra Internet Access.
+manager: alexpav
 ms.topic: tutorial
-ms.date: 2026-03-07T00:00:00.0000000Z
+ms.date: 2026-03-07T00:00:00Z
 ms.subservice: entra-internet-access
 ms.reviewer: jebley
 ai-usage: ai-assisted
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 4654523a-e46b-8792-2586-7a83283ee621
 document_version_independent_id: 4654523a-e46b-8792-2586-7a83283ee621
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/tutorial-internet-access-web-content-filtering.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/tutorial-internet-access-web-content-filtering
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/tutorial-internet-access-web-content-filtering.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/05a837ba-792f-460a-9e68-3842c0ffd1c0
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6640a16a-1cc5-458f-8945-86702f70af60
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-platformId: 61d3ec6b-e898-6e39-d4d4-5a3b263be6e3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/tutorial-internet-access-web-content-filtering.md
 ---
 
-# Tutorial: Configure Web Content Filtering with the Baseline Profile - Global Secure Access | Microsoft Learn
+# Tutorial: Configure Web Content Filtering with the Baseline Profile - Global Secure Access
 
 Microsoft Entra Internet Access provides web content filtering to control access to websites based on their fully qualified domain names (FQDNs) or web categories such as gambling, social media, or malware. Policies are assigned to security profiles, which can then be applied to all users via the baseline profile or to specific users via Conditional Access. This layered approach allows organizations to enforce broad protections while still enabling granular exceptions for specific groups.
 

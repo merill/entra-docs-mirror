@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: SaaS App configuration guides for Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+description: Configure Microsoft Entra single sign-on integration with a variety of third-party software as a service application.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/saas-apps/tutorial-list
+platformId: e505756e-4e3a-6795-9d99-dca4c561de0a
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: jeevansd
-ms.author: jeedes
 ms.reviewer: celested
 ms.service: entra-id
 ms.subservice: saas-apps
-manager: pmwongera
-description: Configure Microsoft Entra single sign-on integration with a variety of third-party software as a service application.
+manager: arvinh
 ms.topic: landing-page
-ms.date: 2025-05-20T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-05-20T00:00:00Z
 document_id: 20d4589b-e1a8-b9d0-76e6-4d3619100353
 document_version_independent_id: b929de0a-4f82-8799-aadc-f7075e443310
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/saas-apps/tutorial-list.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/saas-apps/tutorial-list
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/saas-apps/tutorial-list.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac4b7417-d4c2-43d4-94bf-f22fa1416b34
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68876bab-7da4-4e70-b295-395b3a255a1f
-platformId: e505756e-4e3a-6795-9d99-dca4c561de0a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/saas-apps/tutorial-list.md
 ---
 
-# SaaS App configuration guides for Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+# SaaS App configuration guides for Microsoft Entra ID - Microsoft Entra ID
 
 To help integrate your cloud-enabled [software as a service (SaaS)](https://azure.microsoft.com/overview/what-is-saas/) and on-premises applications with Microsoft Entra ID, we have developed a collection of articles that walk you through configuration.
 

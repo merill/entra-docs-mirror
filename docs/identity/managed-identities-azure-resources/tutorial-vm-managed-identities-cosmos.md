@@ -1,50 +1,41 @@
 ---
-layout: Conceptual
 title: Use managed identities from a virtual machine to access Azure Cosmos DB - Managed identities for Azure resources | Microsoft Learn
+description: Learn how to use managed identities with Windows VMs using the Azure portal, CLI, PowerShell, Azure Resource Manager template
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/managed-identities-azure-resources/tutorial-vm-managed-identities-cosmos
+platformId: a8274c5f-f7c1-6630-a615-65ba1d1f7571
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: linkhp
+ms.author: lipar
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: kengaderdus
-ms.author: kengaderdus
 ms.service: entra-id
 ms.subservice: managed-identities
-manager: dougeby
-description: Learn how to use managed identities with Windows VMs using the Azure portal, CLI, PowerShell, Azure Resource Manager template
+manager: lipar
 ms.topic: tutorial
-ms.date: 2023-03-31T00:00:00.0000000Z
+ms.date: 2023-03-31T00:00:00Z
 ms.tool: azure-cli, azure-powershell
 ms.devlang: azurecli
 ms.custom: ep-miar, devx-track-azurepowershell, devx-track-azurecli, devx-track-arm-template, devx-track-linux, sfi-image-nochange
-locale: en-us
 document_id: 66bfdfe6-9851-eef4-9d94-8b1eedb20928
 document_version_independent_id: 13f12982-54bd-78d9-b542-bf9390f79189
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/managed-identities-azure-resources/tutorial-vm-managed-identities-cosmos.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 interactive_type: azurecli,azurepowershell
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/managed-identities-azure-resources/tutorial-vm-managed-identities-cosmos
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/managed-identities-azure-resources/tutorial-vm-managed-identities-cosmos.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cd668c2f-f5b3-4573-8ad1-019570e3e2db
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cc82e69d-afbe-4554-9f4c-6705fc860c42
-platformId: a8274c5f-f7c1-6630-a615-65ba1d1f7571
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/managed-identities-azure-resources/tutorial-vm-managed-identities-cosmos.md
 ---
 
-# Use managed identities from a virtual machine to access Azure Cosmos DB - Managed identities for Azure resources | Microsoft Learn
+# Use managed identities from a virtual machine to access Azure Cosmos DB - Managed identities for Azure resources
 
 In this article, we set up a virtual machine to use managed identities to connect to Azure Cosmos DB. [Azure Cosmos DB](/en-us/azure/cosmos-db/introduction) is a fully managed NoSQL database for modern app development. [Managed identities for Azure resources](overview) allow your applications to authenticate when accessing services that support Microsoft Entra authentication using an identity managed by Azure.
 

@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Microsoft Entra ID Governance integrations - Microsoft Entra ID Governance | Microsoft Learn
+description: This page provides an overview of the Microsoft Entra ID Governance integrations available to automate provisioning and governance controls.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/apps
+platformId: 071a64b2-f191-b44f-48a6-7fc26c61bb75
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: AlexFilipin
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: This page provides an overview of the Microsoft Entra ID Governance integrations available to automate provisioning and governance controls.
+manager: alfilipi
 ms.topic: overview
-ms.date: 2025-12-03T00:00:00.0000000Z
+ms.date: 2025-12-03T00:00:00Z
 ms.reviewer: amycolannino
-locale: en-us
 document_id: 15a149be-d5f7-7577-4958-57397ec4dd6e
 document_version_independent_id: 740014ab-3744-5a25-b167-5b665b57843f
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/apps.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/apps
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/apps.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac4b7417-d4c2-43d4-94bf-f22fa1416b34
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68876bab-7da4-4e70-b295-395b3a255a1f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 071a64b2-f191-b44f-48a6-7fc26c61bb75
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/apps.md
 ---
 
-# Microsoft Entra ID Governance integrations - Microsoft Entra ID Governance | Microsoft Learn
+# Microsoft Entra ID Governance integrations - Microsoft Entra ID Governance
 
 [Microsoft Entra ID Governance](identity-governance-applications-prepare) allows you to balance your organization's need for security and employee productivity with the right processes and visibility. This page provides an overview of the hundreds of Microsoft Entra ID Governance integrations available. These application integrations are used to automate workforce [identity lifecycle management](scenarios/govern-the-employee-lifecycle) to implement governance controls across your organization. Through these rich integrations, you can automate providing users [access to applications](entitlement-management-overview), perform [periodic reviews](access-reviews-overview) of who has access to an application, and secure them with capabilities such as multifactor authentication. You can also extend Microsoft Entra ID Governance to reach additional applications, including on-premises and private cloud applications, not listed here.
 
@@ -54,6 +45,7 @@ Some of the popular integrations include the applications in the following table
 | HR | [Workday - User Provisioning](../identity/saas-apps/workday-inbound-cloud-only-tutorial) |
 | HR | [API-driven connector from any HR source](../identity/app-provisioning/inbound-provisioning-api-concepts)[Rippling HCM to Microsoft Entra ID/Active Directory provisioning](../identity/saas-apps/rippling-hcm-microsoft-entra-id-integration-tutorial)[HiBob to Microsoft Entra ID/Active Directory provisioning](../identity/saas-apps/hibob-to-active-directory-user-provisioning-tutorial)[Oracle HCM API-driven connector](../identity/saas-apps/oracle-hcm-provisioning-tutorial)[Darwinbox to Microsoft Entra ID](../identity/saas-apps/darwinbox-entra-integration-tutorial)[SAP HCM to Microsoft Entra ID](../identity/saas-apps/sap-hcm-microsoft-entra-identity-provisioning) |
 | HR | Student information systems via [School Data Sync](/en-us/schooldatasync/school-data-sync-overview) |
+| Data platform | [Snowflake - Access governance (Preview)](entitlement-management-snowflake-configure) |
 | [LDAP directory](../identity/app-provisioning/on-premises-ldap-connector-configure) | OpenLDAPMicrosoft Active Directory Lightweight Directory Services389 Directory ServerApache Directory ServerIBM Tivoli DSIsode DirectoryNetIQ eDirectoryNovell eDirectoryOpen DJOpen DSOracle (previously Sun ONE) Directory Server Enterprise EditionRadiantOne Virtual Directory Server (VDS) |
 | [SQL database](../identity/app-provisioning/tutorial-ecma-sql-connector) | Microsoft SQL Server and Azure SQLIBM DB2 10.xIBM DB2 9.xOracle 10g and 11gOracle 12c and 18cMySQL 5.xMySQL 8.xPostgres |
 | Cloud platform | [AWS IAM Identity Center](../identity/saas-apps/aws-single-sign-on-provisioning-tutorial) |

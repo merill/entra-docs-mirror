@@ -1,45 +1,36 @@
 ---
-layout: Conceptual
 title: Microsoft Global Secure Access Proof-of-Concept Guidance - Configure Microsoft Entra Internet Access - Microsoft Entra | Microsoft Learn
+description: Learn how to deploy and test Microsoft Global Secure Access as a proof of concept with Microsoft Entra Internet Access.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/architecture/gsa-poc-internet-access
+platformId: 72e389ff-1291-abf0-3418-2ddc6f77c6ee
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: janicericketts
-ms.author: jricketts
 ms.service: global-secure-access
-manager: martinco
-description: Learn how to deploy and test Microsoft Global Secure Access as a proof of concept with Microsoft Entra Internet Access.
+manager: adamstoffel
 ms.topic: concept-article
-ms.date: 2026-02-20T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-02-20T00:00:00Z
 document_id: 57de6982-5615-3e9e-183f-5738207a5e2d
 document_version_independent_id: 57de6982-5615-3e9e-183f-5738207a5e2d
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/architecture/gsa-poc-internet-access.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: architecture/gsa-poc-internet-access
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/architecture/gsa-poc-internet-access.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/05a837ba-792f-460a-9e68-3842c0ffd1c0
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d5321f31-a36c-484d-a808-69f9088f4f84
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6640a16a-1cc5-458f-8945-86702f70af60
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6032d191-3b2e-4df1-9108-c955546973aa
-platformId: 72e389ff-1291-abf0-3418-2ddc6f77c6ee
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/architecture/gsa-poc-internet-access.md
 ---
 
-# Microsoft Global Secure Access Proof-of-Concept Guidance - Configure Microsoft Entra Internet Access - Microsoft Entra | Microsoft Learn
+# Microsoft Global Secure Access Proof-of-Concept Guidance - Configure Microsoft Entra Internet Access - Microsoft Entra
 
 The proof-of-concept (PoC) guidance in this series of articles helps you to learn, deploy, and test Microsoft Global Secure Access with Microsoft Entra Internet Access, Microsoft Entra Private Access, and the Microsoft traffic profile.
 

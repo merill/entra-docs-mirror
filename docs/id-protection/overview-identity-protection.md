@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: What is Microsoft Entra ID Protection? - Microsoft Entra ID Protection | Microsoft Learn
+description: Automation to detect, remediate, investigate, and analyze risk data with Microsoft Entra ID Protection
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-protection/overview-identity-protection
+platformId: 309fcde9-820d-27b1-b9a4-a3bba0bef9cd
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tilarso
+ms.author: tilarso
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: shlipsey3
-ms.author: sarahlipsey
 ms.service: entra-id-protection
-manager: dougeby
-description: Automation to detect, remediate, investigate, and analyze risk data with Microsoft Entra ID Protection
+manager: tilarso
 ms.topic: overview
-ms.date: 2025-10-30T00:00:00.0000000Z
+ms.date: 2025-10-30T00:00:00Z
 ms.reviewer: chuqiaoshi
-locale: en-us
 document_id: c2e83171-fd05-9fe1-3ba7-0fb20161ee63
 document_version_independent_id: 2e6b2451-5ff8-a277-90ea-49aa70957977
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-protection/overview-identity-protection.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-protection/overview-identity-protection
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-protection/overview-identity-protection.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/079cf7bf-da09-4bd3-ab74-bd5a5da031d1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43093068-2dda-408b-b3fe-dfd705c84f78
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b606cead-f1a2-4925-9a71-5fbd7a0d9b81
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e453d60d-ba7e-43bc-8028-ec38e6b62512
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 309fcde9-820d-27b1-b9a4-a3bba0bef9cd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-protection/overview-identity-protection.md
 ---
 
-# What is Microsoft Entra ID Protection? - Microsoft Entra ID Protection | Microsoft Learn
+# What is Microsoft Entra ID Protection? - Microsoft Entra ID Protection
 
 Microsoft Entra ID Protection helps organizations detect, investigate, and remediate identity-based risks. These risks can be fed into tools like Conditional Access to make access decisions or sent to a security information and event management (SIEM) tool for further investigation and correlation.
 

@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Limitations in multitenant organizations - Microsoft Entra ID | Microsoft Learn
+description: Learn about the limitations when you work with multitenant organizations in Microsoft Entra ID.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/multi-tenant-organizations/multi-tenant-organization-known-issues
+platformId: dfc5822f-13ae-3e97-5c6c-04e7698ce229
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: akhil-potturi
+ms.author: potturiakhil
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: kenwith
-ms.author: kenwith
 ms.reviewer: hafowler
 ms.service: entra-id
 ms.subservice: multitenant-organizations
-manager: dougeby
-description: Learn about the limitations when you work with multitenant organizations in Microsoft Entra ID.
+manager: potturiakhil
 ms.topic: troubleshooting
-ms.date: 2026-03-18T00:00:00.0000000Z
+ms.date: 2026-03-18T00:00:00Z
 ms.custom: it-pro
 ai-usage: ai-assisted
-locale: en-us
 document_id: 18796183-0c8c-be38-8321-d6f0c9f467e3
 document_version_independent_id: 9add98e0-9608-5452-beaf-7edb3e79a1f8
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/multi-tenant-organizations/multi-tenant-organization-known-issues.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/multi-tenant-organizations/multi-tenant-organization-known-issues
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/multi-tenant-organizations/multi-tenant-organization-known-issues.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: dfc5822f-13ae-3e97-5c6c-04e7698ce229
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/multi-tenant-organizations/multi-tenant-organization-known-issues.md
 ---
 
-# Limitations in multitenant organizations - Microsoft Entra ID | Microsoft Learn
+# Limitations in multitenant organizations - Microsoft Entra ID
 
 ## Overview
 

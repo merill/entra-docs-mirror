@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: Application Usage Analytics Overview - Global Secure Access | Microsoft Learn
+description: Gain visibility into application traffic to gain insights into app categories, risk scores, transactions, and organizational usage patterns.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/overview-application-usage-analytics
+platformId: 91cdfb93-b545-72ef-b27f-6538db79c148
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: jayrusso
 ms.service: global-secure-access
-manager: dougeby
-description: Gain visibility into application traffic to gain insights into app categories, risk scores, transactions, and organizational usage patterns.
+manager: alexpav
 ms.topic: overview
-ms.date: 2026-03-19T00:00:00.0000000Z
+ms.date: 2026-03-19T00:00:00Z
 ms.reviewer: kerenSemel
-locale: en-us
 document_id: cca30cc5-f8e4-6a40-6e31-fe9f59b6ec74
 document_version_independent_id: cca30cc5-f8e4-6a40-6e31-fe9f59b6ec74
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/overview-application-usage-analytics.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/overview-application-usage-analytics
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/overview-application-usage-analytics.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 91cdfb93-b545-72ef-b27f-6538db79c148
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/overview-application-usage-analytics.md
 ---
 
-# Application Usage Analytics Overview - Global Secure Access | Microsoft Learn
+# Application Usage Analytics Overview - Global Secure Access
 
 Application usage analytics gives IT admins actionable insights into their organization's app use by analyzing traffic patterns, data usage, and which users access the app. Admins can use these analytics to identify shadow IT, generative AI apps, and potential security or compliance risks. Usage analytics helps organizations increase visibility, improve their security posture, and optimize app use across their environment.
 

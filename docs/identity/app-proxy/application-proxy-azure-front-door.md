@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Use Azure Front Door for geo-acceleration with Microsoft Entra application proxy - Microsoft Entra ID | Microsoft Learn
+description: Optimize performance for global connectivity scenarios using Azure Front Door for geo-acceleration with Microsoft Entra application proxy.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/app-proxy/application-proxy-azure-front-door
+platformId: 1fa25bfc-b9b9-b71a-dbdd-7b4c5669d199
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: KaTabish
+ms.author: katabish
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: kenwith
-ms.author: kenwith
 ms.service: entra-id
 ms.subservice: app-proxy
-manager: dougeby
-description: Optimize performance for global connectivity scenarios using Azure Front Door for geo-acceleration with Microsoft Entra application proxy.
+manager: katabish
 ms.topic: how-to
-ms.date: 2026-03-25T00:00:00.0000000Z
+ms.date: 2026-03-25T00:00:00Z
 ms.reviewer: KaTabish
 ai-usage: ai-assisted
-locale: en-us
 document_id: bb90bd41-088f-6f3c-f560-a636cced22a8
 document_version_independent_id: 8dd55c04-3351-f08e-22e3-cf274479f1da
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/app-proxy/application-proxy-azure-front-door.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/app-proxy/application-proxy-azure-front-door
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/app-proxy/application-proxy-azure-front-door.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b5e53e15-0a76-4936-b270-8b2badca62ac
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6908a4c7-0b59-4f8b-a00e-59c83ae0a04a
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 1fa25bfc-b9b9-b71a-dbdd-7b4c5669d199
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/app-proxy/application-proxy-azure-front-door.md
 ---
 
-# Use Azure Front Door for geo-acceleration with Microsoft Entra application proxy - Microsoft Entra ID | Microsoft Learn
+# Use Azure Front Door for geo-acceleration with Microsoft Entra application proxy - Microsoft Entra ID
 
 ## Overview
 

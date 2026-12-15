@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Tutorial - Configure virtual networking for Microsoft Entra Domain Services - Microsoft Entra ID | Microsoft Learn
+description: In this tutorial, you learn how to create and configure an Azure virtual network subnet or network peering for a Microsoft Entra Domain Services managed domain using the Microsoft Entra admin center.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/domain-services/tutorial-configure-networking
+platformId: eae1439d-9736-d12c-973d-bd7537a03154
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: BenMannMicrosoft2
+ms.author: benmann
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: Justinha
-ms.author: justinha
 ms.service: entra-id
 ms.subservice: domain-services
-manager: dougeby
-description: In this tutorial, you learn how to create and configure an Azure virtual network subnet or network peering for a Microsoft Entra Domain Services managed domain using the Microsoft Entra admin center.
+manager: benmann
 ms.topic: tutorial
-ms.date: 2025-02-19T00:00:00.0000000Z
+ms.date: 2025-02-19T00:00:00Z
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 0c430a5e-3245-1c6f-71f5-6bcd70cc7f9d
 document_version_independent_id: ae190a9c-56ee-aece-ffff-a28abf06b42a
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/domain-services/tutorial-configure-networking.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/domain-services/tutorial-configure-networking
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/domain-services/tutorial-configure-networking.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/20ed8455-bc18-4537-87a4-83784e7b2a39
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9a7f703b-30bb-4d62-9eb4-97213f571849
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: eae1439d-9736-d12c-973d-bd7537a03154
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/domain-services/tutorial-configure-networking.md
 ---
 
-# Tutorial - Configure virtual networking for Microsoft Entra Domain Services - Microsoft Entra ID | Microsoft Learn
+# Tutorial - Configure virtual networking for Microsoft Entra Domain Services - Microsoft Entra ID
 
 To provide connectivity to users and applications, a Microsoft Entra Domain Services managed domain is deployed into an Azure virtual network subnet. This virtual network subnet should only be used for the managed domain resources provided by the Azure platform.
 

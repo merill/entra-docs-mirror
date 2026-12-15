@@ -1,45 +1,37 @@
 ---
-layout: Conceptual
 title: Exchange a SAML token issued by Active Directory Federation Services (AD FS) for a Microsoft Graph access token - Microsoft identity platform | Microsoft Learn
+description: Learn how to fetch data from Microsoft Graph without prompting an AD FS-federated user for credentials by using the SAML bearer assertion flow.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/v2-saml-bearer-assertion
+platformId: adb23037-62fd-651e-9504-8af844a388a5
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Learn how to fetch data from Microsoft Graph without prompting an AD FS-federated user for credentials by using the SAML bearer assertion flow.
-manager: pmwongera
-ms.date: 2024-09-24T00:00:00.0000000Z
-ms.reviewer: nickludwig, paulgarn
+manager: adamstoffel
+ms.date: 2024-09-24T00:00:00Z
 ms.topic: how-to
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 9f168986-8f8f-4e97-cba8-547564c97eb5
 document_version_independent_id: 12ac4571-4f35-300e-9119-8d13673f3722
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/v2-saml-bearer-assertion.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/v2-saml-bearer-assertion
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/v2-saml-bearer-assertion.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-platformId: adb23037-62fd-651e-9504-8af844a388a5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/v2-saml-bearer-assertion.md
 ---
 
-# Exchange a SAML token issued by Active Directory Federation Services (AD FS) for a Microsoft Graph access token - Microsoft identity platform | Microsoft Learn
+# Exchange a SAML token issued by Active Directory Federation Services (AD FS) for a Microsoft Graph access token - Microsoft identity platform
 
 To enable single sign-on (SSO) in applications that use SAML tokens issued by Active Directory Federation Services (AD FS) and also require access to Microsoft Graph, follow the steps in this article.
 

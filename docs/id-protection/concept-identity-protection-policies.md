@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Microsoft Entra ID Protection risk-based access policies - Microsoft Entra ID Protection | Microsoft Learn
+description: Identifying risk-based Conditional Access policies
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-protection/concept-identity-protection-policies
+platformId: 556e2af0-c51c-3740-76df-e7d50ebfeb33
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tilarso
+ms.author: tilarso
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: tilarso
-ms.author: tilarso
 ms.service: entra-id-protection
-manager: dougeby
-description: Identifying risk-based Conditional Access policies
+manager: tilarso
 ms.topic: concept-article
-ms.date: 2026-11-03T00:00:00.0000000Z
+ms.date: 2026-11-03T00:00:00Z
 ai-usage: ai-assisted
 ms.reviewer: ebasseri
 ms.custom: sfi-image-nochange, msecd-doc-authoring-108
-locale: en-us
 document_id: 196f4c49-ee5c-dc51-774a-05f42b72d425
 document_version_independent_id: 29d381d5-68b1-6198-f3ee-c78d9cc9e629
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-protection/concept-identity-protection-policies.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-protection/concept-identity-protection-policies
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-protection/concept-identity-protection-policies.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/079cf7bf-da09-4bd3-ab74-bd5a5da031d1
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b606cead-f1a2-4925-9a71-5fbd7a0d9b81
-platformId: 556e2af0-c51c-3740-76df-e7d50ebfeb33
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-protection/concept-identity-protection-policies.md
 ---
 
-# Microsoft Entra ID Protection risk-based access policies - Microsoft Entra ID Protection | Microsoft Learn
+# Microsoft Entra ID Protection risk-based access policies - Microsoft Entra ID Protection
 
 Risk-based access control policies can be applied to protect organizations when a sign-in or user is detected to be at risk.
 

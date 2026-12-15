@@ -1,47 +1,36 @@
 ---
-layout: Conceptual
 title: Microsoft identity platform admin consent protocols - Microsoft identity platform | Microsoft Learn
+description: A description of authorization in the Microsoft identity platform, including scopes, permissions, and consent.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/v2-admin-consent
+platformId: 0b59baa7-2026-ff1d-9cd7-b74fb39e45d0
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: A description of authorization in the Microsoft identity platform, including scopes, permissions, and consent.
-manager: pmwongera
-ms.custom: 
-ms.date: 2023-11-08T00:00:00.0000000Z
-ms.reviewer: ludwignick
+manager: adamstoffel
+ms.date: 2023-11-08T00:00:00Z
 ms.topic: reference
-locale: en-us
 document_id: a5837e27-7af3-12ad-3fd7-10995017581e
 document_version_independent_id: 6ccb62ba-b31c-0cd5-c169-06c3ca899a4b
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/v2-admin-consent.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/v2-admin-consent
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/v2-admin-consent.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
-platformId: 0b59baa7-2026-ff1d-9cd7-b74fb39e45d0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/v2-admin-consent.md
 ---
 
-# Microsoft identity platform admin consent protocols - Microsoft identity platform | Microsoft Learn
+# Microsoft identity platform admin consent protocols - Microsoft identity platform
 
 Some permissions require consent from an administrator before they can be granted within a tenant. You can also use the admin consent endpoint to grant permissions to an entire tenant.
 

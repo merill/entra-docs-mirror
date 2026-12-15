@@ -1,46 +1,36 @@
 ---
-layout: Conceptual
 title: OAuth 2.0 and OpenID Connect protocols - Microsoft identity platform | Microsoft Learn
+description: Learn about OAuth 2.0 and OpenID Connect in Microsoft identity platform. Explore authentication flows, endpoints, and secure user authentication.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/v2-protocols
+platformId: 884f95ae-93f7-4934-2db9-d1e11dffa4f9
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Learn about OAuth 2.0 and OpenID Connect in Microsoft identity platform. Explore authentication flows, endpoints, and secure user authentication.
-manager: pmwongera
-ms.date: 2026-06-23T00:00:00.0000000Z
-ms.reviewer: nickludwig
+manager: adamstoffel
+ms.date: 2026-06-23T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: b9abce49-5b87-65cf-8ef5-d3421619d535
 document_version_independent_id: 25c74f8d-9265-cb29-a80c-eaff4cfc6ec3
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/v2-protocols.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/v2-protocols
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/v2-protocols.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7ebba99b-05c3-4387-8883-f7bbf6632cb8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/006ab567-b18c-4cf1-9a25-c24daa46ede1
-platformId: 884f95ae-93f7-4934-2db9-d1e11dffa4f9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/v2-protocols.md
 ---
 
-# OAuth 2.0 and OpenID Connect protocols - Microsoft identity platform | Microsoft Learn
+# OAuth 2.0 and OpenID Connect protocols - Microsoft identity platform
 
 Knowing about OAuth or OpenID Connect (OIDC) at the protocol level isn't required to use the Microsoft identity platform. However, you'll encounter protocol terms and concepts as you use the identity platform to add authentication to your apps. As you work with the Microsoft Entra admin center, our documentation, and authentication libraries, knowing some fundamentals can assist your integration and overall experience.
 

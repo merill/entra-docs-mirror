@@ -1,45 +1,36 @@
 ---
-layout: Conceptual
 title: Quickstart - Sign in users and call a web API in sample app - Microsoft identity platform | Microsoft Learn
+description: Quickstart for configuring a sample mobile app to sign in users and call web API with Microsoft identity platform.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/quickstart-mobile-app-call-api
+platformId: c16911e9-0d7c-2543-8809-f1ea9153438d
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Quickstart for configuring a sample mobile app to sign in users and call web API with Microsoft identity platform.
-manager: pmwongera
+manager: adamstoffel
 ms.topic: quickstart
-ms.date: 2024-10-30T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-10-30T00:00:00Z
 document_id: fc8aae2c-1f64-968c-09cb-5ea910373103
 document_version_independent_id: fc8aae2c-1f64-968c-09cb-5ea910373103
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/quickstart-mobile-app-call-api.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/quickstart-mobile-app-call-api
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/quickstart-mobile-app-call-api.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d452572f-6212-498f-9050-ca4a9e50a425
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7ebba99b-05c3-4387-8883-f7bbf6632cb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a12e40b7-59a2-4437-96e2-166ce622b864
-- https://authoring-docs-microsoft.poolparty.biz/devrel/006ab567-b18c-4cf1-9a25-c24daa46ede1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: c16911e9-0d7c-2543-8809-f1ea9153438d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/quickstart-mobile-app-call-api.md
 ---
 
-# Quickstart - Sign in users and call a web API in sample app - Microsoft identity platform | Microsoft Learn
+# Quickstart - Sign in users and call a web API in sample app - Microsoft identity platform
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to external tenants.](../external-id/media/common/applies-to-yes.png) External tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

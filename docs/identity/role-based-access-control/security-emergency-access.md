@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Manage emergency access admin accounts - Microsoft Entra ID | Microsoft Learn
+description: This article describes how to use emergency access accounts to help prevent being inadvertently locked out of your Microsoft Entra organization.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/security-emergency-access
+platformId: e3acea6f-aac1-0920-4b59-52c1fa7082f1
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: dkershaw10
+ms.author: dkershaw
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: rolyon
-ms.author: rolyon
 ms.service: entra-id
 ms.subservice: role-based-access-control
-manager: pmwongera
-description: This article describes how to use emergency access accounts to help prevent being inadvertently locked out of your Microsoft Entra organization.
-ms.date: 2026-06-04T00:00:00.0000000Z
+manager: dkershaw
+ms.date: 2026-06-04T00:00:00Z
 ms.topic: how-to
 ms.custom: it-pro, sfi-ga-nochange, sfi-image-nochange
 ms.reviewer: mwahl
 ai-usage: ai-assisted
-locale: en-us
 document_id: fff5de5d-9a97-73ff-4694-79027720b5c3
 document_version_independent_id: 566a8387-bbdd-8e35-13cc-f2d891bd5608
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/role-based-access-control/security-emergency-access.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/role-based-access-control/security-emergency-access
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/role-based-access-control/security-emergency-access.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: e3acea6f-aac1-0920-4b59-52c1fa7082f1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/role-based-access-control/security-emergency-access.md
 ---
 
-# Manage emergency access admin accounts - Microsoft Entra ID | Microsoft Learn
+# Manage emergency access admin accounts - Microsoft Entra ID
 
 It's important to prevent accidentally locking yourself out of your Microsoft Entra organization because you can't sign in or activate a role. You can reduce the impact of accidental lack of administrative access by creating two or more *emergency access accounts* in your organization.
 

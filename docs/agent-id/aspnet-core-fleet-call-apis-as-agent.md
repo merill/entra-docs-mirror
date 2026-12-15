@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Call APIs as an agent in a fleet with ASP.NET Core - Microsoft Entra Agent ID | Microsoft Learn
+description: Select the agent identity for each app-only token request in a shared ASP.NET Core runtime that hosts many agents.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/agent-id/aspnet-core-fleet-call-apis-as-agent
+platformId: 0a35b1ef-be4f-6ea3-6681-9706390992aa
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: Dickson-Mwendia
-ms.author: dmwendia
 ms.service: entra-id
 ms.subservice: agent-id
-manager: pmwongera
-description: Select the agent identity for each app-only token request in a shared ASP.NET Core runtime that hosts many agents.
+manager: rogulati
 ms.topic: how-to
-ms.date: 2026-11-05T00:00:00.0000000Z
+ms.date: 2026-11-05T00:00:00Z
 ms.reviewer: dastrock
 ai-usage: ai-assisted
-locale: en-us
 document_id: 6209e40a-a85b-5b8a-0727-35f916a775f2
 document_version_independent_id: 6209e40a-a85b-5b8a-0727-35f916a775f2
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/agent-id/aspnet-core-fleet-call-apis-as-agent.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: agent-id/aspnet-core-fleet-call-apis-as-agent
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/agent-id/aspnet-core-fleet-call-apis-as-agent.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d452572f-6212-498f-9050-ca4a9e50a425
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a12e40b7-59a2-4437-96e2-166ce622b864
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 0a35b1ef-be4f-6ea3-6681-9706390992aa
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/agent-id/aspnet-core-fleet-call-apis-as-agent.md
 ---
 
-# Call APIs as an agent in a fleet with ASP.NET Core - Microsoft Entra Agent ID | Microsoft Learn
+# Call APIs as an agent in a fleet with ASP.NET Core - Microsoft Entra Agent ID
 
 In a fleet, the runtime acquires app-only tokens for many agents with one blueprint credential. Look up the agent's identity in the agent directory, and pass it to `WithAgentIdentity` on each token request. The token request is otherwise the same as for a single agent.
 

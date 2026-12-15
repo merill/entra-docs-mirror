@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Configure GitHub Enterprise Managed User for automatic user provisioning with Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+description: Learn how to automatically provision and deprovision user accounts from Microsoft Entra ID to GitHub Enterprise Managed User.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/saas-apps/github-enterprise-managed-user-provisioning-tutorial
+platformId: 34b929fa-c7f1-fbe8-4715-756e3e47353e
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: jeevansd
-ms.author: jeedes
 ms.reviewer: jomondi
 ms.service: entra-id
 ms.subservice: saas-apps
-manager: pmwongera
-description: Learn how to automatically provision and deprovision user accounts from Microsoft Entra ID to GitHub Enterprise Managed User.
+manager: arvinh
 ms.topic: how-to
-ms.date: 2026-05-26T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-05-26T00:00:00Z
 document_id: 05f7a3db-b7a5-513b-a571-9fd5ff66790e
 document_version_independent_id: b5ffef12-f9ec-ecba-4dfd-c5529376d74d
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/saas-apps/github-enterprise-managed-user-provisioning-tutorial.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/saas-apps/github-enterprise-managed-user-provisioning-tutorial
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/saas-apps/github-enterprise-managed-user-provisioning-tutorial.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9bdc1705-9b40-49d6-8377-caa0b71fda66
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/686ed158-d915-41e9-9760-efa46ba88f6d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 34b929fa-c7f1-fbe8-4715-756e3e47353e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/saas-apps/github-enterprise-managed-user-provisioning-tutorial.md
 ---
 
-# Configure GitHub Enterprise Managed User for automatic user provisioning with Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+# Configure GitHub Enterprise Managed User for automatic user provisioning with Microsoft Entra ID - Microsoft Entra ID
 
 This article describes the steps you need to perform in both GitHub Enterprise Managed User and Microsoft Entra ID to configure automatic user provisioning. When configured, Microsoft Entra ID automatically provisions and deprovisions users and groups to GitHub Enterprise Managed User using the Microsoft Entra provisioning service. For important details on what this service does, how it works, and frequently asked questions, see [Automate user provisioning and deprovisioning to SaaS applications with Microsoft Entra ID](../app-provisioning/user-provisioning).
 

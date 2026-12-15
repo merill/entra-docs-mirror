@@ -1,45 +1,40 @@
 ---
-layout: HowTo
 title: How to rename Azure Active Directory (Azure AD) - Microsoft Entra | Microsoft Learn
+description: Learn about best practices and tips on how customers and organizations can update their documentation or content to use the Microsoft Entra ID product name and icon.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/fundamentals/how-to-rename-azure-ad
+platformId: 5993fff2-bfd8-069c-5384-512f3d13c023
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: HowTo
+prerequisites: "[object Object]"
+schema: HowTo
+author: Priyankatyagi1705
+ms.author: ptyagi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: kenwith
 ms.service: entra
 ms.subservice: fundamentals
-manager: CelesteDG
-description: Learn about best practices and tips on how customers and organizations can update their documentation or content to use the Microsoft Entra ID product name and icon.
+manager: ptyagi
 ms.reviewer: nicholepet
-ms.date: 2025-05-07T00:00:00.0000000Z
+ms.date: 2025-05-07T00:00:00Z
 ms.topic: how-to
-ms.custom:
-- ge-structured-content-pilot
-locale: en-us
+ms.custom: ge-structured-content-pilot
 document_id: 065f3268-d37c-3282-9d4a-2e7dfa0dd0b0
 document_version_independent_id: 4076d45d-44fa-84f0-aa9c-04e4a5c4dfb7
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/fundamentals/how-to-rename-azure-ad.yml
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: HowTo
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: fundamentals/how-to-rename-azure-ad
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/fundamentals/how-to-rename-azure-ad.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 5993fff2-bfd8-069c-5384-512f3d13c023
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/fundamentals/how-to-rename-azure-ad.yml
 ---
 
-# How to rename Azure Active Directory (Azure AD) - Microsoft Entra | Microsoft Learn
+# How to rename Azure Active Directory (Azure AD) - Microsoft Entra
 
 Azure Active Directory (Azure AD) has been renamed to Microsoft Entra ID to better communicate the multicloud, multiplatform functionality of the product and unify the naming of the Microsoft Entra product family.
 

@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Secure Enterprise Browser Overview (Preview) - Global Secure Access | Microsoft Learn
+description: Learn how secure enterprise browser combines Microsoft Edge and Global Secure Access for private web apps and protected internet and Microsoft 365 browsing.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/concept-secure-enterprise-browser
+platformId: 3999f5d8-8099-212d-9dfa-a356c7b16179
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: alexpav
 ms.service: global-secure-access
-manager: dougeby
-description: Learn how secure enterprise browser combines Microsoft Edge and Global Secure Access for private web apps and protected internet and Microsoft 365 browsing.
+manager: alexpav
 ms.topic: concept-article
-ms.date: 2026-11-13T00:00:00.0000000Z
+ms.date: 2026-11-13T00:00:00Z
 ms.custom: msecd-doc-authoring-1026
 ai-usage: ai-generated
-locale: en-us
 document_id: a90b7a78-8b60-c8b2-a438-6bae4062e890
 document_version_independent_id: a90b7a78-8b60-c8b2-a438-6bae4062e890
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/concept-secure-enterprise-browser.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/concept-secure-enterprise-browser
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/concept-secure-enterprise-browser.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5287f575-02f0-405f-92b7-800456526b0c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/06e86142-34c2-4b94-ab9c-9477c21f7152
-platformId: 3999f5d8-8099-212d-9dfa-a356c7b16179
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/concept-secure-enterprise-browser.md
 ---
 
-# Secure Enterprise Browser Overview (Preview) - Global Secure Access | Microsoft Learn
+# Secure Enterprise Browser Overview (Preview) - Global Secure Access
 
 Secure enterprise browser integrates Microsoft Edge with Global Secure Access (GSA) for browser-based access to private web applications. It also protects internet and Microsoft 365 traffic without installing the Global Secure Access client. Microsoft Entra Conditional Access steers users to sign in to Microsoft Edge using their work account. Edge Management Service (EMS) delivers the GSA policy to Edge. Edge uses the traffic forwarding policy calculated from your Global Secure Access traffic forwarding profiles.
 

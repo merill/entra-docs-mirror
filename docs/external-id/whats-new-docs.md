@@ -1,42 +1,37 @@
 ---
-layout: Conceptual
 title: What's new in Microsoft Entra External ID - Microsoft Entra External ID | Microsoft Learn
+description: New and updated documentation for the Microsoft Entra External ID.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/external-id/whats-new-docs
+platformId: 7c19af37-4e12-16dc-e437-660a4be6bec3
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://aka.ms/microsoftentraexternalid
-author: csmulligan
-ms.author: cmulligan
 ms.service: entra-external-id
 ms.subservice: external
-manager: dougeby
-description: New and updated documentation for the Microsoft Entra External ID.
-ms.date: 2026-02-03T00:00:00.0000000Z
+manager: adamstoffel
+ms.date: 2026-02-03T00:00:00Z
 ms.topic: whats-new
-locale: en-us
 document_id: 762adcb0-9184-637b-28b2-47b27402f95a
 document_version_independent_id: 60661a0b-e898-71a4-b994-f16b01520ae9
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/external-id/whats-new-docs.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: external-id/whats-new-docs
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/external-id/whats-new-docs.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c77bc83e-f0b0-4b63-836e-6630e606bf7c
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b98eda1f-6af8-444f-bbfb-7f2366948cbc
-platformId: 7c19af37-4e12-16dc-e437-660a4be6bec3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/external-id/whats-new-docs.md
 ---
 
-# What's new in Microsoft Entra External ID - Microsoft Entra External ID | Microsoft Learn
+# What's new in Microsoft Entra External ID - Microsoft Entra External ID
 
 Welcome to what's new in documentation for Microsoft Entra External ID. This article lists new docs that were added and docs that were significantly updated in the last three months. To learn what's new with the Microsoft Entra ID service, see [What's new in Microsoft Entra ID](../fundamentals/whats-new).
 

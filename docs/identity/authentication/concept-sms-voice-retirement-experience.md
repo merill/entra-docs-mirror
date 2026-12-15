@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: What happens when Microsoft-provided SMS and voice retire - Microsoft Entra ID | Microsoft Learn
+description: Understand the SMS and voice retirement experience for users and administrators, including sign-in, password reset, NPS, and apps that don't support passkeys.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/authentication/concept-sms-voice-retirement-experience
+platformId: 84faece4-db9b-f6c6-10bb-1edb2e79cd99
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tilarso
+ms.author: tilarso
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: Justinha
-ms.author: justinha
 ms.service: entra-id
 ms.subservice: authentication
-manager: dougeby
-description: Understand the SMS and voice retirement experience for users and administrators, including sign-in, password reset, NPS, and apps that don't support passkeys.
+manager: tilarso
 ms.topic: concept-article
 ms.custom: msecd-doc-authoring-1026
-ms.date: 2026-12-03T00:00:00.0000000Z
+ms.date: 2026-12-03T00:00:00Z
 ai-usage: ai-generated
-locale: en-us
 document_id: 62c121ab-f705-2e8c-b126-1ed7068ea968
 document_version_independent_id: 62c121ab-f705-2e8c-b126-1ed7068ea968
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/authentication/concept-sms-voice-retirement-experience.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/authentication/concept-sms-voice-retirement-experience
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/authentication/concept-sms-voice-retirement-experience.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5686b492-7c45-4088-8291-ecc0458747d3
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/838f4f15-80c1-4d49-b873-501fe4ed2d28
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: 84faece4-db9b-f6c6-10bb-1edb2e79cd99
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/authentication/concept-sms-voice-retirement-experience.md
 ---
 
-# What happens when Microsoft-provided SMS and voice retire - Microsoft Entra ID | Microsoft Learn
+# What happens when Microsoft-provided SMS and voice retire - Microsoft Entra ID
 
 Microsoft-provided SMS and voice authentication retirement starts rolling out on **February 1, 2027**. What a user sees depends on their registered methods, the app they use, and whether your organization has migrated them to a telephony provider.
 

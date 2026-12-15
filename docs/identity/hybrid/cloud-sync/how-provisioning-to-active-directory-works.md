@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Microsoft Entra provisioning behavior (Preview) - Microsoft Entra ID | Microsoft Learn
+description: Learn how Microsoft Entra Cloud Sync matches, creates, updates, disables, and deletes users, groups, and memberships in Active Directory.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/how-provisioning-to-active-directory-works
+platformId: c8944cfb-b6bc-ac3f-31b7-8f544785affa
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: dhanyahk
+ms.author: dhanyahk
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: dhanyahk
-ms.author: dhanyahk
 ms.service: entra-id
-manager: mwongerapk
+manager: damaiya
 ms.reviewer: marshmacy
 ms.subservice: hybrid-cloud-sync
 ms.topic: concept-article
-ms.date: 2026-08-19T00:00:00.0000000Z
-description: Learn how Microsoft Entra Cloud Sync matches, creates, updates, disables, and deletes users, groups, and memberships in Active Directory.
+ms.date: 2026-08-19T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1023
-locale: en-us
 document_id: c2c84ba5-cf56-c081-6369-fbb8a51a56e0
 document_version_independent_id: c2c84ba5-cf56-c081-6369-fbb8a51a56e0
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/hybrid/cloud-sync/how-provisioning-to-active-directory-works.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/hybrid/cloud-sync/how-provisioning-to-active-directory-works
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/hybrid/cloud-sync/how-provisioning-to-active-directory-works.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: c8944cfb-b6bc-ac3f-31b7-8f544785affa
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/hybrid/cloud-sync/how-provisioning-to-active-directory-works.md
 ---
 
-# Microsoft Entra provisioning behavior (Preview) - Microsoft Entra ID | Microsoft Learn
+# Microsoft Entra provisioning behavior (Preview) - Microsoft Entra ID
 
 This article explains how the Microsoft Entra Cloud Sync provisioning engine processes objects when it provisions **users, groups, and memberships** from Microsoft Entra ID to on-premises Active Directory Domain Services (AD DS). Understanding this behavior helps you plan a deployment, predict what happens on create, update, or delete, and troubleshoot unexpected results.
 

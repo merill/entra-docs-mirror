@@ -1,47 +1,39 @@
 ---
-layout: Conceptual
 title: Configure Verified ID settings for an access package in entitlement management - Microsoft Entra ID Governance | Microsoft Learn
+description: Learn how to configure verified ID settings for an access package in entitlement management.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-verified-id-settings
+platformId: 2e6c041a-a91e-24f4-8be6-efa89b41a193
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: HANKI
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: Learn how to configure verified ID settings for an access package in entitlement management.
-editor: HANKI
+manager: alfilipi
 ms.subservice: entitlement-management
 ms.topic: how-to
-ms.date: 2024-10-17T00:00:00.0000000Z
+ms.date: 2024-10-17T00:00:00Z
 ms.reviewer: hanki
 ms.custom: sfi-ga-nochange
-locale: en-us
 document_id: ad50dbdc-6e8c-1160-c4b3-8314bcc1e887
 document_version_independent_id: 50f770d4-f204-6a8f-fca7-8de4d694400b
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/entitlement-management-verified-id-settings.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/entitlement-management-verified-id-settings
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/entitlement-management-verified-id-settings.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/19011fa1-e010-495a-a1ea-74b88af5b9b1
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3dc5b4eb-8015-403d-9d1b-ae51b20067fe
-platformId: 2e6c041a-a91e-24f4-8be6-efa89b41a193
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/entitlement-management-verified-id-settings.md
 ---
 
-# Configure Verified ID settings for an access package in entitlement management - Microsoft Entra ID Governance | Microsoft Learn
+# Configure Verified ID settings for an access package in entitlement management - Microsoft Entra ID Governance
 
 When setting up an access package policy, admins can specify whether it’s for users in the directory, connected organizations, or any external user. Entitlement Management determines if the person requesting the access package is within the scope of the policy.
 

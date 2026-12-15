@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Use a group to manage access to SaaS apps - Microsoft Entra ID | Microsoft Learn
+description: Learn how to use groups in Microsoft Entra ID to assign access to SaaS applications that are integrated with Microsoft Entra ID.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/users/groups-saasapps
+platformId: 23abfc9e-2539-b83e-5ed3-8ff2f727a2d6
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: myra-ramdenbourg
+ms.author: mramdenbourg
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: kenwith
-ms.author: kenwith
 ms.service: entra-id
 ms.subservice: users
-manager: dougeby
-description: Learn how to use groups in Microsoft Entra ID to assign access to SaaS applications that are integrated with Microsoft Entra ID.
+manager: mramdenbourg
 ms.topic: how-to
-ms.date: 2024-12-13T00:00:00.0000000Z
+ms.date: 2024-12-13T00:00:00Z
 ms.reviewer: yukarppa
 ms.custom: it-pro, sfi-image-nochange
-locale: en-us
 document_id: acb4037a-0ffe-8b87-6645-d773551bb34d
 document_version_independent_id: 6b6e3230-af26-21e0-b3ba-a78bc5119673
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/users/groups-saasapps.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/users/groups-saasapps
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/users/groups-saasapps.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c0439c36-80e3-415f-8e4c-6951e3f1b136
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/2812d699-d85f-4a7f-839d-44e218b35d24
-platformId: 23abfc9e-2539-b83e-5ed3-8ff2f727a2d6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/users/groups-saasapps.md
 ---
 
-# Use a group to manage access to SaaS apps - Microsoft Entra ID | Microsoft Learn
+# Use a group to manage access to SaaS apps - Microsoft Entra ID
 
 ## Overview
 

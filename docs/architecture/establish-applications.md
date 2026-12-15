@@ -1,42 +1,37 @@
 ---
-layout: Conceptual
 title: Establish applications in the Microsoft Entra ID ecosystem - Microsoft Entra | Microsoft Learn
+description: Use Microsoft Entra ID to help establish identity for applications to request tokens and for APIs to access resources.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/architecture/establish-applications
+platformId: 6e9e1faf-bac6-6f30-8304-0a2ec3fe30b0
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: janicericketts
-ms.author: jricketts
 ms.service: entra
-manager: martinco
-description: Use Microsoft Entra ID to help establish identity for applications to request tokens and for APIs to access resources.
+manager: adamstoffel
 customer-intent: As an independent software developer, I want to learn how to use Microsoft Entra ID to establish identity so my apps request tokens and my APIs access resources.
 ms.topic: concept-article
-ms.date: 2024-03-14T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-03-14T00:00:00Z
 document_id: 756308fc-0dbd-88ba-5393-d86d9f59c5c1
 document_version_independent_id: 756308fc-0dbd-88ba-5393-d86d9f59c5c1
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/architecture/establish-applications.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: architecture/establish-applications
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/architecture/establish-applications.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 6e9e1faf-bac6-6f30-8304-0a2ec3fe30b0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/architecture/establish-applications.md
 ---
 
-# Establish applications in the Microsoft Entra ID ecosystem - Microsoft Entra | Microsoft Learn
+# Establish applications in the Microsoft Entra ID ecosystem - Microsoft Entra
 
 When building applications on Microsoft Entra ID, you first establish an identity for an application. An app needs an identity in Microsoft Entra ID to request tokens. An Application Programming Interface (API) needs an identity in Microsoft Entra ID to have tokens issued for apps to access resources.
 

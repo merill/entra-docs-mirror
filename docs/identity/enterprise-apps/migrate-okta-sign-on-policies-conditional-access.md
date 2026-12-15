@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Tutorial to migrate Okta sign-on policies to Microsoft Entra Conditional Access - Microsoft Entra ID | Microsoft Learn
+description: Learn how to migrate Okta sign-on policies to Microsoft Entra Conditional Access.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/migrate-okta-sign-on-policies-conditional-access
+platformId: 8f526f28-4cc5-454b-a5d6-92cd2dbe8a25
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: aricrowe57
+ms.author: arcrowe
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: omondiatieno
-ms.author: jomondi
 ms.service: entra-id
 ms.subservice: enterprise-apps
-manager: martinco
-description: Learn how to migrate Okta sign-on policies to Microsoft Entra Conditional Access.
+manager: arcrowe
 ms.topic: tutorial
-ms.date: 2023-01-13T00:00:00.0000000Z
+ms.date: 2023-01-13T00:00:00Z
 ms.reviewer: gasinh
 ms.custom: not-enterprise-apps, sfi-image-nochange
-locale: en-us
 document_id: 5967ed62-56cb-8fa4-7c1c-cfe655d91a23
 document_version_independent_id: a49e257a-8596-3f73-78b3-04289e96d728
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/enterprise-apps/migrate-okta-sign-on-policies-conditional-access.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/enterprise-apps/migrate-okta-sign-on-policies-conditional-access
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/enterprise-apps/migrate-okta-sign-on-policies-conditional-access.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 8f526f28-4cc5-454b-a5d6-92cd2dbe8a25
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/enterprise-apps/migrate-okta-sign-on-policies-conditional-access.md
 ---
 
-# Tutorial to migrate Okta sign-on policies to Microsoft Entra Conditional Access - Microsoft Entra ID | Microsoft Learn
+# Tutorial to migrate Okta sign-on policies to Microsoft Entra Conditional Access - Microsoft Entra ID
 
 In this tutorial, learn to migrate an organization from global or application-level sign-on policies in Okta Conditional Access in Microsoft Entra ID. Conditional Access policies secure user access in Microsoft Entra ID and connected applications.
 

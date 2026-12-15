@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: Global Secure Access and Microsoft Defender for Cloud Apps coexistence - Global Secure Access | Microsoft Learn
+description: Learn how to configure Microsoft Entra Internet Access and Microsoft Defender for Cloud Apps side by side without proxying traffic twice.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/reference-microsoft-defender-cloud-apps-coexistence
+platformId: 05723d72-eb04-e865-61bb-bf50915c2705
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: kerenSemel
+ms.author: kerensemel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kerenSemel
-ms.author: kerensemel
 ms.service: global-secure-access
-manager: dougeby
-description: Learn how to configure Microsoft Entra Internet Access and Microsoft Defender for Cloud Apps side by side without proxying traffic twice.
+manager: alexpav
 ms.topic: reference
-ms.date: 2026-07-31T00:00:00.0000000Z
+ms.date: 2026-07-31T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: cd48167e-3c68-92d8-ccd0-52de28385a64
 document_version_independent_id: cd48167e-3c68-92d8-ccd0-52de28385a64
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/reference-microsoft-defender-cloud-apps-coexistence.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/reference-microsoft-defender-cloud-apps-coexistence
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/reference-microsoft-defender-cloud-apps-coexistence.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1e69816a-aaaa-474e-a36f-3ec7790fadc3
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/05a837ba-792f-460a-9e68-3842c0ffd1c0
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ae012320-d2b3-47d8-abdc-898a64d069a9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6640a16a-1cc5-458f-8945-86702f70af60
-platformId: 05723d72-eb04-e865-61bb-bf50915c2705
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/reference-microsoft-defender-cloud-apps-coexistence.md
 ---
 
-# Global Secure Access and Microsoft Defender for Cloud Apps coexistence - Global Secure Access | Microsoft Learn
+# Global Secure Access and Microsoft Defender for Cloud Apps coexistence - Global Secure Access
 
 Microsoft provides both a cloud access security broker in Microsoft Defender for Cloud Apps and a secure web gateway in Microsoft Entra Internet Access. Because both technologies can proxy internet-bound traffic, use this article to configure them side by side and avoid proxying traffic more than once.
 

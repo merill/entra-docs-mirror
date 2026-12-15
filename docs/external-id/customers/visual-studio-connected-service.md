@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Get Started with the Microsoft identity platform Visual Studio's Connected Services - Microsoft Entra External ID | Microsoft Learn
+description: Learn how to use Visual Studio Connected Services to integrate Microsoft Entra ID into your applications right from your development environment.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/external-id/customers/visual-studio-connected-service
+platformId: 6657a037-dd0e-b09c-18da-913f9e4fb6ee
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://aka.ms/microsoftentraexternalid
-author: csmulligan
-ms.author: cmulligan
 ms.service: entra-external-id
 ms.subservice: external
-manager: dougeby
-description: Learn how to use Visual Studio Connected Services to integrate Microsoft Entra ID into your applications right from your development environment.
+manager: adamstoffel
 ms.topic: quickstart
-ms.date: 2024-12-23T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-12-23T00:00:00Z
 document_id: 86cfd3c9-9209-f8b9-07b6-0f0dbc284afb
 document_version_independent_id: 86cfd3c9-9209-f8b9-07b6-0f0dbc284afb
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/external-id/customers/visual-studio-connected-service.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: external-id/customers/visual-studio-connected-service
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/external-id/customers/visual-studio-connected-service.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/4628cbd9-6f47-4ae1-b371-d34636609eaf
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/43ab1a66-ffe1-45dd-a4cb-6580218ef802
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/be21deb8-8c64-44b0-b71f-2dc56ca7364f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bbc4fbf6-70c4-4d12-b47f-9360080c4977
-platformId: 6657a037-dd0e-b09c-18da-913f9e4fb6ee
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/external-id/customers/visual-studio-connected-service.md
 ---
 
-# Get Started with the Microsoft identity platform Visual Studio's Connected Services - Microsoft Entra External ID | Microsoft Learn
+# Get Started with the Microsoft identity platform Visual Studio's Connected Services - Microsoft Entra External ID
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to workforce tenants.](../media/common/applies-to-yes.png) Workforce tenants ![Green circle with a white check mark symbol that indicates the following content applies to external tenants.](../media/common/applies-to-yes.png) External tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

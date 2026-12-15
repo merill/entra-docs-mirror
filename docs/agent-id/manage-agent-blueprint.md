@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Manage agent identity blueprints in the Microsoft Entra admin center - Microsoft Entra Agent ID | Microsoft Learn
+description: Learn how to manage agent identity blueprints in the Microsoft Entra admin center, including viewing permissions, managing credentials, and configuring owners and sponsors.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/agent-id/manage-agent-blueprint
+platformId: d96e2771-fba7-fffc-2f15-750be41f2938
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: Dickson-Mwendia
-ms.author: dmwendia
 ms.service: entra-id
 ms.subservice: agent-id
-manager: pmwongera
-description: Learn how to manage agent identity blueprints in the Microsoft Entra admin center, including viewing permissions, managing credentials, and configuring owners and sponsors.
-ms.date: 2026-04-27T00:00:00.0000000Z
+manager: rogulati
+ms.date: 2026-04-27T00:00:00Z
 ms.topic: how-to
 ms.reviewer: alamaral
-locale: en-us
 document_id: 429adc79-5a59-d730-4372-f3b897478ebc
 document_version_independent_id: 429adc79-5a59-d730-4372-f3b897478ebc
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/agent-id/manage-agent-blueprint.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: agent-id/manage-agent-blueprint
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/agent-id/manage-agent-blueprint.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-platformId: d96e2771-fba7-fffc-2f15-750be41f2938
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/agent-id/manage-agent-blueprint.md
 ---
 
-# Manage agent identity blueprints in the Microsoft Entra admin center - Microsoft Entra Agent ID | Microsoft Learn
+# Manage agent identity blueprints in the Microsoft Entra admin center - Microsoft Entra Agent ID
 
 The Microsoft Entra admin center allows you to view all agent identity blueprint principals in your tenant. You can search, filter, sort, and manage blueprint principals including their credentials, permissions, and owners.
 

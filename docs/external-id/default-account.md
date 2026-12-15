@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Use Microsoft Entra Accounts - Microsoft Entra External ID | Microsoft Learn
+description: Enable your external business partners and guest users to use their Microsoft Entra work or school accounts to sign in to your apps for B2B collaboration.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/external-id/default-account
+platformId: a0d57147-7a79-8607-b392-eb6c848e08b3
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://aka.ms/microsoftentraexternalid
-author: csmulligan
-ms.author: cmulligan
 ms.service: entra-external-id
 ms.subservice: external
-manager: dougeby
-description: Enable your external business partners and guest users to use their Microsoft Entra work or school accounts to sign in to your apps for B2B collaboration.
+manager: adamstoffel
 ms.topic: how-to
-ms.date: 2026-03-27T00:00:00.0000000Z
+ms.date: 2026-03-27T00:00:00Z
 ai-usage: ai-assisted
 ms.collection: M365-identity-device-management
 ms.custom: seo-july-2024
-locale: en-us
 document_id: 31c67f50-f66f-eb1e-80d8-a5c2d6fac18a
 document_version_independent_id: 7ca3c676-d4f2-74d5-fb6d-008e6904ba16
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/external-id/default-account.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: external-id/default-account
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/external-id/default-account.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: a0d57147-7a79-8607-b392-eb6c848e08b3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/external-id/default-account.md
 ---
 
-# Use Microsoft Entra Accounts - Microsoft Entra External ID | Microsoft Learn
+# Use Microsoft Entra Accounts - Microsoft Entra External ID
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to workforce tenants.](media/common/applies-to-yes.png) Workforce tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

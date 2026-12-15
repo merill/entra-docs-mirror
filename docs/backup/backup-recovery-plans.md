@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Microsoft Entra Backup and Recovery plans - Microsoft Entra | Microsoft Learn
+description: Compare Microsoft Entra Backup and Recovery Standard and Premium plans, including retention, billing, and performance.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/backup/backup-recovery-plans
+platformId: 502497d2-6f41-dd89-3b2a-172423855c71
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tazkiaafra
+ms.author: tazkiaafra
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: tazkiaafra
-ms.author: tazkiaafra
 ms.service: entra-id
-manager: dougeby
-description: Compare Microsoft Entra Backup and Recovery Standard and Premium plans, including retention, billing, and performance.
-ms.date: 2026-10-19T00:00:00.0000000Z
+manager: tazkiaafra
+ms.date: 2026-10-19T00:00:00Z
 ms.topic: concept-article
 ms.custom: msecd-doc-authoring-1026
 ai-usage: ai-generated
-locale: en-us
 document_id: cb7530c6-ad7b-c22f-0f4c-7f9444f2e2b7
 document_version_independent_id: cb7530c6-ad7b-c22f-0f4c-7f9444f2e2b7
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/backup/backup-recovery-plans.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: backup/backup-recovery-plans
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/backup/backup-recovery-plans.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aebdc4a3-c54b-4eea-94e3-663d5e166f57
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1baec8e6-ab38-4b56-bb59-f6282d94f311
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 502497d2-6f41-dd89-3b2a-172423855c71
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/backup/backup-recovery-plans.md
 ---
 
-# Microsoft Entra Backup and Recovery plans - Microsoft Entra | Microsoft Learn
+# Microsoft Entra Backup and Recovery plans - Microsoft Entra
 
 Microsoft Entra Backup and Recovery has Standard and Premium plans for daily backups of supported directory objects. Both plans support the same backup, difference-report, and recovery capabilities. They differ in retention, initial difference-report and recovery performance, licensing, and billing.
 

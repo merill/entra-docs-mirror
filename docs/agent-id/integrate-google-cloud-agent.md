@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Use a Google Cloud workload identity with Microsoft Entra Agent ID - Microsoft Entra Agent ID | Microsoft Learn
+description: Use a Google token to get an Agent ID token and call a protected API.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/agent-id/integrate-google-cloud-agent
+platformId: 80ff8d9c-7a22-ee37-1062-8bc68dea2e7c
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: Dickson-Mwendia
-ms.author: dmwendia
 ms.service: entra-id
 ms.subservice: agent-id
-manager: pmwongera
-description: Use a Google token to get an Agent ID token and call a protected API.
+manager: rogulati
 ms.topic: how-to
-ms.date: 2026-11-05T00:00:00.0000000Z
+ms.date: 2026-11-05T00:00:00Z
 ms.reviewer: dastrock
 ai-usage: ai-assisted
-locale: en-us
 document_id: b2e74e86-b01b-3be4-1c76-72b425933a20
 document_version_independent_id: b2e74e86-b01b-3be4-1c76-72b425933a20
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/agent-id/integrate-google-cloud-agent.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: agent-id/integrate-google-cloud-agent
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/agent-id/integrate-google-cloud-agent.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 80ff8d9c-7a22-ee37-1062-8bc68dea2e7c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/agent-id/integrate-google-cloud-agent.md
 ---
 
-# Use a Google Cloud workload identity with Microsoft Entra Agent ID - Microsoft Entra Agent ID | Microsoft Learn
+# Use a Google Cloud workload identity with Microsoft Entra Agent ID - Microsoft Entra Agent ID
 
 Use workload identity federation when an agent hosted on Google Cloud calls a Microsoft Entra-protected resource as itself. Google issues a short-lived OpenID Connect ID token for the workload's service account. Microsoft Entra ID trusts that token as a federated credential for the agent identity blueprint.
 

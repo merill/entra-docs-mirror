@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Managed identities for Azure resources frequently asked questions - Managed identities for Azure resources | Microsoft Learn
+description: Frequently asked questions about managed identities
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/managed-identities-azure-resources/managed-identities-faq
+platformId: 86f4e18c-1cf8-0010-d352-b9a89cf71bc3
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: linkhp
+ms.author: lipar
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: kengaderdus
-ms.author: kengaderdus
 ms.service: entra-id
 ms.subservice: managed-identities
-manager: dougeby
-description: Frequently asked questions about managed identities
+manager: lipar
 ms.topic: faq
-ms.date: 2025-02-27T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-02-27T00:00:00Z
 document_id: e6aa599e-644c-0aa6-689f-6679719f9d04
 document_version_independent_id: 74c03e83-e397-ec6a-fa78-5080bac9aa16
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/managed-identities-azure-resources/managed-identities-faq.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 interactive_type: azurecli
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/managed-identities-azure-resources/managed-identities-faq
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/managed-identities-azure-resources/managed-identities-faq.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 86f4e18c-1cf8-0010-d352-b9a89cf71bc3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/managed-identities-azure-resources/managed-identities-faq.md
 ---
 
-# Managed identities for Azure resources frequently asked questions - Managed identities for Azure resources | Microsoft Learn
+# Managed identities for Azure resources frequently asked questions - Managed identities for Azure resources
 
 ## Administration
 

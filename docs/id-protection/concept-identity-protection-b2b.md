@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: Microsoft Entra ID Protection for B2B Users - Microsoft Entra ID Protection | Microsoft Learn
+description: Learn how to use Microsoft Entra ID Protection for B2B users to secure your organization. Discover benefits and steps to unblock accounts.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-protection/concept-identity-protection-b2b
+platformId: 48b56437-e482-4252-e36c-30b283387b49
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tilarso
+ms.author: tilarso
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: shlipsey3
-ms.author: sarahlipsey
 ms.service: entra-id-protection
-manager: dougeby
-description: Learn how to use Microsoft Entra ID Protection for B2B users to secure your organization. Discover benefits and steps to unblock accounts.
+manager: tilarso
 ms.topic: concept-article
-ms.date: 2025-08-06T00:00:00.0000000Z
+ms.date: 2025-08-06T00:00:00Z
 ms.reviewer: chuqiaoshi
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 6e0625bb-7367-0bb3-7380-55ac91bde11f
 document_version_independent_id: efa6711d-73b0-c30f-2e13-97f29beebedb
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-protection/concept-identity-protection-b2b.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-protection/concept-identity-protection-b2b
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-protection/concept-identity-protection-b2b.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/079cf7bf-da09-4bd3-ab74-bd5a5da031d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b606cead-f1a2-4925-9a71-5fbd7a0d9b81
-platformId: 48b56437-e482-4252-e36c-30b283387b49
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-protection/concept-identity-protection-b2b.md
 ---
 
-# Microsoft Entra ID Protection for B2B Users - Microsoft Entra ID Protection | Microsoft Learn
+# Microsoft Entra ID Protection for B2B Users - Microsoft Entra ID Protection
 
 You can use your organizational credentials to sign in to another organization as a guest. This process is referred to [business-to-business or B2B collaboration](../external-id/what-is-b2b). Organizations can configure Conditional Access policies to block users from signing in if their credentials are considered [at risk](concept-identity-protection-risks). Microsoft Entra ID Protection detects compromised credentials for Microsoft Entra users, including B2B users. If your credential is detected as compromised, it means that someone else might have your password and is using it illegitimately. To prevent further risk to your account, it's important to securely reset your password so that the bad actor can no longer use your compromised password.
 

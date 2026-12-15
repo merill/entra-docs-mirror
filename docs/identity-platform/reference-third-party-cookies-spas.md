@@ -1,43 +1,37 @@
 ---
-layout: Conceptual
 title: How to handle third-party cookie blocking in browsers - Microsoft identity platform | Microsoft Learn
+description: Single-page app (SPA) authentication when third-party cookies are no longer allowed.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/reference-third-party-cookies-spas
+platformId: 51aa3237-4752-ac2f-e814-252b49423193
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Single-page app (SPA) authentication when third-party cookies are no longer allowed.
-manager: pmwongera
-ms.date: 2022-03-14T00:00:00.0000000Z
-ms.reviewer: ludwignick; emilylauber
+manager: adamstoffel
+ms.date: 2022-03-14T00:00:00Z
 ms.topic: concept-article
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 49b0881c-ab0f-8468-fc08-87beeacb0a20
 document_version_independent_id: 5b3029e3-0d9d-9d51-eda9-cceffa8f0297
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/reference-third-party-cookies-spas.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/reference-third-party-cookies-spas
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/reference-third-party-cookies-spas.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: 51aa3237-4752-ac2f-e814-252b49423193
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/reference-third-party-cookies-spas.md
 ---
 
-# How to handle third-party cookie blocking in browsers - Microsoft identity platform | Microsoft Learn
+# How to handle third-party cookie blocking in browsers - Microsoft identity platform
 
 Many browsers block *third-party cookies*, cookies on requests to domains other than the domain shown in the browser's address bar. These cookies are also known as *cross-domain cookies*. This block breaks the implicit flow and requires new authentication patterns to successfully sign in users. In the Microsoft identity platform, we use the authorization code flow with Proof Key for Code Exchange (PKCE) and refresh tokens to keep users signed in when third-party cookies are blocked. This authorization code flow with Proof Key for Code Exchange approach is recommended over the implicit flow.
 

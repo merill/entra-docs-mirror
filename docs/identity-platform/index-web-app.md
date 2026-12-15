@@ -1,43 +1,34 @@
 ---
-layout: Landing
 title: Web application documentation - Microsoft identity platform | Microsoft Learn
+description: 'Learn how to sign in users and access web APIs in server-based web apps with our quickstarts, tutorials, and in-depth how-to guides. '
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/index-web-app
-summary: >
-  Learn how to sign in users and access web APIs in server-based web apps with our quickstarts, tutorials, and in-depth how-to guides.
+platformId: 2d45037d-9b3b-05c3-da22-70934bf266dc
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: landing
+summary: Learn how to sign in users and access web APIs in server-based web apps with our quickstarts, tutorials, and in-depth how-to guides.
+schema: Landing
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-ms.date: 2025-02-11T00:00:00.0000000Z
+manager: adamstoffel
+ms.date: 2025-02-11T00:00:00Z
 ms.topic: landing-page
-locale: en-us
 document_id: 766ebcd6-4a89-2466-417d-efb88ee14f34
 document_version_independent_id: 6ffc68f9-1951-024d-2564-77ea9503fe5f
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/index-web-app.yml
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: landing
 toc_rel: toc.json
-description: 'Learn how to sign in users and access web APIs in server-based web apps with our quickstarts, tutorials, and in-depth how-to guides. '
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/index-web-app
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/index-web-app.yml
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7ebba99b-05c3-4387-8883-f7bbf6632cb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/006ab567-b18c-4cf1-9a25-c24daa46ede1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-platformId: 2d45037d-9b3b-05c3-da22-70934bf266dc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/index-web-app.yml
 ---
 
 # Web application documentation

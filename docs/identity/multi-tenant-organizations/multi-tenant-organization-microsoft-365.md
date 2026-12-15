@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Multitenant organization identity provisioning for Microsoft 365 - Microsoft Entra ID | Microsoft Learn
+description: Learn how multitenant organizations identity provisioning and Microsoft 365 work together.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/multi-tenant-organizations/multi-tenant-organization-microsoft-365
+platformId: 0cfbc0a4-d93b-1402-ae5b-c38816d41ca2
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: akhil-potturi
+ms.author: potturiakhil
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: kenwith
-ms.author: kenwith
 ms.reviewer: hafowler
 ms.service: entra-id
 ms.subservice: multitenant-organizations
-manager: dougeby
-description: Learn how multitenant organizations identity provisioning and Microsoft 365 work together.
+manager: potturiakhil
 ms.topic: concept-article
-ms.date: 2026-03-18T00:00:00.0000000Z
+ms.date: 2026-03-18T00:00:00Z
 ms.custom: it-pro
 ai-usage: ai-assisted
-locale: en-us
 document_id: 87777d79-2d1d-9045-67b9-2a9ee1bd5a50
 document_version_independent_id: c50ef6c6-2704-fbd8-9ac2-c3ac0b6f26bd
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/multi-tenant-organizations/multi-tenant-organization-microsoft-365.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/multi-tenant-organizations/multi-tenant-organization-microsoft-365
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/multi-tenant-organizations/multi-tenant-organization-microsoft-365.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-platformId: 0cfbc0a4-d93b-1402-ae5b-c38816d41ca2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/multi-tenant-organizations/multi-tenant-organization-microsoft-365.md
 ---
 
-# Multitenant organization identity provisioning for Microsoft 365 - Microsoft Entra ID | Microsoft Learn
+# Multitenant organization identity provisioning for Microsoft 365 - Microsoft Entra ID
 
 ## Overview
 

@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: View audit report for Azure resource roles in Privileged Identity Management (PIM) - Microsoft Entra ID Governance | Microsoft Learn
+description: View activity and audit history for Azure resource roles in Privileged Identity Management (PIM).
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/azure-pim-resource-rbac
+platformId: 159cca87-da89-1b4f-b977-22810c82654f
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tamimsangrar
+ms.author: tamimsangrar
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: tamimsangrar
 ms.service: entra-id-governance
 ms.subservice: privileged-identity-management
-manager: dougeby
-description: View activity and audit history for Azure resource roles in Privileged Identity Management (PIM).
+manager: tamimsangrar
 ms.topic: how-to
-ms.date: 2026-11-25T00:00:00.0000000Z
+ms.date: 2026-11-25T00:00:00Z
 ms.reviewer: ilyal
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1018
 ai-usage: ai-assisted
-locale: en-us
 document_id: b9dcb3c8-7a2a-098a-41bb-937483596a92
 document_version_independent_id: 577311fd-9d22-0270-d39e-0047ca63fb11
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/privileged-identity-management/azure-pim-resource-rbac.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/privileged-identity-management/azure-pim-resource-rbac
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/privileged-identity-management/azure-pim-resource-rbac.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7c01134-b8f3-438c-822d-13471e513908
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/82fff6b2-939d-4e9a-8f9c-d1c41a59749b
-platformId: 159cca87-da89-1b4f-b977-22810c82654f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/privileged-identity-management/azure-pim-resource-rbac.md
 ---
 
-# View audit report for Azure resource roles in Privileged Identity Management (PIM) - Microsoft Entra ID Governance | Microsoft Learn
+# View audit report for Azure resource roles in Privileged Identity Management (PIM) - Microsoft Entra ID Governance
 
 ## Overview
 

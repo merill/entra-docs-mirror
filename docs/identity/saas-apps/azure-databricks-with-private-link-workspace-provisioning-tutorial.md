@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Configure Microsoft Entra on-premises app provisioning to Azure Databricks with Private Link Workspace - Microsoft Entra ID | Microsoft Learn
+description: This article describes how to use the Microsoft Entra provisioning service to provision users into Azure Databricks with Private Link Workspace.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/saas-apps/azure-databricks-with-private-link-workspace-provisioning-tutorial
+platformId: 41b9e009-d46c-7d1e-1079-cfda5877c803
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: jeevansd
-ms.author: jeedes
 ms.reviewer: jomondi
 ms.service: entra-id
 ms.subservice: app-provisioning
-manager: pmwongera
-description: This article describes how to use the Microsoft Entra provisioning service to provision users into Azure Databricks with Private Link Workspace.
+manager: arvinh
 ms.topic: how-to
-ms.date: 2024-12-30T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-12-30T00:00:00Z
 document_id: b4ba76d7-6737-8906-aa12-8249e2f0d319
 document_version_independent_id: 34c0ac94-289a-c897-ad40-2c0358410380
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/saas-apps/azure-databricks-with-private-link-workspace-provisioning-tutorial.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/saas-apps/azure-databricks-with-private-link-workspace-provisioning-tutorial
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/saas-apps/azure-databricks-with-private-link-workspace-provisioning-tutorial.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/545d40c6-c50c-444b-b422-1c707eeab28e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b908d601-32e8-445a-b044-a507b5d1689e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 41b9e009-d46c-7d1e-1079-cfda5877c803
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/saas-apps/azure-databricks-with-private-link-workspace-provisioning-tutorial.md
 ---
 
-# Configure Microsoft Entra on-premises app provisioning to Azure Databricks with Private Link Workspace - Microsoft Entra ID | Microsoft Learn
+# Configure Microsoft Entra on-premises app provisioning to Azure Databricks with Private Link Workspace - Microsoft Entra ID
 
 The Microsoft Entra provisioning service supports a [SCIM 2.0](https://techcommunity.microsoft.com/t5/identity-standards-blog/provisioning-with-scim-getting-started/ba-p/880010) client that can be used to automatically provision users into cloud or on-premises applications. This article outlines how you can use the Microsoft Entra provisioning service to provision users into Azure Databricks workspaces with no public access.
 

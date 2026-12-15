@@ -1,45 +1,37 @@
 ---
-layout: Conceptual
 title: Migrate identity management scenarios from SAP IDM to Microsoft Entra | Microsoft Learn
+description: Learn the detailed steps for how to bring identities from SAP SuccessFactors and other sources into Microsoft Entra ID and provision those identities with access to SAP ECC, SAP S/4HANA, and other SAP and non-SAP applications, for organizations that were previously using SAP IDM.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/scenarios/migrate-from-sap-idm
+platformId: 60b8a79f-f21f-2cdb-bde6-f722c948d8ec
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: markwahl-msft
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: Learn the detailed steps for how to bring identities from SAP SuccessFactors and other sources into Microsoft Entra ID and provision those identities with access to SAP ECC, SAP S/4HANA, and other SAP and non-SAP applications, for organizations that were previously using SAP IDM.
-editor: markwahl-msft
+manager: alfilipi
 ms.topic: how-to
-ms.date: 2024-08-25T00:00:00.0000000Z
+ms.date: 2024-08-25T00:00:00Z
 ms.reviewer: mwahl
-locale: en-us
 document_id: 1d75a80b-3004-5a20-c104-585dff8036de
 document_version_independent_id: 1d75a80b-3004-5a20-c104-585dff8036de
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/scenarios/migrate-from-sap-idm.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/scenarios/migrate-from-sap-idm
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/scenarios/migrate-from-sap-idm.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 60b8a79f-f21f-2cdb-bde6-f722c948d8ec
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/scenarios/migrate-from-sap-idm.md
 ---
 
-# Migrate identity management scenarios from SAP IDM to Microsoft Entra | Microsoft Learn
+# Migrate identity management scenarios from SAP IDM to Microsoft Entra
 
 In addition to its business applications, SAP offers a range of identity and access management technologies, including [SAP Cloud Identity Services](https://pages.community.sap.com/topics/cloud-identity-services) and [SAP Identity Management](https://pages.community.sap.com/topics/identity-management) (SAP IDM) to help their customers maintain the identities in their SAP applications. SAP IDM, which organizations deploy on-premises, historically provided identity and access management for SAP R/3 deployments. SAP will [end maintenance for SAP Identity Management](https://community.sap.com/t5/technology-blogs-by-sap/preparing-for-sap-identity-management-s-end-of-maintenance-in-2027/ba-p/13596101). For those organizations that were using SAP Identity Management, [Microsoft](https://techcommunity.microsoft.com/t5/security-compliance-and-identity/microsoft-and-sap-collaborate-to-modernize-identity-for-sap/ba-p/4056600) and [SAP](https://community.sap.com/t5/technology-blogs-by-sap/update-on-the-sap-identity-management-migration-to-microsoft-entra/ba-p/13742820) are collaborating to develop guidance for those organizations to migrate their identity management scenarios from SAP Identity Management to Microsoft Entra.
 
@@ -77,8 +69,8 @@ Partners can also help your organization with planning and deployment for Micros
 | Name | Description |
 | --- | --- |
 | [Accenture and Avanade](https://www.avanade.com/en/blogs/techs-and-specs/security/sap-to-entra-migration) | "Accenture and Avanade are global leaders in Microsoft Security and SAP Services. With our unique combination of Microsoft and SAP skills, we can help you to understand and successfully plan a migration from SAP IdM to Microsoft Entra ID. Through our delivery assets and expertise, Avanade and Accenture can help you accelerate your migration project to achieve your goals with less risk. Accenture is uniquely positioned to assist large global enterprises, complemented by Avanade’s deep experience with supporting both mid to large enterprises on their migration journey. Our extensive knowledge and experience can help you accelerate your journey to replace SAP IdM, whilst maximizing your investment in Microsoft Entra ID." |
-| [ARMIS](https://www.armisgroup.com/services/it-services/security-identity/identity) | "ARMIS, with over 20 years of digital transformation experience, offers global technology solutions and is a trusted Microsoft Partner. We specialize in Security, Data & AI, and Business Applications, delivering innovative solutions that enhance efficiency and sustainable growth using the Microsoft Entra Suite for improved security and identity governance." |
-| [Campana & Schott](https://www.campana-schott.com/de/en/expertise/strategie/cyber-security-services/identity-access-management) | "Campana & Schott is an international management and technology consultancy with more than 600 employees in Europe and the U.S. We combine more than 30 years of project management and transformation experience with in-depth expertise in Microsoft technologies, IT strategy and IT organization. As a Microsoft Solution Partner for Microsoft Cloud, we provide modern security for Microsoft 365, SaaS applications and legacy on-premises applications." |
+| [ARMIS](https://www.armisgroup.com/services-operations/it-services/security-and-identity/identity) | "ARMIS, with over 20 years of digital transformation experience, offers global technology solutions and is a trusted Microsoft Partner. We specialize in Security, Data & AI, and Business Applications, delivering innovative solutions that enhance efficiency and sustainable growth using the Microsoft Entra Suite for improved security and identity governance." |
+| [Campana & Schott](https://www.campana-schott.com/de/en/services/cyber-security/identity-access-management) | "Campana & Schott is an international management and technology consultancy with more than 600 employees in Europe and the U.S. We combine more than 30 years of project management and transformation experience with in-depth expertise in Microsoft technologies, IT strategy and IT organization. As a Microsoft Solution Partner for Microsoft Cloud, we provide modern security for Microsoft 365, SaaS applications and legacy on-premises applications." |
 | [DXC Technology](https://dxc.com/us/en/offerings/security/digital-identity#microsoft-entra) | "DXC Technology helps global companies run their mission-critical systems and operations while modernizing IT, optimizing data architectures, and ensuring security and scalability across public, private, and hybrid clouds. With 30+ years of global strategic partnership with Microsoft and SAP, DXC has rich experience in SAP IDM implementations across industries." |
 | [Edgile, a Wipro Company](https://edgile.com/information-security/microsoft-entra-id-governance/) | "Edgile, a Wipro Company, draws upon 25 years of expertise with both SAP and Microsoft 365 to seamlessly migrate identity and access management (IDM) for our valued customers. As a Microsoft Entra Launch Partner and an SAP Global Strategic Services Partner (GSSP), we stand out in the field of IAM modernization and change management. Our team of Edgile and Wipro experts take a unique approach, ensuring successful cloud identity and security transformations for our clients.” |
 | [IB Solution](https://www.ibsolution.com/en/cyber-security/identity-and-access-management/sap-identity-management/sap-idm-end-of-maintenance-2027) | "IBsolution is one of the most experienced SAP Identity Management consultancies throughout the world with a track record of more than 20 years. With a strategic approach and pre-packaged solutions, the company accompanies customers in their transition away from SAP IdM to SAP’s most recommended IdM successor Microsoft Entra ID Governance." |

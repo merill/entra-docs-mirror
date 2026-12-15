@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: SAM Account Name - Microsoft Entra ID | Microsoft Learn
+description: SAM Account Name support for Entra Domain Services
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/domain-services/security-account-name
+platformId: 189ebd9a-b1ac-c9fe-e400-025f9209bc1f
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: BenMannMicrosoft2
+ms.author: benmann
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: BenMannMicrosoft2
-ms.author: benmann
 ms.service: entra
 ms.subservice: fundamentals
-manager: dougeby
-description: SAM Account Name support for Entra Domain Services
+manager: benmann
 ms.topic: concept-article
-ms.date: 2026-08-18T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-08-18T00:00:00Z
 document_id: 583b6467-611f-b16d-b657-e65072a32cf5
 document_version_independent_id: 583b6467-611f-b16d-b657-e65072a32cf5
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/domain-services/security-account-name.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/domain-services/security-account-name
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/domain-services/security-account-name.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-platformId: 189ebd9a-b1ac-c9fe-e400-025f9209bc1f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/domain-services/security-account-name.md
 ---
 
-# SAM Account Name - Microsoft Entra ID | Microsoft Learn
+# SAM Account Name - Microsoft Entra ID
 
 Enhanced support for synchronizing the security account manager account name (sAMAccountName) with Microsoft Entra Domain Services is now in public preview.
 

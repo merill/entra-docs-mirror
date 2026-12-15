@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Grant Microsoft Graph application permissions to an agent identity - Microsoft Entra Agent ID | Microsoft Learn
+description: Grant application permissions to an agent identity with an authorization request, the admin consent endpoint, or Microsoft Graph.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/agent-id/grant-application-permissions-agent-identity
+platformId: 1e2dfd55-7bfb-5c43-9b7e-d991e18c2ba2
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: Dickson-Mwendia
-ms.author: dmwendia
 ms.service: entra-id
 ms.subservice: agent-id
-manager: pmwongera
-description: Grant application permissions to an agent identity with an authorization request, the admin consent endpoint, or Microsoft Graph.
+manager: rogulati
 ms.topic: how-to
-ms.date: 2026-11-05T00:00:00.0000000Z
+ms.date: 2026-11-05T00:00:00Z
 ai-usage: ai-assisted
 ms.reviewer: dastrock
-locale: en-us
 document_id: 4223fc2f-3fe8-61e7-7b2f-853126aea1f1
 document_version_independent_id: 4223fc2f-3fe8-61e7-7b2f-853126aea1f1
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/agent-id/grant-application-permissions-agent-identity.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: agent-id/grant-application-permissions-agent-identity
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/agent-id/grant-application-permissions-agent-identity.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 1e2dfd55-7bfb-5c43-9b7e-d991e18c2ba2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/agent-id/grant-application-permissions-agent-identity.md
 ---
 
-# Grant Microsoft Graph application permissions to an agent identity - Microsoft Entra Agent ID | Microsoft Learn
+# Grant Microsoft Graph application permissions to an agent identity - Microsoft Entra Agent ID
 
 Application permissions let an agent call Microsoft Graph as itself, without a signed-in user. All application permissions require administrator approval. Users can't consent to them.
 

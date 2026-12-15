@@ -1,47 +1,36 @@
 ---
-layout: Conceptual
 title: Customize claims using Microsoft Graph Custom Claims Policy (preview) - Microsoft identity platform | Microsoft Learn
+description: This article demonstrates how to customize claims in Microsoft Entra ID using the Custom Claims Policy.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/claims-customization-custom-claims-policy
+platformId: 5ca83fa4-a5e0-be0b-bfc5-da4b44947f85
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: This article demonstrates how to customize claims in Microsoft Entra ID using the Custom Claims Policy.
-manager: pmwongera
+manager: adamstoffel
 ms.topic: how-to
-ms.date: 2024-06-11T00:00:00.0000000Z
-ms.reviewer: 
-ms.custom: 
-locale: en-us
+ms.date: 2024-06-11T00:00:00Z
 document_id: 1e2ff6fa-f9df-7a19-24ad-9511f21d82c6
 document_version_independent_id: 1e2ff6fa-f9df-7a19-24ad-9511f21d82c6
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/claims-customization-custom-claims-policy.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/claims-customization-custom-claims-policy
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/claims-customization-custom-claims-policy.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 5ca83fa4-a5e0-be0b-bfc5-da4b44947f85
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/claims-customization-custom-claims-policy.md
 ---
 
-# Customize claims using Microsoft Graph Custom Claims Policy (preview) - Microsoft identity platform | Microsoft Learn
+# Customize claims using Microsoft Graph Custom Claims Policy (preview) - Microsoft identity platform
 
 A claim is information that an identity provider states about a user inside the token they issue for that user. Claims customization is used by tenant admins to customize the claims emitted in tokens for a specific application in their tenant. Claims customization supports configuring claims for applications using SAML, OAuth, and OpenID Connect protocols. You can use claims customization to:
 

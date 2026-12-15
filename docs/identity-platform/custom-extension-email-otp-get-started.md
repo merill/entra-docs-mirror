@@ -1,45 +1,37 @@
 ---
-layout: Conceptual
 title: Configure a custom email provider for the OnOtpSend event - Microsoft identity platform | Microsoft Learn
+description: Learn how to configure and set up a custom email provider with the OnOtpSend event.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/custom-extension-email-otp-get-started
+platformId: 3a531dc9-c99a-a0ff-cdcd-bbf728696ec7
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Learn how to configure and set up a custom email provider with the OnOtpSend event.
-manager: pmwongera
-ms.reviewer: 
-ms.date: 2025-06-25T00:00:00.0000000Z
+manager: adamstoffel
+ms.date: 2025-06-25T00:00:00Z
 ms.topic: how-to
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 030b758d-ca19-9f9f-8ff4-a1b944e4ab3e
 document_version_independent_id: 030b758d-ca19-9f9f-8ff4-a1b944e4ab3e
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/custom-extension-email-otp-get-started.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/custom-extension-email-otp-get-started
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/custom-extension-email-otp-get-started.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/54fcef21-b24a-4ef4-9c4a-a525c23ee9a3
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ab60220-e56b-41ff-a8bf-45b8d7ab716f
-platformId: 3a531dc9-c99a-a0ff-cdcd-bbf728696ec7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/custom-extension-email-otp-get-started.md
 ---
 
-# Configure a custom email provider for the OnOtpSend event - Microsoft identity platform | Microsoft Learn
+# Configure a custom email provider for the OnOtpSend event - Microsoft identity platform
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to external tenants.](../external-id/media/common/applies-to-yes.png) External tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

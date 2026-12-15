@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: Block authentication flows with Conditional Access policy - Microsoft Entra ID | Microsoft Learn
+description: Secure your organization by blocking device code flow and authentication transfer. Learn how to configure Conditional Access policies effectively.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/conditional-access/policy-block-authentication-flows
+platformId: 81e5503b-f93c-51e5-b600-8937b8e97b31
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: kenwith
-ms.author: kenwith
 ms.service: entra-id
 ms.subservice: conditional-access
-manager: dougeby
-description: Secure your organization by blocking device code flow and authentication transfer. Learn how to configure Conditional Access policies effectively.
+manager: adamstoffel
 ms.topic: how-to
-ms.date: 2026-03-24T00:00:00.0000000Z
+ms.date: 2026-03-24T00:00:00Z
 ms.reviewer: anjusingh, ludwignick
-locale: en-us
 document_id: b0710a99-ef99-1cff-c29f-6527e432a47d
 document_version_independent_id: b0710a99-ef99-1cff-c29f-6527e432a47d
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/conditional-access/policy-block-authentication-flows.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/conditional-access/policy-block-authentication-flows
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/conditional-access/policy-block-authentication-flows.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: 81e5503b-f93c-51e5-b600-8937b8e97b31
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/conditional-access/policy-block-authentication-flows.md
 ---
 
-# Block authentication flows with Conditional Access policy - Microsoft Entra ID | Microsoft Learn
+# Block authentication flows with Conditional Access policy - Microsoft Entra ID
 
 ## Overview
 

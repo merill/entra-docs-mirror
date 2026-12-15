@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: Publish your app to Microsoft Entra App Gallery - Microsoft Entra ID | Microsoft Learn
+description: Learn how to publish a validated app to Microsoft Entra App Gallery.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/publish-app-gallery
+platformId: 36bc2898-e454-3207-437b-c80f91247f52
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: HildaK-pm
+ms.author: hkinyunyu
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: HildaK-pm
-ms.author: hkinyunyu
 ms.service: entra-id
 ms.subservice: enterprise-apps
-manager: msteele
-description: Learn how to publish a validated app to Microsoft Entra App Gallery.
+manager: arcrowe
 ms.topic: tutorial
-ms.date: 2026-08-24T00:00:00.0000000Z
+ms.date: 2026-08-24T00:00:00Z
 ms.reviewer: hkinyunyu
 ms.custom: enterprise-apps-article, msecd-doc-authoring-1013
 ai-usage: ai-assisted
-locale: en-us
 document_id: e9a8c8af-44d5-4201-7abb-f1c6a9c7cd61
 document_version_independent_id: e9a8c8af-44d5-4201-7abb-f1c6a9c7cd61
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/enterprise-apps/publish-app-gallery.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/enterprise-apps/publish-app-gallery
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/enterprise-apps/publish-app-gallery.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 36bc2898-e454-3207-437b-c80f91247f52
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/enterprise-apps/publish-app-gallery.md
 ---
 
-# Publish your app to Microsoft Entra App Gallery - Microsoft Entra ID | Microsoft Learn
+# Publish your app to Microsoft Entra App Gallery - Microsoft Entra ID
 
 After validating your application's supported identity integrations, use the self-service publishing experience to submit the application for publication in the Microsoft Entra App Gallery.
 

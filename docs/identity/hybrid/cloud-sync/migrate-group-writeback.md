@@ -1,42 +1,37 @@
 ---
-layout: Conceptual
 title: Migrate Microsoft Entra Connect Sync Group Writeback v2 to Microsoft Entra Cloud Sync - Microsoft Entra ID | Microsoft Learn
+description: This article describes how to migrate groups that were initially set up for Group Writeback by using Microsoft Entra Connect Sync to Microsoft Entra Cloud Sync.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/migrate-group-writeback
+platformId: f42277fc-1aad-49c2-aa8f-42ca04aef864
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: darshanmaiya
+ms.author: damaiya
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: omondiatieno
-ms.author: jomondi
 ms.service: entra-id
-manager: pmwongera
-description: This article describes how to migrate groups that were initially set up for Group Writeback by using Microsoft Entra Connect Sync to Microsoft Entra Cloud Sync.
+manager: damaiya
 ms.topic: how-to
-ms.date: 2025-09-29T00:00:00.0000000Z
+ms.date: 2025-09-29T00:00:00Z
 ms.subservice: hybrid-cloud-sync
-locale: en-us
 document_id: 1da65039-05e7-474c-ee47-b1e62acb64b7
 document_version_independent_id: 1da65039-05e7-474c-ee47-b1e62acb64b7
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/hybrid/cloud-sync/migrate-group-writeback.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/hybrid/cloud-sync/migrate-group-writeback
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/hybrid/cloud-sync/migrate-group-writeback.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: f42277fc-1aad-49c2-aa8f-42ca04aef864
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/hybrid/cloud-sync/migrate-group-writeback.md
 ---
 
-# Migrate Microsoft Entra Connect Sync Group Writeback v2 to Microsoft Entra Cloud Sync - Microsoft Entra ID | Microsoft Learn
+# Migrate Microsoft Entra Connect Sync Group Writeback v2 to Microsoft Entra Cloud Sync - Microsoft Entra ID
 
 Important
 

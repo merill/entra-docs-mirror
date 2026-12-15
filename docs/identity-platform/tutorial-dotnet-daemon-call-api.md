@@ -1,44 +1,36 @@
 ---
-layout: Conceptual
 title: 'Tutorial: Call protected web API from your .NET daemon app - Microsoft identity platform | Microsoft Learn'
+description: Learn about how to call a protected web API from your .NET client daemon app. In this tutorial, we call Microsoft Graph API.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/tutorial-dotnet-daemon-call-api
+platformId: eeabbeac-feda-8ece-748a-5e9be37727ad
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Learn about how to call a protected web API from your .NET client daemon app. In this tutorial, we call Microsoft Graph API.
-manager: pmwongera
-ms.custom: 
+manager: adamstoffel
 ms.topic: tutorial
-ms.date: 2025-02-24T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-02-24T00:00:00Z
 document_id: 9f39fc33-0593-e1c1-2c1b-8de51c20b2f9
 document_version_independent_id: 9f39fc33-0593-e1c1-2c1b-8de51c20b2f9
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/tutorial-dotnet-daemon-call-api.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/tutorial-dotnet-daemon-call-api
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/tutorial-dotnet-daemon-call-api.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7696cda6-0510-47f6-8302-71bb5d2e28cf
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/69c76c32-967e-4c65-b89a-74cc527db725
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-platformId: eeabbeac-feda-8ece-748a-5e9be37727ad
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/tutorial-dotnet-daemon-call-api.md
 ---
 
-# Tutorial: Call protected web API from your .NET daemon app - Microsoft identity platform | Microsoft Learn
+# Tutorial: Call protected web API from your .NET daemon app - Microsoft identity platform
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to workforce tenants.](../external-id/media/common/applies-to-yes.png) Workforce tenants ![Green circle with a white check mark symbol that indicates the following content applies to external tenants.](../external-id/media/common/applies-to-yes.png) External tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: 'Tutorial: Configure URL Filtering and Custom Block Pages - Global Secure Access | Microsoft Learn'
+description: Learn how to configure URL filtering and custom block pages for fine-grained web content filtering in Global Secure Access.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/tutorial-internet-access-url-filtering
+platformId: ee31171b-f937-0e60-e486-8514387db11b
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: jayrusso
 ms.service: global-secure-access
-manager: dougeby
-description: Learn how to configure URL filtering and custom block pages for fine-grained web content filtering in Global Secure Access.
+manager: alexpav
 ms.topic: tutorial
-ms.date: 2026-03-07T00:00:00.0000000Z
+ms.date: 2026-03-07T00:00:00Z
 ms.subservice: entra-internet-access
 ms.reviewer: jebley
 ai-usage: ai-assisted
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: d9c0e312-92b8-12e0-b046-f44949d04c54
 document_version_independent_id: d9c0e312-92b8-12e0-b046-f44949d04c54
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/tutorial-internet-access-url-filtering.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/tutorial-internet-access-url-filtering
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/tutorial-internet-access-url-filtering.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3c847666-7892-494c-aa0e-0bb3d16cc2cc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e17fb6eb-4cdd-4a57-81df-0dfec430dfdd
-platformId: ee31171b-f937-0e60-e486-8514387db11b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/tutorial-internet-access-url-filtering.md
 ---
 
-# Tutorial: Configure URL Filtering and Custom Block Pages - Global Secure Access | Microsoft Learn
+# Tutorial: Configure URL Filtering and Custom Block Pages - Global Secure Access
 
 URL filtering is an advanced type of web content filtering based on a full or partial URL. Unlike filtering based on fully qualified domain names (FQDNs) which are visible in the traffic header, URL filtering requires Transport Layer Security (TLS) inspection to see the specific destination that a user is attempting to access. For example, `www.bing.com` is visible without TLS inspection but `www.bing.com/images` isn't. URL filtering provides fine-grained web content filtering and enhances the accuracy of web content filtering by category.
 

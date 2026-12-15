@@ -1,39 +1,35 @@
 ---
-layout: Conceptual
 title: 'Quickstart: Add sign-in with Microsoft to a Python web app - Microsoft identity platform | Microsoft Learn'
+description: In this quickstart, learn how a Python web app can sign in users, get an access token from the Microsoft identity platform, and call the Microsoft Graph API.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/web-app-quickstart-portal-python
+platformId: a6a82491-a378-ccd0-3685-3a7b0e805de3
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: In this quickstart, learn how a Python web app can sign in users, get an access token from the Microsoft identity platform, and call the Microsoft Graph API.
+manager: adamstoffel
 ROBOTS: NOINDEX
-manager: dougeby
-ms.custom: 
-ms.date: 2023-12-19T00:00:00.0000000Z
+ms.date: 2023-12-19T00:00:00Z
 ms.topic: quickstart
-locale: en-us
 document_id: 9123dbff-3f30-8191-8298-d15dd5f7c887
 document_version_independent_id: f19e339f-ab20-ac0a-c88c-c3bdc33f1566
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/web-app-quickstart-portal-python.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/web-app-quickstart-portal-python
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/web-app-quickstart-portal-python.md
-platformId: a6a82491-a378-ccd0-3685-3a7b0e805de3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/web-app-quickstart-portal-python.md
 ---
-
-# Quickstart: Add sign-in with Microsoft to a Python web app - Microsoft identity platform | Microsoft Learn
 
 Welcome! This probably isn't the page you were expecting. While we work on a fix, this link should take you to the right article:
 

@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: 'Quickstart: Add a guest user and send an invitation - Microsoft Entra External ID | Microsoft Learn'
+description: Use this quickstart to learn how Microsoft Entra admins can add B2B guest users in the Microsoft Entra admin center and walk through the B2B invitation workflow.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/external-id/b2b-quickstart-add-guest-users-portal
+platformId: cdb5a677-9fbe-d3d1-4660-0ab057a729b8
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://aka.ms/microsoftentraexternalid
-author: csmulligan
-ms.author: cmulligan
 ms.service: entra-external-id
 ms.subservice: external
-manager: dougeby
-description: Use this quickstart to learn how Microsoft Entra admins can add B2B guest users in the Microsoft Entra admin center and walk through the B2B invitation workflow.
-ms.date: 2026-04-24T00:00:00.0000000Z
+manager: adamstoffel
+ms.date: 2026-04-24T00:00:00Z
 ms.topic: quickstart
 ms.collection: M365-identity-device-management
 ai-usage: ai-assisted
 ms.custom: it-pro, mode-ui, sfi-image-nochange
-locale: en-us
 document_id: 9b3c7993-0036-507f-f3eb-40845fa312c8
 document_version_independent_id: 59f8fd79-2104-fed4-0b47-250a61b0138b
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/external-id/b2b-quickstart-add-guest-users-portal.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: external-id/b2b-quickstart-add-guest-users-portal
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/external-id/b2b-quickstart-add-guest-users-portal.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: cdb5a677-9fbe-d3d1-4660-0ab057a729b8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/external-id/b2b-quickstart-add-guest-users-portal.md
 ---
 
-# Quickstart: Add a guest user and send an invitation - Microsoft Entra External ID | Microsoft Learn
+# Quickstart: Add a guest user and send an invitation - Microsoft Entra External ID
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to workforce tenants.](media/common/applies-to-yes.png) Workforce tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

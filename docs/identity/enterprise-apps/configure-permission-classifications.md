@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Configure permission classifications - Microsoft Entra ID | Microsoft Learn
+description: Learn how to manage delegated permission classifications.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/configure-permission-classifications
+platformId: 66dd5f33-4561-fb05-8cbb-a47c93ce7671
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: aricrowe57
+ms.author: arcrowe
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: omondiatieno
-ms.author: jomondi
 ms.service: entra-id
 ms.subservice: enterprise-apps
-manager: dougeby
-description: Learn how to manage delegated permission classifications.
+manager: arcrowe
 ms.topic: how-to
-ms.date: 2025-03-03T00:00:00.0000000Z
+ms.date: 2025-03-03T00:00:00Z
 ms.reviewer: phsignor, jawoods
 ms.custom: no-azure-ad-ps-ref
 zone_pivot_groups: enterprise-apps-all
-locale: en-us
 document_id: 1fa8e462-bbd4-622e-a073-f027406bb303
 document_version_independent_id: b1915194-6e8e-8821-e287-9e4e85addf90
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/enterprise-apps/configure-permission-classifications.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/enterprise-apps/configure-permission-classifications
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/enterprise-apps/configure-permission-classifications.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-platformId: 66dd5f33-4561-fb05-8cbb-a47c93ce7671
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/enterprise-apps/configure-permission-classifications.md
 ---
 
-# Configure permission classifications - Microsoft Entra ID | Microsoft Learn
+# Configure permission classifications - Microsoft Entra ID
 
 In this article, you learn how to configure permissions classifications in Microsoft Entra ID. Permission classifications allow you to identify the impact that different permissions have based on your organization's policies and risk evaluations. For example, you can use permission classifications in consent policies to identify the set of permissions that users are allowed to consent to.
 

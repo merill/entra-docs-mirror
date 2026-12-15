@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: Governing Agent identities and access - Microsoft Entra ID Governance | Microsoft Learn
+description: This article describes governing agent identities.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/agent-id-governance-overview
+platformId: 164bf6d7-81ac-6dea-8405-e32ca38f6971
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: AlexFilipin
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: This article describes governing agent identities.
+manager: alfilipi
 ms.topic: concept-article
-ms.date: 2026-11-16T00:00:00.0000000Z
+ms.date: 2026-11-16T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: ed193cb7-7f23-723e-a597-712ddd774728
 document_version_independent_id: ed193cb7-7f23-723e-a597-712ddd774728
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/agent-id-governance-overview.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/agent-id-governance-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/agent-id-governance-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 164bf6d7-81ac-6dea-8405-e32ca38f6971
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/agent-id-governance-overview.md
 ---
 
-# Governing Agent identities and access - Microsoft Entra ID Governance | Microsoft Learn
+# Governing Agent identities and access - Microsoft Entra ID Governance
 
 Microsoft Entra allows you to ensure that the right people have the right access to the right apps and services at the right time. Microsoft Entra ID Governance features enable governing the identity and access lifecycle for employees and business guests. With the addition of the Microsoft agent identity platform, managing the access rights of agents in the same way is just as important in the governance lifecycle of your organization's identities. The Microsoft agent identity platform introduces the concept of Agent Identities (IDs). Agent identities are accounts within Microsoft Entra ID that provide unique identification, authentication and authorization capabilities for AI agents.
 

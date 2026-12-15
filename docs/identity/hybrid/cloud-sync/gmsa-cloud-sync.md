@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: Use a group managed service account with Microsoft Entra Cloud Sync  - Microsoft Entra ID | Microsoft Learn
+description: This document details using a gMSA account with cloud sync
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/gmsa-cloud-sync
+platformId: aec4c5c9-bc21-538b-dc78-279926256c68
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: darshanmaiya
+ms.author: damaiya
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: omondiatieno
-ms.author: jomondi
 ms.service: entra-id
-manager: pmwongera
-description: This document details using a gMSA account with cloud sync
+manager: damaiya
 ms.topic: how-to
-ms.date: 2025-09-29T00:00:00.0000000Z
+ms.date: 2025-09-29T00:00:00Z
 ms.subservice: hybrid-connect
-locale: en-us
 document_id: 5124f7d2-27b8-63fb-81ef-743817cc1c10
 document_version_independent_id: 5124f7d2-27b8-63fb-81ef-743817cc1c10
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/hybrid/cloud-sync/gmsa-cloud-sync.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/hybrid/cloud-sync/gmsa-cloud-sync
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/hybrid/cloud-sync/gmsa-cloud-sync.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: aec4c5c9-bc21-538b-dc78-279926256c68
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/hybrid/cloud-sync/gmsa-cloud-sync.md
 ---
 
-# Use a group managed service account with Microsoft Entra Cloud Sync  - Microsoft Entra ID | Microsoft Learn
+# Use a group managed service account with Microsoft Entra Cloud Sync  - Microsoft Entra ID
 
 A group Managed Service Account is a managed domain account that provides automatic password management, simplified service principal name (SPN) management, the ability to delegate the management to other administrators, and also extends this functionality over multiple servers. Microsoft Entra Cloud Sync supports and uses a gMSA for running the agent. You can choose to allow the installer to create a new account or specify a custom account. You'll be prompted for administrative credentials during setup, in order to create this account or set permissions if using a custom account. If the installer creates the account, the account appears as `domain\provAgentgMSA$`. For more information on a gMSA, see [group Managed Service Accounts](/en-us/windows-server/security/group-managed-service-accounts/group-managed-service-accounts-overview).
 

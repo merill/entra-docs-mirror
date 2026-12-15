@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Configure Rhombus Systems for automatic user provisioning with Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+description: Learn how to automatically provision and de-provision user accounts from Microsoft Entra ID to Rhombus Systems.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/saas-apps/rhombus-systems-provisioning-tutorial
+platformId: b16c07fd-ce6f-0ffd-2f3c-d83de798df3f
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: jeevansd
-ms.author: jeedes
 ms.reviewer: jomondi
 ms.service: entra-id
 ms.subservice: saas-apps
-manager: pmwongera
-description: Learn how to automatically provision and de-provision user accounts from Microsoft Entra ID to Rhombus Systems.
+manager: arvinh
 ms.topic: how-to
-ms.date: 2026-04-20T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-04-20T00:00:00Z
 document_id: 8b62338e-ed7b-17ee-ac38-be6546a0a8fc
 document_version_independent_id: be212dc6-09da-93c7-c06f-b595a26fd67b
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/saas-apps/rhombus-systems-provisioning-tutorial.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/saas-apps/rhombus-systems-provisioning-tutorial
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/saas-apps/rhombus-systems-provisioning-tutorial.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: b16c07fd-ce6f-0ffd-2f3c-d83de798df3f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/saas-apps/rhombus-systems-provisioning-tutorial.md
 ---
 
-# Configure Rhombus Systems for automatic user provisioning with Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+# Configure Rhombus Systems for automatic user provisioning with Microsoft Entra ID - Microsoft Entra ID
 
 This article describes the steps you need to perform in both Rhombus Systems and Microsoft Entra ID to configure automatic user provisioning. When configured, Microsoft Entra ID automatically provisions and de-provisions users to [Rhombus Systems](https://www.rhombussystems.com/) using the Microsoft Entra provisioning service. For important details on what this service does, how it works, and frequently asked questions, see [Automate user provisioning and deprovisioning to SaaS applications with Microsoft Entra ID](../app-provisioning/user-provisioning).
 

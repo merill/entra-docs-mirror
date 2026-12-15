@@ -1,48 +1,41 @@
 ---
-layout: Conceptual
 title: Certificate renewal for Microsoft 365 and Microsoft Entra users - Microsoft Entra ID | Microsoft Learn
+description: This article explains to Microsoft 365 users how to resolve issues with emails that notify them about renewing a certificate.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-fed-o365-certs
+platformId: cfbfbd20-928b-dc77-d99b-0d8a6b7ccdbc
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: boscoMW
-ms.author: bmutunga
 ms.service: entra-id
-manager: pmwongera
-description: This article explains to Microsoft 365 users how to resolve issues with emails that notify them about renewing a certificate.
+manager: arvinh
 ms.assetid: 543b7dc1-ccc9-407f-85a1-a9944c0ba1be
 ms.tgt_pltfrm: na
 ms.custom: no-azure-ad-ps-ref, sfi-image-nochange
 ms.topic: how-to
-ms.date: 2025-09-18T00:00:00.0000000Z
+ms.date: 2025-09-18T00:00:00Z
 ms.subservice: hybrid-connect
-locale: en-us
 document_id: c8a0d832-e15f-af92-fe9d-a35df18df915
 document_version_independent_id: b022e333-2ee4-c48c-5f1c-c5c50b65dd1b
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/hybrid/connect/how-to-connect-fed-o365-certs.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 interactive_type: azurepowershell
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/hybrid/connect/how-to-connect-fed-o365-certs
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/hybrid/connect/how-to-connect-fed-o365-certs.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: cfbfbd20-928b-dc77-d99b-0d8a6b7ccdbc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/hybrid/connect/how-to-connect-fed-o365-certs.md
 ---
 
-# Certificate renewal for Microsoft 365 and Microsoft Entra users - Microsoft Entra ID | Microsoft Learn
+# Certificate renewal for Microsoft 365 and Microsoft Entra users - Microsoft Entra ID
 
 ## Overview
 

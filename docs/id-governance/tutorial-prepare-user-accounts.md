@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: 'Tutorial: Preparing user accounts for Lifecycle workflows - Microsoft Entra ID Governance | Microsoft Learn'
+description: Tutorial for preparing user accounts for Lifecycle workflows.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/tutorial-prepare-user-accounts
+platformId: e503d4bb-a4e0-b041-d70d-d00f1c7956b3
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: AlexFilipin
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: Tutorial for preparing user accounts for Lifecycle workflows.
+manager: alfilipi
 ms.subservice: lifecycle-workflows
 ms.topic: tutorial
-ms.date: 2025-08-27T00:00:00.0000000Z
+ms.date: 2025-08-27T00:00:00Z
 ms.reviewer: krbain
 ms.custom: template-tutorial, no-azure-ad-ps-ref, sfi-ga-nochange, sfi-image-nochange
-locale: en-us
 document_id: b7146d9e-ec99-3e82-1c60-07fb9d68219c
 document_version_independent_id: 5ceb000f-6f3b-6672-3117-24f397262d79
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/tutorial-prepare-user-accounts.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/tutorial-prepare-user-accounts
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/tutorial-prepare-user-accounts.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: e503d4bb-a4e0-b041-d70d-d00f1c7956b3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/tutorial-prepare-user-accounts.md
 ---
 
-# Tutorial: Preparing user accounts for Lifecycle workflows - Microsoft Entra ID Governance | Microsoft Learn
+# Tutorial: Preparing user accounts for Lifecycle workflows - Microsoft Entra ID Governance
 
 For the on-boarding, and off-boarding, tutorials you need accounts for which the workflows are executed. This section helps you prepare these accounts, if you already have test accounts that meet the following requirements, you can proceed directly to the on-boarding and off-boarding tutorials. Two accounts are required for the on-boarding tutorials, one account for the new hire and another account that acts as the manager of the new hire. The new hire account must have the following attributes set:
 

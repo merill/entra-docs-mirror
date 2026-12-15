@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Plan an agent fleet on a shared runtime - Microsoft Entra Agent ID | Microsoft Learn
+description: Learn how to design authentication for many agents hosted on a shared cloud runtime, with one blueprint and one agent identity per agent.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/agent-id/plan-agent-fleet
+platformId: 7287603f-ef87-c315-8973-f3fa96413ee8
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: Dickson-Mwendia
-ms.author: dmwendia
 ms.service: entra-id
 ms.subservice: agent-id
-manager: pmwongera
-description: Learn how to design authentication for many agents hosted on a shared cloud runtime, with one blueprint and one agent identity per agent.
+manager: rogulati
 ms.topic: concept-article
-ms.date: 2026-11-05T00:00:00.0000000Z
+ms.date: 2026-11-05T00:00:00Z
 ms.reviewer: dastrock
 ai-usage: ai-assisted
-locale: en-us
 document_id: a4865b68-d1a4-9fad-9bfc-2dd5d9c069e0
 document_version_independent_id: a4865b68-d1a4-9fad-9bfc-2dd5d9c069e0
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/agent-id/plan-agent-fleet.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: agent-id/plan-agent-fleet
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/agent-id/plan-agent-fleet.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/302444b9-4a43-4841-8014-3d9e4251ff15
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/bebd8809-dac1-4c22-83e2-66d98af8a94d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 7287603f-ef87-c315-8973-f3fa96413ee8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/agent-id/plan-agent-fleet.md
 ---
 
-# Plan an agent fleet on a shared runtime - Microsoft Entra Agent ID | Microsoft Learn
+# Plan an agent fleet on a shared runtime - Microsoft Entra Agent ID
 
 An agent fleet is a set of agents that run on a shared cloud runtime. For example, a platform that lets teams or customers deploy their own agents hosts each new agent on the same compute and code base. Each agent in the fleet gets its own [agent identity](what-are-agent-identities), so its sign-ins, permissions, and audit records stay separate from the other agents.
 

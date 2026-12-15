@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: 'Solution 3: Microsoft Entra ID with AD FS and Shibboleth - Microsoft Entra | Microsoft Learn'
+description: This article describes design considerations for using Microsoft Entra ID with AD FS and Shibboleth as a multilateral federation solution for universities.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/architecture/multilateral-federation-solution-three
+platformId: 3fd31205-2280-6832-baa6-16d0bb94da4c
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: janicericketts
-ms.author: jricketts
 ms.service: entra
-manager: martinco
-description: This article describes design considerations for using Microsoft Entra ID with AD FS and Shibboleth as a multilateral federation solution for universities.
+manager: adamstoffel
 ms.topic: concept-article
-ms.date: 2023-04-01T00:00:00.0000000Z
+ms.date: 2023-04-01T00:00:00Z
 ms.subservice: architecture
-locale: en-us
 document_id: cb5bfed0-0b4e-32e7-c340-b4bcddb55c81
 document_version_independent_id: 9f769519-92a8-7039-15a0-4bf9db87bdf2
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/architecture/multilateral-federation-solution-three.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: architecture/multilateral-federation-solution-three
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/architecture/multilateral-federation-solution-three.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 3fd31205-2280-6832-baa6-16d0bb94da4c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/architecture/multilateral-federation-solution-three.md
 ---
 
-# Solution 3: Microsoft Entra ID with AD FS and Shibboleth - Microsoft Entra | Microsoft Learn
+# Solution 3: Microsoft Entra ID with AD FS and Shibboleth - Microsoft Entra
 
 In Solution 3, the federation provider is the primary identity provider (IdP). In this example, Shibboleth is the federation provider for the integration of multilateral federation apps, on-premises Central Authentication Service (CAS) apps, and any Lightweight Directory Access Protocol (LDAP) directories.
 

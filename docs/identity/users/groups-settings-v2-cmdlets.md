@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: PowerShell V2 examples for managing groups - Microsoft Entra ID | Microsoft Learn
+description: This page provides PowerShell examples to help you manage your groups in Microsoft Entra ID
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/users/groups-settings-v2-cmdlets
+platformId: d5460f84-38b4-4ce2-c319-018292b63957
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: myra-ramdenbourg
+ms.author: mramdenbourg
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: kenwith
-ms.author: kenwith
 ms.service: entra-id
 ms.subservice: users
-manager: dougeby
-description: This page provides PowerShell examples to help you manage your groups in Microsoft Entra ID
+manager: mramdenbourg
 keywords: Azure AD, Azure Active Directory, PowerShell, Groups, Group management
 ms.topic: how-to
-ms.date: 2026-04-02T00:00:00.0000000Z
+ms.date: 2026-04-02T00:00:00Z
 ms.reviewer: yukarppa
 ms.custom: it-pro, has-azure-ad-ps-ref, sfi-ga-nochange
-locale: en-us
 document_id: 2b994ee0-d0b5-715f-bc48-44d8256499d7
 document_version_independent_id: 6fda2b17-e142-8087-b47f-f589a3cfa1d8
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/users/groups-settings-v2-cmdlets.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/users/groups-settings-v2-cmdlets
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/users/groups-settings-v2-cmdlets.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/5cf46315-b33f-4e99-8224-a1592697eff9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/715d24c3-3683-4219-82c5-1e3c813fb7fc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: d5460f84-38b4-4ce2-c319-018292b63957
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/users/groups-settings-v2-cmdlets.md
 ---
 
-# PowerShell V2 examples for managing groups - Microsoft Entra ID | Microsoft Learn
+# PowerShell V2 examples for managing groups - Microsoft Entra ID
 
 ## Overview
 

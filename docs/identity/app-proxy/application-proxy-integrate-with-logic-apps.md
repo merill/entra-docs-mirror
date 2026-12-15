@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Securely integrate Azure Logic Apps with on-premises APIs using Microsoft Entra application proxy - Microsoft Entra ID | Microsoft Learn
+description: Microsoft Entra application proxy lets cloud-native logic apps securely access on-premises APIs to bridge your workload.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/app-proxy/application-proxy-integrate-with-logic-apps
+platformId: cfb80827-1b33-6d6c-0e8c-d422ae38b8d6
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: KaTabish
+ms.author: katabish
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: kenwith
-ms.author: kenwith
 ms.service: entra-id
 ms.subservice: app-proxy
-manager: dougeby
-description: Microsoft Entra application proxy lets cloud-native logic apps securely access on-premises APIs to bridge your workload.
+manager: katabish
 ms.topic: how-to
-ms.date: 2026-03-25T00:00:00.0000000Z
+ms.date: 2026-03-25T00:00:00Z
 ms.reviewer: KaTabish
 ms.custom: sfi-image-nochange
 ai-usage: ai-assisted
-locale: en-us
 document_id: 454917b6-7625-99c5-73c3-6fea8626b2ee
 document_version_independent_id: d6b467f7-f18e-78a0-2279-502d2df5d99d
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/app-proxy/application-proxy-integrate-with-logic-apps.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/app-proxy/application-proxy-integrate-with-logic-apps
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/app-proxy/application-proxy-integrate-with-logic-apps.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e60d1924-c4ad-4104-bd1b-973758bbac7a
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/91d5f984-ee3d-43c4-9daf-bb09a6bc4e1a
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: cfb80827-1b33-6d6c-0e8c-d422ae38b8d6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/app-proxy/application-proxy-integrate-with-logic-apps.md
 ---
 
-# Securely integrate Azure Logic Apps with on-premises APIs using Microsoft Entra application proxy - Microsoft Entra ID | Microsoft Learn
+# Securely integrate Azure Logic Apps with on-premises APIs using Microsoft Entra application proxy - Microsoft Entra ID
 
 ## Overview
 

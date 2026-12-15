@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: What is Microsoft Entra monitoring and health? - Microsoft Entra ID | Microsoft Learn
+description: Learn about the features and capabilities of the logs and reports in Microsoft Entra monitoring and health.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/monitoring-health/overview-monitoring-health
+platformId: 615a5921-1d36-e9ae-f15a-4cbb0cd9fb6a
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: dkershaw10
+ms.author: dkershaw
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: jenniferf-skc
-ms.author: jfields
 ms.service: entra-id
 ms.subservice: monitoring-health
-manager: dougeby
-description: Learn about the features and capabilities of the logs and reports in Microsoft Entra monitoring and health.
+manager: dkershaw
 ms.topic: concept-article
-ms.date: 2025-11-07T00:00:00.0000000Z
+ms.date: 2025-11-07T00:00:00Z
 ms.reviewer: egreenberg
 ms.custom: agent-id-ignite
-locale: en-us
 document_id: 2763640f-ae78-a69e-0999-2863240dc2ff
 document_version_independent_id: dd39081a-afd8-dda2-5a08-7cf54bab1fa4
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/monitoring-health/overview-monitoring-health.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/monitoring-health/overview-monitoring-health
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/monitoring-health/overview-monitoring-health.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 615a5921-1d36-e9ae-f15a-4cbb0cd9fb6a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/monitoring-health/overview-monitoring-health.md
 ---
 
-# What is Microsoft Entra monitoring and health? - Microsoft Entra ID | Microsoft Learn
+# What is Microsoft Entra monitoring and health? - Microsoft Entra ID
 
 The features of Microsoft Entra monitoring and health provide a comprehensive view of identity related activity in your environment. This data enables you to:
 

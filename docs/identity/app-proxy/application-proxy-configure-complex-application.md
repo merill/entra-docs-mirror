@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Complex applications for Microsoft Entra application proxy - Microsoft Entra ID | Microsoft Learn
+description: Understand complex applications in Microsoft Entra application proxy.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/app-proxy/application-proxy-configure-complex-application
+platformId: 05136eb6-39a4-4ac8-2e25-7b8a66f57441
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: KaTabish
+ms.author: katabish
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: kenwith
-ms.author: kenwith
 ms.service: entra-id
 ms.subservice: app-proxy
-manager: dougeby
-description: Understand complex applications in Microsoft Entra application proxy.
+manager: katabish
 ms.topic: how-to
-ms.date: 2026-03-25T00:00:00.0000000Z
+ms.date: 2026-03-25T00:00:00Z
 ms.reviewer: KaTabish
 ai-usage: ai-assisted
-locale: en-us
 document_id: 4e0ab835-3327-427d-8deb-32afed4908c4
 document_version_independent_id: 20d57ae0-5b4f-089e-0296-dc66838a2c20
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/app-proxy/application-proxy-configure-complex-application.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/app-proxy/application-proxy-configure-complex-application
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/app-proxy/application-proxy-configure-complex-application.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 05136eb6-39a4-4ac8-2e25-7b8a66f57441
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/app-proxy/application-proxy-configure-complex-application.md
 ---
 
-# Complex applications for Microsoft Entra application proxy - Microsoft Entra ID | Microsoft Learn
+# Complex applications for Microsoft Entra application proxy - Microsoft Entra ID
 
 ## Overview
 

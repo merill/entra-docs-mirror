@@ -1,47 +1,40 @@
 ---
-layout: FAQ
 title: Microsoft Entra Connect FAQ - - Microsoft Entra ID | Microsoft Learn
+description: This article answers frequently asked questions about Microsoft Entra Connect.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/reference-connect-faq
-summary: ''
+platformId: 9db1c3f8-f278-65a7-3000-642965fe9d00
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: faq
+summary: ''
+schema: FAQ
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: boscoMW
-ms.author: bmutunga
 ms.service: entra-id
-manager: mwongerapk
-description: This article answers frequently asked questions about Microsoft Entra Connect.
+manager: arvinh
 ms.assetid: 4e47a087-ebcd-4b63-9574-0c31907a39a3
 ms.tgt_pltfrm: na
 ms.topic: faq
-ms.date: 2024-12-27T00:00:00.0000000Z
+ms.date: 2024-12-27T00:00:00Z
 ms.subservice: hybrid-connect
-locale: en-us
 document_id: 6666c297-d819-781e-7cef-f5c1a82f99a9
 document_version_independent_id: af809064-2a50-37d0-470c-4d698ffaa8df
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/hybrid/connect/reference-connect-faq.yml
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: faq
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/hybrid/connect/reference-connect-faq
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/hybrid/connect/reference-connect-faq.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cbe4ca68-43ac-4375-aba5-5945a6394c20
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ced846cc-6a3c-4c8f-9dfb-3de0e90e2742
-platformId: 9db1c3f8-f278-65a7-3000-642965fe9d00
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/hybrid/connect/reference-connect-faq.yml
 ---
 
-# Microsoft Entra Connect FAQ - - Microsoft Entra ID | Microsoft Learn
+# Microsoft Entra Connect FAQ - - Microsoft Entra ID
 
 ## General installation
 

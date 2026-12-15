@@ -1,47 +1,36 @@
 ---
-layout: Conceptual
 title: Deploy a web app with App Service auth in a pipeline - Microsoft identity platform | Microsoft Learn
+description: Describes how to set up a pipeline in Azure Pipelines to build and deploy a web app to Azure and enable the Azure App Service built-in authentication. The article provides step-by-step instructions on how to configure Azure resources, build and deploy a web application, create a Microsoft Entra app registration, and configure App Service built-in authentication using Azure Pipelines.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/deploy-web-app-authentication-pipeline
+platformId: f34e9914-49c1-a2d4-07d8-221610a35af2
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Describes how to set up a pipeline in Azure Pipelines to build and deploy a web app to Azure and enable the Azure App Service built-in authentication. The article provides step-by-step instructions on how to configure Azure resources, build and deploy a web application, create a Microsoft Entra app registration, and configure App Service built-in authentication using Azure Pipelines.
-manager: pmwongera
-ms.custom: 
-ms.date: 2023-07-17T00:00:00.0000000Z
-ms.reviewer: 
+manager: adamstoffel
+ms.date: 2023-07-17T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 36240a52-a977-1106-f645-7782966d1766
 document_version_independent_id: e63a73ef-28ee-42a9-19b5-6b2cbaa3d709
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/deploy-web-app-authentication-pipeline.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/deploy-web-app-authentication-pipeline
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/deploy-web-app-authentication-pipeline.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7ebba99b-05c3-4387-8883-f7bbf6632cb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9bdc1705-9b40-49d6-8377-caa0b71fda66
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/006ab567-b18c-4cf1-9a25-c24daa46ede1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/686ed158-d915-41e9-9760-efa46ba88f6d
-platformId: f34e9914-49c1-a2d4-07d8-221610a35af2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/deploy-web-app-authentication-pipeline.md
 ---
 
-# Deploy a web app with App Service auth in a pipeline - Microsoft identity platform | Microsoft Learn
+# Deploy a web app with App Service auth in a pipeline - Microsoft identity platform
 
 This article describes how to set up a pipeline in [Azure Pipelines](/en-us/azure/devops/pipelines/) to build and deploy a web app to Azure and enable the [Azure App Service built-in authentication](/en-us/azure/app-service/overview-authentication-authorization).
 

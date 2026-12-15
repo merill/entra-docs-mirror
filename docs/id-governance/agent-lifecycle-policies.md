@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Entra Agent ID lifecycle policies - Microsoft Entra ID Governance | Microsoft Learn
+description: Configure Microsoft Entra Agent ID lifecycle policies to automate lifecycle management of agent identities
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/agent-lifecycle-policies
+platformId: 3b69e8e8-bbe9-f3fc-3712-354bec72bc04
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: chiragdayani
+ms.author: chiragdayani
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: chiragdayani
-ms.author: chiragdayani
 ms.service: entra-id-governance
-manager: dougeby
-description: Configure Microsoft Entra Agent ID lifecycle policies to automate lifecycle management of agent identities
+manager: alfilipi
 ms.subservice: lifecycle-workflows
 ms.topic: how-to
 ms.custom: msecd-doc-authoring-1030
-ms.date: 2026-10-06T00:00:00.0000000Z
+ms.date: 2026-10-06T00:00:00Z
 ai-usage: ai-generated
-locale: en-us
 document_id: 03a6118d-c730-6376-bcc8-9977f98b5274
 document_version_independent_id: 03a6118d-c730-6376-bcc8-9977f98b5274
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/agent-lifecycle-policies.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/agent-lifecycle-policies
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/agent-lifecycle-policies.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac4b7417-d4c2-43d4-94bf-f22fa1416b34
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/302444b9-4a43-4841-8014-3d9e4251ff15
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68876bab-7da4-4e70-b295-395b3a255a1f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/bebd8809-dac1-4c22-83e2-66d98af8a94d
-platformId: 3b69e8e8-bbe9-f3fc-3712-354bec72bc04
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/agent-lifecycle-policies.md
 ---
 
-# Entra Agent ID lifecycle policies - Microsoft Entra ID Governance | Microsoft Learn
+# Entra Agent ID lifecycle policies - Microsoft Entra ID Governance
 
 AI agent adoption is accelerating, resulting in a growing number of agent identities with access to critical resources. Without clear lifecycle controls, these identities can persist beyond their usefulness and introduce security risk. Keeping agent identities around when they are no longer needed can lead to security incidents, as forgotten identities can become easy targets for attackers, while agent identities without clear accountability may continue to retain access indefinitely. As organizations deploy more AI agents, these risks become amplified. Security and identity administrators therefore need automated lifecycle management to avoid agent proliferation to manage unmonitored, inactive and orphaned agent identities.
 

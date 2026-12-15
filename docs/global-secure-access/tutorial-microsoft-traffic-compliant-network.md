@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: 'Tutorial: Enable the compliant network check - Global Secure Access | Microsoft Learn'
+description: Learn how to configure a Conditional Access policy that requires a compliant network with Global Secure Access.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/tutorial-microsoft-traffic-compliant-network
+platformId: 1e229e64-d695-a0bf-103c-d8441b32e106
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: jayrusso
 ms.service: global-secure-access
-manager: dougeby
-description: Learn how to configure a Conditional Access policy that requires a compliant network with Global Secure Access.
+manager: alexpav
 ms.topic: tutorial
-ms.date: 2026-06-22T00:00:00.0000000Z
+ms.date: 2026-06-22T00:00:00Z
 ms.subservice: entra-internet-access
 ms.reviewer: jebley
 ai-usage: ai-assisted
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 505c9e5c-d4f3-640a-0511-e1f999fa29b4
 document_version_independent_id: 505c9e5c-d4f3-640a-0511-e1f999fa29b4
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/tutorial-microsoft-traffic-compliant-network.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/tutorial-microsoft-traffic-compliant-network
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/tutorial-microsoft-traffic-compliant-network.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 1e229e64-d695-a0bf-103c-d8441b32e106
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/tutorial-microsoft-traffic-compliant-network.md
 ---
 
-# Tutorial: Enable the compliant network check - Global Secure Access | Microsoft Learn
+# Tutorial: Enable the compliant network check - Global Secure Access
 
 The compliant network check ensures users connect through the Global Secure Access service for your tenant before they access protected resources. This tenant-bound network signal lets you use location-based Conditional Access policies without maintaining egress IP address lists or routing traffic through a VPN for source IP anchoring.
 

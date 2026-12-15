@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Require MFA for Azure management with Conditional Access - Microsoft Entra ID | Microsoft Learn
+description: Create a custom Conditional Access policy to require multifactor authentication for Azure management tasks.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/conditional-access/policy-old-require-mfa-azure-mgmt
+platformId: 084a79d4-7c3f-29c6-68b7-3113de6cbcb4
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: kenwith
-ms.author: kenwith
 ms.service: entra-id
 ms.subservice: conditional-access
-manager: dougeby
-description: Create a custom Conditional Access policy to require multifactor authentication for Azure management tasks.
+manager: adamstoffel
 ms.topic: how-to
-ms.date: 2026-03-24T00:00:00.0000000Z
+ms.date: 2026-03-24T00:00:00Z
 ms.reviewer: lhuangnorth
-locale: en-us
 document_id: 22df42c6-831d-ba42-8224-27176e8fd7d9
 document_version_independent_id: 15299b18-e361-9e9f-f836-f37a466dcae0
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/conditional-access/policy-old-require-mfa-azure-mgmt.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/conditional-access/policy-old-require-mfa-azure-mgmt
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/conditional-access/policy-old-require-mfa-azure-mgmt.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 084a79d4-7c3f-29c6-68b7-3113de6cbcb4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/conditional-access/policy-old-require-mfa-azure-mgmt.md
 ---
 
-# Require MFA for Azure management with Conditional Access - Microsoft Entra ID | Microsoft Learn
+# Require MFA for Azure management with Conditional Access - Microsoft Entra ID
 
 ## Overview
 

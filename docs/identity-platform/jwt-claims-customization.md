@@ -1,47 +1,37 @@
 ---
-layout: Conceptual
 title: Customize app JSON Web Token (JWT) claims - Microsoft identity platform | Microsoft Learn
+description: Learn how to customize the claims issued by Microsoft identity platform in the JSON web token (JWT) token for enterprise applications.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/jwt-claims-customization
+platformId: c45af2fc-c092-3eee-6e8e-e2c0d339a785
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Learn how to customize the claims issued by Microsoft identity platform in the JSON web token (JWT) token for enterprise applications.
-manager: pmwongera
-ms.date: 2025-05-30T00:00:00.0000000Z
-ms.reviewer: alamaral
+manager: adamstoffel
+ms.date: 2025-05-30T00:00:00Z
 ms.topic: how-to
 ms.custom: sfi-ropc-nochange
-locale: en-us
 document_id: 33741171-b5be-f59f-804a-a2fd252a399c
 document_version_independent_id: c393e85e-a879-e98b-1a1a-cd4f85af6c42
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/jwt-claims-customization.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/jwt-claims-customization
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/jwt-claims-customization.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8b896464-3b7d-4e1f-84b0-9bb45aeb5f64
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1d2d671-9549-46e8-918c-24349120dbf5
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: c45af2fc-c092-3eee-6e8e-e2c0d339a785
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/jwt-claims-customization.md
 ---
 
-# Customize app JSON Web Token (JWT) claims - Microsoft identity platform | Microsoft Learn
+# Customize app JSON Web Token (JWT) claims - Microsoft identity platform
 
 The Microsoft identity platform supports [single sign-on (SSO)](../identity/enterprise-apps/what-is-single-sign-on) with most pre-integrated applications in the Microsoft Entra application gallery and custom applications. When a user authenticates to an application through the Microsoft identity platform using the OIDC protocol, it sends a token to the application. The application validates and uses the token to sign the user in instead of prompting for a username and password.
 

@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Microsoft Entra Cloud Sync troubleshooting - Microsoft Entra ID | Microsoft Learn
+description: This article describes how to troubleshoot problems that might arise with the cloud provisioning agent.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/how-to-troubleshoot
+platformId: 494b2fb2-d655-bd49-d6ad-d4f702944815
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: darshanmaiya
+ms.author: damaiya
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: omondiatieno
-ms.author: jomondi
 ms.service: entra-id
-manager: pmwongera
-description: This article describes how to troubleshoot problems that might arise with the cloud provisioning agent.
-ms.date: 2026-08-21T00:00:00.0000000Z
+manager: damaiya
+ms.date: 2026-08-21T00:00:00Z
 ms.topic: troubleshooting
 ms.subservice: hybrid-cloud-sync
 ms.custom: sfi-ga-nochange, sfi-image-nochange, msecd-doc-authoring-1024
-locale: en-us
 document_id: 2840c768-ec73-0f79-e56d-b142817fbbf4
 document_version_independent_id: 91c3b7ad-d6d5-94b3-d1d4-e95e12cc5063
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/hybrid/cloud-sync/how-to-troubleshoot.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/hybrid/cloud-sync/how-to-troubleshoot
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/hybrid/cloud-sync/how-to-troubleshoot.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 494b2fb2-d655-bd49-d6ad-d4f702944815
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/hybrid/cloud-sync/how-to-troubleshoot.md
 ---
 
-# Microsoft Entra Cloud Sync troubleshooting - Microsoft Entra ID | Microsoft Learn
+# Microsoft Entra Cloud Sync troubleshooting - Microsoft Entra ID
 
 Cloud sync has many different dependencies and interactions, which can give rise to various problems. This article helps you troubleshoot these problems. It introduces the typical areas for you to focus on, how to gather additional information, and the various techniques you can use to track down problems.
 

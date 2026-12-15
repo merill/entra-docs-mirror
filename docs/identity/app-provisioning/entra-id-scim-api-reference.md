@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Microsoft Entra ID SCIM API - Microsoft Entra ID | Microsoft Learn
+description: Build custom integrations to provision users and groups to Microsoft Entra ID using the System for Cross-domain Identity Management (SCIM) v2.0 protocol.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/app-provisioning/entra-id-scim-api-reference
+platformId: bc9b3297-fe45-a546-f36e-2e68108d7aef
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: jenniferf-skc
-ms.author: jfields
 ms.service: entra-id
 ms.subservice: app-provisioning
-manager: pmwongera
-description: Build custom integrations to provision users and groups to Microsoft Entra ID using the System for Cross-domain Identity Management (SCIM) v2.0 protocol.
+manager: arvinh
 ms.topic: how-to
-ms.date: 2026-09-04T00:00:00.0000000Z
+ms.date: 2026-09-04T00:00:00Z
 ms.reviewer: chmutali
 ai-usage: ai-assisted
-locale: en-us
 document_id: cdbb604e-bd4a-f944-7ce3-8f2a6d02e8fc
 document_version_independent_id: cdbb604e-bd4a-f944-7ce3-8f2a6d02e8fc
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/app-provisioning/entra-id-scim-api-reference.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/app-provisioning/entra-id-scim-api-reference
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/app-provisioning/entra-id-scim-api-reference.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: bc9b3297-fe45-a546-f36e-2e68108d7aef
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/app-provisioning/entra-id-scim-api-reference.md
 ---
 
-# Microsoft Entra ID SCIM API - Microsoft Entra ID | Microsoft Learn
+# Microsoft Entra ID SCIM API - Microsoft Entra ID
 
 Use this reference guide to provision (synchronize) users and groups into Microsoft Entra ID using the System for Cross-domain Identity Management (SCIM) v2.0 protocol.
 

@@ -1,52 +1,43 @@
 ---
-layout: Conceptual
 title: Isolation Scope For User Assigned Managed Identities - Managed identities for Azure resources | Microsoft Learn
+description: Learn about isolation scope for user-assigned managed identities and how it improves security and resilience.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/managed-identities-azure-resources/managed-identities-isolation-scope
+platformId: 3f88ba1c-25df-c52b-1845-76578f3842c7
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: linkhp
+ms.author: lipar
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: kengaderdus
-ms.author: kengaderdus
 ms.service: entra-id
 ms.subservice: managed-identities
-manager: dougeby
-description: Learn about isolation scope for user-assigned managed identities and how it improves security and resilience.
-ms.reviewer: arluca
+manager: lipar
 ms.topic: concept-article
-ms.date: 2025-07-16T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-12-10T00:00:00Z
+ai-usage: ai-assisted
 document_id: ab5e6447-d46a-98c4-0b3a-977eb2b5d192
 document_version_independent_id: ab5e6447-d46a-98c4-0b3a-977eb2b5d192
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/managed-identities-azure-resources/managed-identities-isolation-scope.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/managed-identities-azure-resources/managed-identities-isolation-scope
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/managed-identities-azure-resources/managed-identities-isolation-scope.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7ebba99b-05c3-4387-8883-f7bbf6632cb8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/006ab567-b18c-4cf1-9a25-c24daa46ede1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 3f88ba1c-25df-c52b-1845-76578f3842c7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/managed-identities-azure-resources/managed-identities-isolation-scope.md
 ---
 
-# Isolation Scope For User Assigned Managed Identities - Managed identities for Azure resources | Microsoft Learn
+# Isolation Scope For User Assigned Managed Identities - Managed identities for Azure resources
 
 You can set your managed identity's isolation scope value to either `None` or `Regional`:
 
 - *None* (default): The identity can be used across all regions
-- *Regional*: The identity can only be used by source resources in the same region as the managed identity
+- *Regional*: The identity can be used by source resources in the same region as the managed identity and by global source resources.
 
 Setting the isolation scope to `Regional` ensures that the managed identity usage is tightly scoped and aligned with your security and operational boundaries. Regional isolation for user-assigned managed identities helps improve security and resilience by restricting where managed identities can be used.
 
@@ -61,8 +52,12 @@ For example, if an App Service needs to access a Storage Account using a managed
 
 Regional isolation applies to the relationship between the managed identity and the source resource. When you enable regional isolation scope:
 
-- The managed identity can only be assigned to source resources in the same region.
+- The managed identity can be assigned to source resources in the same region and to global source resources.
 - Source resources can still access target resources in other regions (with proper role permissions). For example, a managed identity assigned to a source resource in West US can be used to access target resources in Spain Central or UAE North.
+
+Note
+
+Global source resources can be assigned a user-assigned managed identity even when its isolation scope is set to `Regional`. This behavior is by design.
 
 ## Benefits of regional isolation
 

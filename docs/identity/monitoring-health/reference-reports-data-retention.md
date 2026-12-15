@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Microsoft Entra data retention - Microsoft Entra ID | Microsoft Learn
+description: Learn about the data retention policies for the Microsoft Entra audit, sign-in, and provisioning logs.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/monitoring-health/reference-reports-data-retention
+platformId: eff4d325-d9db-9c92-d2a4-8122321606ae
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: dkershaw10
+ms.author: dkershaw
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: jenniferf-skc
-ms.author: jfields
 ms.service: entra-id
 ms.subservice: monitoring-health
-manager: dougeby
-description: Learn about the data retention policies for the Microsoft Entra audit, sign-in, and provisioning logs.
+manager: dkershaw
 ms.topic: reference
-ms.date: 2026-01-06T00:00:00.0000000Z
+ms.date: 2026-01-06T00:00:00Z
 ms.reviewer: dhanyahk
-locale: en-us
 document_id: 5975a65a-630f-a2ab-7cc8-268e278a057b
 document_version_independent_id: ed2cdee0-9a1e-c435-a172-054896ec35f8
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/monitoring-health/reference-reports-data-retention.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/monitoring-health/reference-reports-data-retention
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/monitoring-health/reference-reports-data-retention.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: eff4d325-d9db-9c92-d2a4-8122321606ae
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/monitoring-health/reference-reports-data-retention.md
 ---
 
-# Microsoft Entra data retention - Microsoft Entra ID | Microsoft Learn
+# Microsoft Entra data retention - Microsoft Entra ID
 
 In this article, you learn about the data retention policies for the different activity reports in Microsoft Entra ID.
 

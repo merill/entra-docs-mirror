@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: 'Tutorial: Configure Intelligent Local Access - Microsoft Entra Private Access | Microsoft Learn'
+description: Learn how to configure Intelligent Local Access (ILA) in Microsoft Entra Private Access to optimize traffic flow when users are on the corporate network.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/tutorial-private-access-intelligent-local-access
+platformId: 2e4ea89b-a8aa-dfd0-7e23-1605c1792588
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: jayrusso
 ms.service: global-secure-access
-manager: dougeby
-description: Learn how to configure Intelligent Local Access (ILA) in Microsoft Entra Private Access to optimize traffic flow when users are on the corporate network.
+manager: alexpav
 ms.topic: tutorial
-ms.date: 2026-03-11T00:00:00.0000000Z
+ms.date: 2026-03-11T00:00:00Z
 ms.subservice: entra-private-access
 ms.reviewer: jebley
 ai-usage: ai-assisted
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 516f793e-eebf-3b4c-fec0-00c9c55c09a6
 document_version_independent_id: 516f793e-eebf-3b4c-fec0-00c9c55c09a6
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/tutorial-private-access-intelligent-local-access.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/tutorial-private-access-intelligent-local-access
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/tutorial-private-access-intelligent-local-access.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d5321f31-a36c-484d-a808-69f9088f4f84
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6032d191-3b2e-4df1-9108-c955546973aa
-platformId: 2e4ea89b-a8aa-dfd0-7e23-1605c1792588
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/tutorial-private-access-intelligent-local-access.md
 ---
 
-# Tutorial: Configure Intelligent Local Access - Microsoft Entra Private Access | Microsoft Learn
+# Tutorial: Configure Intelligent Local Access - Microsoft Entra Private Access
 
 Intelligent Local Access (ILA) is a feature in Microsoft Entra Private Access that optimizes traffic flow when users are on the corporate network. When the Global Secure Access client detects that the user is inside the corporate network using DNS probes, traffic to specified Private Access applications can bypass the cloud backend and connect directly. This reduces latency and improves user experience while maintaining a consistent security posture.
 

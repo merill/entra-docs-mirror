@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Debug SAML-based single sign-on to applications - Microsoft Entra ID | Microsoft Learn
+description: Debug SAML-based single sign-on to applications in Microsoft Entra ID.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/debug-saml-sso-issues
+platformId: 2d07d985-3b14-c959-8e98-a23ee14775b4
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: aricrowe57
+ms.author: arcrowe
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: omondiatieno
-ms.author: jomondi
 ms.service: entra-id
 ms.subservice: enterprise-apps
-manager: dougeby
-description: Debug SAML-based single sign-on to applications in Microsoft Entra ID.
+manager: arcrowe
 ms.reviewer: alamaral
 ms.topic: troubleshooting
-ms.date: 2025-06-20T00:00:00.0000000Z
+ms.date: 2025-06-20T00:00:00Z
 ms.custom: enterprise-apps, sfi-image-nochange
-locale: en-us
 document_id: ba6c47fe-8ee0-cf71-9582-9404f400aeb9
 document_version_independent_id: 384c74ce-0bb4-9e96-3c7f-6d5a67243a2b
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/enterprise-apps/debug-saml-sso-issues.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/enterprise-apps/debug-saml-sso-issues
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/enterprise-apps/debug-saml-sso-issues.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 2d07d985-3b14-c959-8e98-a23ee14775b4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/enterprise-apps/debug-saml-sso-issues.md
 ---
 
-# Debug SAML-based single sign-on to applications - Microsoft Entra ID | Microsoft Learn
+# Debug SAML-based single sign-on to applications - Microsoft Entra ID
 
 In this article, you learn how to find and fix [single sign-on](what-is-single-sign-on) issues for applications in Microsoft Entra ID that use SAML-based single sign-on.
 

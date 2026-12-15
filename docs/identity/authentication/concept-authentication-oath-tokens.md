@@ -1,50 +1,41 @@
 ---
-layout: Conceptual
 title: OATH tokens authentication method - Microsoft Entra ID | Microsoft Learn
+description: Learn about using OATH tokens in Microsoft Entra ID to help improve and secure sign-in events.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-oath-tokens
+platformId: 44541dff-2cd5-c14d-360c-e6b81bf6fdf6
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tilarso
+ms.author: tilarso
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: Justinha
-ms.author: justinha
 ms.service: entra-id
 ms.subservice: authentication
-manager: dougeby
-description: Learn about using OATH tokens in Microsoft Entra ID to help improve and secure sign-in events.
+manager: tilarso
 services: active-directory
 ms.topic: concept-article
-ms.date: 2025-03-04T00:00:00.0000000Z
+ms.date: 2025-03-04T00:00:00Z
 ms.reviewer: lvandenende
 ms.collection: M365-identity-device-management
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 3580bf07-789b-a9c0-26c2-68d21eb66b70
 document_version_independent_id: f61c354b-cac2-c3e2-881a-2f0540bdd8e1
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/authentication/concept-authentication-oath-tokens.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/authentication/concept-authentication-oath-tokens
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/authentication/concept-authentication-oath-tokens.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5686b492-7c45-4088-8291-ecc0458747d3
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/838f4f15-80c1-4d49-b873-501fe4ed2d28
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-platformId: 44541dff-2cd5-c14d-360c-e6b81bf6fdf6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/authentication/concept-authentication-oath-tokens.md
 ---
 
-# OATH tokens authentication method - Microsoft Entra ID | Microsoft Learn
+# OATH tokens authentication method - Microsoft Entra ID
 
 OATH time-based one-time password (TOTP) is an open standard that specifies how one-time password (OTP) codes are generated. OATH TOTP can be implemented using either software or hardware to generate the codes. Microsoft Entra ID doesn't support OATH HOTP, a different code generation standard.
 

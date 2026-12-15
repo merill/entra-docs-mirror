@@ -1,45 +1,36 @@
 ---
-layout: Conceptual
 title: Claims customization using PowerShell and Claims Mapping Policy - Microsoft identity platform | Microsoft Learn
+description: This article describes how to customize claims in Microsoft Entra ID using PowerShell
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/claims-customization-powershell
+platformId: 07439422-8496-82f5-0f39-49f22d24f4bd
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: This article describes how to customize claims in Microsoft Entra ID using PowerShell
-manager: pmwongera
+manager: adamstoffel
 ms.topic: how-to
-ms.date: 2023-11-02T00:00:00.0000000Z
-ms.reviewer: 
-ms.custom: 
-locale: en-us
+ms.date: 2023-11-02T00:00:00Z
 document_id: a3ab34da-dd04-6d50-34c1-15a6542df47b
 document_version_independent_id: a3ab34da-dd04-6d50-34c1-15a6542df47b
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/claims-customization-powershell.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/claims-customization-powershell
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/claims-customization-powershell.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-platformId: 07439422-8496-82f5-0f39-49f22d24f4bd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/claims-customization-powershell.md
 ---
 
-# Claims customization using PowerShell and Claims Mapping Policy - Microsoft identity platform | Microsoft Learn
+# Claims customization using PowerShell and Claims Mapping Policy - Microsoft identity platform
 
 A claim is information that an identity provider states about a user inside the token they issue for that user. Claims customization is used by tenant admins to customize the claims emitted in tokens for a specific application in their tenant. You can use claims-mapping policies to:
 

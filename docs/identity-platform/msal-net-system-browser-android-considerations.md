@@ -1,47 +1,36 @@
 ---
-layout: Conceptual
 title: Xamarin Android system browser considerations (MSAL.NET) - Microsoft identity platform | Microsoft Learn
+description: Learn about considerations for using system browsers on Xamarin Android with the Microsoft Authentication Library for .NET (MSAL.NET).
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/msal-net-system-browser-android-considerations
+platformId: d830eb25-99d0-46b4-3c9d-d51428656052
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Learn about considerations for using system browsers on Xamarin Android with the Microsoft Authentication Library for .NET (MSAL.NET).
-manager: pmwongera
-ms.custom: 
-ms.date: 2024-06-05T00:00:00.0000000Z
-ms.reviewer: negoe
+manager: adamstoffel
+ms.date: 2024-06-05T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: 950b9f9f-dd0e-47eb-cfe1-3035625a4ec7
 document_version_independent_id: e1fe884d-d853-3a52-53ad-9be20eb7d8fb
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/msal-net-system-browser-android-considerations.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/msal-net-system-browser-android-considerations
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/msal-net-system-browser-android-considerations.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f0c462af-0ef9-4821-b36f-ba3d94736e2b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/caec7b7f-4941-4578-b79f-c63b1c1f5af4
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1e31b9be-b6e9-4221-a20b-d1460dbd5dfa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1209ac18-fe8e-4ac6-b056-073f0e2c78ab
-- https://authoring-docs-microsoft.poolparty.biz/devrel/754dea88-f800-4835-b6b5-280cb5d81e88
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8d63a4c4-4889-43b4-a98e-8e50dbfdb083
-platformId: d830eb25-99d0-46b4-3c9d-d51428656052
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/msal-net-system-browser-android-considerations.md
 ---
 
-# Xamarin Android system browser considerations (MSAL.NET) - Microsoft identity platform | Microsoft Learn
+# Xamarin Android system browser considerations (MSAL.NET) - Microsoft identity platform
 
 This article discusses what you should consider when you use the system browser on Xamarin Android with the Microsoft Authentication Library for .NET (MSAL.NET).
 

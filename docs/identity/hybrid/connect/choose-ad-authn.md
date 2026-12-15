@@ -1,45 +1,37 @@
 ---
-layout: Conceptual
 title: Authentication for Microsoft Entra hybrid identity solutions - Microsoft Entra ID | Microsoft Learn
+description: This guide helps CEOs, CIOs, CISOs, Chief Identity Architects, Enterprise Architects, and Security and IT decision makers responsible for choosing an authentication method for their Microsoft Entra hybrid identity solution in medium to large organizations.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/choose-ad-authn
+platformId: 890e6d9e-996c-a4b1-7922-cc18ca6c790d
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: boscoMW
-ms.author: bmutunga
 ms.service: entra-id
-manager: pmwongera
-description: This guide helps CEOs, CIOs, CISOs, Chief Identity Architects, Enterprise Architects, and Security and IT decision makers responsible for choosing an authentication method for their Microsoft Entra hybrid identity solution in medium to large organizations.
-keywords: 
-ms.date: 2025-04-09T00:00:00.0000000Z
+manager: arvinh
+ms.date: 2025-04-09T00:00:00Z
 ms.topic: how-to
 ms.subservice: hybrid-connect
-locale: en-us
 document_id: b69f5cdb-c395-3789-4e9a-f73bf6a64635
 document_version_independent_id: ef353afb-7ce7-c362-7f44-a707ad02b35d
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/hybrid/connect/choose-ad-authn.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/hybrid/connect/choose-ad-authn
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/hybrid/connect/choose-ad-authn.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 890e6d9e-996c-a4b1-7922-cc18ca6c790d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/hybrid/connect/choose-ad-authn.md
 ---
 
-# Authentication for Microsoft Entra hybrid identity solutions - Microsoft Entra ID | Microsoft Learn
+# Authentication for Microsoft Entra hybrid identity solutions - Microsoft Entra ID
 
 Note
 

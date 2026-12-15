@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Recommendation to remove unused apps - Microsoft Entra ID | Microsoft Learn
+description: Learn how the Microsoft Entra recommendation to remove unused apps works and why you should follow the guidance.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/monitoring-health/recommendation-remove-unused-apps
+platformId: 9e917f8c-5687-faf8-ea53-f5594f68b115
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: dkershaw10
+ms.author: dkershaw
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: jenniferf-skc
-ms.author: jfields
 ms.service: entra-id
 ms.subservice: monitoring-health
-manager: dougeby
-description: Learn how the Microsoft Entra recommendation to remove unused apps works and why you should follow the guidance.
+manager: dkershaw
 ms.topic: how-to
-ms.date: 2026-01-07T00:00:00.0000000Z
+ms.date: 2026-01-07T00:00:00Z
 ms.reviewer: saumadan
-locale: en-us
 document_id: cfcc3850-9717-41b7-94fd-7c6780f6a9ce
 document_version_independent_id: 3d47cffa-f296-cf5b-755f-7a4563564e95
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/monitoring-health/recommendation-remove-unused-apps.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/monitoring-health/recommendation-remove-unused-apps
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/monitoring-health/recommendation-remove-unused-apps.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/03921bea-3752-4ddc-98c2-5aa70db91565
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/09911d3e-3eb9-4c8d-ab86-ce80d8d36bbd
-platformId: 9e917f8c-5687-faf8-ea53-f5594f68b115
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/monitoring-health/recommendation-remove-unused-apps.md
 ---
 
-# Recommendation to remove unused apps - Microsoft Entra ID | Microsoft Learn
+# Recommendation to remove unused apps - Microsoft Entra ID
 
 [Microsoft Entra recommendations](overview-recommendations) is a feature that provides you with personalized insights and actionable guidance to align your tenant with recommended best practices.
 

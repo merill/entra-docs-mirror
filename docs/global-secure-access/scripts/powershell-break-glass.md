@@ -1,43 +1,36 @@
 ---
-layout: Conceptual
 title: PowerShell sample - Disable traffic forwarding and disable Conditional Access policies using the compliant network condition in a break glass scenario | Microsoft Learn
+description: PowerShell examples for use in a Microsoft Entra Internet Access break glass scenario.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/scripts/powershell-break-glass
+platformId: 81101c5b-96c6-470a-9b90-bdf27e11d08b
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: jayrusso
 ms.service: global-secure-access
-manager: dougeby
-description: PowerShell examples for use in a Microsoft Entra Internet Access break glass scenario.
+manager: alexpav
 ms.topic: sample
-ms.date: 2026-03-16T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-03-16T00:00:00Z
 document_id: b9c89ece-339f-aad1-e56e-2993ef4a5d7b
 document_version_independent_id: b9c89ece-339f-aad1-e56e-2993ef4a5d7b
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/scripts/powershell-break-glass.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/scripts/powershell-break-glass
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/scripts/powershell-break-glass.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/05a837ba-792f-460a-9e68-3842c0ffd1c0
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6640a16a-1cc5-458f-8945-86702f70af60
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 81101c5b-96c6-470a-9b90-bdf27e11d08b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/scripts/powershell-break-glass.md
 ---
 
-# PowerShell sample - Disable traffic forwarding and disable Conditional Access policies using the compliant network condition in a break glass scenario | Microsoft Learn
+# PowerShell sample - Disable traffic forwarding and disable Conditional Access policies using the compliant network condition in a break glass scenario
 
 ## Overview
 
@@ -92,7 +85,8 @@ foreach ($policy in $allCompliantNetworkCAPolicies)
     $currentState = $current.state
     $currentTime = Get-Date
     $policyContent = "{0},{1},{2},{3},{4}" -f $policy.displayName, $policy.id, "Current State: $($currentState) at $($currentTime)", $policy.CreatedDateTime, $policy.ModifiedDateTime
-    $result += $policyContentWrite-Host "Conditional Access Policy with ID: $($policy.id) (state: $($current.state)) uses the Compliant Network Condition. Policy name: $($policy.displayName)"
+    $result += $policyContent
+	Write-Host "Conditional Access Policy with ID: $($policy.id) (state: $($current.state)) uses the Compliant Network Condition. Policy name: $($policy.displayName)"
 }
 $result += " "
 $path = "C:\BreakGlass\ListCompliantNetworkCAPolicies.txt"
@@ -100,7 +94,8 @@ if (Test-Path $path)
 {
     $result | Out-File -FilePath $path
 } else {
-    New-Item -Force -Path $path -Type File$result | Out-File -FilePath $path
+    New-Item -Force -Path $path -Type File
+	$result | Out-File -FilePath $path
 }
 Write-Host "`nList of Compliant NW policies has been exported to C:\BreakGlass\ListCompliantNetworkCAPolicies.txt`n"
 
@@ -136,7 +131,8 @@ if ($action -eq "all")
                 {
                     $policyContent = "{0},{1},{2},{3},{4},{5}" -f $policy.displayName, $policy.id, $policy.CreatedDateTime, $policy.ModifiedDateTime, "Before BreakGlass: $($currentState) at $($currentTime)", "After BreakGlass: $($updatedState) at $($updatedTime)"
                     $result += $policyContent
-                    $count++				Write-Host "Policy with ID $($policy.id) is now in Report-Only mode"
+                    $count++
+					Write-Host "Policy with ID $($policy.id) is now in Report-Only mode"
                 } else {
                     Write-Host "Policy with ID $($policy.id) could not be put in Report-Only mode"
                 }
@@ -196,7 +192,8 @@ if (Test-Path $path)
 {
     $result | Out-File -FilePath $path
 } else {
-    New-Item -Force -Path $path -Type File$result | Out-File -FilePath $path
+    New-Item -Force -Path $path -Type File
+	$result | Out-File -FilePath $path
 }
 Write-Host "`nCA policy disablement results have been exported to C:\BreakGlass\ReportOnlyCompliantNetworkCAPolicies.txt`n"
 
@@ -207,7 +204,20 @@ $result = "Script was run at $($timeRun)`n"
 
 $forwardingProfiles = Invoke-MgGraphRequest -Method GET -Uri "https://graph.microsoft.com/beta/networkaccess/forwardingprofiles"
 foreach ($profile in $forwardingProfiles.value)
-{if ($profile.state -eq "enabled") {	$body = @{ state = "disabled" } | ConvertTo-Json	$check = Invoke-MgGraphRequest -Method PATCH -Uri "https://graph.microsoft.com/beta/networkaccess/forwardingprofiles/$($profile.id)" -Body $body -ContentType "application/json"	if ($check.state -eq "disabled") {		$profileContent = "{0},{1},{2}`n" -f $profile.name, $profile.id, $profile.lastModifiedDateTime		$result += $profileContent		Write-Host "$($profile.name) is now disabled."	} else {		Write-Host "$($profile.name) can't be disabled."	}} else{	Write-Host "$($profile.name) is already disabled."}
+{
+	if ($profile.state -eq "enabled") {
+		$body = @{ state = "disabled" } | ConvertTo-Json
+		$check = Invoke-MgGraphRequest -Method PATCH -Uri "https://graph.microsoft.com/beta/networkaccess/forwardingprofiles/$($profile.id)" -Body $body -ContentType "application/json"
+		if ($check.state -eq "disabled") {
+			$profileContent = "{0},{1},{2}`n" -f $profile.name, $profile.id, $profile.lastModifiedDateTime
+			$result += $profileContent
+			Write-Host "$($profile.name) is now disabled."
+		} else {
+			Write-Host "$($profile.name) can't be disabled."
+		}
+	} else{
+		Write-Host "$($profile.name) is already disabled."
+	}
 }
 
 # Save the list of disabled Forwarding profiles to C:\BreakGlass folder
@@ -216,7 +226,8 @@ if (Test-Path $path)
 {
     $result | Out-File -FilePath $path
 } else {
-    New-Item -Force -Path $path -Type File$result | Out-File -FilePath $path
+    New-Item -Force -Path $path -Type File
+	$result | Out-File -FilePath $path
 }
 Write-Host "`nDisabled Forwarding Profiles have been exported to C:\BreakGlass\DisabledForwardingProfiles.txt`n"
 ```

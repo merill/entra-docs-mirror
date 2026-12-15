@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: Create an access review of an access package in entitlement management - Microsoft Entra ID Governance | Microsoft Learn
+description: Learn how to set up an access review in a policy for entitlement management access packages in Microsoft Entra ID part of Microsoft Entra.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-access-reviews-create
+platformId: cbabc1ca-e7e6-2639-e5ad-b9ab2df1edc1
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: AlexFilipin
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: Learn how to set up an access review in a policy for entitlement management access packages in Microsoft Entra ID part of Microsoft Entra.
+manager: alfilipi
 ms.subservice: entitlement-management
 ms.topic: how-to
-ms.date: 2026-10-29T00:00:00.0000000Z
+ms.date: 2026-10-29T00:00:00Z
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: c5c9f9a3-867d-70e7-ba99-8a10786e7929
 document_version_independent_id: eb5672e0-967d-6b7b-5b78-f6aa4102c568
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/entitlement-management-access-reviews-create.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/entitlement-management-access-reviews-create
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/entitlement-management-access-reviews-create.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: cbabc1ca-e7e6-2639-e5ad-b9ab2df1edc1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/entitlement-management-access-reviews-create.md
 ---
 
-# Create an access review of an access package in entitlement management - Microsoft Entra ID Governance | Microsoft Learn
+# Create an access review of an access package in entitlement management - Microsoft Entra ID Governance
 
 To reduce the risk of stale access, you should enable periodic reviews of users who have active assignments to an access package in entitlement management. You can enable reviews when you create a new access package or edit an existing access package assignment policy. This article describes how to enable access reviews of access packages.
 

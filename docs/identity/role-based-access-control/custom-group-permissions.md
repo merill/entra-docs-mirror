@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Group management permissions for Microsoft Entra custom roles - Microsoft Entra ID | Microsoft Learn
+description: Group management permissions for Microsoft Entra custom roles in the Microsoft Entra admin center, PowerShell, or Microsoft Graph API.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/custom-group-permissions
+platformId: 4d1dadec-d8c7-a635-e32f-2217c5bc73c3
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: dkershaw10
+ms.author: dkershaw
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: rolyon
-ms.author: rolyon
 ms.service: entra-id
 ms.subservice: role-based-access-control
-manager: pmwongera
-description: Group management permissions for Microsoft Entra custom roles in the Microsoft Entra admin center, PowerShell, or Microsoft Graph API.
+manager: dkershaw
 ms.topic: reference
-ms.date: 2024-08-25T00:00:00.0000000Z
+ms.date: 2024-08-25T00:00:00Z
 ms.custom: it-pro
-locale: en-us
 document_id: e96ff53d-b766-e8d9-84fb-710571f0c169
 document_version_independent_id: 6c6d7a9d-6150-6998-b1d1-b7b1b3ca2381
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/role-based-access-control/custom-group-permissions.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/role-based-access-control/custom-group-permissions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/role-based-access-control/custom-group-permissions.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 4d1dadec-d8c7-a635-e32f-2217c5bc73c3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/role-based-access-control/custom-group-permissions.md
 ---
 
-# Group management permissions for Microsoft Entra custom roles - Microsoft Entra ID | Microsoft Learn
+# Group management permissions for Microsoft Entra custom roles - Microsoft Entra ID
 
 Group management permissions can be used in custom role definitions in Microsoft Entra ID to grant fine-grained access such as the following:
 

@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Configure Workday Termination Lookahead - Microsoft Entra ID | Microsoft Learn
+description: Enable Termination Lookahead query for your Workday-to-AD/Microsoft Entra ID provisioning job.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/app-provisioning/configure-workday-termination-lookahead
+platformId: 9720989f-48c6-515c-3670-4309e3206093
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: jenniferf-skc
-ms.author: jfields
 ms.service: entra-id
 ms.subservice: app-provisioning
-manager: dougeby
-description: Enable Termination Lookahead query for your Workday-to-AD/Microsoft Entra ID provisioning job.
+manager: arvinh
 ms.topic: how-to
-ms.date: 2026-04-23T00:00:00.0000000Z
+ms.date: 2026-04-23T00:00:00Z
 ms.reviewer: chmutali
 ai-usage: ai-assisted
-locale: en-us
 document_id: f5ac3afb-7b71-6e69-28df-e773179c1959
 document_version_independent_id: f5ac3afb-7b71-6e69-28df-e773179c1959
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/app-provisioning/configure-workday-termination-lookahead.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/app-provisioning/configure-workday-termination-lookahead
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/app-provisioning/configure-workday-termination-lookahead.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8b896464-3b7d-4e1f-84b0-9bb45aeb5f64
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1d2d671-9549-46e8-918c-24349120dbf5
-platformId: 9720989f-48c6-515c-3670-4309e3206093
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/app-provisioning/configure-workday-termination-lookahead.md
 ---
 
-# Configure Workday Termination Lookahead - Microsoft Entra ID | Microsoft Learn
+# Configure Workday Termination Lookahead - Microsoft Entra ID
 
 The Microsoft Entra Workday provisioning connector retrieves worker data using the Workday Integration System User (ISU) account via the `Get_Workers` SOAP API. However, the Workday ISU account always operates in the Pacific Time Zone (PT), causing delays in processing termination events for workers in time zones ahead of PT.
 
@@ -87,9 +78,9 @@ This adjustment ensures the termination data is available earlier for workers in
 - If your Workday provisioning job target is **Entra ID**, then in the attribute mappings section, update the logic associated with `accountEnabled` flag to include a check for **Last Day of Work**.
 
 ```python
-Switch([StatusTerminationLastDayOfWork],   
+Switch([StatusTerminationLastDayOfWork],   
   Switch([Active], "True",  
-"0", "False",   
+"0", "False",   
 "1", IIF(DateDiff("n", DateAdd("h","-7",Now()),CDate(  
     Switch([StatusTerminationLastDayOfWork],Mid([StatusTerminationLastDayOfWork],1,10),  
 "","9999-12-31")  
@@ -127,9 +118,9 @@ The expression checks for the presence of `StatusTerminationLastDayOfWork`, whic
 - If your Workday provisioning job target is **Active Directory**, then in the attribute mappings section, update the logic associated with the `accountDisabled` flag to include a check for **Last Day of Work**.
 
 ```python
-Switch([StatusTerminationLastDayOfWork],   
+Switch([StatusTerminationLastDayOfWork],   
   Switch([Active], "False",  
-"0", "True",   
+"0", "True",   
 "1", IIF(DateDiff("n", DateAdd("h","-7",Now()),CDate(  
     Switch([StatusTerminationLastDayOfWork],Mid([StatusTerminationLastDayOfWork],1,10),  
 "","9999-12-31")  

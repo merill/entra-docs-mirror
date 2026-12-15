@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Clear attribute values - Microsoft Entra ID | Microsoft Learn
+description: Learn how to clear target attribute values when a source attribute has a null or empty value in Microsoft Entra provisioning.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/app-provisioning/clear-attribute-values
+platformId: 84d882ca-bd39-b60b-4a03-751164a1eb43
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: jenniferf-skc
-ms.author: jfields
 ms.service: entra-id
 ms.subservice: app-provisioning
-manager: dougeby
-description: Learn how to clear target attribute values when a source attribute has a null or empty value in Microsoft Entra provisioning.
+manager: arvinh
 ms.topic: how-to
-ms.date: 2026-08-20T00:00:00.0000000Z
+ms.date: 2026-08-20T00:00:00Z
 ms.reviewer: cmmdesai
 ai-usage: ai-assisted
-locale: en-us
 document_id: 0f31ced4-6db6-6591-7da6-4320fb63df32
 document_version_independent_id: 0f31ced4-6db6-6591-7da6-4320fb63df32
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/app-provisioning/clear-attribute-values.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/app-provisioning/clear-attribute-values
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/app-provisioning/clear-attribute-values.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-platformId: 84d882ca-bd39-b60b-4a03-751164a1eb43
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/app-provisioning/clear-attribute-values.md
 ---
 
-# Clear attribute values - Microsoft Entra ID | Microsoft Learn
+# Clear attribute values - Microsoft Entra ID
 
 Microsoft Entra provisioning can clear an existing target attribute value when the corresponding source attribute is null or empty. This capability also referred to as "null value provisioning" is useful when a value is removed from your system of record and the corresponding value must also be removed from the target system.
 

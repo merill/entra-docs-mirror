@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: What is the Identity Secure Score? - Microsoft Entra ID | Microsoft Learn
+description: Learn how to use the Identity Secure Score to improve the security posture of your Microsoft Entra tenant.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/monitoring-health/concept-identity-secure-score
+platformId: 8696ca4c-6433-9a0e-e1e4-6b046d7f11a1
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: dkershaw10
+ms.author: dkershaw
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: jenniferf-skc
-ms.author: jfields
 ms.service: entra-id
 ms.subservice: monitoring-health
-manager: dougeby
-description: Learn how to use the Identity Secure Score to improve the security posture of your Microsoft Entra tenant.
+manager: dkershaw
 ms.topic: how-to
-ms.date: 2026-02-09T00:00:00.0000000Z
+ms.date: 2026-02-09T00:00:00Z
 ms.reviewer: jadedsouza
-locale: en-us
 document_id: bfcc3d22-db50-3c7a-a6b8-b9740a34920c
 document_version_independent_id: d283a2fc-92fc-ab0e-5a7d-b92248213d2e
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/monitoring-health/concept-identity-secure-score.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/monitoring-health/concept-identity-secure-score
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/monitoring-health/concept-identity-secure-score.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cd48b104-e308-4e08-a405-66f04a7df418
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ac23bdb5-c078-4620-8ee2-60eba45e97f8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 8696ca4c-6433-9a0e-e1e4-6b046d7f11a1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/monitoring-health/concept-identity-secure-score.md
 ---
 
-# What is the Identity Secure Score? - Microsoft Entra ID | Microsoft Learn
+# What is the Identity Secure Score? - Microsoft Entra ID
 
 The Identity Secure Score is shown as a percentage that functions as an indicator for how aligned you are with Microsoft's recommendations for security. Each improvement action in Identity Secure Score is tailored to your configuration. You can access the score and view individual recommendations related to your score in Microsoft Entra recommendations. You can also see how your score changes over time.
 

@@ -1,47 +1,36 @@
 ---
-layout: Conceptual
 title: Application model - Microsoft identity platform | Microsoft Learn
+description: Learn about the process of registering your application so it can integrate with the Microsoft identity platform.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/application-model
+platformId: 103e6cd2-4bec-eb4e-533c-dce35901c1bf
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Learn about the process of registering your application so it can integrate with the Microsoft identity platform.
-manager: pmwongera
-ms.custom: 
-ms.date: 2024-04-26T00:00:00.0000000Z
-ms.reviewer: jmprieur, sureshja, ludwignick
+manager: adamstoffel
+ms.date: 2024-04-26T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: 882c6669-2244-1cb1-5315-aa5feec7c95b
 document_version_independent_id: 697dfa71-6336-ebf6-b532-74144e62a87b
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/application-model.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/application-model
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/application-model.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-platformId: 103e6cd2-4bec-eb4e-533c-dce35901c1bf
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/application-model.md
 ---
 
-# Application model - Microsoft identity platform | Microsoft Learn
+# Application model - Microsoft identity platform
 
 Applications can sign in users themselves or delegate sign-in to an identity provider. This article discusses the steps that are required to register an application with the Microsoft identity platform.
 

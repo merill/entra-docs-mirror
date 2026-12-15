@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Microsoft Authenticator authentication method - Microsoft Entra ID | Microsoft Learn
+description: Learn about using the Microsoft Authenticator in Microsoft Entra ID to help secure your sign-ins.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-authenticator-app
+platformId: 3949dbc6-0b42-ecb3-800c-285fb3806be0
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tilarso
+ms.author: tilarso
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: Justinha
-ms.author: justinha
 ms.service: entra-id
 ms.subservice: authentication
-manager: dougeby
-description: Learn about using the Microsoft Authenticator in Microsoft Entra ID to help secure your sign-ins.
+manager: tilarso
 ms.topic: concept-article
-ms.date: 2025-03-04T00:00:00.0000000Z
+ms.date: 2025-03-04T00:00:00Z
 ms.reviewer: mayurs
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 542a9166-8457-dc1d-cfa4-850380480249
 document_version_independent_id: 685603d9-f03d-8926-97bd-8ae25c80a622
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/authentication/concept-authentication-authenticator-app.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/authentication/concept-authentication-authenticator-app
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/authentication/concept-authentication-authenticator-app.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5686b492-7c45-4088-8291-ecc0458747d3
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/838f4f15-80c1-4d49-b873-501fe4ed2d28
-platformId: 3949dbc6-0b42-ecb3-800c-285fb3806be0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/authentication/concept-authentication-authenticator-app.md
 ---
 
-# Microsoft Authenticator authentication method - Microsoft Entra ID | Microsoft Learn
+# Microsoft Authenticator authentication method - Microsoft Entra ID
 
 Microsoft Authenticator provides another level of security to your Microsoft Entra work or school account or your Microsoft account. It's available for [Android](https://go.microsoft.com/fwlink/?linkid=866594) and [iOS](https://go.microsoft.com/fwlink/?linkid=866594). With the Microsoft Authenticator app, users can authenticate in a passwordless way during sign-in. They can also use it as a verification option during self-service password reset (SSPR) or multifactor authentication (MFA) events.
 

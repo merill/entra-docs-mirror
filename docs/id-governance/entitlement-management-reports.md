@@ -1,46 +1,40 @@
 ---
-layout: Conceptual
 title: View reports & logs in entitlement management - Microsoft Entra ID Governance | Microsoft Learn
+description: Learn how to view the identity assignments report and audit logs in entitlement management.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-reports
+platformId: dfdeea3e-4f2b-3e93-55c3-b447235c5fc0
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: jocastel-MSFT
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: Learn how to view the identity assignments report and audit logs in entitlement management.
-editor: jocastel-MSFT
+manager: alfilipi
 ms.subservice: entitlement-management
 ms.topic: how-to
-ms.date: 2026-10-20T00:00:00.0000000Z
+ms.date: 2026-10-20T00:00:00Z
 ms.reviewer: jocastel
 ai-usage: ai-assisted
 ms.custom: sfi-ga-nochange, sfi-image-nochange, msecd-doc-authoring-1026
-locale: en-us
 document_id: 536aa90b-45e8-c1eb-82e3-b0e6c19eb6a8
 document_version_independent_id: 2d13b6b9-5e14-9684-e733-7a09b3a18b54
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/entitlement-management-reports.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/entitlement-management-reports
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/entitlement-management-reports.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: dfdeea3e-4f2b-3e93-55c3-b447235c5fc0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/entitlement-management-reports.md
 ---
 
-# View reports & logs in entitlement management - Microsoft Entra ID Governance | Microsoft Learn
+# View reports & logs in entitlement management - Microsoft Entra ID Governance
 
 The entitlement management reports and Microsoft Entra audit log provide more details about what resources identities have access to. As an administrator, you can view the access packages and resource assignments for an identity and view request logs for auditing purposes or determining the status of an identities request. This article describes how to use the entitlement management reports and Microsoft Entra audit logs.
 
@@ -192,7 +186,7 @@ Access package drift reports include:
 - Enterprise applications that have application role assignments without corresponding access package assignments.
 - Active access package assignments where the expected group membership or application assignment is missing.
 
-To review access package drift with Microsoft Graph, use the [List accessDriftSummary API](/en-us/graph/api/accessdriftsummary-list?view=graph-rest-beta).
+To review access package drift with Microsoft Graph, use the [List accessDriftSummary API](/en-us/graph/api/accessdriftsummary-list?view=graph-rest-beta&amp;preserve-view=true).
 
 To review access package drift through the Microsoft Entra admin center:
 

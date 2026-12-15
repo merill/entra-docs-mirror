@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Configure Global Secure Access Browser Settings (Preview) - Global Secure Access | Microsoft Learn
+description: Configure Global Secure Access secure enterprise browser settings and traffic forwarding for native Microsoft Edge integration on Windows and macOS.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-configure-global-secure-access-browser-settings
+platformId: 5020c6b1-42e4-1962-67e9-8d9251c7d057
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: alexpav
 ms.service: global-secure-access
-manager: dougeby
-description: Configure Global Secure Access secure enterprise browser settings and traffic forwarding for native Microsoft Edge integration on Windows and macOS.
+manager: alexpav
 ms.topic: how-to
-ms.date: 2026-11-13T00:00:00.0000000Z
+ms.date: 2026-11-13T00:00:00Z
 ms.custom: msecd-doc-authoring-1026
 ai-usage: ai-generated
-locale: en-us
 document_id: 03cac259-3378-a881-f2b0-83b23c285169
 document_version_independent_id: 03cac259-3378-a881-f2b0-83b23c285169
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/how-to-configure-global-secure-access-browser-settings.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/how-to-configure-global-secure-access-browser-settings
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/how-to-configure-global-secure-access-browser-settings.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5287f575-02f0-405f-92b7-800456526b0c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/06e86142-34c2-4b94-ab9c-9477c21f7152
-platformId: 5020c6b1-42e4-1962-67e9-8d9251c7d057
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/how-to-configure-global-secure-access-browser-settings.md
 ---
 
-# Configure Global Secure Access Browser Settings (Preview) - Global Secure Access | Microsoft Learn
+# Configure Global Secure Access Browser Settings (Preview) - Global Secure Access
 
 Configure secure enterprise browser with Microsoft Edge and Global Secure Access to give employees browser-only access to private web applications and protect browsing activity of users signed in to Microsoft Edge for Business using your organization's work account.
 

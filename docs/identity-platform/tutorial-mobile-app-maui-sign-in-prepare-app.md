@@ -1,46 +1,36 @@
 ---
-layout: Conceptual
 title: 'Tutorial: Create a .NET MAUI shell app, add MSAL, and include an image resource - Microsoft identity platform | Microsoft Learn'
+description: This tutorial demonstrates how to create a .NET MAUI shell app, add MSALClient, and include an image resource.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/tutorial-mobile-app-maui-sign-in-prepare-app
+platformId: 5af41cac-359e-2d20-7c6a-28a0decd0a6d
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: This tutorial demonstrates how to create a .NET MAUI shell app, add MSALClient, and include an image resource.
-manager: pmwongera
+manager: adamstoffel
 ms.topic: tutorial
-ms.custom: 
-ms.date: 2025-03-12T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-03-12T00:00:00Z
 document_id: aa788c5c-43fb-21fe-b3e1-b1e8f35a5bd5
 document_version_independent_id: aa788c5c-43fb-21fe-b3e1-b1e8f35a5bd5
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/tutorial-mobile-app-maui-sign-in-prepare-app.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/tutorial-mobile-app-maui-sign-in-prepare-app
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/tutorial-mobile-app-maui-sign-in-prepare-app.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1e31b9be-b6e9-4221-a20b-d1460dbd5dfa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5f286262-a4cb-47f4-92d3-dc24f172492b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7696cda6-0510-47f6-8302-71bb5d2e28cf
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8d63a4c4-4889-43b4-a98e-8e50dbfdb083
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90571f66-8410-4272-8117-79ce87fc2dcc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/69c76c32-967e-4c65-b89a-74cc527db725
-platformId: 5af41cac-359e-2d20-7c6a-28a0decd0a6d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/tutorial-mobile-app-maui-sign-in-prepare-app.md
 ---
 
-# Tutorial: Create a .NET MAUI shell app, add MSAL, and include an image resource - Microsoft identity platform | Microsoft Learn
+# Tutorial: Create a .NET MAUI shell app, add MSAL, and include an image resource - Microsoft identity platform
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to external tenants.](../external-id/media/common/applies-to-yes.png) External tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

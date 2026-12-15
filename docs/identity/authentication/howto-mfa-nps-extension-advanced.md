@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Configure the Microsoft Entra multifactor authentication NPS extension - Microsoft Entra ID | Microsoft Learn
+description: After you install the NPS extension, use these steps for advanced configuration like allowed IP lists and UPN replacement.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/authentication/howto-mfa-nps-extension-advanced
+platformId: fa5cd2ba-f506-4375-8de7-9f9ad542da2b
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tilarso
+ms.author: tilarso
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: Justinha
-ms.author: justinha
 ms.service: entra-id
 ms.subservice: authentication
-manager: dougeby
-description: After you install the NPS extension, use these steps for advanced configuration like allowed IP lists and UPN replacement.
+manager: tilarso
 ms.topic: how-to
-ms.date: 2025-03-04T00:00:00.0000000Z
+ms.date: 2025-03-04T00:00:00Z
 ms.reviewer: michmcla
-locale: en-us
 document_id: 17f663ca-635a-10ab-d78a-f60424a5484c
 document_version_independent_id: cd178cad-c4c4-16a0-ca02-ac336165cad7
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/authentication/howto-mfa-nps-extension-advanced.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/authentication/howto-mfa-nps-extension-advanced
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/authentication/howto-mfa-nps-extension-advanced.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: fa5cd2ba-f506-4375-8de7-9f9ad542da2b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/authentication/howto-mfa-nps-extension-advanced.md
 ---
 
-# Configure the Microsoft Entra multifactor authentication NPS extension - Microsoft Entra ID | Microsoft Learn
+# Configure the Microsoft Entra multifactor authentication NPS extension - Microsoft Entra ID
 
 The Network Policy Server (NPS) extension extends your cloud-based Microsoft Entra multifactor authentication features into your on-premises infrastructure. This article assumes that you already have the extension installed, and now want to know how to customize the extension for your needs.
 

@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: 'Troubleshoot the Global Secure Access Client for Windows: Advanced Diagnostics - Global Secure Access | Microsoft Learn'
+description: Troubleshoot the Global Secure Access client using the health check tab in the advanced diagnostics utility.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/troubleshoot-global-secure-access-client-advanced-diagnostics
+platformId: a6bf7283-9449-2479-843f-27f208cb9297
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: jayrusso
 ms.service: global-secure-access
-manager: dougeby
-description: Troubleshoot the Global Secure Access client using the health check tab in the advanced diagnostics utility.
+manager: alexpav
 ms.topic: troubleshooting
-ms.date: 2025-06-24T00:00:00.0000000Z
+ms.date: 2025-06-24T00:00:00Z
 ms.reviewer: lirazbarak
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: f10db7dd-e581-4c3c-a3c5-bd1613911aaa
 document_version_independent_id: f10db7dd-e581-4c3c-a3c5-bd1613911aaa
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/troubleshoot-global-secure-access-client-advanced-diagnostics.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/troubleshoot-global-secure-access-client-advanced-diagnostics
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/troubleshoot-global-secure-access-client-advanced-diagnostics.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: a6bf7283-9449-2479-843f-27f208cb9297
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/troubleshoot-global-secure-access-client-advanced-diagnostics.md
 ---
 
-# Troubleshoot the Global Secure Access Client for Windows: Advanced Diagnostics - Global Secure Access | Microsoft Learn
+# Troubleshoot the Global Secure Access Client for Windows: Advanced Diagnostics - Global Secure Access
 
 This article provides troubleshooting guidance for the Global Secure Access client for Windows. It explores each tab of the Advanced diagnostics utility.
 

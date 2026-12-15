@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Stream Microsoft Entra logs to an event hub - Microsoft Entra ID | Microsoft Learn
+description: Learn how to stream Microsoft Entra activity logs to an event hub for SIEM tool integration and analysis.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/monitoring-health/howto-stream-logs-to-event-hub
+platformId: 26cb0992-7457-2b2e-2005-0b0e8bd2d2da
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: dkershaw10
+ms.author: dkershaw
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: jenniferf-skc
-ms.author: jfields
 ms.service: entra-id
 ms.subservice: monitoring-health
-manager: dougeby
-description: Learn how to stream Microsoft Entra activity logs to an event hub for SIEM tool integration and analysis.
+manager: dkershaw
 ms.topic: how-to
-ms.date: 2024-09-27T00:00:00.0000000Z
+ms.date: 2024-09-27T00:00:00Z
 ms.reviewer: egreenberg
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: ab38818e-e9aa-4914-6b3f-99801975192b
 document_version_independent_id: ad5b21cb-c065-492e-65ce-60e75c81895e
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/monitoring-health/howto-stream-logs-to-event-hub.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/monitoring-health/howto-stream-logs-to-event-hub
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/monitoring-health/howto-stream-logs-to-event-hub.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f0234678-3067-4edc-abf7-8142d54bb7d2
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d774b87-7dcb-40bf-a0b9-5a7a9efff0d1
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b0f4f6b9-28ed-4892-be4e-517310289c68
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/89dc5f37-0e4e-4b05-ad87-5fcd2b941a8a
-platformId: 26cb0992-7457-2b2e-2005-0b0e8bd2d2da
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/monitoring-health/howto-stream-logs-to-event-hub.md
 ---
 
-# Stream Microsoft Entra logs to an event hub - Microsoft Entra ID | Microsoft Learn
+# Stream Microsoft Entra logs to an event hub - Microsoft Entra ID
 
 Your Microsoft Entra tenant produces large amounts of data every second. Sign-in activity and logs of changes made in your tenant add up to so much data that it can be hard to analyze. Integrating with Security Information and Event Management (SIEM) tools can help you gain insights into your environment.
 

@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Authenticate users and route requests to agents in a fleet with the Auth SDK sidecar - Microsoft Entra Agent ID | Microsoft Learn
+description: Validate user access tokens with the Auth SDK sidecar, route each request to an agent in a shared runtime, and enforce per-agent access.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/agent-id/sidecar-fleet-authenticate-users
+platformId: d37c572f-2296-6d4a-bf11-0a4f68533bc8
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: Dickson-Mwendia
-ms.author: dmwendia
 ms.service: entra-id
 ms.subservice: agent-id
-manager: pmwongera
-description: Validate user access tokens with the Auth SDK sidecar, route each request to an agent in a shared runtime, and enforce per-agent access.
+manager: rogulati
 ms.topic: how-to
-ms.date: 2026-11-05T00:00:00.0000000Z
+ms.date: 2026-11-05T00:00:00Z
 ms.reviewer: dastrock
 ai-usage: ai-assisted
-locale: en-us
 document_id: 97e95ce3-571b-e26f-693d-4ab6a9f9f0ed
 document_version_independent_id: 97e95ce3-571b-e26f-693d-4ab6a9f9f0ed
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/agent-id/sidecar-fleet-authenticate-users.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: agent-id/sidecar-fleet-authenticate-users
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/agent-id/sidecar-fleet-authenticate-users.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: d37c572f-2296-6d4a-bf11-0a4f68533bc8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/agent-id/sidecar-fleet-authenticate-users.md
 ---
 
-# Authenticate users and route requests to agents in a fleet with the Auth SDK sidecar - Microsoft Entra Agent ID | Microsoft Learn
+# Authenticate users and route requests to agents in a fleet with the Auth SDK sidecar - Microsoft Entra Agent ID
 
 Users call a fleet agent with an access token for the blueprint's `access_agent` scope. Every agent in the fleet shares that audience, so token validation proves who the user is but not which agent they're allowed to use. The runtime routes each request to an agent and enforces per-agent access itself.
 

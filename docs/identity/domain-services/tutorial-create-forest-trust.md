@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Tutorial - Create a forest trust in Microsoft Entra Domain Services - Microsoft Entra ID | Microsoft Learn
+description: Learn how to create a one-way outbound forest to an on-premises AD DS domain in the Microsoft Entra admin center for Microsoft Entra Domain Services
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/domain-services/tutorial-create-forest-trust
+platformId: 5de05ac3-09b9-0db5-3b19-bab5fd198547
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: BenMannMicrosoft2
+ms.author: benmann
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: Justinha
-ms.author: justinha
 ms.service: entra-id
 ms.subservice: domain-services
-manager: dougeby
-description: Learn how to create a one-way outbound forest to an on-premises AD DS domain in the Microsoft Entra admin center for Microsoft Entra Domain Services
+manager: benmann
 services: active-directory-ds
 ms.workload: identity
 ms.topic: tutorial
-ms.date: 2025-06-30T00:00:00.0000000Z
+ms.date: 2025-06-30T00:00:00Z
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: c5b720fc-6c21-35d9-c2e1-1604d5b9d194
 document_version_independent_id: ddd44a92-411f-b107-41b6-9b9a40e0c82e
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/domain-services/tutorial-create-forest-trust.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/domain-services/tutorial-create-forest-trust
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/domain-services/tutorial-create-forest-trust.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 5de05ac3-09b9-0db5-3b19-bab5fd198547
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/domain-services/tutorial-create-forest-trust.md
 ---
 
-# Tutorial - Create a forest trust in Microsoft Entra Domain Services - Microsoft Entra ID | Microsoft Learn
+# Tutorial - Create a forest trust in Microsoft Entra Domain Services - Microsoft Entra ID
 
 You can create a forest trust between Microsoft Entra Domain Services and on-premises AD DS environments. The forest trust relationship lets users, applications, and computers authenticate against an on-premises domain from the Domain Services managed domain, or vice versa. A forest trust can help users access resources in scenarios such as:
 

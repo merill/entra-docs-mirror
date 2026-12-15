@@ -1,42 +1,37 @@
 ---
-layout: Conceptual
 title: Managed identities for Azure resources - Managed identities for Azure resources | Microsoft Learn
+description: An overview of the managed identities for Azure resources.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/managed-identities-azure-resources/overview
+platformId: dd4d705f-cab2-cece-a002-63ef6d400c85
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: linkhp
+ms.author: lipar
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: kengaderdus
-ms.author: kengaderdus
 ms.service: entra-id
 ms.subservice: managed-identities
-manager: dougeby
-description: An overview of the managed identities for Azure resources.
+manager: lipar
 ms.topic: overview
-ms.date: 2025-08-19T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-08-19T00:00:00Z
 document_id: 72861cc1-7081-cf6e-b7f9-e700a16faa9a
 document_version_independent_id: c870872d-0559-6b77-280f-f478e8c84776
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/managed-identities-azure-resources/overview.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/managed-identities-azure-resources/overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/managed-identities-azure-resources/overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: dd4d705f-cab2-cece-a002-63ef6d400c85
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/managed-identities-azure-resources/overview.md
 ---
 
-# Managed identities for Azure resources - Managed identities for Azure resources | Microsoft Learn
+# Managed identities for Azure resources - Managed identities for Azure resources
 
 A common challenge for developers is the management of secrets, credentials, certificates, and keys used to secure communication between services. Manual handling of secrets and certificates are a known source of security issues and outages. Managed identities eliminate the need for developers to manage these credentials. Applications can use managed identities to obtain Microsoft Entra tokens without having to manage any credentials.
 

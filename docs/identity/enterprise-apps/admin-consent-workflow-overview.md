@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Overview of Admin Consent Workflow - Microsoft Entra ID | Microsoft Learn
+description: Learn how to manage the admin consent workflow, email notifications, and audit logs related to consent requests.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/admin-consent-workflow-overview
+platformId: ec0e7d22-7882-9ad4-2913-b0e2c51c7dfe
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: aricrowe57
+ms.author: arcrowe
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: omondiatieno
-ms.author: jomondi
 ms.service: entra-id
 ms.subservice: enterprise-apps
-manager: dougeby
-description: Learn how to manage the admin consent workflow, email notifications, and audit logs related to consent requests.
+manager: arcrowe
 ms.topic: concept-article
-ms.date: 2024-11-29T00:00:00.0000000Z
+ms.date: 2024-11-29T00:00:00Z
 ms.reviewer: ergreenl
 ms.collection: M365-identity-device-management
 ms.custom: enterprise-apps
-locale: en-us
 document_id: c5f712da-b1bd-7c90-941f-8067533e2e73
 document_version_independent_id: d16848a5-f9af-3671-9abf-6556915906dc
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/enterprise-apps/admin-consent-workflow-overview.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/enterprise-apps/admin-consent-workflow-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/enterprise-apps/admin-consent-workflow-overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: ec0e7d22-7882-9ad4-2913-b0e2c51c7dfe
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/enterprise-apps/admin-consent-workflow-overview.md
 ---
 
-# Overview of Admin Consent Workflow - Microsoft Entra ID | Microsoft Learn
+# Overview of Admin Consent Workflow - Microsoft Entra ID
 
 In some situations, your users might need to consent to permissions for applications that they're creating or using with their work accounts. However, non-admin users aren't allowed to consent to permissions that require admin consent. Also, users can't consent to applications when [user consent](configure-user-consent) is turned off in the user's tenant.
 
@@ -67,7 +58,7 @@ As an admin, you can use the following options to determine how users consent to
 
 When you configure the admin consent workflow, your users can request consent directly through the prompt. The users might see a consent prompt like the one in the following screenshot.
 
-![Screenshot of consent prompt when the admin consent workflow is turned on.](media/configure-admin-consent-workflow/consent prompt-workflow-on.png)
+![Screenshot of consent prompt when the admin consent workflow is turned on.](media/configure-admin-consent-workflow/consent%20prompt-workflow-on.png)
 
 When an administrator responds to a request, the user receives an email alert that says the request is processed.
 

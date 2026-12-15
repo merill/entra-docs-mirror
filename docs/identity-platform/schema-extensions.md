@@ -1,45 +1,36 @@
 ---
-layout: Conceptual
 title: Directory extension attributes in claims - Microsoft identity platform | Microsoft Learn
+description: Describes directory extension attributes that are used for sending user data to applications in token claims.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/schema-extensions
+platformId: 37212d1b-b994-5e1a-d2f5-9c32dc4fa5ec
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Describes directory extension attributes that are used for sending user data to applications in token claims.
-manager: pmwongera
-ms.custom: 
-ms.date: 2023-05-26T00:00:00.0000000Z
-ms.reviewer: ludwignick, alamaral
+manager: adamstoffel
+ms.date: 2023-05-26T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: bcfe59aa-9ba1-caef-d015-b6fd6f09ba30
 document_version_independent_id: 41c5e5f6-7bf7-852c-fe48-b04c131639d7
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/schema-extensions.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/schema-extensions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/schema-extensions.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-platformId: 37212d1b-b994-5e1a-d2f5-9c32dc4fa5ec
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/schema-extensions.md
 ---
 
-# Directory extension attributes in claims - Microsoft identity platform | Microsoft Learn
+# Directory extension attributes in claims - Microsoft identity platform
 
 Directory extension attributes provide a way to store more data on directory objects such as users. Only extension attributes on user objects can be used for emitting claims to applications. This article describes how to use directory extension attributes for sending user data to applications in token claims.
 

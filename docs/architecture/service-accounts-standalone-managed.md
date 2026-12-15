@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Secure standalone managed service accounts - Microsoft Entra | Microsoft Learn
+description: Learn when to use, how to assess, and to secure standalone managed service accounts (sMSAs)
 canonicalUrl: https://learn.microsoft.com/en-us/entra/architecture/service-accounts-standalone-managed
+platformId: 13dea504-d8b2-485c-d907-e74b8efcb258
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: janicericketts
-ms.author: jricketts
 ms.service: entra
-manager: martinco
-description: Learn when to use, how to assess, and to secure standalone managed service accounts (sMSAs)
+manager: adamstoffel
 ms.topic: concept-article
-ms.date: 2023-02-08T00:00:00.0000000Z
+ms.date: 2023-02-08T00:00:00Z
 ms.subservice: architecture
-locale: en-us
 document_id: b05be319-b505-e269-72aa-5223dfc59bf4
 document_version_independent_id: 77601032-bc8d-2cca-9213-58e1a93d7d4d
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/architecture/service-accounts-standalone-managed.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: architecture/service-accounts-standalone-managed
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/architecture/service-accounts-standalone-managed.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 13dea504-d8b2-485c-d907-e74b8efcb258
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/architecture/service-accounts-standalone-managed.md
 ---
 
-# Secure standalone managed service accounts - Microsoft Entra | Microsoft Learn
+# Secure standalone managed service accounts - Microsoft Entra
 
 Standalone managed service accounts (sMSAs) are managed domain accounts that help secure services running on a server. They can't be reused across multiple servers. sMSAs have automatic password management, simplified service principal name (SPN) management, and delegated management to administrators.
 

@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Configure optional group SID claims for Microsoft Entra Kerberos tickets (Preview) - Microsoft Entra ID | Microsoft Learn
+description: Learn how to select the group SID categories and group membership scope included in Microsoft Entra Kerberos service tickets.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/authentication/configure-optional-group-claims-kerberos
+platformId: c11998d6-8aa9-58da-1088-44afb2a02951
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tilarso
+ms.author: tilarso
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: Justinha
-ms.author: justinha
 ms.service: entra-id
 ms.subservice: authentication
-manager: dougeby
-description: Learn how to select the group SID categories and group membership scope included in Microsoft Entra Kerberos service tickets.
+manager: tilarso
 ms.topic: how-to
-ms.date: 2026-10-22T00:00:00.0000000Z
+ms.date: 2026-10-22T00:00:00Z
 ms.reviewer: Vimala
 ai-usage: ai-assisted
-locale: en-us
 document_id: c7e977a0-23b2-c649-e29c-cef50fade5ae
 document_version_independent_id: c7e977a0-23b2-c649-e29c-cef50fade5ae
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/authentication/configure-optional-group-claims-kerberos.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/authentication/configure-optional-group-claims-kerberos
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/authentication/configure-optional-group-claims-kerberos.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: c11998d6-8aa9-58da-1088-44afb2a02951
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/authentication/configure-optional-group-claims-kerberos.md
 ---
 
-# Configure optional group SID claims for Microsoft Entra Kerberos tickets (Preview) - Microsoft Entra ID | Microsoft Learn
+# Configure optional group SID claims for Microsoft Entra Kerberos tickets (Preview) - Microsoft Entra ID
 
 Microsoft Entra Kerberos service tickets can include group security identifiers (SIDs) in the Privilege Attribute Certificate (PAC). Resources can use these SIDs to authorize access to files, applications, and other Kerberos-protected resources.
 

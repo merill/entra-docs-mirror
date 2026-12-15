@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Control access to agents with app roles | Microsoft Learn
+description: Use app roles to control which users, groups, and applications can access an agent.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/agent-id/control-user-access-agents
+platformId: 5ea4fb8b-2282-c597-2c85-a49dec9802c3
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: Dickson-Mwendia
-ms.author: dmwendia
 ms.service: entra-id
 ms.subservice: agent-id
-manager: pmwongera
-description: Use app roles to control which users, groups, and applications can access an agent.
+manager: rogulati
 ms.topic: how-to
-ms.date: 2026-11-06T00:00:00.0000000Z
+ms.date: 2026-11-06T00:00:00Z
 ai-usage: ai-assisted
 ms.reviewer: ergreenl
-locale: en-us
 document_id: beae8f75-d66d-a90c-f161-399951f0e0cc
 document_version_independent_id: beae8f75-d66d-a90c-f161-399951f0e0cc
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/agent-id/control-user-access-agents.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: agent-id/control-user-access-agents
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/agent-id/control-user-access-agents.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 5ea4fb8b-2282-c597-2c85-a49dec9802c3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/agent-id/control-user-access-agents.md
 ---
 
-# Control access to agents with app roles | Microsoft Learn
+# Control access to agents with app roles
 
 App roles define who can access an agent and what they can do. Use them to restrict agent operations to approved users, groups, or client applications.
 

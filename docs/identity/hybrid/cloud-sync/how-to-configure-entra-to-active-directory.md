@@ -1,50 +1,40 @@
 ---
-layout: Conceptual
 title: Microsoft Entra provisioning setup (Preview) - Microsoft Entra ID | Microsoft Learn
+description: Configure scoping filters, target containers, and attribute mappings to provision users and groups from Microsoft Entra ID to Active Directory.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/how-to-configure-entra-to-active-directory
+platformId: 64b2e8b8-562e-f80d-0267-45154d31cab2
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: dhanyahk
+ms.author: dhanyahk
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: dhanyahk
-ms.author: dhanyahk
 ms.service: entra-id
-manager: pmwongera
-canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/how-to-configure-entra-to-active-directory
+manager: damaiya
 ms.reviewer: marshmacy
-description: Configure scoping filters, target containers, and attribute mappings to provision users and groups from Microsoft Entra ID to Active Directory.
 ms.topic: how-to
-ms.date: 2026-08-19T00:00:00.0000000Z
+ms.date: 2026-08-19T00:00:00Z
 ms.subservice: hybrid-cloud-sync
 ms.custom: msecd-doc-authoring-1023
 ai-usage: ai-assisted
-locale: en-us
 document_id: 1ba290a8-7b6e-a859-4f4d-70ea2d035424
 document_version_independent_id: 1ba290a8-7b6e-a859-4f4d-70ea2d035424
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/hybrid/cloud-sync/how-to-configure-entra-to-active-directory.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/hybrid/cloud-sync/how-to-configure-entra-to-active-directory
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/hybrid/cloud-sync/how-to-configure-entra-to-active-directory.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8b896464-3b7d-4e1f-84b0-9bb45aeb5f64
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1d2d671-9549-46e8-918c-24349120dbf5
-platformId: 64b2e8b8-562e-f80d-0267-45154d31cab2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/hybrid/cloud-sync/how-to-configure-entra-to-active-directory.md
 ---
 
-# Microsoft Entra provisioning setup (Preview) - Microsoft Entra ID | Microsoft Learn
+# Microsoft Entra provisioning setup (Preview) - Microsoft Entra ID
 
 This article guides you through configuring Microsoft Entra Cloud Sync to provision **users and groups** from Microsoft Entra ID to on-premises Active Directory Domain Services (AD DS). You create a configuration, choose which objects it provisions, set scoping filters and attribute value filtering, choose target containers, and customize attribute mappings.
 

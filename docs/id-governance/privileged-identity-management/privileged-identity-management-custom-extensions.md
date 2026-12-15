@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Configure custom extensions for PIM role activation - Microsoft Entra ID Governance | Microsoft Learn
+description: Learn how to configure custom extensions in Microsoft Entra Privileged Identity Management (PIM) to integrate custom business logic into role activation workflows.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/privileged-identity-management-custom-extensions
+platformId: 937dfdb8-5aad-c982-5a0c-bde789568de3
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tamimsangrar
+ms.author: tamimsangrar
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: kenwith
 ms.service: entra-id-governance
 ms.subservice: privileged-identity-management
-manager: dougeby
-description: Learn how to configure custom extensions in Microsoft Entra Privileged Identity Management (PIM) to integrate custom business logic into role activation workflows.
+manager: tamimsangrar
 ms.topic: how-to
-ms.date: 2026-10-12T00:00:00.0000000Z
+ms.date: 2026-10-12T00:00:00Z
 ms.custom: pim, msecd-doc-authoring-1012
 ai-usage: ai-assisted
-locale: en-us
 document_id: 440b25e8-76ea-0c72-c44b-b6678a2cc8da
 document_version_independent_id: 440b25e8-76ea-0c72-c44b-b6678a2cc8da
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/privileged-identity-management/privileged-identity-management-custom-extensions.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/privileged-identity-management/privileged-identity-management-custom-extensions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/privileged-identity-management/privileged-identity-management-custom-extensions.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 937dfdb8-5aad-c982-5a0c-bde789568de3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/privileged-identity-management/privileged-identity-management-custom-extensions.md
 ---
 
-# Configure custom extensions for PIM role activation - Microsoft Entra ID Governance | Microsoft Learn
+# Configure custom extensions for PIM role activation - Microsoft Entra ID Governance
 
 Custom extensions in Microsoft Entra Privileged Identity Management (PIM) enable organizations to integrate custom business logic into the role activation process. These extensions are implemented as REST APIs that PIM calls during policy evaluation. The custom extension evaluates the activation request and returns a decision to PIM indicating whether the activation should be allowed or denied.
 

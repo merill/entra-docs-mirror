@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Microsoft Entra certificate-based authentication on Android devices - Microsoft Entra ID | Microsoft Learn
+description: Learn about Microsoft Entra certificate-based authentication on Android devices
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/authentication/concept-certificate-based-authentication-mobile-android
+platformId: 9549be3c-1ac8-32eb-8534-0df37d6268d1
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tilarso
+ms.author: tilarso
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: Justinha
-ms.author: justinha
 ms.service: entra-id
 ms.subservice: authentication
-manager: dougeby
-description: Learn about Microsoft Entra certificate-based authentication on Android devices
+manager: tilarso
 ms.topic: how-to
-ms.date: 2025-03-04T00:00:00.0000000Z
+ms.date: 2025-03-04T00:00:00Z
 ms.reviewer: vimrang
 ms.custom: has-adal-ref
-locale: en-us
 document_id: 19084361-84be-7144-6907-747f357a6e03
 document_version_independent_id: 8c7d04b1-f15e-fe31-c98b-bb4d3d4f5683
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/authentication/concept-certificate-based-authentication-mobile-android.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/authentication/concept-certificate-based-authentication-mobile-android
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/authentication/concept-certificate-based-authentication-mobile-android.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5f286262-a4cb-47f4-92d3-dc24f172492b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1e31b9be-b6e9-4221-a20b-d1460dbd5dfa
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90571f66-8410-4272-8117-79ce87fc2dcc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8d63a4c4-4889-43b4-a98e-8e50dbfdb083
-platformId: 9549be3c-1ac8-32eb-8534-0df37d6268d1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/authentication/concept-certificate-based-authentication-mobile-android.md
 ---
 
-# Microsoft Entra certificate-based authentication on Android devices - Microsoft Entra ID | Microsoft Learn
+# Microsoft Entra certificate-based authentication on Android devices - Microsoft Entra ID
 
 Microsoft Entra Certificate-based authentication is supported with certificates provisioned on the device and with external security keys like YubiKeys.
 

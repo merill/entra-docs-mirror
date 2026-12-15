@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Microsoft Entra External ID agent toolkit overview - Microsoft Entra External ID | Microsoft Learn
+description: Learn about the Microsoft Entra External ID agent toolkit and choose a skill for onboarding or native authentication migration.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/external-id/customers/ai-agent-toolkit-overview
+platformId: 7a7fdbb9-3e2a-6770-cfa5-65335af7e279
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://aka.ms/microsoftentraexternalid
-author: csmulligan
-ms.author: cmulligan
 ms.service: entra-external-id
 ms.subservice: external
-manager: dougeby
-description: Learn about the Microsoft Entra External ID agent toolkit and choose a skill for onboarding or native authentication migration.
+manager: adamstoffel
 ms.topic: overview
-ms.date: 2026-11-11T00:00:00.0000000Z
+ms.date: 2026-11-11T00:00:00Z
 ai-usage: ai-generated
 ms.custom: msecd-doc-authoring-1030
-locale: en-us
 document_id: 9ad178fc-1d4f-ad97-f8d2-b3b4298088be
 document_version_independent_id: 9ad178fc-1d4f-ad97-f8d2-b3b4298088be
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/external-id/customers/ai-agent-toolkit-overview.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: external-id/customers/ai-agent-toolkit-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/external-id/customers/ai-agent-toolkit-overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c77bc83e-f0b0-4b63-836e-6630e606bf7c
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b98eda1f-6af8-444f-bbfb-7f2366948cbc
-platformId: 7a7fdbb9-3e2a-6770-cfa5-65335af7e279
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/external-id/customers/ai-agent-toolkit-overview.md
 ---
 
-# Microsoft Entra External ID agent toolkit overview - Microsoft Entra External ID | Microsoft Learn
+# Microsoft Entra External ID agent toolkit overview - Microsoft Entra External ID
 
 The Microsoft Entra External ID agent toolkit is a collection of skills for AI coding agents that help you work on Microsoft Entra External ID apps. Choose a task-specific skill to help onboard an app or migrate an existing native authentication implementation.
 

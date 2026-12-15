@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: What is Transport Layer Security Inspection? - Global Secure Access | Microsoft Learn
+description: This article provides an overview of the Transport Layer Security (TLS) inspection process and how it increases security between two communicating parties.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/concept-transport-layer-security
+platformId: b89c36ce-301e-53b6-0ee7-e032c39e32c0
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: jayrusso
 ms.service: global-secure-access
-manager: dougeby
-description: This article provides an overview of the Transport Layer Security (TLS) inspection process and how it increases security between two communicating parties.
+manager: alexpav
 ms.topic: concept-article
-ms.date: 2026-08-28T00:00:00.0000000Z
+ms.date: 2026-08-28T00:00:00Z
 ms.reviewer: teresayao
-locale: en-us
 document_id: 8e206f12-f03a-8b1e-7293-d992593a0895
 document_version_independent_id: 8e206f12-f03a-8b1e-7293-d992593a0895
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/concept-transport-layer-security.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/concept-transport-layer-security
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/concept-transport-layer-security.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5287f575-02f0-405f-92b7-800456526b0c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/05a837ba-792f-460a-9e68-3842c0ffd1c0
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/06e86142-34c2-4b94-ab9c-9477c21f7152
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6640a16a-1cc5-458f-8945-86702f70af60
-platformId: b89c36ce-301e-53b6-0ee7-e032c39e32c0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/concept-transport-layer-security.md
 ---
 
-# What is Transport Layer Security Inspection? - Global Secure Access | Microsoft Learn
+# What is Transport Layer Security Inspection? - Global Secure Access
 
 The Transport Layer Security (TLS) protocol uses certificates at the transport layer to ensure the privacy, integrity, and authenticity of data exchanged between two communicating parties. While TLS secures legitimate traffic, malicious traffic like malware and data leakage attacks can still hide behind encryption. The Microsoft Entra Internet Access TLS inspection capability provides visibility into encrypted traffic by making content available for enhanced protection, such as malware detection, data loss prevention, prompt inspection, and other advanced security controls. This article gives an overview of the TLS inspection process.
 

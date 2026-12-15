@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Configure F5 BIG-IP Access Policy Manager for Kerberos authentication - Microsoft Entra ID | Microsoft Learn
+description: Learn how to implement secure hybrid access (SHA) with single sign-on (SSO) to Kerberos applications by using F5 BIG-IP advanced configuration.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/f5-big-ip-kerberos-advanced
+platformId: d07ce83d-8226-9485-65f0-dda45c913c6a
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: aricrowe57
+ms.author: arcrowe
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: omondiatieno
-ms.author: jomondi
 ms.service: entra-id
 ms.subservice: enterprise-apps
-manager: martinco
-description: Learn how to implement secure hybrid access (SHA) with single sign-on (SSO) to Kerberos applications by using F5 BIG-IP advanced configuration.
+manager: arcrowe
 ms.topic: how-to
-ms.date: 2024-04-18T00:00:00.0000000Z
+ms.date: 2024-04-18T00:00:00Z
 ms.reviewer: gasinh
 ms.collection: M365-identity-device-management
 ms.custom: not-enterprise-apps, sfi-image-nochange
-locale: en-us
 document_id: 7e977935-2ff9-0c42-e3f6-4cb895620d4f
 document_version_independent_id: f0221139-a335-88a5-a7b3-98d9776ab5fc
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/enterprise-apps/f5-big-ip-kerberos-advanced.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/enterprise-apps/f5-big-ip-kerberos-advanced
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/enterprise-apps/f5-big-ip-kerberos-advanced.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: d07ce83d-8226-9485-65f0-dda45c913c6a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/enterprise-apps/f5-big-ip-kerberos-advanced.md
 ---
 
-# Configure F5 BIG-IP Access Policy Manager for Kerberos authentication - Microsoft Entra ID | Microsoft Learn
+# Configure F5 BIG-IP Access Policy Manager for Kerberos authentication - Microsoft Entra ID
 
 In this tutorial, you'll learn to implement secure hybrid access (SHA) with single sign-on (SSO) to Kerberos applications by using the F5 BIG-IP advanced configuration. Enabling BIG-IP published services for Microsoft Entra SSO provides many benefits, including:
 

@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: Configure Microsoft Entra Private Access sign-in every time - Global Secure Access | Microsoft Learn
+description: Configure, test, and deploy sign-in every time for selected Microsoft Entra Private Access apps with one Conditional Access policy and an enforced pilot.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-configure-sign-in-every-time
+platformId: a276d3b2-f3ef-e35f-6689-397705308058
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: alexpav
 ms.service: global-secure-access
-manager: dougeby
-description: Configure, test, and deploy sign-in every time for selected Microsoft Entra Private Access apps with one Conditional Access policy and an enforced pilot.
+manager: alexpav
 ms.topic: how-to
-ms.date: 2026-11-30T00:00:00.0000000Z
+ms.date: 2026-11-30T00:00:00Z
 ms.custom: msecd-doc-authoring-1032
 ai-usage: ai-generated
-locale: en-us
 document_id: f5f1a31c-e674-4cae-e209-80445141ec77
 document_version_independent_id: f5f1a31c-e674-4cae-e209-80445141ec77
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/how-to-configure-sign-in-every-time.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/how-to-configure-sign-in-every-time
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/how-to-configure-sign-in-every-time.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: a276d3b2-f3ef-e35f-6689-397705308058
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/how-to-configure-sign-in-every-time.md
 ---
 
-# Configure Microsoft Entra Private Access sign-in every time - Global Secure Access | Microsoft Learn
+# Configure Microsoft Entra Private Access sign-in every time - Global Secure Access
 
 As an administrator, use Microsoft Entra Private Access sign-in every time (preview) to require reauthentication for selected sensitive private applications. Select applications, configure one Conditional Access policy, test enforcement with a pilot group, and expand deployment.
 

@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Disable auto-acceleration sign-in - Microsoft Entra ID | Microsoft Learn
+description: Learn how to prevent domain_hint auto-acceleration to federated IDPs using Home Realm Discovery policy.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/prevent-domain-hints-with-home-realm-discovery
+platformId: ff314124-ef97-e450-4f14-8d313060ad02
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: aricrowe57
+ms.author: arcrowe
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: omondiatieno
-ms.author: jomondi
 ms.service: entra-id
 ms.subservice: enterprise-apps
-manager: dougeby
-description: Learn how to prevent domain_hint auto-acceleration to federated IDPs using Home Realm Discovery policy.
+manager: arcrowe
 ms.topic: how-to
-ms.date: 2024-11-29T00:00:00.0000000Z
+ms.date: 2024-11-29T00:00:00Z
 ms.reviewer: ludwignick
 zone_pivot_groups: enterprise-apps-minus-portal-aad
 ms.custom: enterprise-apps, no-azure-ad-ps-ref,
-locale: en-us
 document_id: bd1ca284-b330-9bb2-55f4-b879483a3ee8
 document_version_independent_id: 500312d4-3ccb-b8f5-bb25-ade01efbbf67
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/enterprise-apps/prevent-domain-hints-with-home-realm-discovery.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/enterprise-apps/prevent-domain-hints-with-home-realm-discovery
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/enterprise-apps/prevent-domain-hints-with-home-realm-discovery.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-platformId: ff314124-ef97-e450-4f14-8d313060ad02
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/enterprise-apps/prevent-domain-hints-with-home-realm-discovery.md
 ---
 
-# Disable auto-acceleration sign-in - Microsoft Entra ID | Microsoft Learn
+# Disable auto-acceleration sign-in - Microsoft Entra ID
 
 In this article, you learn how to disable auto-acceleration sign-in for certain domains and applications using the Home Realm Discovery (HRD) policy. With this policy configured, administrators can ensure that users always use their managed credentials, improving security and providing a consistent sign-in experience.
 

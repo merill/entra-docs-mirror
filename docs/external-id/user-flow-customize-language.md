@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Language customization in Microsoft Entra user flows - Microsoft Entra External ID | Microsoft Learn
+description: Learn about customizing the language experience in your user flows in Microsoft Entra External ID.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/external-id/user-flow-customize-language
+platformId: ae12ef69-8896-0d09-98e3-1a726c905cb4
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://aka.ms/microsoftentraexternalid
-author: csmulligan
-ms.author: cmulligan
 ms.service: entra-external-id
 ms.subservice: external
-manager: dougeby
-description: Learn about customizing the language experience in your user flows in Microsoft Entra External ID.
+manager: adamstoffel
 ms.topic: how-to
-ms.date: 2026-04-24T00:00:00.0000000Z
+ms.date: 2026-04-24T00:00:00Z
 ms.collection: M365-identity-device-management
 ai-usage: ai-assisted
-locale: en-us
 document_id: 10f2db68-698d-91be-1c8b-a14cad2c3c09
 document_version_independent_id: 06a184eb-f4bd-6d75-ae52-ba73b310f903
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/external-id/user-flow-customize-language.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: external-id/user-flow-customize-language
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/external-id/user-flow-customize-language.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c6f99e62-1cf6-4b71-af9b-649b05f80cce
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c77bc83e-f0b0-4b63-836e-6630e606bf7c
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3f56b378-07a9-4fa1-afe8-9889fdc77628
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b98eda1f-6af8-444f-bbfb-7f2366948cbc
-platformId: ae12ef69-8896-0d09-98e3-1a726c905cb4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/external-id/user-flow-customize-language.md
 ---
 
-# Language customization in Microsoft Entra user flows - Microsoft Entra External ID | Microsoft Learn
+# Language customization in Microsoft Entra user flows - Microsoft Entra External ID
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to workforce tenants.](media/common/applies-to-yes.png) Workforce tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

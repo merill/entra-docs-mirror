@@ -1,47 +1,36 @@
 ---
-layout: Conceptual
 title: OAuth 2.0 device authorization grant - Microsoft identity platform | Microsoft Learn
+description: Sign in users without a browser. Build embedded and browser-less authentication flows using the device authorization grant.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/v2-oauth2-device-code
+platformId: f6e7aa44-03d6-2530-1e03-d5636fbd50b8
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Sign in users without a browser. Build embedded and browser-less authentication flows using the device authorization grant.
-manager: pmwongera
-ms.custom: 
-ms.date: 2025-01-04T00:00:00.0000000Z
-ms.reviewer: jmprieur, ludwignick
+manager: adamstoffel
+ms.date: 2025-01-04T00:00:00Z
 ms.topic: reference
-locale: en-us
 document_id: 58bc32c3-9e21-a56a-f876-3e750576f228
 document_version_independent_id: 83231247-55a8-e69b-0712-8c7b1481a02d
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/v2-oauth2-device-code.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/v2-oauth2-device-code
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/v2-oauth2-device-code.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5f286262-a4cb-47f4-92d3-dc24f172492b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1e31b9be-b6e9-4221-a20b-d1460dbd5dfa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90571f66-8410-4272-8117-79ce87fc2dcc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8d63a4c4-4889-43b4-a98e-8e50dbfdb083
-platformId: f6e7aa44-03d6-2530-1e03-d5636fbd50b8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/v2-oauth2-device-code.md
 ---
 
-# OAuth 2.0 device authorization grant - Microsoft identity platform | Microsoft Learn
+# OAuth 2.0 device authorization grant - Microsoft identity platform
 
 The Microsoft identity platform supports the [device authorization grant](https://tools.ietf.org/html/rfc8628), which allows users to sign in to input-constrained devices such as a smart TV, IoT device, or a printer. To enable this flow, the device has the user visit a webpage in a browser on another device to sign in. Once the user signs in, the device is able to get access tokens and refresh tokens as needed.
 

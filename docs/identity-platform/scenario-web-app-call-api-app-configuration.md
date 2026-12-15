@@ -1,46 +1,38 @@
 ---
-layout: Conceptual
 title: Configure a web app that calls web APIs - Microsoft identity platform | Microsoft Learn
+description: Learn how to configure the code of a web app that calls web APIs
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/scenario-web-app-call-api-app-configuration
+platformId: 59749198-520f-b438-cab1-4da4c2f0a31c
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Learn how to configure the code of a web app that calls web APIs
-manager: pmwongera
-ms.date: 2024-07-19T00:00:00.0000000Z
-ms.reviewer: jmprieur
+manager: adamstoffel
+ms.date: 2024-07-19T00:00:00Z
 ms.subservice: workforce
 ms.topic: how-to
 ms.custom: sfi-ropc-nochange
-locale: en-us
 document_id: f81a334a-eccc-b862-1a45-e58d151b8621
 document_version_independent_id: cee85377-c930-2e20-715d-004e5431a92f
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/scenario-web-app-call-api-app-configuration.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/scenario-web-app-call-api-app-configuration
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/scenario-web-app-call-api-app-configuration.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7ebba99b-05c3-4387-8883-f7bbf6632cb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/006ab567-b18c-4cf1-9a25-c24daa46ede1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-platformId: 59749198-520f-b438-cab1-4da4c2f0a31c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/scenario-web-app-call-api-app-configuration.md
 ---
 
-# Configure a web app that calls web APIs - Microsoft identity platform | Microsoft Learn
+# Configure a web app that calls web APIs - Microsoft identity platform
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to workforce tenants.](../external-id/media/common/applies-to-yes.png) Workforce tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

@@ -1,42 +1,37 @@
 ---
-layout: Conceptual
 title: Embrace cloud-first posture and convert Group Source of Authority (SOA) to the cloud - Microsoft Entra ID | Microsoft Learn
+description: Learn about Source of Authority (SOA), including prerequisites, supported scenarios, and step-by-step guidance for IT Architects and Administrators.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/hybrid/concept-source-of-authority-overview
+platformId: bcf8b658-a6c3-78c5-c982-c8a0b53881d1
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: darshanmaiya
+ms.author: damaiya
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: omondiatieno
-ms.author: jomondi
 ms.service: entra-id
-manager: pmwongera
-description: Learn about Source of Authority (SOA), including prerequisites, supported scenarios, and step-by-step guidance for IT Architects and Administrators.
-ms.date: 2025-08-19T00:00:00.0000000Z
+manager: damaiya
+ms.date: 2025-08-19T00:00:00Z
 ms.reviewer: dhanyahk
 ms.topic: concept-article
-locale: en-us
 document_id: 20746dfd-62f3-88f9-05f9-e16857808eb0
 document_version_independent_id: 20746dfd-62f3-88f9-05f9-e16857808eb0
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/hybrid/concept-source-of-authority-overview.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/hybrid/concept-source-of-authority-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/hybrid/concept-source-of-authority-overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: bcf8b658-a6c3-78c5-c982-c8a0b53881d1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/hybrid/concept-source-of-authority-overview.md
 ---
 
-# Embrace cloud-first posture and convert Group Source of Authority (SOA) to the cloud - Microsoft Entra ID | Microsoft Learn
+# Embrace cloud-first posture and convert Group Source of Authority (SOA) to the cloud - Microsoft Entra ID
 
 Modernization requirements have many organizations shifting Identity and Access Management (IAM) solutions from on-premises to the cloud. For the road to the cloud initiative, Microsoft has [modeled five states of transformation](/en-us/entra/architecture/road-to-the-cloud-posture#five-states-of-transformation) to align with customer business goals.
 

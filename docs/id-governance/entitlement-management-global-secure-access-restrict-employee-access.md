@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Use entitlement management and Global Secure Access to restrict employee access to cloud apps - Microsoft Entra ID Governance | Microsoft Learn
+description: Learn how you can use entitlement management and Global Secure Access to restrict employee access to cloud apps.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-global-secure-access-restrict-employee-access
+platformId: 7414052b-7019-2ca2-d757-312bc6a5facb
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: AlexFilipin
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: Learn how you can use entitlement management and Global Secure Access to restrict employee access to cloud apps.
+manager: alfilipi
 ms.subservice: entitlement-management
 ms.topic: how-to
-ms.date: 2025-05-13T00:00:00.0000000Z
+ms.date: 2025-05-13T00:00:00Z
 ms.reviewer: jercon
-locale: en-us
 document_id: 80803022-e860-7b9a-b5e7-593449a9f799
 document_version_independent_id: 80803022-e860-7b9a-b5e7-593449a9f799
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/entitlement-management-global-secure-access-restrict-employee-access.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/entitlement-management-global-secure-access-restrict-employee-access
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/entitlement-management-global-secure-access-restrict-employee-access.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac4b7417-d4c2-43d4-94bf-f22fa1416b34
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68876bab-7da4-4e70-b295-395b3a255a1f
-platformId: 7414052b-7019-2ca2-d757-312bc6a5facb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/entitlement-management-global-secure-access-restrict-employee-access.md
 ---
 
-# Use entitlement management and Global Secure Access to restrict employee access to cloud apps - Microsoft Entra ID Governance | Microsoft Learn
+# Use entitlement management and Global Secure Access to restrict employee access to cloud apps - Microsoft Entra ID Governance
 
 The Microsoft Entra Suite provides capabilities to govern who can access restricted websites. Microsoft Entra Internet Access protects access to SaaS apps and entitlement management enables organizations to manage identity and access lifecycle at scale, by automating access request workflows, access assignments, reviews, and expiration.
 

@@ -1,40 +1,36 @@
 ---
-layout: Conceptual
 title: PowerShell sample - Recover from Global Secure Access break glass scenario | Microsoft Learn
+description: PowerShell examples that re-enable any Conditional Access policies that were disabled in a break glass scenario.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/scripts/powershell-break-glass-recovery
+platformId: db9f2de9-a7e6-0aa2-4b7b-997083ec7608
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: jayrusso
 ms.service: global-secure-access
-manager: dougeby
-description: PowerShell examples that re-enable any Conditional Access policies that were disabled in a break glass scenario.
+manager: alexpav
 ms.topic: sample
-ms.date: 2026-03-16T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-03-16T00:00:00Z
 document_id: 61249227-3f3c-0f11-faa0-fc65ed875c76
 document_version_independent_id: 61249227-3f3c-0f11-faa0-fc65ed875c76
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/scripts/powershell-break-glass-recovery.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/scripts/powershell-break-glass-recovery
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/scripts/powershell-break-glass-recovery.md
-cmProducts: []
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: db9f2de9-a7e6-0aa2-4b7b-997083ec7608
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/scripts/powershell-break-glass-recovery.md
 ---
 
-# PowerShell sample - Recover from Global Secure Access break glass scenario | Microsoft Learn
+# PowerShell sample - Recover from Global Secure Access break glass scenario
 
 ## Overview
 
@@ -72,9 +68,33 @@ $timeRun = Get-Date
 $result += "Script was run at $($timeRun)`n"
 # Enable Traffic Profiles
 $disabledForwardingProfiles = Get-Content -Path "C:\BreakGlass\DisabledForwardingProfiles.txt"
-if ($disabledForwardingProfiles.Count -gt 2) {$disabledForwardingProfiles = $disabledForwardingProfiles[1..($disabledForwardingProfiles.Count - 2)]foreach ($profile in $disabledForwardingProfiles){	$profile = $profile -split ','	$body = @{ state = "enabled" } | ConvertTo-Json	$check = Invoke-MgGraphRequest -Method PATCH -Uri "https://graph.microsoft.com/beta/networkaccess/forwardingprofiles/$($profile[1])" -Body $body -ContentType "application/json"	if ($check.state -eq "enabled") {		$profileContent = "{0},{1},{2}`n" -f $profile.name, $profile.id, $profile.lastModifiedDateTime		$result += $profileContent		Write-Host "$($profile[0]) is now enabled."	} else {		Write-Host "$($profile[0]) can't be enabled."	}}
-$path = "C:\BreakGlass\RecoveredForwardingProfiles.txt"if (Test-Path $path){	$result | Out-File -FilePath $path} else {	New-Item -Force -Path $path -Type File	$result | Out-File -FilePath $path}Write-Host "`nResults have been exported to C:\BreakGlass\RecoveredForwardingProfiles.txt`n"
-} else {Write-Host "There are no Forwarding Profiles to recover."
+if ($disabledForwardingProfiles.Count -gt 2) {
+	$disabledForwardingProfiles = $disabledForwardingProfiles[1..($disabledForwardingProfiles.Count - 2)]
+	foreach ($profile in $disabledForwardingProfiles)
+	{
+		$profile = $profile -split ','
+		$body = @{ state = "enabled" } | ConvertTo-Json
+		$check = Invoke-MgGraphRequest -Method PATCH -Uri "https://graph.microsoft.com/beta/networkaccess/forwardingprofiles/$($profile[1])" -Body $body -ContentType "application/json"
+		if ($check.state -eq "enabled") {
+			$profileContent = "{0},{1},{2}`n" -f $profile.name, $profile.id, $profile.lastModifiedDateTime
+			$result += $profileContent
+			Write-Host "$($profile[0]) is now enabled."
+		} else {
+			Write-Host "$($profile[0]) can't be enabled."
+		}
+	}
+
+	$path = "C:\BreakGlass\RecoveredForwardingProfiles.txt"
+	if (Test-Path $path)
+	{
+		$result | Out-File -FilePath $path
+	} else {
+		New-Item -Force -Path $path -Type File
+		$result | Out-File -FilePath $path
+	}
+	Write-Host "`nResults have been exported to C:\BreakGlass\RecoveredForwardingProfiles.txt`n"
+} else {
+	Write-Host "There are no Forwarding Profiles to recover."
 }
 
 # Enable Compliant Network Conditional Access policies
@@ -82,7 +102,9 @@ $result = @()
 $result += "Script was run at $($timeRun)"
 $count = 0
 $reportOnlyOutput = Get-Content -Path "C:\BreakGlass\ReportOnlyCompliantNetworkCAPolicies.txt"
-if ($reportOnlyOutput.Count -le 3){Write-Host "There are no Conditional Access policies to recover. Exiting script."exit
+if ($reportOnlyOutput.Count -le 3){
+	Write-Host "There are no Conditional Access policies to recover. Exiting script."
+	exit
 }
 $policiesToRecover = $reportOnlyOutput[2..($reportOnlyOutput.Count - 2)]
 $result += "Total count of Compliant Network Conditional Access policies to recover: $($policiesToRecover.Count)"
@@ -106,7 +128,8 @@ if ($action -eq "view") {
     {
         $result | Out-File -FilePath $path
     } else {
-        New-Item -Force -Path $path -Type File	$result | Out-File -FilePath $path
+        New-Item -Force -Path $path -Type File
+		$result | Out-File -FilePath $path
     }
     Write-Host "Results have been exported to C:\BreakGlass\ViewCompliantNetworkCAPoliciesToRecover.txt"
 } elseif ($action -eq "recover") {
@@ -130,7 +153,8 @@ if ($action -eq "view") {
         {
             $policyContent = "{0},{1},{2},{3},{4},{5},{6}" -f $policyFields[0], $policyId, $policyFields[2], $policyFields[3], "State $($policyFields[4])", "State During Breakglass: $($preRecoveryState) at $($preRecoveryTime)", "State After Recovery: $($postRecoveryState) at $($postRecoveryTime)"
             $result += $policyContent
-            $count++		Write-Host "Policy with ID $($policyId) is now Enabled"
+            $count++
+			Write-Host "Policy with ID $($policyId) is now Enabled"
         } else {
             Write-Host "Policy with ID $($policy.id) could not be enabled"
         }
@@ -141,7 +165,8 @@ if ($action -eq "view") {
     {
         $result | Out-File -FilePath $path
     } else {
-        New-Item -Force -Path $path -Type File	$result | Out-File -FilePath $path
+        New-Item -Force -Path $path -Type File
+		$result | Out-File -FilePath $path
     }
     Write-Host "`nResults have been exported to C:\BreakGlass\RecoveredCompliantNetworkCAPolicies.txt`n"
 }

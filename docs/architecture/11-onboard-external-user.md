@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Onboard external users to line of business applications using Microsoft Entra B2B - Microsoft Entra | Microsoft Learn
+description: Learn how to onboard external users to line of business applications using Microsoft Entra B2B
 canonicalUrl: https://learn.microsoft.com/en-us/entra/architecture/11-onboard-external-user
+platformId: ee0ac4c9-6502-cea9-7b9c-9fe8c1d8f528
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: janicericketts
-ms.author: jricketts
 ms.service: entra
-manager: martinco
-description: Learn how to onboard external users to line of business applications using Microsoft Entra B2B
+manager: adamstoffel
 ms.topic: how-to
-ms.date: 2024-08-25T00:00:00.0000000Z
+ms.date: 2024-08-25T00:00:00Z
 ms.reviewer: gasinh
 ms.subservice: architecture
-locale: en-us
 document_id: 2459eac8-7212-c471-c598-77699ce9abfb
 document_version_independent_id: 84308146-5d9b-8a39-dcc8-1222dd74c00e
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/architecture/11-onboard-external-user.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: architecture/11-onboard-external-user
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/architecture/11-onboard-external-user.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: ee0ac4c9-6502-cea9-7b9c-9fe8c1d8f528
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/architecture/11-onboard-external-user.md
 ---
 
-# Onboard external users to line of business applications using Microsoft Entra B2B - Microsoft Entra | Microsoft Learn
+# Onboard external users to line of business applications using Microsoft Entra B2B - Microsoft Entra
 
 Application developers can use Microsoft Entra B2B to onboard and collaborate with external users in line of business (LOB) applications. Similar to the **Share** button in many Office 365 applications, application developers can create a one-click invitation experience in LOB applications integrated with Microsoft Entra ID.
 

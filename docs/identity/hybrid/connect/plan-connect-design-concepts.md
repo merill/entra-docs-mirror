@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: 'Microsoft Entra Connect: Design concepts - Microsoft Entra ID | Microsoft Learn'
+description: This topic details certain implementation design areas
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/plan-connect-design-concepts
+platformId: 65c4205f-ede0-d398-f70d-30b850c24313
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: boscoMW
-ms.author: bmutunga
 ms.service: entra-id
-manager: pmwongera
-description: This topic details certain implementation design areas
+manager: arvinh
 ms.assetid: 4114a6c0-f96a-493c-be74-1153666ce6c9
 ms.custom: azure-ad-connect, sfi-image-nochange
 ms.topic: concept-article
 ms.tgt_pltfrm: na
-ms.date: 2025-04-09T00:00:00.0000000Z
+ms.date: 2025-04-09T00:00:00Z
 ms.subservice: hybrid-connect
-locale: en-us
 document_id: 16a570f3-fc6a-182a-9287-2ce13dbf87c1
 document_version_independent_id: 3d12dbf7-f413-2886-dc23-217eee9b5bd5
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/hybrid/connect/plan-connect-design-concepts.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/hybrid/connect/plan-connect-design-concepts
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/hybrid/connect/plan-connect-design-concepts.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: 65c4205f-ede0-d398-f70d-30b850c24313
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/hybrid/connect/plan-connect-design-concepts.md
 ---
 
-# Microsoft Entra Connect: Design concepts - Microsoft Entra ID | Microsoft Learn
+# Microsoft Entra Connect: Design concepts - Microsoft Entra ID
 
 The purpose of this document is to describe areas that must be considered while configuring Microsoft Entra Connect. This document is a deep dive on certain areas and these concepts are briefly described in other documents as well.
 

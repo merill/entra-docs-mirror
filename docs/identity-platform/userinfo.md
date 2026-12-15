@@ -1,45 +1,36 @@
 ---
-layout: Conceptual
 title: Microsoft identity platform UserInfo endpoint - Microsoft identity platform | Microsoft Learn
+description: Learn about the UserInfo endpoint on the Microsoft identity platform.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/userinfo
+platformId: 112c1354-8ad1-6280-77ca-ef4231336121
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Learn about the UserInfo endpoint on the Microsoft identity platform.
-manager: dougeby
-ms.custom: 
-ms.date: 2023-12-19T00:00:00.0000000Z
-ms.reviewer: ludwignick
+manager: adamstoffel
+ms.date: 2023-12-19T00:00:00Z
 ms.topic: reference
-locale: en-us
 document_id: 0b8f22d9-e4a8-5a4a-6fcc-4616a77d073f
 document_version_independent_id: 6970fe1c-5661-e3e0-c6ec-460a9d390c1f
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/userinfo.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/userinfo
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/userinfo.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 112c1354-8ad1-6280-77ca-ef4231336121
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/userinfo.md
 ---
 
-# Microsoft identity platform UserInfo endpoint - Microsoft identity platform | Microsoft Learn
+# Microsoft identity platform UserInfo endpoint - Microsoft identity platform
 
 As part of the OpenID Connect (OIDC) standard, the [UserInfo endpoint](https://openid.net/specs/openid-connect-core-1_0.html#UserInfo) returns information about an authenticated user.
 

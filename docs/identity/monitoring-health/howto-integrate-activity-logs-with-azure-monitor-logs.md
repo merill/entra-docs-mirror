@@ -1,49 +1,40 @@
 ---
-layout: HowTo
 title: Integrate Microsoft Entra logs with Azure Monitor logs - Microsoft Entra ID | Microsoft Learn
+description: Learn how to integrate Microsoft Entra activity logs with Azure Monitor logs for querying and analysis.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/monitoring-health/howto-integrate-activity-logs-with-azure-monitor-logs
+platformId: c26db741-1fe9-25e7-9527-8206fb8b3ea8
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: HowTo
+prerequisites: "[object Object]"
+schema: HowTo
+author: dkershaw10
+ms.author: dkershaw
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: jenniferf-skc
-ms.author: jfields
 ms.service: entra-id
 ms.subservice: monitoring-health
-manager: pmwongera
-description: Learn how to integrate Microsoft Entra activity logs with Azure Monitor logs for querying and analysis.
+manager: dkershaw
 ms.reviewer: egreenberg
-ms.date: 2026-01-06T00:00:00.0000000Z
+ms.date: 2026-01-06T00:00:00Z
 ms.topic: how-to
-ms.custom:
-- ge-structured-content-pilot
-locale: en-us
+ms.custom: ge-structured-content-pilot
 document_id: b1eb6343-c4d6-6b06-f2eb-1c9435f997f3
 document_version_independent_id: 7413b72d-8305-eb0f-3876-2fcb013c5196
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/monitoring-health/howto-integrate-activity-logs-with-azure-monitor-logs.yml
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: HowTo
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/monitoring-health/howto-integrate-activity-logs-with-azure-monitor-logs
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/monitoring-health/howto-integrate-activity-logs-with-azure-monitor-logs.yml
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: c26db741-1fe9-25e7-9527-8206fb8b3ea8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/monitoring-health/howto-integrate-activity-logs-with-azure-monitor-logs.yml
 ---
 
-# Integrate Microsoft Entra logs with Azure Monitor logs - Microsoft Entra ID | Microsoft Learn
+# Integrate Microsoft Entra logs with Azure Monitor logs - Microsoft Entra ID
 
 Using **diagnostic settings** in Microsoft Entra ID, you can integrate logs with Azure Monitor so your sign-in activity and the audit trail of changes within your tenant can be analyzed along with other Azure data.
 

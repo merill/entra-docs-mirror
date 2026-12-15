@@ -1,40 +1,37 @@
 ---
-layout: Conceptual
 title: 'Quickstart: Sign in users in JavaScript React single-page apps (SPA) with auth code and call Microsoft Graph - Microsoft identity platform | Microsoft Learn'
+description: In this quickstart, learn how a JavaScript React single-page application (SPA) can sign in users of personal accounts, work accounts, and school accounts by using the authorization code flow and call Microsoft Graph.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/quickstart-v2-javascript-auth-code-react
+platformId: 62e791a6-73b3-3cb5-4f71-786a6ed6178f
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: In this quickstart, learn how a JavaScript React single-page application (SPA) can sign in users of personal accounts, work accounts, and school accounts by using the authorization code flow and call Microsoft Graph.
+manager: adamstoffel
 ROBOTS: NOINDEX
-manager: pmwongera
-ms.custom: 
-ms.date: 2024-02-27T00:00:00.0000000Z
-ms.reviewer: 
+ms.date: 2024-02-27T00:00:00Z
 ms.topic: quickstart
-locale: en-us
 document_id: 2e4b5b24-35d2-d690-2c6e-dfe8789b2320
 document_version_independent_id: 49a9544f-577a-cdb7-762d-522631adfca8
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/quickstart-v2-javascript-auth-code-react.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/quickstart-v2-javascript-auth-code-react
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/quickstart-v2-javascript-auth-code-react.md
-platformId: 62e791a6-73b3-3cb5-4f71-786a6ed6178f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/quickstart-v2-javascript-auth-code-react.md
 ---
 
-# Quickstart: Sign in users in JavaScript React single-page apps (SPA) with auth code and call Microsoft Graph - Microsoft identity platform | Microsoft Learn
+# Quickstart: Sign in users in JavaScript React single-page apps (SPA) with auth code and call Microsoft Graph - Microsoft identity platform
 
 Welcome! This probably isn't the page you were expecting. While we work on a fix, this link should take you to the right article:
 

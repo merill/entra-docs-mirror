@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: How to access Azure SQL with a service endpoint using Microsoft Entra Private Access - Global Secure Access | Microsoft Learn
+description: Configure direct connectivity between your virtual network and Azure SQL using service endpoints with Microsoft Entra Private Access for secure database access.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-use-with-azure-sql-service-endpoint
+platformId: 5b069f09-0cda-1d8b-1451-389addc9a5bc
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: jayrusso
 ms.service: global-secure-access
-manager: dougeby
-description: Configure direct connectivity between your virtual network and Azure SQL using service endpoints with Microsoft Entra Private Access for secure database access.
+manager: alexpav
 ms.topic: how-to
-ms.date: 2026-03-25T00:00:00.0000000Z
+ms.date: 2026-03-25T00:00:00Z
 ms.subservice: entra-private-access
 ms.reviewer: katabish
 ai-usage: ai-assisted
-locale: en-us
 document_id: e7f9f5c8-0f31-0555-7c9a-c28a40636e37
 document_version_independent_id: e7f9f5c8-0f31-0555-7c9a-c28a40636e37
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/how-to-use-with-azure-sql-service-endpoint.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/how-to-use-with-azure-sql-service-endpoint
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/how-to-use-with-azure-sql-service-endpoint.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/20ed8455-bc18-4537-87a4-83784e7b2a39
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cbe4ca68-43ac-4375-aba5-5945a6394c20
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9a7f703b-30bb-4d62-9eb4-97213f571849
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ced846cc-6a3c-4c8f-9dfb-3de0e90e2742
-platformId: 5b069f09-0cda-1d8b-1451-389addc9a5bc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/how-to-use-with-azure-sql-service-endpoint.md
 ---
 
-# How to access Azure SQL with a service endpoint using Microsoft Entra Private Access - Global Secure Access | Microsoft Learn
+# How to access Azure SQL with a service endpoint using Microsoft Entra Private Access - Global Secure Access
 
 ## Overview
 

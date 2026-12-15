@@ -1,43 +1,37 @@
 ---
-layout: Conceptual
 title: Deploying policies for governing access to applications integrated with Microsoft Entra ID - Microsoft Entra ID Governance | Microsoft Learn
+description: Microsoft Entra ID Governance allows you to balance your organization's need for security and employee productivity with the right processes and visibility. You can use entitlement management and other identity governance features to enforce the policies for access.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/identity-governance-applications-deploy
+platformId: 29e33427-8c35-0317-9670-e2a6f04201db
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: markwahl-msft
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: Microsoft Entra ID Governance allows you to balance your organization's need for security and employee productivity with the right processes and visibility. You can use entitlement management and other identity governance features to enforce the policies for access.
-editor: markwahl-msft
+manager: alfilipi
 ms.topic: how-to
-ms.date: 2025-03-10T00:00:00.0000000Z
+ms.date: 2025-03-10T00:00:00Z
 ms.reviewer: markwahl-msft
-locale: en-us
 document_id: f4d8d79a-a926-b8d9-b63b-2d5ff162bd1c
 document_version_independent_id: 879b19c0-21f0-9950-135b-985e0ea08ae3
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/identity-governance-applications-deploy.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/identity-governance-applications-deploy
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/identity-governance-applications-deploy.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 29e33427-8c35-0317-9670-e2a6f04201db
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/identity-governance-applications-deploy.md
 ---
 
-# Deploying policies for governing access to applications integrated with Microsoft Entra ID - Microsoft Entra ID Governance | Microsoft Learn
+# Deploying policies for governing access to applications integrated with Microsoft Entra ID - Microsoft Entra ID Governance
 
 In previous sections, you [defined your governance policies for an application](identity-governance-applications-define) and [integrated that application with Microsoft Entra ID](identity-governance-applications-integrate). In this section, you'll configure the Microsoft Entra Conditional Access and entitlement management features to control ongoing access to your applications. You'll establish
 

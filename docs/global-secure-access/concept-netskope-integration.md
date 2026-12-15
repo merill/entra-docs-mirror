@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: 'Global Secure Access: Advanced Threat Protection - Global Secure Access | Microsoft Learn'
+description: Learn how to protect your organization with Global Secure Access Advanced Threat Protection (ATP) and Data Loss Prevention (DLP) policies powered by Netskope.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/concept-netskope-integration
+platformId: 0f4a2ce2-d0cc-22c4-2176-332fbb9ee2f2
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: jayrusso
 ms.service: global-secure-access
-manager: dougeby
-description: Learn how to protect your organization with Global Secure Access Advanced Threat Protection (ATP) and Data Loss Prevention (DLP) policies powered by Netskope.
+manager: alexpav
 ms.topic: how-to
-ms.date: 2025-11-07T00:00:00.0000000Z
+ms.date: 2025-11-07T00:00:00Z
 ms.reviewer: abhijeetsinha
 ai-usage: ai-assisted
-locale: en-us
 document_id: 9781f51c-6f76-54b0-f0ce-71316598c59e
 document_version_independent_id: 9781f51c-6f76-54b0-f0ce-71316598c59e
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/concept-netskope-integration.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/concept-netskope-integration
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/concept-netskope-integration.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/00675be6-8413-445a-927c-01fdfb06925d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3f4c9937-0bf4-403a-90e9-153dbfe1b4c3
-platformId: 0f4a2ce2-d0cc-22c4-2176-332fbb9ee2f2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/concept-netskope-integration.md
 ---
 
-# Global Secure Access: Advanced Threat Protection - Global Secure Access | Microsoft Learn
+# Global Secure Access: Advanced Threat Protection - Global Secure Access
 
 In today's evolving threat landscape, organizations face challenges protecting sensitive data and systems from cyberattacks. Global Secure Access Advanced Threat Protection (ATP) combines Microsoft Security Service Edge (SSE) with Netskope's advanced threat detection and data loss prevention (DLP) capabilities to deliver a comprehensive security solution. This integration offers real-time protection against malware, zero-day vulnerabilities, and data leaks, and simplifies management through a unified platform.
 
@@ -345,7 +336,7 @@ This sample shows an event triggered by an ATP policy with blocked content. Chec
     "trafficType": "Internet",
     "transactionId": "55556666-ffff-7777-aaaa-8888bbbb9999",
     "transportProtocol": "TCP",
-    "userId": "ffffffff-eeee-dddd-cccc-bbbbbbbbbbb0",
+    "userId": "00aa00aa-bb11-cc22-dd33-44ee44ee44ee",
     "userPrincipalName": "user@contoso.com",
     "vendorNames": "Netskope"
 }

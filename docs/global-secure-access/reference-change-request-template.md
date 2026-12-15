@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Global Secure Access change request template - Global Secure Access | Microsoft Learn
+description: Template for documenting and tracking configuration changes to Microsoft Entra Global Secure Access.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/reference-change-request-template
+platformId: 96f1f74b-87eb-70d1-86a8-0b2cf392dea6
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: jayrusso
 ms.service: global-secure-access
-manager: dougeby
-description: Template for documenting and tracking configuration changes to Microsoft Entra Global Secure Access.
+manager: alexpav
 ms.topic: reference
-ms.date: 2026-05-04T00:00:00.0000000Z
+ms.date: 2026-05-04T00:00:00Z
 ms.reviewer: tdetzner
 ai-usage: ai-assisted
-locale: en-us
 document_id: efcc9cd2-8648-821a-9d95-a71d714ea148
 document_version_independent_id: efcc9cd2-8648-821a-9d95-a71d714ea148
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/reference-change-request-template.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/reference-change-request-template
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/reference-change-request-template.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-platformId: 96f1f74b-87eb-70d1-86a8-0b2cf392dea6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/reference-change-request-template.md
 ---
 
-# Global Secure Access change request template - Global Secure Access | Microsoft Learn
+# Global Secure Access change request template - Global Secure Access
 
 Use this template for all **normal** and **major** changes to Global Secure Access configuration. For change categories and the execution process, see the [Common operations guide](how-to-operations-common#change-management).
 

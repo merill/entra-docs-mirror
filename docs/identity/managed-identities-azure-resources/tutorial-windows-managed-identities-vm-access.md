@@ -1,50 +1,41 @@
 ---
-layout: Conceptual
 title: Tutorial - Use a Windows VM/VMSS to access Azure resources - Managed identities for Azure resources | Microsoft Learn
+description: A tutorial that shows you how to use a Windows VM/VMSS to access Azure resources.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/managed-identities-azure-resources/tutorial-windows-managed-identities-vm-access
+platformId: 1a40ae5e-05e3-41b8-d548-9a4a4d54a8af
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: linkhp
+ms.author: lipar
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: kengaderdus
-ms.author: kengaderdus
 ms.service: entra-id
 ms.subservice: managed-identities
-manager: dougeby
-description: A tutorial that shows you how to use a Windows VM/VMSS to access Azure resources.
+manager: lipar
 ms.topic: tutorial
-ms.date: 2024-06-06T00:00:00.0000000Z
+ms.date: 2024-06-06T00:00:00Z
 ms.custom: mode-api, devx-track-linux, devx-track-arm-template, devx-track-azurepowershell
 ms.devlang: azurecli
 zone_pivot_groups: identity-windows-mi-vm-access
-locale: en-us
 document_id: 57d532bd-a30d-4bbc-a485-788f8d5a3617
 document_version_independent_id: 57d532bd-a30d-4bbc-a485-788f8d5a3617
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/managed-identities-azure-resources/tutorial-windows-managed-identities-vm-access.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 interactive_type: azurepowershell
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/managed-identities-azure-resources/tutorial-windows-managed-identities-vm-access
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/managed-identities-azure-resources/tutorial-windows-managed-identities-vm-access.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3876df09-7a38-488f-a709-a37472f2b598
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/5cf46315-b33f-4e99-8224-a1592697eff9
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9903f988-6d7c-450a-a74a-984d8652a27f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/715d24c3-3683-4219-82c5-1e3c813fb7fc
-platformId: 1a40ae5e-05e3-41b8-d548-9a4a4d54a8af
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/managed-identities-azure-resources/tutorial-windows-managed-identities-vm-access.md
 ---
 
-# Tutorial - Use a Windows VM/VMSS to access Azure resources - Managed identities for Azure resources | Microsoft Learn
+# Tutorial - Use a Windows VM/VMSS to access Azure resources - Managed identities for Azure resources
 
 ## Prerequisites
 
@@ -921,7 +912,7 @@ Note
 The URL is case-sensitive, so ensure if you are using the exact case as you used earlier when you named the resource group, and the uppercase “G” in “resourceGroup”.
 
 ```bash
-curl https://management.azure.com/subscriptions/<SUBSCRIPTION-ID>/resourceGroups/<RESOURCE-GROUP>?api-version=2016-09-01 -H "Authorization: Bearer <ACCESS-TOKEN>" 
+curl https://management.azure.com/subscriptions/<SUBSCRIPTION-ID>/resourceGroups/<RESOURCE-GROUP>?api-version=2016-09-01 -H "Authorization: Bearer <ACCESS-TOKEN>" 
 ```
 
 The response back with the specific resource group information: 
@@ -935,7 +926,7 @@ The response back with the specific resource group information:
 {
   "provisioningState":"Succeeded"
   }
-} 
+} 
 ```
 
 ::: zone-end

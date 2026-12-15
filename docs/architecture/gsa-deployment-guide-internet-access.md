@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Microsoft Global Secure Access Deployment Guide for Microsoft Entra Internet Access - Microsoft Entra | Microsoft Learn
+description: Learn how to deploy Microsoft Global Secure Access for Microsoft Entra Internet Access
 canonicalUrl: https://learn.microsoft.com/en-us/entra/architecture/gsa-deployment-guide-internet-access
+platformId: dfd23633-351b-63d9-5f71-96625dc74141
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: janicericketts
-ms.author: jricketts
 ms.service: global-secure-access
-manager: martinco
-description: Learn how to deploy Microsoft Global Secure Access for Microsoft Entra Internet Access
+manager: adamstoffel
 customer intent: As a Microsoft Partner, I want to deploy Microsoft Entra Internet Access as a Proof of Concept in my production or test environment.
 ms.topic: how-to
-ms.date: 2025-01-06T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-01-06T00:00:00Z
 document_id: fda499a7-dd91-79ed-3b21-8e7710466298
 document_version_independent_id: fda499a7-dd91-79ed-3b21-8e7710466298
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/architecture/gsa-deployment-guide-internet-access.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: architecture/gsa-deployment-guide-internet-access
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/architecture/gsa-deployment-guide-internet-access.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/05a837ba-792f-460a-9e68-3842c0ffd1c0
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6640a16a-1cc5-458f-8945-86702f70af60
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: dfd23633-351b-63d9-5f71-96625dc74141
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/architecture/gsa-deployment-guide-internet-access.md
 ---
 
-# Microsoft Global Secure Access Deployment Guide for Microsoft Entra Internet Access - Microsoft Entra | Microsoft Learn
+# Microsoft Global Secure Access Deployment Guide for Microsoft Entra Internet Access - Microsoft Entra
 
 [Microsoft Global Secure Access](../global-secure-access/overview-what-is-global-secure-access) converges network, identity, and endpoint access controls for secure access to any app or resource from any location, device, or identity. It enables and orchestrates access policy management for corporate employees. You can continuously monitor and adjust, in real time, user access to your private apps, Software-as-a-Service (SaaS) apps, and Microsoft endpoints. This solution helps you to appropriately respond to permission and risk level changes as they occur.
 

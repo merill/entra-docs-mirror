@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Automate User provisioning into Slack with Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+description: Learn how to configure Microsoft Entra ID to automatically provision and deprovision user accounts to Slack.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/saas-apps/slack-provisioning-tutorial
+platformId: 5c80773b-d247-2e0e-e917-45028803cd07
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: jeevansd
-ms.author: jeedes
 ms.reviewer: jomondi
 ms.service: entra-id
 ms.subservice: saas-apps
-manager: pmwongera
-description: Learn how to configure Microsoft Entra ID to automatically provision and deprovision user accounts to Slack.
+manager: arvinh
 ms.topic: how-to
-ms.date: 2026-10-30T00:00:00.0000000Z
+ms.date: 2026-10-30T00:00:00Z
 ms.custom: msecd-doc-authoring-1032
 ai-usage: ai-assisted
-locale: en-us
 document_id: d2a7e715-dfec-112c-6726-a0e243dd499d
 document_version_independent_id: cc0c0ae3-aaf4-31b0-0704-5b3861b014f4
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/saas-apps/slack-provisioning-tutorial.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/saas-apps/slack-provisioning-tutorial
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/saas-apps/slack-provisioning-tutorial.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 5c80773b-d247-2e0e-e917-45028803cd07
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/saas-apps/slack-provisioning-tutorial.md
 ---
 
-# Automate User provisioning into Slack with Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+# Automate User provisioning into Slack with Microsoft Entra ID - Microsoft Entra ID
 
 Note
 

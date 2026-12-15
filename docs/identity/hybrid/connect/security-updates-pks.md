@@ -1,42 +1,37 @@
 ---
-layout: Conceptual
 title: Security hardening to the autoupgrade process for Microsoft Entra Connect and Microsoft Entra Connect Health  - Microsoft Entra ID | Microsoft Learn
+description: This article describes security improvements to improve autoupgrade.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/security-updates-pks
+platformId: d09286fc-0daa-b8e9-12a2-56af11ed7687
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: boscoMW
-ms.author: bmutunga
 ms.service: entra-id
-manager: pmwongera
-description: This article describes security improvements to improve autoupgrade.
+manager: arvinh
 ms.topic: how-to
-ms.date: 2025-09-17T00:00:00.0000000Z
+ms.date: 2025-09-17T00:00:00Z
 ms.subservice: hybrid-connect
-locale: en-us
 document_id: 204602fa-d96b-b087-e839-0771ac247188
 document_version_independent_id: 204602fa-d96b-b087-e839-0771ac247188
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/hybrid/connect/security-updates-pks.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/hybrid/connect/security-updates-pks
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/hybrid/connect/security-updates-pks.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: d09286fc-0daa-b8e9-12a2-56af11ed7687
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/hybrid/connect/security-updates-pks.md
 ---
 
-# Security hardening to the autoupgrade process for Microsoft Entra Connect and Microsoft Entra Connect Health  - Microsoft Entra ID | Microsoft Learn
+# Security hardening to the autoupgrade process for Microsoft Entra Connect and Microsoft Entra Connect Health  - Microsoft Entra ID
 
 Since September 2023, we've been autoupgrading Microsoft Entra Connect Sync and Microsoft Entra Connect Health customers to an updated build as part of a precautionary security-related service change. Customers who were autoupgraded won't be impacted by the service change, but if you opted out of autoupgrade or autoupgrade failed, we **strongly recommend** that you upgrade to the [latest versions](reference-connect-version-history) by **September 30, 2026**.
 

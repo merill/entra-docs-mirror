@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Convert local guest accounts to Microsoft Entra B2B guest accounts - Microsoft Entra | Microsoft Learn
+description: Learn to convert local guests into Microsoft Entra B2B guest accounts by identifying apps and local guest accounts, migration, and more.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/architecture/10-secure-local-guest
+platformId: d8ba7153-5a34-aaa0-abfc-8bf2e607a17e
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: janicericketts
-ms.author: jricketts
 ms.service: entra
-manager: martinco
-description: Learn to convert local guests into Microsoft Entra B2B guest accounts by identifying apps and local guest accounts, migration, and more.
+manager: adamstoffel
 ms.reviewer: gasinh
-ms.date: 2023-02-23T00:00:00.0000000Z
+ms.date: 2023-02-23T00:00:00Z
 ms.topic: how-to
 ms.subservice: architecture
-locale: en-us
 document_id: d2181d1f-ec6c-0596-dd7d-d8382b15018c
 document_version_independent_id: df180f38-f6e0-d289-c566-0a5d24d568f6
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/architecture/10-secure-local-guest.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: architecture/10-secure-local-guest
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/architecture/10-secure-local-guest.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: d8ba7153-5a34-aaa0-abfc-8bf2e607a17e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/architecture/10-secure-local-guest.md
 ---
 
-# Convert local guest accounts to Microsoft Entra B2B guest accounts - Microsoft Entra | Microsoft Learn
+# Convert local guest accounts to Microsoft Entra B2B guest accounts - Microsoft Entra
 
 With Microsoft Entra ID (Microsoft Entra B2B), external users collaborate with their identities. Although organizations can issue local usernames and passwords to external users, this approach isn't recommended. Microsoft Entra B2B has improved security, lower cost, and less complexity, compared to creating local accounts. In addition, if your organization issues local credentials that external users manage, you can use Microsoft Entra B2B instead. Use the guidance in this document to make the transition.
 

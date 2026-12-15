@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Microsoft Entra ID SCIM API schema documentation - Microsoft Entra ID | Microsoft Learn
+description: This article provides a reference for SCIM schema attributes, including core user and group attributes, enterprise extensions, and Microsoft Entra-specific extensions, along with their mappings to Microsoft Entra ID properties.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/app-provisioning/entra-id-scim-api-schema-documentation
+platformId: f219f1f3-b320-b9b0-b874-55c525ab1c28
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: jenniferf-skc
-ms.author: jfields
 ms.service: entra-id
 ms.subservice: app-provisioning
-manager: pmwongera
-description: This article provides a reference for SCIM schema attributes, including core user and group attributes, enterprise extensions, and Microsoft Entra-specific extensions, along with their mappings to Microsoft Entra ID properties.
+manager: arvinh
 ms.topic: how-to
-ms.date: 2026-09-04T00:00:00.0000000Z
+ms.date: 2026-09-04T00:00:00Z
 ms.reviewer: chmutali
 ai-usage: ai-assisted
-locale: en-us
 document_id: 26ff5117-a197-bf13-8968-dcd5c0c33dd1
 document_version_independent_id: 26ff5117-a197-bf13-8968-dcd5c0c33dd1
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/app-provisioning/entra-id-scim-api-schema-documentation.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/app-provisioning/entra-id-scim-api-schema-documentation
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/app-provisioning/entra-id-scim-api-schema-documentation.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: f219f1f3-b320-b9b0-b874-55c525ab1c28
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/app-provisioning/entra-id-scim-api-schema-documentation.md
 ---
 
-# Microsoft Entra ID SCIM API schema documentation - Microsoft Entra ID | Microsoft Learn
+# Microsoft Entra ID SCIM API schema documentation - Microsoft Entra ID
 
 Microsoft Entra ID SCIM API supports standard SCIM schema elements and Microsoft Entra ID specific extensions. The SCIM schema is published at the endpoint https://graph.microsoft.com/rp/scim/schemas This article describes how SCIM schema attributes map to Microsoft Entra ID [user properties](/en-us/graph/api/resources/user#properties) and [group properties](/en-us/graph/api/resources/group#properties).
 

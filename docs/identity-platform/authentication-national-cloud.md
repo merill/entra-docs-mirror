@@ -1,45 +1,37 @@
 ---
-layout: Conceptual
 title: Microsoft Entra authentication & national clouds - Microsoft identity platform | Microsoft Learn
+description: Learn about app registration and authentication endpoints for national clouds.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/authentication-national-cloud
+platformId: 65c28425-c0b6-ab42-cfb0-2723587cd08a
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Learn about app registration and authentication endpoints for national clouds.
-manager: pmwongera
+manager: adamstoffel
 ms.custom: references_regions
-ms.date: 2025-01-15T00:00:00.0000000Z
-ms.reviewer: negoe
+ms.date: 2025-01-15T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: 36ad8cf5-067f-6715-eabf-f0254d6ed7c8
 document_version_independent_id: 8a4ff617-6d6b-d6ef-1691-82c9477a73e4
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/authentication-national-cloud.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/authentication-national-cloud
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/authentication-national-cloud.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 65c28425-c0b6-ab42-cfb0-2723587cd08a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/authentication-national-cloud.md
 ---
 
-# Microsoft Entra authentication & national clouds - Microsoft identity platform | Microsoft Learn
+# Microsoft Entra authentication & national clouds - Microsoft identity platform
 
 National clouds are physically isolated instances of Azure. These regions of Azure are designed to make sure that data residency, sovereignty, and compliance requirements are honored within geographical boundaries.
 

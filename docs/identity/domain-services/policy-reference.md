@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Built-in policy definitions for Microsoft Entra Domain Services - Microsoft Entra ID | Microsoft Learn
+description: Lists Azure Policy built-in policy definitions for Microsoft Entra Domain Services. These built-in policy definitions provide common approaches to managing your Azure resources.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/domain-services/policy-reference
+platformId: 210e6a57-ab2f-d42c-bdbc-1f81ddbc7278
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: BenMannMicrosoft2
+ms.author: benmann
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: Justinha
-ms.author: justinha
 ms.service: entra-id
 ms.subservice: domain-services
-manager: dougeby
-description: Lists Azure Policy built-in policy definitions for Microsoft Entra Domain Services. These built-in policy definitions provide common approaches to managing your Azure resources.
-ms.date: 2023-09-19T00:00:00.0000000Z
+manager: benmann
+ms.date: 2023-09-19T00:00:00Z
 ms.topic: reference
 ms.custom: subject-policy-reference
-locale: en-us
 document_id: 19885147-060a-5c77-2e8c-34e64cbe4d2e
 document_version_independent_id: d1c7f1b2-a2e4-1da3-0f3e-6ada72847bc1
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/domain-services/policy-reference.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/domain-services/policy-reference
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/domain-services/policy-reference.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/eea02214-631d-404a-92d1-5a3357c32a26
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f42c31d7-eed9-43b7-9757-54caffb53cdc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: 210e6a57-ab2f-d42c-bdbc-1f81ddbc7278
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/domain-services/policy-reference.md
 ---
 
-# Built-in policy definitions for Microsoft Entra Domain Services - Microsoft Entra ID | Microsoft Learn
+# Built-in policy definitions for Microsoft Entra Domain Services - Microsoft Entra ID
 
 This page is an index of [Azure Policy](/en-us/azure/governance/policy/overview) built-in policy definitions for Microsoft Entra Domain Services. For additional Azure Policy built-ins for other services, see [Azure Policy built-in definitions](/en-us/azure/governance/policy/samples/built-in-policies).
 

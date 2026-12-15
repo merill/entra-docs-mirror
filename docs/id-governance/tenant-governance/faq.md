@@ -1,48 +1,38 @@
 ---
-layout: FAQ
 title: Frequently asked questions for Microsoft Entra Tenant Governance - Microsoft Entra ID Governance | Microsoft Learn
+description: Find answers to common questions about Microsoft Entra Tenant Governance, including discovery, governance relationships, and monitoring
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/tenant-governance/faq
-summary: >
-  <p>This article answers frequently asked questions about Microsoft Entra Tenant Governance.</p>
+platformId: 8b343e83-7a7b-5816-933b-48fd9c565a3c
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: faq
+summary: <p>This article answers frequently asked questions about Microsoft Entra Tenant Governance.</p>
+schema: FAQ
+author: AlexFilipin
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: Find answers to common questions about Microsoft Entra Tenant Governance, including discovery, governance relationships, and monitoring
+manager: alfilipi
 ms.topic: faq
-ms.date: 2026-11-11T00:00:00.0000000Z
+ms.date: 2026-11-11T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 8eff4261-c85c-c3b8-da19-fc93a9083094
 document_version_independent_id: 8eff4261-c85c-c3b8-da19-fc93a9083094
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/tenant-governance/faq.yml
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: faq
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/tenant-governance/faq
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/tenant-governance/faq.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 8b343e83-7a7b-5816-933b-48fd9c565a3c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/tenant-governance/faq.yml
 ---
 
-# Frequently asked questions for Microsoft Entra Tenant Governance - Microsoft Entra ID Governance | Microsoft Learn
+# Frequently asked questions for Microsoft Entra Tenant Governance - Microsoft Entra ID Governance
 
 This article answers frequently asked questions about Microsoft Entra Tenant Governance.
 

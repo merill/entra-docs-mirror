@@ -1,51 +1,52 @@
 ---
-layout: Conceptual
 title: Configure Meta Work Accounts for automatic user provisioning with Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+description: Learn how to automatically provision and de-provision user accounts from Microsoft Entra ID to Meta Work Accounts.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/saas-apps/facebook-work-accounts-provisioning-tutorial
+platformId: b2a26b8b-bb3d-24d0-cb2b-d12b46b6a19f
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: jeevansd
-ms.author: jeedes
 ms.reviewer: jomondi
 ms.service: entra-id
 ms.subservice: saas-apps
-manager: pmwongera
-description: Learn how to automatically provision and de-provision user accounts from Microsoft Entra ID to Meta Work Accounts.
+manager: arvinh
 ms.topic: how-to
-ms.date: 2026-10-30T00:00:00.0000000Z
+ms.date: 2026-12-09T00:00:00Z
 ms.custom: msecd-doc-authoring-1032
 ai-usage: ai-assisted
-locale: en-us
 document_id: e011cc34-d817-f8e3-62bc-d618dffb566a
 document_version_independent_id: a659e696-5f6e-cd15-a012-9b7c6563e810
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/saas-apps/facebook-work-accounts-provisioning-tutorial.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/saas-apps/facebook-work-accounts-provisioning-tutorial
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/saas-apps/facebook-work-accounts-provisioning-tutorial.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: b2a26b8b-bb3d-24d0-cb2b-d12b46b6a19f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/saas-apps/facebook-work-accounts-provisioning-tutorial.md
 ---
 
-# Configure Meta Work Accounts for automatic user provisioning with Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+# Configure Meta Work Accounts for automatic user provisioning with Microsoft Entra ID - Microsoft Entra ID
 
 This article describes the steps you need to perform in both Meta Work Accounts and Microsoft Entra ID to configure automatic user provisioning. When configured, Microsoft Entra ID automatically provisions and de-provisions users and groups to [Meta Work Accounts](https://work.meta.com) using the Microsoft Entra provisioning service. For important details on what this service does, how it works, and frequently asked questions, see [Automate user provisioning and deprovisioning to SaaS applications with Microsoft Entra ID](../app-provisioning/user-provisioning).
+
+Important
+
+To improve the security posture of application provisioning, Microsoft is retiring the **OAuth 2.0 Authorization Code Grant** for this application.
+
+**Migrate affected provisioning jobs to OAuth2 Client Credentials Grant by March 31, 2027**, to avoid disruption to provisioning. After this date, provisioning jobs that continue to use Authorization Code Grant might stop working and could eventually be removed from the service.
+
+**This change doesn't affect SSO.** Existing provisioned users can continue signing in, but new users won't be provisioned and changes to existing users and groups won't be synchronized while provisioning isn't functioning.
+
+Follow the [Meta Work Accounts SCIM migration guide](facebook-work-accounts-provisioning-tutorial#to-configure-automatic-user-provisioning-for-meta-work-accounts-in-microsoft-entra-id) to migrate to OAuth2 Client Credentials Grant.
 
 ## Capabilities supported
 
@@ -96,9 +97,13 @@ This section guides you through the steps to configure the Microsoft Entra provi
     Important
 
     Configure OAuth-based provisioning admin credentials that require interactive consent in the [Azure portal](https://portal.azure.com). The Microsoft Entra admin center doesn't currently support this authorization flow. In the Azure portal, go to **Microsoft Entra ID** &gt; **Enterprise applications**, select your application, and then select **Provisioning** before you authorize access.
-6. Under the **Admin Credentials** section, select **Authorize**. You be redirected to **Meta Work Accounts**'s authorization page. Input your Meta Work Accounts username and select the **Continue** button. Select **Test Connection** to ensure Microsoft Entra ID can connect to Meta Work Accounts. If the connection fails, ensure your Meta Work Accounts account has Admin permissions and try again.
+6. Select **OAuth2 Client Credentials Grant** as the Authentication Method.
 
-    ![Screenshot shows the Meta Work Accounts authorization page.](media/facebook-work-accounts-provisioning-tutorial/azure-connect.png)
+    1. Enter the **Client ID** and **Client Secret** retrieved from Netskope.
+    2. Select **Test Connection** to ensure Microsoft Entra ID can connect to Meta Work Accounts.
+    3. If the connection fails, ensure your Meta Work Accounts account has Admin permissions and try again.
+
+        ![Screenshot of showing the test connection.](media/facebook-work-accounts-provisioning-tutorial/oauth2-entra-configuration.png)
 7. Select **Create** to create your configuration.
 8. Select **Properties** in the **Overview** page.
 9. Select the pencil to edit the properties. Enable notification emails and provide an email to receive quarantine emails. Enable accidental deletions prevention. Select **Apply** to save the changes.

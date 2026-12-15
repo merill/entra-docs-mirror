@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Restore group policy objects from backups in Microsoft Entra Domain Services - Microsoft Entra ID | Microsoft Learn
+description: Learn how to restore group policy objects in a Microsoft Entra Domain Services managed domain.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/domain-services/group-policy
+platformId: 6d403cd8-babd-5339-352f-80a27da00ec0
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: BenMannMicrosoft2
+ms.author: benmann
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: Justinha
-ms.author: justinha
 ms.service: entra-id
 ms.subservice: domain-services
-manager: dougeby
-description: Learn how to restore group policy objects in a Microsoft Entra Domain Services managed domain.
+manager: benmann
 ms.reviewer: janyamu
 ms.topic: how-to
-ms.date: 2025-10-07T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-10-07T00:00:00Z
 document_id: 88e58c7f-fcb6-43d8-97cf-b6be787c7791
 document_version_independent_id: 88e58c7f-fcb6-43d8-97cf-b6be787c7791
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/domain-services/group-policy.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/domain-services/group-policy
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/domain-services/group-policy.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aebdc4a3-c54b-4eea-94e3-663d5e166f57
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1baec8e6-ab38-4b56-bb59-f6282d94f311
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: 6d403cd8-babd-5339-352f-80a27da00ec0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/domain-services/group-policy.md
 ---
 
-# Restore group policy objects from backups in Microsoft Entra Domain Services - Microsoft Entra ID | Microsoft Learn
+# Restore group policy objects from backups in Microsoft Entra Domain Services - Microsoft Entra ID
 
 Group Policy Objects (GPOs) are collections of policy settings that define how computer systems and user accounts behave within a Windows Active Directory domain environment. GPOs serve as the primary mechanism for centralized configuration management, security enforcement, and administrative control across Windows networks.
 

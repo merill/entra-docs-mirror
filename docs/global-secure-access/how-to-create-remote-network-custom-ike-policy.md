@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Create a remote network with a custom IKE policy - Global Secure Access | Microsoft Learn
+description: Learn how to set up the bidirectional communication tunnel between Global Secure Access and your router.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-create-remote-network-custom-ike-policy
+platformId: bc555c61-e2fa-0b64-7161-cbb2fc32d1a2
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: jayrusso
 ms.service: global-secure-access
-manager: dougeby
-description: Learn how to set up the bidirectional communication tunnel between Global Secure Access and your router.
+manager: alexpav
 ms.topic: how-to
-ms.date: 2026-03-23T00:00:00.0000000Z
+ms.date: 2026-03-23T00:00:00Z
 ms.reviewer: absinh
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 71cbbd86-875a-88cf-bfa6-d1caed214532
 document_version_independent_id: 0f2784da-0597-f3ae-0e36-e3b8e7fbf8b4
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/how-to-create-remote-network-custom-ike-policy.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/how-to-create-remote-network-custom-ike-policy
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/how-to-create-remote-network-custom-ike-policy.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-platformId: bc555c61-e2fa-0b64-7161-cbb2fc32d1a2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/how-to-create-remote-network-custom-ike-policy.md
 ---
 
-# Create a remote network with a custom IKE policy - Global Secure Access | Microsoft Learn
+# Create a remote network with a custom IKE policy - Global Secure Access
 
 IPSec tunnel is a bidirectional communication. This article provides the steps to set up the communication channel in Microsoft Entra admin center and the Microsoft Graph API. The other side of the communication is configured on your customer premises equipment (CPE).
 

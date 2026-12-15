@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Join an Ubuntu VM to Microsoft Entra Domain Services - Microsoft Entra ID | Microsoft Learn
+description: Learn how to configure and join an Ubuntu Linux virtual machine to a Microsoft Entra Domain Services managed domain.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/domain-services/join-ubuntu-linux-vm
+platformId: 8c41039d-54c5-cbd7-9497-0c9e59078816
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: BenMannMicrosoft2
+ms.author: benmann
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: Justinha
-ms.author: justinha
 ms.service: entra-id
 ms.subservice: domain-services
-manager: dougeby
-description: Learn how to configure and join an Ubuntu Linux virtual machine to a Microsoft Entra Domain Services managed domain.
+manager: benmann
 ms.assetid: 804438c4-51a1-497d-8ccc-5be775980203
 ms.topic: how-to
-ms.date: 2025-02-05T00:00:00.0000000Z
+ms.date: 2025-02-05T00:00:00Z
 ms.custom: fasttrack-edit, devx-track-linux, linux-related-content
-locale: en-us
 document_id: ffffb136-b73f-2b2a-728d-b4c57f08ee5b
 document_version_independent_id: 9a7bac18-2601-1a24-21b3-0f3134277ed6
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/domain-services/join-ubuntu-linux-vm.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/domain-services/join-ubuntu-linux-vm
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/domain-services/join-ubuntu-linux-vm.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: 8c41039d-54c5-cbd7-9497-0c9e59078816
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/domain-services/join-ubuntu-linux-vm.md
 ---
 
-# Join an Ubuntu VM to Microsoft Entra Domain Services - Microsoft Entra ID | Microsoft Learn
+# Join an Ubuntu VM to Microsoft Entra Domain Services - Microsoft Entra ID
 
 To let users sign in to virtual machines (VMs) in Azure using a single set of credentials, you can join VMs to a Microsoft Entra Domain Services managed domain. When you join a VM to a Domain Services managed domain, user accounts and credentials from the domain can be used to sign in and manage servers. Group memberships from the managed domain are also applied to let you control access to files or services on the VM.
 

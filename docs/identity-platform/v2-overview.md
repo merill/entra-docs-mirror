@@ -1,47 +1,37 @@
 ---
-layout: Conceptual
 title: Microsoft identity platform overview - Microsoft identity platform | Microsoft Learn
+description: Learn about the components of the Microsoft identity platform and how they can help you build identity and access management (IAM) support into your applications.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/v2-overview
+platformId: 18588237-f64f-4136-7687-47b8fafba655
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Learn about the components of the Microsoft identity platform and how they can help you build identity and access management (IAM) support into your applications.
-manager: pmwongera
-ms.date: 2024-03-20T00:00:00.0000000Z
-ms.reviewer: 
+manager: adamstoffel
+ms.date: 2024-03-20T00:00:00Z
 ms.topic: overview
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 7ea40460-d69c-5a16-33ce-6c4fa6c6e49f
 document_version_independent_id: e3e49ae7-44e3-2dca-e727-4eaf0305a35c
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/v2-overview.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/v2-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/v2-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5f286262-a4cb-47f4-92d3-dc24f172492b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1e31b9be-b6e9-4221-a20b-d1460dbd5dfa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90571f66-8410-4272-8117-79ce87fc2dcc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8d63a4c4-4889-43b4-a98e-8e50dbfdb083
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 18588237-f64f-4136-7687-47b8fafba655
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/v2-overview.md
 ---
 
-# Microsoft identity platform overview - Microsoft identity platform | Microsoft Learn
+# Microsoft identity platform overview - Microsoft identity platform
 
 The Microsoft identity platform is a cloud identity service that allows you to build applications your users and customers can sign in to using their Microsoft identities or social accounts. It authorizes access to your own APIs or Microsoft APIs like Microsoft Graph. The identity platform supports developers building single-tenant, line-of-business (LOB) applications, as well as multitenant software-as-a-service (SaaS) applications.
 

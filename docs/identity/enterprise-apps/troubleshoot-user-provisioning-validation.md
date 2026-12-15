@@ -1,41 +1,40 @@
 ---
-layout: Conceptual
 title: Troubleshoot user provisioning validation for Microsoft Entra App Gallery (preview) - Microsoft Entra ID | Microsoft Learn
+description: Diagnose failed tests in the Azure Logic Apps validation template and fix common SCIM endpoint issues before you submit your gallery submission.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/troubleshoot-user-provisioning-validation
+platformId: 6a03c058-9888-7806-b008-40dc4f636dc3
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: himanshusainig
+ms.author: hsaini
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: himanshusainig
-ms.author: hsaini
 ms.service: entra-id
 ms.subservice: enterprise-apps
-manager: msteele
-description: Diagnose failed tests in the Azure Logic Apps validation template and fix common SCIM endpoint issues before you submit your gallery submission.
+manager: arcrowe
 ms.topic: troubleshooting
-ms.date: 2026-08-26T00:00:00.0000000Z
+ms.date: 2026-08-26T00:00:00Z
 ms.reviewer: hsaini
 ms.custom: enterprise-apps-article, msecd-doc-authoring-1023
 ai-usage: ai-generated
-locale: en-us
 document_id: 675d4ed3-a58f-b7bd-95c7-876871459cd8
 document_version_independent_id: 675d4ed3-a58f-b7bd-95c7-876871459cd8
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/enterprise-apps/troubleshoot-user-provisioning-validation.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/enterprise-apps/troubleshoot-user-provisioning-validation
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/enterprise-apps/troubleshoot-user-provisioning-validation.md
-platformId: 6a03c058-9888-7806-b008-40dc4f636dc3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/enterprise-apps/troubleshoot-user-provisioning-validation.md
 ---
 
-# Troubleshoot user provisioning validation for Microsoft Entra App Gallery (preview) - Microsoft Entra ID | Microsoft Learn
+# Troubleshoot user provisioning validation for Microsoft Entra App Gallery (preview) - Microsoft Entra ID
 
 When a test in the Azure Logic Apps validation template fails, the results tell you which phase and action broke, and the underlying HTTP response tells you why. This article shows you how to trace a failure to its root cause and fix the System for Cross-Domain Identity Management (SCIM) endpoint issues that come up most often.
 

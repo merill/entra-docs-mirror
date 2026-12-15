@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Private Access health check checklist - Global Secure Access | Microsoft Learn
+description: Daily, weekly, and monthly health check checklist for Microsoft Entra Private Access operations.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/reference-private-access-health-check
+platformId: 6918f410-2417-57fd-0925-d08f958a5ff7
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: jayrusso
 ms.service: global-secure-access
-manager: dougeby
-description: Daily, weekly, and monthly health check checklist for Microsoft Entra Private Access operations.
+manager: alexpav
 ms.topic: reference
-ms.date: 2026-05-04T00:00:00.0000000Z
+ms.date: 2026-05-04T00:00:00Z
 ms.reviewer: tdetzner
 ai-usage: ai-assisted
-locale: en-us
 document_id: 59b87d5c-096a-b0d7-30d3-41d7d27ec2d1
 document_version_independent_id: 59b87d5c-096a-b0d7-30d3-41d7d27ec2d1
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/reference-private-access-health-check.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/reference-private-access-health-check
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/reference-private-access-health-check.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d5321f31-a36c-484d-a808-69f9088f4f84
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6032d191-3b2e-4df1-9108-c955546973aa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 6918f410-2417-57fd-0925-d08f958a5ff7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/reference-private-access-health-check.md
 ---
 
-# Private Access health check checklist - Global Secure Access | Microsoft Learn
+# Private Access health check checklist - Global Secure Access
 
 Use this checklist to maintain the health of your Microsoft Entra Private Access environment. For the consolidated daily health check covering all Global Secure Access (GSA) capabilities, see the [daily health check template](reference-daily-health-check). Cross-references in this checklist link to Kusto Query Language (KQL) queries in the Private Access operations guide.
 

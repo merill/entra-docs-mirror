@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: B2B direct connect Microsoft Entra overview - Microsoft Entra External ID | Microsoft Learn
+description: Microsoft Entra B2B direct connect lets users from other Microsoft Entra tenants seamlessly sign in to your shared resources via Teams shared channels. There's no need for a guest user object in your Microsoft Entra directory.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/external-id/b2b-direct-connect-overview
+platformId: c8fabd87-cf9e-1afb-1776-d310ac2758a2
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://aka.ms/microsoftentraexternalid
-author: csmulligan
-ms.author: cmulligan
 ms.service: entra-external-id
 ms.subservice: external
-manager: dougeby
-description: Microsoft Entra B2B direct connect lets users from other Microsoft Entra tenants seamlessly sign in to your shared resources via Teams shared channels. There's no need for a guest user object in your Microsoft Entra directory.
+manager: adamstoffel
 ms.topic: concept-article
-ms.date: 2026-04-24T00:00:00.0000000Z
+ms.date: 2026-04-24T00:00:00Z
 ms.collection: M365-identity-device-management
 ai-usage: ai-assisted
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 0a16a239-3c26-c839-6b40-a12afe1d5fba
 document_version_independent_id: b86ecce0-b57d-8d53-f3ae-cbd0f0fcbbba
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/external-id/b2b-direct-connect-overview.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: external-id/b2b-direct-connect-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/external-id/b2b-direct-connect-overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: c8fabd87-cf9e-1afb-1776-d310ac2758a2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/external-id/b2b-direct-connect-overview.md
 ---
 
-# B2B direct connect Microsoft Entra overview - Microsoft Entra External ID | Microsoft Learn
+# B2B direct connect Microsoft Entra overview - Microsoft Entra External ID
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to workforce tenants.](media/common/applies-to-yes.png) Workforce tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

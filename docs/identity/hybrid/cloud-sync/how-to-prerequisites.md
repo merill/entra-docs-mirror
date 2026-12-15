@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Prerequisites for Microsoft Entra Cloud Sync in Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+description: This article describes the prerequisites and hardware requirements you need for cloud sync.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/how-to-prerequisites
+platformId: 51949239-d4e9-f71b-a4d1-d04af02959ff
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: darshanmaiya
+ms.author: damaiya
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: omondiatieno
-ms.author: jomondi
 ms.service: entra-id
-manager: pmwongera
-description: This article describes the prerequisites and hardware requirements you need for cloud sync.
+manager: damaiya
 ms.topic: how-to
-ms.date: 2026-10-22T00:00:00.0000000Z
+ms.date: 2026-10-22T00:00:00Z
 ms.subservice: hybrid-cloud-sync
 ms.custom: msecd-doc-authoring-1030
-locale: en-us
 document_id: 88fc98f5-0c60-1f46-2f02-3dad22b6632a
 document_version_independent_id: 4d2ce2cc-94dd-6073-f145-5a0694e9b542
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/hybrid/cloud-sync/how-to-prerequisites.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/hybrid/cloud-sync/how-to-prerequisites
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/hybrid/cloud-sync/how-to-prerequisites.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-platformId: 51949239-d4e9-f71b-a4d1-d04af02959ff
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/hybrid/cloud-sync/how-to-prerequisites.md
 ---
 
-# Prerequisites for Microsoft Entra Cloud Sync in Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+# Prerequisites for Microsoft Entra Cloud Sync in Microsoft Entra ID - Microsoft Entra ID
 
 This article provides guidance on using Microsoft Entra Cloud Sync as your identity solution.
 

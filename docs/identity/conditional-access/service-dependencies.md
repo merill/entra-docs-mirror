@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Conditional Access service dependencies - Microsoft Entra ID | Microsoft Learn
+description: Learn about service dependencies in Microsoft Entra Conditional Access and how they affect policy enforcement.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/conditional-access/service-dependencies
+platformId: 94155a5d-4715-2835-8229-a80a43875f03
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: kenwith
-ms.author: kenwith
 ms.service: entra-id
 ms.subservice: conditional-access
-manager: dougeby
-description: Learn about service dependencies in Microsoft Entra Conditional Access and how they affect policy enforcement.
+manager: adamstoffel
 ms.topic: concept-article
-ms.date: 2026-05-12T00:00:00.0000000Z
+ms.date: 2026-05-12T00:00:00Z
 ms.reviewer: kvenkit
-locale: en-us
 document_id: 7834fc25-6e4d-1a00-e9d3-949928ccb94b
 document_version_independent_id: 23e71a83-28ea-da6f-0e3e-cda56a320358
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/conditional-access/service-dependencies.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/conditional-access/service-dependencies
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/conditional-access/service-dependencies.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 94155a5d-4715-2835-8229-a80a43875f03
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/conditional-access/service-dependencies.md
 ---
 
-# Conditional Access service dependencies - Microsoft Entra ID | Microsoft Learn
+# Conditional Access service dependencies - Microsoft Entra ID
 
 ## Overview
 

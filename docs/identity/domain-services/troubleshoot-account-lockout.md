@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: Troubleshoot account lockout in Microsoft Entra Domain Services - Microsoft Entra ID | Microsoft Learn
+description: Learn how to troubleshoot common problems that cause user accounts to be locked out in Microsoft Entra Domain Services.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/domain-services/troubleshoot-account-lockout
+platformId: 406d252d-aac8-f879-fb4b-6c056fd4c59c
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: BenMannMicrosoft2
+ms.author: benmann
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: Justinha
-ms.author: justinha
 ms.service: entra-id
 ms.subservice: domain-services
-manager: dougeby
-description: Learn how to troubleshoot common problems that cause user accounts to be locked out in Microsoft Entra Domain Services.
+manager: benmann
 ms.topic: troubleshooting
-ms.date: 2025-02-19T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-02-19T00:00:00Z
 document_id: 089074e7-2e51-7306-de44-da9b5da2d8df
 document_version_independent_id: 2e793e48-ed94-315f-7447-06882f8108a7
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/domain-services/troubleshoot-account-lockout.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/domain-services/troubleshoot-account-lockout
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/domain-services/troubleshoot-account-lockout.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 406d252d-aac8-f879-fb4b-6c056fd4c59c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/domain-services/troubleshoot-account-lockout.md
 ---
 
-# Troubleshoot account lockout in Microsoft Entra Domain Services - Microsoft Entra ID | Microsoft Learn
+# Troubleshoot account lockout in Microsoft Entra Domain Services - Microsoft Entra ID
 
 To prevent repeated malicious sign-in attempts, a Microsoft Entra Domain Services managed domain locks accounts after a defined threshold. This account lockout can also happen by accident without a sign-in attack incident. For example, if a user repeatedly enters the wrong password or a service attempts to use an old password, the account gets locked out.
 

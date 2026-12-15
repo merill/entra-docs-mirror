@@ -1,47 +1,36 @@
 ---
-layout: Conceptual
 title: Microsoft Entra authentication & authorization error codes - Microsoft identity platform | Microsoft Learn
+description: Learn about the AADSTS error codes that are returned from the Microsoft Entra security token service (STS).
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/reference-error-codes
+platformId: a3872780-7d76-a6ae-a23c-807939f5dceb
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Learn about the AADSTS error codes that are returned from the Microsoft Entra security token service (STS).
-manager: pmwongera
-ms.custom: 
-ms.date: 2025-02-03T00:00:00.0000000Z
-ms.reviewer: ludwignick
+manager: adamstoffel
+ms.date: 2025-02-03T00:00:00Z
 ms.topic: error-reference
-locale: en-us
 document_id: a826ee6f-f457-7109-9f77-67c57977d4e7
 document_version_independent_id: 11766f27-492e-a579-dced-8a42528cbb47
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/reference-error-codes.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/reference-error-codes
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/reference-error-codes.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: a3872780-7d76-a6ae-a23c-807939f5dceb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/reference-error-codes.md
 ---
 
-# Microsoft Entra authentication & authorization error codes - Microsoft identity platform | Microsoft Learn
+# Microsoft Entra authentication & authorization error codes - Microsoft identity platform
 
 Looking for info about the AADSTS error codes that are returned from the Microsoft Entra security token service (STS)? Read this document to find AADSTS error descriptions, fixes, and some suggested workarounds.
 

@@ -1,45 +1,36 @@
 ---
-layout: Conceptual
 title: 'Tutorial: Prepare an Angular single-page app (SPA) for authentication - Microsoft identity platform | Microsoft Learn'
+description: Prepare an Angular single-page app (SPA) in a Microsoft Entra tenant to manage authentication and secure user access.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/tutorial-single-page-apps-angular-prepare-app
+platformId: e57d6d3f-3bd8-ce79-035a-f9f0b2c0583d
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Prepare an Angular single-page app (SPA) in a Microsoft Entra tenant to manage authentication and secure user access.
-manager: dougeby
-ms.date: 2025-02-20T00:00:00.0000000Z
+manager: adamstoffel
+ms.date: 2025-02-20T00:00:00Z
 ms.topic: tutorial
-locale: en-us
 document_id: f78b4d17-937c-dbd9-fecb-dd9535a20a7a
 document_version_independent_id: f78b4d17-937c-dbd9-fecb-dd9535a20a7a
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/tutorial-single-page-apps-angular-prepare-app.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/tutorial-single-page-apps-angular-prepare-app
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/tutorial-single-page-apps-angular-prepare-app.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/911a44a7-2f6c-477c-810f-dc8b7d425cce
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/14f2b9d5-6f06-45a8-ac5f-313eaa351153
-platformId: e57d6d3f-3bd8-ce79-035a-f9f0b2c0583d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/tutorial-single-page-apps-angular-prepare-app.md
 ---
 
-# Tutorial: Prepare an Angular single-page app (SPA) for authentication - Microsoft identity platform | Microsoft Learn
+# Tutorial: Prepare an Angular single-page app (SPA) for authentication - Microsoft identity platform
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to workforce tenants.](../external-id/media/common/applies-to-yes.png) Workforce tenants ![Green circle with a white check mark symbol that indicates the following content applies to external tenants.](../external-id/media/common/applies-to-yes.png) External tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

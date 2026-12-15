@@ -1,46 +1,36 @@
 ---
-layout: Conceptual
 title: Claims challenges, claims requests and client capabilities - Microsoft identity platform | Microsoft Learn
+description: Explanation of claims challenges, claims requests, and client capabilities in the Microsoft identity platform.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/claims-challenge
+platformId: b07b6111-b902-3eb7-99ba-dc36a52a6873
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Explanation of claims challenges, claims requests, and client capabilities in the Microsoft identity platform.
-manager: pmwongera
-ms.date: 2024-04-10T00:00:00.0000000Z
-ms.reviewer: kylemar
+manager: adamstoffel
+ms.date: 2024-04-10T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 4d3af289-8bd1-fdfd-c9aa-94482d7de383
 document_version_independent_id: 828efb52-e149-a44b-bd0a-71993d85458e
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/claims-challenge.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/claims-challenge
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/claims-challenge.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-platformId: b07b6111-b902-3eb7-99ba-dc36a52a6873
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/claims-challenge.md
 ---
 
-# Claims challenges, claims requests and client capabilities - Microsoft identity platform | Microsoft Learn
+# Claims challenges, claims requests and client capabilities - Microsoft identity platform
 
 A *claims challenge* is a response sent from an API indicating that an access token sent by a client application has insufficient claims. This can be because the token doesn't satisfy the Conditional Access policies set for that API, or the access token has been revoked.
 

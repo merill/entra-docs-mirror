@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Use an agent's user account with Microsoft 365 - Microsoft Entra Agent ID | Microsoft Learn
+description: Learn when an autonomous agent needs an agent's user account for Teams, Exchange, SharePoint, and user-based Microsoft 365 services.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/agent-id/agent-user-oauth-flow
+platformId: 8f4e6e50-bee6-5481-fe5f-25f6ff598753
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: Dickson-Mwendia
-ms.author: dmwendia
 ms.service: entra-id
 ms.subservice: agent-id
-manager: pmwongera
-description: Learn when an autonomous agent needs an agent's user account for Teams, Exchange, SharePoint, and user-based Microsoft 365 services.
+manager: rogulati
 ms.topic: how-to
-ms.date: 2026-11-05T00:00:00.0000000Z
+ms.date: 2026-11-05T00:00:00Z
 ai-usage: ai-assisted
 ms.reviewer: jmprieur
-locale: en-us
 document_id: 15a5b681-46b6-1ebe-bd8b-d955f24df821
 document_version_independent_id: 15a5b681-46b6-1ebe-bd8b-d955f24df821
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/agent-id/agent-user-oauth-flow.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: agent-id/agent-user-oauth-flow
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/agent-id/agent-user-oauth-flow.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 8f4e6e50-bee6-5481-fe5f-25f6ff598753
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/agent-id/agent-user-oauth-flow.md
 ---
 
-# Use an agent's user account with Microsoft 365 - Microsoft Entra Agent ID | Microsoft Learn
+# Use an agent's user account with Microsoft 365 - Microsoft Entra Agent ID
 
 Most autonomous agents should call APIs with their agent identity and application permissions. Create an [agent's user account](agent-users) only when a Microsoft 365 workload requires a user object.
 

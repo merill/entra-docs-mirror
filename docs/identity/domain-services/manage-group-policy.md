@@ -1,47 +1,41 @@
 ---
-layout: HowTo
 title: Create and manage group policy in Microsoft Entra Domain Services - Microsoft Entra ID | Microsoft Learn
+description: Learn how to edit the built-in Group Policy Objects (GPOs) and create your own custom policies in a Microsoft Entra Domain Services managed domain.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/domain-services/manage-group-policy
+platformId: fb4dbb14-787a-ca31-7c4f-fc3ec47bc33f
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: HowTo
+prerequisites: "[object Object]"
+schema: HowTo
+author: BenMannMicrosoft2
+ms.author: benmann
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: Justinha
-ms.author: justinha
 ms.service: entra-id
 ms.subservice: domain-services
-manager: dougeby
-description: Learn how to edit the built-in Group Policy Objects (GPOs) and create your own custom policies in a Microsoft Entra Domain Services managed domain.
-ms.date: 2025-02-25T00:00:00.0000000Z
+manager: benmann
+ms.date: 2025-02-25T00:00:00Z
 ms.topic: how-to
 ms.custom:
 - ge-structured-content-pilot
 - sfi-image-nochange
-locale: en-us
 document_id: f6670151-45dd-1dca-42dd-7b8e25517878
 document_version_independent_id: 48a8ef9d-e878-76d8-08b0-e0ac19056daa
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/domain-services/manage-group-policy.yml
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: HowTo
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/domain-services/manage-group-policy
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/domain-services/manage-group-policy.yml
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: fb4dbb14-787a-ca31-7c4f-fc3ec47bc33f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/domain-services/manage-group-policy.yml
 ---
 
-# Create and manage group policy in Microsoft Entra Domain Services - Microsoft Entra ID | Microsoft Learn
+# Create and manage group policy in Microsoft Entra Domain Services - Microsoft Entra ID
 
 Settings for user and computer objects in Microsoft Entra Domain Services are often managed using Group Policy Objects (GPOs). Domain Services includes built-in GPOs for the *AADDC Users* and *AADDC Computers* containers. You can customize these built-in GPOs to configure Group Policy as needed for your environment. Members of the *AAD DC Administrators* group have Group Policy administration privileges in the Domain Services domain, and can also create custom GPOs and organizational units (OUs). For more information on what Group Policy is and how it works, see [Group Policy overview](/en-us/previous-versions/windows/it-pro/windows-server-2012-R2-and-2012/hh831791%28v=ws.11%29).
 

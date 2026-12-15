@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: Plan your Microsoft Entra join deployment - Microsoft Entra ID | Microsoft Learn
+description: Explains the steps that are required to implement Microsoft Entra joined devices in your environment.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/devices/device-join-plan
+platformId: ee31d86c-78b0-0c57-a222-ca221c1e161a
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: mipetriu
+ms.author: mipetriu
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id
 ms.subservice: devices
-manager: dougeby
-description: Explains the steps that are required to implement Microsoft Entra joined devices in your environment.
+manager: mipetriu
 ms.topic: how-to
-ms.date: 2026-06-17T00:00:00.0000000Z
+ms.date: 2026-06-17T00:00:00Z
 ms.reviewer: sandeo
-locale: en-us
 document_id: c65624ff-7545-8514-4374-7dde7885ef43
 document_version_independent_id: 2687cf32-1618-a8d9-b249-7f31765f6856
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/devices/device-join-plan.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/devices/device-join-plan
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/devices/device-join-plan.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: ee31d86c-78b0-0c57-a222-ca221c1e161a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/devices/device-join-plan.md
 ---
 
-# Plan your Microsoft Entra join deployment - Microsoft Entra ID | Microsoft Learn
+# Plan your Microsoft Entra join deployment - Microsoft Entra ID
 
 You can join devices directly to Microsoft Entra ID without the need to join to on-premises Active Directory while keeping your users productive and secure. Microsoft Entra join is enterprise-ready for both at-scale and scoped deployments. Single sign-on (SSO) access to on-premises resources is also available to devices that are Microsoft Entra joined. For more information, see [How SSO to on-premises resources works on Microsoft Entra joined devices](device-sso-to-on-premises-resources).
 

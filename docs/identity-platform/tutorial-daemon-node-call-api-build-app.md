@@ -1,46 +1,36 @@
 ---
-layout: Conceptual
 title: 'Tutorial: Call a web API from your Node.js daemon application - Microsoft identity platform | Microsoft Learn'
+description: Learn about how to prepare your Node.js client daemon app, then configure it to acquire an access token for calling a web API.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/tutorial-daemon-node-call-api-build-app
+platformId: d51e6acd-af0d-90d0-f39b-91363ad30360
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Learn about how to prepare your Node.js client daemon app, then configure it to acquire an access token for calling a web API.
-manager: dougeby
+manager: adamstoffel
 ms.topic: tutorial
-ms.date: 2024-08-27T00:00:00.0000000Z
-ms.custom: 
-locale: en-us
+ms.date: 2024-08-27T00:00:00Z
 document_id: 12431b2a-f904-de3f-8f77-70ac16e02444
 document_version_independent_id: 12431b2a-f904-de3f-8f77-70ac16e02444
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/tutorial-daemon-node-call-api-build-app.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/tutorial-daemon-node-call-api-build-app
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/tutorial-daemon-node-call-api-build-app.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5f286262-a4cb-47f4-92d3-dc24f172492b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1e31b9be-b6e9-4221-a20b-d1460dbd5dfa
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90571f66-8410-4272-8117-79ce87fc2dcc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8d63a4c4-4889-43b4-a98e-8e50dbfdb083
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: d51e6acd-af0d-90d0-f39b-91363ad30360
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/tutorial-daemon-node-call-api-build-app.md
 ---
 
-# Tutorial: Call a web API from your Node.js daemon application - Microsoft identity platform | Microsoft Learn
+# Tutorial: Call a web API from your Node.js daemon application - Microsoft identity platform
 
 This tutorial demonstrates how to prepare your Node.js daemon client app using the [Open Authorization (OAuth) 2.0 client credentials grant flow](v2-oauth2-client-creds-grant-flow), then configure it to acquire an access token for calling a web API. You'll build a Node.js application using [Microsoft Authentication Library (MSAL) for Node](https://github.com/AzureAD/microsoft-authentication-library-for-js/tree/dev/lib/msal-node) to simplify adding authorization to your app.
 

@@ -1,43 +1,36 @@
 ---
-layout: Conceptual
 title: 'How to: Remove a registered app from the Microsoft identity platform - Microsoft identity platform | Microsoft Learn'
+description: Learn how to remove an application registered with the Microsoft identity platform.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/howto-remove-app
+platformId: 4065f9f4-9f2d-b931-fb47-da704d8a48e7
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Learn how to remove an application registered with the Microsoft identity platform.
-manager: pmwongera
-ms.custom: 
-ms.date: 2023-06-21T00:00:00.0000000Z
-ms.reviewer: sureshja
+manager: adamstoffel
+ms.date: 2023-06-21T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 0871c918-f43d-42e6-b294-0784c6c76cb6
 document_version_independent_id: c7b0c0e7-6b7c-04b8-8775-3a079c1fa98f
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/howto-remove-app.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/howto-remove-app
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/howto-remove-app.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 4065f9f4-9f2d-b931-fb47-da704d8a48e7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/howto-remove-app.md
 ---
 
-# How to: Remove a registered app from the Microsoft identity platform - Microsoft identity platform | Microsoft Learn
+# How to: Remove a registered app from the Microsoft identity platform - Microsoft identity platform
 
 Enterprise developers and software-as-a-service (SaaS) providers who have registered applications with the Microsoft identity platform may need to remove an application's registration.
 

@@ -1,45 +1,36 @@
 ---
-layout: Conceptual
 title: Create Custom Reports Using Application Data - Microsoft Entra ID Governance | Microsoft Learn
+description: This tutorial describes how to create customized reports in Azure Data Explorer by using data from more sources in addition to Microsoft Entra
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/custom-entitlement-report-with-other-sources
+platformId: 712f7e67-45e0-a45f-31d2-64dea01f41d8
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: AlexFilipin
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: This tutorial describes how to create customized reports in Azure Data Explorer by using data from more sources in addition to Microsoft Entra
+manager: alfilipi
 ms.topic: tutorial
-ms.date: 2025-04-11T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-04-11T00:00:00Z
 document_id: 2e40c7f3-57ad-588c-064d-4b12e047bcec
 document_version_independent_id: 2e40c7f3-57ad-588c-064d-4b12e047bcec
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/custom-entitlement-report-with-other-sources.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/custom-entitlement-report-with-other-sources
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/custom-entitlement-report-with-other-sources.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/26e1a60c-4ce1-41de-b2d1-e5f3b7e68e6e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad3bd485-5ca9-4865-afde-baec02586899
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: 712f7e67-45e0-a45f-31d2-64dea01f41d8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/custom-entitlement-report-with-other-sources.md
 ---
 
-# Create Custom Reports Using Application Data - Microsoft Entra ID Governance | Microsoft Learn
+# Create Custom Reports Using Application Data - Microsoft Entra ID Governance
 
 The tutorial [Create customized reports in Azure Data Explorer by using data from Microsoft Entra](custom-entitlement-report-with-adx-and-entra-id) shows how to create customized reports in [Azure Data Explorer](/en-us/azure/data-explorer/data-explorer-overview) by using data from Microsoft Entra ID and Microsoft Entra ID Governance services.
 

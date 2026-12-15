@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Move managed identities to another region - Managed identities for Azure resources | Microsoft Learn
+description: Steps involved in getting a managed identity recreated in another region
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/managed-identities-azure-resources/how-to-managed-identity-regional-move
+platformId: d330e24e-d096-374d-a293-5e3e3e10575a
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: linkhp
+ms.author: lipar
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: kengaderdus
-ms.author: kengaderdus
 ms.service: entra-id
 ms.subservice: managed-identities
-manager: dougeby
-description: Steps involved in getting a managed identity recreated in another region
+manager: lipar
 ms.topic: how-to
 ms.tgt_pltfrm: na
-ms.date: 2023-05-25T00:00:00.0000000Z
+ms.date: 2023-05-25T00:00:00Z
 ms.custom: subject-moving-resources
-locale: en-us
 document_id: ded63343-e92a-4c2c-aa81-7ae2d724da02
 document_version_independent_id: cc35513c-7e44-2ac3-4b00-4c6018efeb61
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/managed-identities-azure-resources/how-to-managed-identity-regional-move.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/managed-identities-azure-resources/how-to-managed-identity-regional-move
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/managed-identities-azure-resources/how-to-managed-identity-regional-move.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: d330e24e-d096-374d-a293-5e3e3e10575a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/managed-identities-azure-resources/how-to-managed-identity-regional-move.md
 ---
 
-# Move managed identities to another region - Managed identities for Azure resources | Microsoft Learn
+# Move managed identities to another region - Managed identities for Azure resources
 
 There are situations in which you'd want to move your existing user-assigned managed identities from one region to another. For example, you may need to move a solution that uses user-assigned managed identities to another region. You may also want to move an existing identity to another region as part of disaster recovery planning, and testing.
 

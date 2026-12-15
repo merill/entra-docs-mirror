@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: 'Microsoft Entra Connect Sync: Prevent accidental deletes - Microsoft Entra ID | Microsoft Learn'
+description: This topic describes how to prevent accidental deletes in Microsoft Entra Connect.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-sync-feature-prevent-accidental-deletes
+platformId: 4e9b884e-3d76-b583-3438-c9a0c8cf8eca
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: boscoMW
-ms.author: bmutunga
 ms.service: entra-id
-manager: pmwongera
-description: This topic describes how to prevent accidental deletes in Microsoft Entra Connect.
+manager: arvinh
 ms.assetid: 6b852cb4-2850-40a1-8280-8724081601f7
 ms.topic: how-to
 ms.tgt_pltfrm: na
-ms.date: 2025-04-09T00:00:00.0000000Z
+ms.date: 2025-04-09T00:00:00Z
 ms.subservice: hybrid-connect
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 9f614087-8151-d4c5-6a5d-fb91d80b450b
 document_version_independent_id: 6e57ba23-b043-89ab-7f55-89138c414d70
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/hybrid/connect/how-to-connect-sync-feature-prevent-accidental-deletes.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/hybrid/connect/how-to-connect-sync-feature-prevent-accidental-deletes
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/hybrid/connect/how-to-connect-sync-feature-prevent-accidental-deletes.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 4e9b884e-3d76-b583-3438-c9a0c8cf8eca
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/hybrid/connect/how-to-connect-sync-feature-prevent-accidental-deletes.md
 ---
 
-# Microsoft Entra Connect Sync: Prevent accidental deletes - Microsoft Entra ID | Microsoft Learn
+# Microsoft Entra Connect Sync: Prevent accidental deletes - Microsoft Entra ID
 
 This topic describes the feature to prevent accidental deletes (preventing accidental deletions) in Microsoft Entra Connect.
 

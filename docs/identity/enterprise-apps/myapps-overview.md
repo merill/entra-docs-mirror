@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: My Apps portal overview - Microsoft Entra ID | Microsoft Learn
+description: Learn about how to manage applications in the My Apps portal.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/myapps-overview
+platformId: de2264f7-a8a5-7f67-5101-6fa47e0f1b6c
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: aricrowe57
+ms.author: arcrowe
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: omondiatieno
-ms.author: jomondi
 ms.service: entra-id
 ms.subservice: enterprise-apps
-manager: dougeby
-description: Learn about how to manage applications in the My Apps portal.
+manager: arcrowe
 ms.topic: concept-article
-ms.date: 2024-10-31T00:00:00.0000000Z
+ms.date: 2024-10-31T00:00:00Z
 ms.reviewer: saibandaru
 ms.custom: enterprise-apps
-locale: en-us
 document_id: 99b4887c-ba4c-a47e-ff49-4423941926b4
 document_version_independent_id: 39ce9137-e3b6-998b-0492-794592f59785
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/enterprise-apps/myapps-overview.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/enterprise-apps/myapps-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/enterprise-apps/myapps-overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6ab06385-661e-4214-8870-bbe4071c960d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/131ba09e-4280-4ae7-8622-1f9f1c0daad1
-platformId: de2264f7-a8a5-7f67-5101-6fa47e0f1b6c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/enterprise-apps/myapps-overview.md
 ---
 
-# My Apps portal overview - Microsoft Entra ID | Microsoft Learn
+# My Apps portal overview - Microsoft Entra ID
 
 My Apps is a web-based portal that is used for managing and launching applications in Microsoft Entra ID. To work with applications in My Apps, use an organizational account in Microsoft Entra ID and obtain access granted by the Microsoft Entra administrator.
 

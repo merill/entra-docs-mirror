@@ -1,43 +1,36 @@
 ---
-layout: Conceptual
 title: Related tenants in Tenant Governance - Microsoft Entra ID Governance | Microsoft Learn
+description: Learn how Microsoft Entra Tenant Governance discovers related tenants through identity, application, and billing signals across your organization
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/tenant-governance/related-tenants
+platformId: 778a6dec-0615-f330-dd56-389ba7335d4a
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: AlexFilipin
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: Learn how Microsoft Entra Tenant Governance discovers related tenants through identity, application, and billing signals across your organization
+manager: alfilipi
 ms.topic: concept-article
-ms.date: 2026-07-14T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-07-14T00:00:00Z
 document_id: 99cbdcd2-ba88-8643-066a-b7e5a6e1e7c3
 document_version_independent_id: 99cbdcd2-ba88-8643-066a-b7e5a6e1e7c3
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/tenant-governance/related-tenants.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/tenant-governance/related-tenants
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/tenant-governance/related-tenants.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/062d60c9-ee0f-402e-a046-b4e67c3572d6
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/17d3b3f6-a66e-4c69-9774-14a73c38e669
-platformId: 778a6dec-0615-f330-dd56-389ba7335d4a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/tenant-governance/related-tenants.md
 ---
 
-# Related tenants in Tenant Governance - Microsoft Entra ID Governance | Microsoft Learn
+# Related tenants in Tenant Governance - Microsoft Entra ID Governance
 
 The **related tenants** feature is a Tenant Governance capability that helps organizations gain visibility into Microsoft Entra tenants that interact with their tenant through observable activity. These interactions might involve tenants that are external (partners, vendors, and customers) as well as tenants that were created internally without central oversight, such as employee-created test or development tenants.
 

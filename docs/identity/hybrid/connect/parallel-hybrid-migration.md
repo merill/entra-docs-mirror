@@ -1,41 +1,36 @@
 ---
-layout: Conceptual
 title: Multi-organizational on-premises Exchange mailbox migration for Hosters using Microsoft Entra Connect - Microsoft Entra ID | Microsoft Learn
+description: Scenario that describes how Hosters can do a multi-organizational mailbox migration with hybrid identity.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/parallel-hybrid-migration
+platformId: 48cf435b-fc86-77ae-ba22-63df75579548
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: boscoMW
-ms.author: bmutunga
 ms.service: entra-id-governance
-manager: pmwongera
-description: Scenario that describes how Hosters can do a multi-organizational mailbox migration with hybrid identity.
+manager: arvinh
 ms.topic: overview
-ms.date: 2025-04-09T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-04-09T00:00:00Z
 document_id: 55553e12-e9cd-88a7-79b3-4b1b4ed8b08d
 document_version_independent_id: 55553e12-e9cd-88a7-79b3-4b1b4ed8b08d
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/hybrid/connect/parallel-hybrid-migration.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/hybrid/connect/parallel-hybrid-migration
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/hybrid/connect/parallel-hybrid-migration.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 48cf435b-fc86-77ae-ba22-63df75579548
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/hybrid/connect/parallel-hybrid-migration.md
 ---
 
-# Multi-organizational on-premises Exchange mailbox migration for Hosters using Microsoft Entra Connect - Microsoft Entra ID | Microsoft Learn
+# Multi-organizational on-premises Exchange mailbox migration for Hosters using Microsoft Entra Connect - Microsoft Entra ID
 
 Parallel multi-organizational mailbox migration can be performed from on-premises Exchange Server to Microsoft 365 cloud / Exchange Online using Microsoft Entra Connect. This method offers the following benefits:
 

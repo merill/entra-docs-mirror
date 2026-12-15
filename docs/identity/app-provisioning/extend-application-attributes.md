@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Reference for extending attribute mappings with custom call-outs using LCW extensibility workflows - Microsoft Entra ID | Microsoft Learn
+description: Learn how to use LCW extensibility workflows to invoke an Azure Logic App that generates a value for a target attribute using custom business logic
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/app-provisioning/extend-application-attributes
+platformId: dc7b8eca-846c-10fb-60d0-218a6914feba
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: jenniferf-skc
-ms.author: jfields
 ms.service: entra-id
 ms.subservice: app-provisioning
-manager: dougeby
-description: Learn how to use LCW extensibility workflows to invoke an Azure Logic App that generates a value for a target attribute using custom business logic
+manager: arvinh
 ms.topic: reference
-ms.date: 2026-07-31T00:00:00.0000000Z
+ms.date: 2026-07-31T00:00:00Z
 ms.reviewer: addimitu
 ai-usage: ai-assisted
-locale: en-us
 document_id: 9aba731f-51ed-9d78-5532-6f769b0bdcf7
 document_version_independent_id: 9aba731f-51ed-9d78-5532-6f769b0bdcf7
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/app-provisioning/extend-application-attributes.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/app-provisioning/extend-application-attributes
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/app-provisioning/extend-application-attributes.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e60d1924-c4ad-4104-bd1b-973758bbac7a
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/91d5f984-ee3d-43c4-9daf-bb09a6bc4e1a
-platformId: dc7b8eca-846c-10fb-60d0-218a6914feba
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/app-provisioning/extend-application-attributes.md
 ---
 
-# Reference for extending attribute mappings with custom call-outs using LCW extensibility workflows - Microsoft Entra ID | Microsoft Learn
+# Reference for extending attribute mappings with custom call-outs using LCW extensibility workflows - Microsoft Entra ID
 
 When you configure provisioning, one of the types of attribute mappings that you can specify is the Lifecycle Workflows (LCW) extensibility workflow mapping type. This mapping type allows you to extend attribute mappings beyond the basic transformations that are supported by the [expression mapping type](functions-for-customizing-application-data), enabling you to fulfill scenarios where custom business logic may be required.
 
@@ -113,7 +108,25 @@ You now have a custom extension that is ready to link to an extensibility workfl
 POST /identityGovernance/lifecycleWorkflows/customTaskExtensions
 Content-Type: application/json
 
-{"displayName": "test1","description": "test1","endpointConfiguration": {	"@odata.type": "#microsoft.graph.logicAppTriggerEndpointConfiguration",	"subscriptionId": "00000000-0000-0000-0000-000000000000",	"resourceGroupName": "lcw-synthetics",	"logicAppWorkflowName": "testReply"},"callbackConfiguration": null,"authenticationConfiguration": {	"@odata.type": "#microsoft.graph.azureAdPopTokenAuthentication"},"id": "","clientConfiguration": {	"timeoutInMilliseconds": 1000,	"maximumRetries": 1},"replyMode": "response"
+{
+	"displayName": "test1",
+	"description": "test1",
+	"endpointConfiguration": {
+		"@odata.type": "#microsoft.graph.logicAppTriggerEndpointConfiguration",
+		"subscriptionId": "00000000-0000-0000-0000-000000000000",
+		"resourceGroupName": "lcw-synthetics",
+		"logicAppWorkflowName": "testReply"
+	},
+	"callbackConfiguration": null,
+	"authenticationConfiguration": {
+		"@odata.type": "#microsoft.graph.azureAdPopTokenAuthentication"
+	},
+	"id": "",
+	"clientConfiguration": {
+		"timeoutInMilliseconds": 1000,
+		"maximumRetries": 1
+	},
+	"replyMode": "response"
 }
 ```
 
@@ -132,8 +145,20 @@ Content-Type: application/json
   "lastModifiedDateTime": "2026-04-20T19:56:27.0723657Z",
   "replyMode": "response",
   "callbackConfiguration": null,
-  "endpointConfiguration": {	"@odata.type": "#microsoft.graph.logicAppTriggerEndpointConfiguration",	"subscriptionId": "00000000-0000-0000-0000-000000000000",	"resourceGroupName": "lcw-synthetics",	"logicAppWorkflowName": "testReply",	"url": "https://prod-05.southcentralus.logic.azure.com:443/workflows/c070dc95455e4e5a98da954feeb7e756/triggers/manual/paths/invoke?api-version=2016-10-01"
-  },"authenticationConfiguration": {	"@odata.type": "#microsoft.graph.azureAdPopTokenAuthentication"},"clientConfiguration": {	"maximumRetries": 1,	"timeoutInMilliseconds": 1000}
+  "endpointConfiguration": {
+		"@odata.type": "#microsoft.graph.logicAppTriggerEndpointConfiguration",
+		"subscriptionId": "00000000-0000-0000-0000-000000000000",
+		"resourceGroupName": "lcw-synthetics",
+		"logicAppWorkflowName": "testReply",
+		"url": "https://prod-05.southcentralus.logic.azure.com:443/workflows/c070dc95455e4e5a98da954feeb7e756/triggers/manual/paths/invoke?api-version=2016-10-01"
+  },
+	"authenticationConfiguration": {
+		"@odata.type": "#microsoft.graph.azureAdPopTokenAuthentication"
+	},
+	"clientConfiguration": {
+		"maximumRetries": 1,
+		"timeoutInMilliseconds": 1000
+	}
 }
 ```
 
@@ -174,11 +199,33 @@ You now have an extensibility workflow that can trigger an Azure Logic App that 
 POST /identityGovernance/lifecycleWorkflows/workflows
 Content-Type: application/json
 
-{"category": "extensibility","displayName": "Real-time Provisioning extensibility (Preview)","description": "Execute real-time extensibility tasks for performing attribute mapping extensions","tasks": [	{
+{
+	"category": "extensibility",
+	"displayName": "Real-time Provisioning extensibility (Preview)",
+	"description": "Execute real-time extensibility tasks for performing attribute mapping extensions",
+	"tasks": [
+		{
       "arguments": [
         {
-          "name": "customTaskExtensionID",				"value": "f740553f-a6a2-4dc8-82df-148336dcd920"			}		],		"description": "Run a Custom Task Extension and pass data from the workflow as input",		"displayName": "Run a Data driven Custom Task Extension (Preview)",		"isEnabled": true,		"id": "77bb973f-3150-4a0f-b49b-24d1baa677f6",		"continueOnError": false,		"taskDefinitionId": "09303719-609e-4348-8bbc-d3ee45a2657e",		"category": "extensibility"	}],"executionConditions": {	"@odata.type": "#microsoft.graph.identityGovernance.provisioningAttributeMapping"
- 	},"isEnabled": true,"isSchedulingEnabled": false,"targetSubjectType": "provisioningObject"
+          "name": "customTaskExtensionID",
+					"value": "f740553f-a6a2-4dc8-82df-148336dcd920"
+				}
+			],
+			"description": "Run a Custom Task Extension and pass data from the workflow as input",
+			"displayName": "Run a Data driven Custom Task Extension (Preview)",
+			"isEnabled": true,
+			"id": "77bb973f-3150-4a0f-b49b-24d1baa677f6",
+			"continueOnError": false,
+			"taskDefinitionId": "09303719-609e-4348-8bbc-d3ee45a2657e",
+			"category": "extensibility"
+		}
+	],
+	"executionConditions": {
+		"@odata.type": "#microsoft.graph.identityGovernance.provisioningAttributeMapping"
+ 	},
+	"isEnabled": true,
+	"isSchedulingEnabled": false,
+	"targetSubjectType": "provisioningObject"
 }
 ```
 
@@ -188,7 +235,34 @@ Content-Type: application/json
 HTTP/1.1 201 Created
 Content-Type: application/json
 
-{"@odata.context": "https://graph.microsoft.com/beta/$metadata#identityGovernance/lifecycleWorkflows/workflows/$entity","category": "extensibility","description": "Execute real-time extensibility tasks for performing attribute mapping extensions","displayName": "Real-time Provisioning extensibility (Preview)","isEnabled": true,"isSchedulingEnabled": false,"lastModifiedDateTime": "2026-04-20T19:58:42.4447369Z","targetSubjectType": "provisioningObject","createdDateTime": "2026-04-20T19:58:42.444727Z","deletedDateTime": null,"id": "e41388b5-446e-4cf1-9bce-92cd09f828e5","nextScheduleRunDateTime": null,"version": 1,"executionConditions": {	"@odata.type": "#microsoft.graph.identityGovernance.provisioningAttributeMapping"},"quarantineDetails": {	"quarantinedDateTime": null,	"quarantineType": "notQuarantined",	"quarantineReason": null},"settings": {	"quarantineConfiguration": {		"matchMode": "any",		"conditions": []	}}
+{
+	"@odata.context": "https://graph.microsoft.com/beta/$metadata#identityGovernance/lifecycleWorkflows/workflows/$entity",
+	"category": "extensibility",
+	"description": "Execute real-time extensibility tasks for performing attribute mapping extensions",
+	"displayName": "Real-time Provisioning extensibility (Preview)",
+	"isEnabled": true,
+	"isSchedulingEnabled": false,
+	"lastModifiedDateTime": "2026-04-20T19:58:42.4447369Z",
+	"targetSubjectType": "provisioningObject",
+	"createdDateTime": "2026-04-20T19:58:42.444727Z",
+	"deletedDateTime": null,
+	"id": "e41388b5-446e-4cf1-9bce-92cd09f828e5",
+	"nextScheduleRunDateTime": null,
+	"version": 1,
+	"executionConditions": {
+		"@odata.type": "#microsoft.graph.identityGovernance.provisioningAttributeMapping"
+	},
+	"quarantineDetails": {
+		"quarantinedDateTime": null,
+		"quarantineType": "notQuarantined",
+		"quarantineReason": null
+	},
+	"settings": {
+		"quarantineConfiguration": {
+			"matchMode": "any",
+			"conditions": []
+		}
+	}
 }
 ```
 
@@ -247,7 +321,38 @@ Once you’re done configuring the settings of your provisioning job, you can no
     In the example below, we are updating the `userPrincipalName` target attribute.
 
     ```http
-    {"defaultValue": null,"exportMissingReferences": false,"flowBehavior": "FlowWhenChanged","flowType": "ObjectAddOnly","matchingPriority": 0,"targetAttributeName": "userPrincipalName","source": {	"expression": "2b19441a-9ff0-449d-ba74-3e4226eff132",	"name": "2b19441a-9ff0-449d-ba74-3e4226eff132",	"type": "LifecycleWorkflow",	"parameters": [		{			"key": "firstname",			"value": {				"expression": "[name.givenName]",				"name": "name.givenName",				"type": "Attribute",				"parameters": []			}		},		{			"key": "lastname",			"value": {				"expression": "[name.familyName]",				"name": "name.familyName",				"type": "Attribute",				"parameters": []			}		}	]}
+    {
+    	"defaultValue": null,
+    	"exportMissingReferences": false,
+    	"flowBehavior": "FlowWhenChanged",
+    	"flowType": "ObjectAddOnly",
+    	"matchingPriority": 0,
+    	"targetAttributeName": "userPrincipalName",
+    	"source": {
+    		"expression": "2b19441a-9ff0-449d-ba74-3e4226eff132",
+    		"name": "2b19441a-9ff0-449d-ba74-3e4226eff132",
+    		"type": "LifecycleWorkflow",
+    		"parameters": [
+    			{
+    				"key": "firstname",
+    				"value": {
+    					"expression": "[name.givenName]",
+    					"name": "name.givenName",
+    					"type": "Attribute",
+    					"parameters": []
+    				}
+    			},
+    			{
+    				"key": "lastname",
+    				"value": {
+    					"expression": "[name.familyName]",
+    					"name": "name.familyName",
+    					"type": "Attribute",
+    					"parameters": []
+    				}
+    			}
+    		]
+    	}
     }
     ```
 6. Save the **entire** edited schema object, not just the part you edited (consider doing so in a separate file). You will need to provide the entire schema object in the request body of the Microsoft Graph Explorer tool later.

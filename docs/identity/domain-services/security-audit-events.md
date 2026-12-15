@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Enable security and DNS audits for Microsoft Entra Domain Services - Microsoft Entra ID | Microsoft Learn
+description: Learn how to enable security audits to centralize the logging of events for analysis and alerts in Microsoft Entra Domain Services
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/domain-services/security-audit-events
+platformId: 60cc7653-e0e2-176d-e2bd-5f69beb7cc12
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: BenMannMicrosoft2
+ms.author: benmann
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: Justinha
-ms.author: justinha
 ms.service: entra-id
 ms.subservice: domain-services
-manager: dougeby
-description: Learn how to enable security audits to centralize the logging of events for analysis and alerts in Microsoft Entra Domain Services
+manager: benmann
 ms.assetid: 662362c3-1a5e-4e94-ae09-8e4254443697
 ms.topic: how-to
-ms.date: 2025-02-19T00:00:00.0000000Z
+ms.date: 2025-02-19T00:00:00Z
 ms.custom: devx-track-azurepowershell
-locale: en-us
 document_id: dbe5ec6d-e6db-03df-4dcf-81cfff6246b4
 document_version_independent_id: 4b56a82d-0387-adbd-2e91-3262b905b007
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/domain-services/security-audit-events.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/domain-services/security-audit-events
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/domain-services/security-audit-events.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f0234678-3067-4edc-abf7-8142d54bb7d2
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9949a35d-c893-4f91-bf98-ae940fc30f5f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b0f4f6b9-28ed-4892-be4e-517310289c68
-- https://authoring-docs-microsoft.poolparty.biz/devrel/21f7bb14-0703-4e59-a64b-65dd13773dd3
-platformId: 60cc7653-e0e2-176d-e2bd-5f69beb7cc12
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/domain-services/security-audit-events.md
 ---
 
-# Enable security and DNS audits for Microsoft Entra Domain Services - Microsoft Entra ID | Microsoft Learn
+# Enable security and DNS audits for Microsoft Entra Domain Services - Microsoft Entra ID
 
 Microsoft Entra Domain Services security and DNS audits let Azure stream events to targeted resources. These resources include Azure Storage, Azure Log Analytics workspaces, or Azure Event Hubs. After you enable security audit events, Domain Services sends all the audited events for the selected category to the targeted resource.
 

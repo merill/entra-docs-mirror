@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: PowerShell sample - Run a Microsoft Entra recovery for Global Secure Access objects | Microsoft Learn
+description: Run a Microsoft Entra recovery job for directory objects that affect Global Secure Access after reviewing a recovery preview.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/scripts/powershell-invoke-entra-recovery
+platformId: 122bedb3-6fd9-6360-f0db-cbf9ba8dda81
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: jayrusso
 ms.service: global-secure-access
-manager: dougeby
-description: Run a Microsoft Entra recovery job for directory objects that affect Global Secure Access after reviewing a recovery preview.
+manager: alexpav
 ms.topic: sample
-ms.date: 2026-06-17T00:00:00.0000000Z
+ms.date: 2026-06-17T00:00:00Z
 ms.reviewer: tdetzner
 ai-usage: ai-assisted
-locale: en-us
 document_id: 9fee3dc4-48e5-c2c7-5c69-e9a133ac66be
 document_version_independent_id: 9fee3dc4-48e5-c2c7-5c69-e9a133ac66be
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/scripts/powershell-invoke-entra-recovery.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/scripts/powershell-invoke-entra-recovery
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/scripts/powershell-invoke-entra-recovery.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 122bedb3-6fd9-6360-f0db-cbf9ba8dda81
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/scripts/powershell-invoke-entra-recovery.md
 ---
 
-# PowerShell sample - Run a Microsoft Entra recovery for Global Secure Access objects | Microsoft Learn
+# PowerShell sample - Run a Microsoft Entra recovery for Global Secure Access objects
 
 This script starts a Microsoft Entra recovery job for selected directory object types from a snapshot. Run the preview script first, review the changes, and execute this recovery script only after approval.
 

@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: Best practice recommendations for managed system identities - Managed identities for Azure resources | Microsoft Learn
+description: Recommendations on when to use user-assigned versus system-assigned managed identities
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/managed-identities-azure-resources/managed-identity-best-practice-recommendations
+platformId: 5c436a02-9e88-6d6d-41f6-c6c0f27eb832
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: linkhp
+ms.author: lipar
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: kengaderdus
-ms.author: kengaderdus
 ms.service: entra-id
 ms.subservice: managed-identities
-manager: dougeby
-description: Recommendations on when to use user-assigned versus system-assigned managed identities
+manager: lipar
 ms.topic: best-practice
-ms.date: 2025-03-14T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-03-14T00:00:00Z
 document_id: 3abbd5cb-0282-b6c5-dbeb-4dce4f837856
 document_version_independent_id: b108ead1-d976-b701-65c0-97f38eedcb15
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/managed-identities-azure-resources/managed-identity-best-practice-recommendations.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/managed-identities-azure-resources/managed-identity-best-practice-recommendations
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/managed-identities-azure-resources/managed-identity-best-practice-recommendations.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-platformId: 5c436a02-9e88-6d6d-41f6-c6c0f27eb832
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/managed-identities-azure-resources/managed-identity-best-practice-recommendations.md
 ---
 
-# Best practice recommendations for managed system identities - Managed identities for Azure resources | Microsoft Learn
+# Best practice recommendations for managed system identities - Managed identities for Azure resources
 
 Managed identities in Azure provide a secure and convenient way to manage credentials for applications running on Azure resources. This article outlines best practice recommendations for choosing between user-assigned and system-assigned managed identities, helping you optimize identity management and reduce administrative overhead.
 

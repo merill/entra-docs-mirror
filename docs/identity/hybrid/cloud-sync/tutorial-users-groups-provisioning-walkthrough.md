@@ -1,46 +1,40 @@
 ---
-layout: Conceptual
 title: 'Tutorial: Govern access to an on-premises app (Preview) - Microsoft Entra ID | Microsoft Learn'
+description: Provision cloud-managed users and a security group to Active Directory with Microsoft Entra Cloud Sync, so cloud group members can sign in to a Kerberos app.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/tutorial-users-groups-provisioning-walkthrough
+platformId: 0afaac2c-1180-26f1-8ecb-4be13a9e1d53
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: dhanyahk
+ms.author: dhanyahk
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: dhanyahk
-ms.author: dhanyahk
 ms.service: entra-id
-manager: pmwongera
-canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/tutorial-users-groups-provisioning-walkthrough
+manager: damaiya
 ms.reviewer: marshmacy
-description: Provision cloud-managed users and a security group to Active Directory with Microsoft Entra Cloud Sync, so cloud group members can sign in to a Kerberos app.
 ms.topic: tutorial
-ms.date: 2026-08-20T00:00:00.0000000Z
+ms.date: 2026-08-20T00:00:00Z
 ms.subservice: hybrid-cloud-sync
 ms.custom: no-azure-ad-ps-ref, msecd-doc-authoring-1023
 ai-usage: ai-assisted
-locale: en-us
 document_id: 77b1e38c-5aee-ca9f-c316-9d039a784b8a
 document_version_independent_id: 77b1e38c-5aee-ca9f-c316-9d039a784b8a
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/hybrid/cloud-sync/tutorial-users-groups-provisioning-walkthrough.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/hybrid/cloud-sync/tutorial-users-groups-provisioning-walkthrough
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/hybrid/cloud-sync/tutorial-users-groups-provisioning-walkthrough.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 0afaac2c-1180-26f1-8ecb-4be13a9e1d53
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/hybrid/cloud-sync/tutorial-users-groups-provisioning-walkthrough.md
 ---
 
-# Tutorial: Govern access to an on-premises app (Preview) - Microsoft Entra ID | Microsoft Learn
+# Tutorial: Govern access to an on-premises app (Preview) - Microsoft Entra ID
 
 Contoso runs an expense application on-premises. The application uses Windows Integrated Authentication, so it authenticates users with Kerberos and authorizes them by checking their membership in an Active Directory Domain Services (AD DS) security group.
 

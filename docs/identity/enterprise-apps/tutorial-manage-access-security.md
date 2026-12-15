@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: 'Tutorial: Manage application access and security - Microsoft Entra ID | Microsoft Learn'
+description: In this tutorial, you learn how to manage access to an application in Microsoft Entra ID and make sure it's secure.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/tutorial-manage-access-security
+platformId: 7ade5ae3-428a-1c5e-6818-8fac15ad865a
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: aricrowe57
+ms.author: arcrowe
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: omondiatieno
-ms.author: jomondi
 ms.service: entra-id
 ms.subservice: enterprise-apps
-manager: dougeby
-description: In this tutorial, you learn how to manage access to an application in Microsoft Entra ID and make sure it's secure.
+manager: arcrowe
 ms.reviewer: ergreenl
 ms.topic: tutorial
-ms.date: 2022-07-18T00:00:00.0000000Z
+ms.date: 2022-07-18T00:00:00Z
 ms.custom: enterprise-apps
-locale: en-us
 document_id: 6a216b35-426c-7d8a-ca29-f0c4177c0d0b
 document_version_independent_id: e23b2860-82a6-20a3-8654-8618754ce9a7
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/enterprise-apps/tutorial-manage-access-security.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/enterprise-apps/tutorial-manage-access-security
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/enterprise-apps/tutorial-manage-access-security.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 7ade5ae3-428a-1c5e-6818-8fac15ad865a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/enterprise-apps/tutorial-manage-access-security.md
 ---
 
-# Tutorial: Manage application access and security - Microsoft Entra ID | Microsoft Learn
+# Tutorial: Manage application access and security - Microsoft Entra ID
 
 The IT administrator at Fabrikam has added and configured an application from the Microsoft Entra application gallery. They now need to understand the features that are available to manage access to the application and make sure the application is secure. Using the information in this tutorial, an administrator learns how to:
 

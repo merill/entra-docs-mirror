@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Learn About Groups, Group Membership, and Access - Microsoft Entra | Microsoft Learn
+description: Learn about Microsoft Entra groups, including how they work, what they can access, and how membership and access are assigned.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/fundamentals/concept-learn-about-groups
+platformId: 5534960c-cb17-b56f-bd4b-57aec965543d
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: Priyankatyagi1705
+ms.author: ptyagi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: kenwith
 ms.service: entra
 ms.subservice: fundamentals
-manager: dougeby
-description: Learn about Microsoft Entra groups, including how they work, what they can access, and how membership and access are assigned.
+manager: ptyagi
 ms.topic: concept-article
-ms.date: 2026-05-27T00:00:00.0000000Z
+ms.date: 2026-05-27T00:00:00Z
 ms.reviewer: krbain
-locale: en-us
 document_id: 6f4dedd8-ccea-02d6-3395-1ebfaed4e8a2
 document_version_independent_id: 77018363-2710-b1c4-f14c-bde89a0d88fb
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/fundamentals/concept-learn-about-groups.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: fundamentals/concept-learn-about-groups
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/fundamentals/concept-learn-about-groups.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 5534960c-cb17-b56f-bd4b-57aec965543d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/fundamentals/concept-learn-about-groups.md
 ---
 
-# Learn About Groups, Group Membership, and Access - Microsoft Entra | Microsoft Learn
+# Learn About Groups, Group Membership, and Access - Microsoft Entra
 
 Microsoft Entra ID provides several ways to manage access to resources, applications, and tasks. With Microsoft Entra groups, you can grant access and permissions to a group of users instead of to each individual user. Limiting access to Microsoft Entra resources to only those users who need access is one of the core security principles of [Zero Trust](/en-us/security/zero-trust/zero-trust-overview).
 

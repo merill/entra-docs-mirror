@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Configure a client to use a Client ID Metadata Document - Microsoft Entra Agent ID | Microsoft Learn
+description: Publish a Client ID Metadata Document and use its URL as the client ID when connecting an OAuth or MCP client to Microsoft Entra ID.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/agent-id/configure-client-id-metadata-document
+platformId: 45eff16c-c2f3-c501-a8fe-94076c1d85ca
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: Dickson-Mwendia
-ms.author: dmwendia
 ms.service: entra-id
 ms.subservice: agent-id
-manager: pmwongera
-description: Publish a Client ID Metadata Document and use its URL as the client ID when connecting an OAuth or MCP client to Microsoft Entra ID.
+manager: rogulati
 ms.topic: how-to
-ms.date: 2026-11-05T00:00:00.0000000Z
+ms.date: 2026-11-05T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 739e0e08-eb13-4a42-b2f2-429a65a30b77
 document_version_independent_id: 739e0e08-eb13-4a42-b2f2-429a65a30b77
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/agent-id/configure-client-id-metadata-document.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: agent-id/configure-client-id-metadata-document
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/agent-id/configure-client-id-metadata-document.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 45eff16c-c2f3-c501-a8fe-94076c1d85ca
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/agent-id/configure-client-id-metadata-document.md
 ---
 
-# Configure a client to use a Client ID Metadata Document - Microsoft Entra Agent ID | Microsoft Learn
+# Configure a client to use a Client ID Metadata Document - Microsoft Entra Agent ID
 
 By using a Client ID Metadata Document (CIMD), your OAuth client can use a public HTTPS URL as its `client_id`. This article explains how to publish a CIMD document and use it to request a delegated access token from Microsoft Entra ID.
 

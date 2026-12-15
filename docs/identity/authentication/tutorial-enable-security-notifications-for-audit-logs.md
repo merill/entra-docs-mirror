@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Enable security notifications for audit log events - Microsoft Entra ID | Microsoft Learn
+description: Create an Azure Logic App that monitors Microsoft Entra audit logs and sends a security email notification to users based on different audit log events.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/authentication/tutorial-enable-security-notifications-for-audit-logs
+platformId: 5241eaaf-44b4-4677-2499-c53687243f14
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tilarso
+ms.author: tilarso
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: Justinha
-ms.author: justinha
 ms.service: entra-id
 ms.subservice: authentication
-manager: dougeby
-description: Create an Azure Logic App that monitors Microsoft Entra audit logs and sends a security email notification to users based on different audit log events.
+manager: tilarso
 ms.topic: tutorial
-ms.date: 2025-03-04T00:00:00.0000000Z
+ms.date: 2025-03-04T00:00:00Z
 ms.reviewer: jupetter
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 76badddd-68ae-3dae-3393-8ba9fd47ba71
 document_version_independent_id: 76badddd-68ae-3dae-3393-8ba9fd47ba71
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/authentication/tutorial-enable-security-notifications-for-audit-logs.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/authentication/tutorial-enable-security-notifications-for-audit-logs
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/authentication/tutorial-enable-security-notifications-for-audit-logs.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e60d1924-c4ad-4104-bd1b-973758bbac7a
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f0234678-3067-4edc-abf7-8142d54bb7d2
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/91d5f984-ee3d-43c4-9daf-bb09a6bc4e1a
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b0f4f6b9-28ed-4892-be4e-517310289c68
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-platformId: 5241eaaf-44b4-4677-2499-c53687243f14
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/authentication/tutorial-enable-security-notifications-for-audit-logs.md
 ---
 
-# Enable security notifications for audit log events - Microsoft Entra ID | Microsoft Learn
+# Enable security notifications for audit log events - Microsoft Entra ID
 
 In this tutorial, you learn how to create an [Azure Logic App](/en-us/azure/logic-apps/logic-apps-overview) that monitors Microsoft Entra audit logs. A logic app can send a security email notification to users based on different audit log events.
 

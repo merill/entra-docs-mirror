@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Add your organization's privacy information - Microsoft Entra | Microsoft Learn
+description: Add your organization's privacy information, privacy contact, and technical contact to your directory.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/fundamentals/properties-area
+platformId: 24fbf150-0caa-0c25-6615-61768446968b
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: Priyankatyagi1705
+ms.author: ptyagi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: kenwith
 ms.service: entra
 ms.subservice: fundamentals
-manager: dougeby
-description: Add your organization's privacy information, privacy contact, and technical contact to your directory.
+manager: ptyagi
 ms.topic: how-to
-ms.date: 2025-04-30T00:00:00.0000000Z
+ms.date: 2025-04-30T00:00:00Z
 ms.custom: template-how-to, ge-structured-content-pilot, sfi-ga-nochange
-locale: en-us
 document_id: 7b3e93f8-497b-2547-d9d5-751a70447fbe
 document_version_independent_id: ccb8f6fe-2335-3819-9e0d-080a7ebbf7bb
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/fundamentals/properties-area.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: fundamentals/properties-area
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/fundamentals/properties-area.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 24fbf150-0caa-0c25-6615-61768446968b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/fundamentals/properties-area.md
 ---
 
-# Add your organization's privacy information - Microsoft Entra | Microsoft Learn
+# Add your organization's privacy information - Microsoft Entra
 
 ## Overview
 

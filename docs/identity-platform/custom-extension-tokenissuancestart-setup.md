@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: Create a REST API for the OnTokenIssuanceStart event in Azure Functions - Microsoft identity platform | Microsoft Learn
+description: Learn how to use the Authentication events trigger for Azure Functions library to create a trigger function that uses the token issuance start event.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/custom-extension-tokenissuancestart-setup
+platformId: e9997d4d-ef89-c31c-f6ce-65697f902733
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Learn how to use the Authentication events trigger for Azure Functions library to create a trigger function that uses the token issuance start event.
-manager: pmwongera
-ms.custom: 
-ms.date: 2025-05-04T00:00:00.0000000Z
-ms.reviewer: stsoneff
+manager: adamstoffel
+ms.date: 2025-05-04T00:00:00Z
 ms.topic: how-to
 zone_pivot_groups: custom-auth-extension
-locale: en-us
 document_id: 8eb5253a-691d-7805-ca24-e7f47b7cd641
 document_version_independent_id: 8eb5253a-691d-7805-ca24-e7f47b7cd641
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/custom-extension-tokenissuancestart-setup.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/custom-extension-tokenissuancestart-setup
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/custom-extension-tokenissuancestart-setup.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-platformId: e9997d4d-ef89-c31c-f6ce-65697f902733
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/custom-extension-tokenissuancestart-setup.md
 ---
 
-# Create a REST API for the OnTokenIssuanceStart event in Azure Functions - Microsoft identity platform | Microsoft Learn
+# Create a REST API for the OnTokenIssuanceStart event in Azure Functions - Microsoft identity platform
 
 ::: zone pivot="azure-portal"
 

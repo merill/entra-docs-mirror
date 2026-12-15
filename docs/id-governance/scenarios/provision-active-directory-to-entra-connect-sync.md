@@ -1,46 +1,36 @@
 ---
-layout: Conceptual
 title: Govern cloud users and groups with provisioning from on-premises and Entra Connect Sync | Microsoft Learn
+description: This article a tutorial on how to provision users and groups using connect sync.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/scenarios/provision-active-directory-to-entra-connect-sync
+platformId: a81d7d31-9928-6860-5989-65a845741a05
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: AlexFilipin
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: femila
-description: This article a tutorial on how to provision users and groups using connect sync.
+manager: alfilipi
 ms.topic: how-to
-ms.date: 2025-04-09T00:00:00.0000000Z
-ms.subservice: 
-locale: en-us
+ms.date: 2025-04-09T00:00:00Z
 document_id: 56fe738a-cef0-1b30-91b4-e007d7689174
 document_version_independent_id: 56fe738a-cef0-1b30-91b4-e007d7689174
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/scenarios/provision-active-directory-to-entra-connect-sync.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/scenarios/provision-active-directory-to-entra-connect-sync
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/scenarios/provision-active-directory-to-entra-connect-sync.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: a81d7d31-9928-6860-5989-65a845741a05
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/scenarios/provision-active-directory-to-entra-connect-sync.md
 ---
 
-# Govern cloud users and groups with provisioning from on-premises and Entra Connect Sync | Microsoft Learn
+# Govern cloud users and groups with provisioning from on-premises and Entra Connect Sync
 
 **Scenario:** Manage cloud users and groups that are provisioned from Active Directory using Microsoft Entra connect sync.
 

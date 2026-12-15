@@ -1,40 +1,39 @@
 ---
-layout: Conceptual
 title: Set up Microsoft Entra Verified ID - Microsoft Entra External ID | Microsoft Learn
+description: Configure Microsoft Entra Verified ID in an external tenant, issue credentials, and verify presented credentials in an application.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/external-id/customers/verified-id-setup-issuance-presentation
+platformId: fd05ffdb-3468-979c-2d23-b566ee3fe545
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://aka.ms/microsoftentraexternalid
-author: rogulati
-ms.author: rogulati
 ms.service: entra-external-id
 ms.subservice: external
-manager: dougeby
-description: Configure Microsoft Entra Verified ID in an external tenant, issue credentials, and verify presented credentials in an application.
+manager: adamstoffel
 ms.topic: how-to
 ms.custom: msecd-doc-authoring-1026
-ms.date: 2026-09-08T00:00:00.0000000Z
+ms.date: 2026-09-08T00:00:00Z
 ai-usage: ai-generated
-locale: en-us
 document_id: 2a68f980-bf93-d16f-e795-592f53aa815c
 document_version_independent_id: 2a68f980-bf93-d16f-e795-592f53aa815c
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/external-id/customers/verified-id-setup-issuance-presentation.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: external-id/customers/verified-id-setup-issuance-presentation
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/external-id/customers/verified-id-setup-issuance-presentation.md
-platformId: fd05ffdb-3468-979c-2d23-b566ee3fe545
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/external-id/customers/verified-id-setup-issuance-presentation.md
 ---
 
-# Set up Microsoft Entra Verified ID - Microsoft Entra External ID | Microsoft Learn
+# Set up Microsoft Entra Verified ID - Microsoft Entra External ID
 
 If you're an External ID tenant administrator or developer, use this article to configure Microsoft Entra Verified ID in an external tenant. Before you start, review the prerequisites for Quick setup and the sample application. When you finish, you can create a credential type, issue a credential to a user, and configure an application to request and verify the credential.
 

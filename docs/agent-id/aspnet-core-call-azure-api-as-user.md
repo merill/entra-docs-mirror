@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Call an Azure service as a user with ASP.NET Core - Microsoft Entra Agent ID | Microsoft Learn
+description: Use an agent identity and the on-behalf-of flow to call an Azure service for the signed-in user.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/agent-id/aspnet-core-call-azure-api-as-user
+platformId: 473020da-f103-6a67-74e4-1668a39b2c88
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: Dickson-Mwendia
-ms.author: dmwendia
 ms.service: entra-id
 ms.subservice: agent-id
-manager: pmwongera
-description: Use an agent identity and the on-behalf-of flow to call an Azure service for the signed-in user.
+manager: rogulati
 ms.topic: how-to
-ms.date: 2026-11-05T00:00:00.0000000Z
+ms.date: 2026-11-05T00:00:00Z
 ai-usage: ai-assisted
 ms.reviewer: dastrock, jomondi
-locale: en-us
 document_id: d3a16f8e-8ed8-06eb-2af9-5e3d94dbadb5
 document_version_independent_id: d3a16f8e-8ed8-06eb-2af9-5e3d94dbadb5
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/agent-id/aspnet-core-call-azure-api-as-user.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: agent-id/aspnet-core-call-azure-api-as-user
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/agent-id/aspnet-core-call-azure-api-as-user.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d452572f-6212-498f-9050-ca4a9e50a425
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a12e40b7-59a2-4437-96e2-166ce622b864
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 473020da-f103-6a67-74e4-1668a39b2c88
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/agent-id/aspnet-core-call-azure-api-as-user.md
 ---
 
-# Call an Azure service as a user with ASP.NET Core - Microsoft Entra Agent ID | Microsoft Learn
+# Call an Azure service as a user with ASP.NET Core - Microsoft Entra Agent ID
 
 Use the OAuth On-Behalf-Of (OBO) flow when an upstream client calls an agent API for a signed-in user and the agent calls an Azure service for that user.
 

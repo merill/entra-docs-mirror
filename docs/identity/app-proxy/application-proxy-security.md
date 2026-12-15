@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Security considerations for Microsoft Entra application proxy - Microsoft Entra ID | Microsoft Learn
+description: Learn about security considerations and architecture for using Microsoft Entra application proxy.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/app-proxy/application-proxy-security
+platformId: 34380df6-f430-21cd-a8c8-765adb8cbc03
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: KaTabish
+ms.author: katabish
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: kenwith
-ms.author: kenwith
 ms.service: entra-id
 ms.subservice: app-proxy
-manager: dougeby
-description: Learn about security considerations and architecture for using Microsoft Entra application proxy.
+manager: katabish
 ms.topic: concept-article
-ms.date: 2026-03-10T00:00:00.0000000Z
+ms.date: 2026-03-10T00:00:00Z
 ms.reviewer: KaTabish
 ai-usage: ai-assisted
-locale: en-us
 document_id: 47221b45-48ce-f660-bb8f-a26e109228ab
 document_version_independent_id: 13f685ab-ae3c-2bef-c308-26ad857a1c29
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/app-proxy/application-proxy-security.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/app-proxy/application-proxy-security
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/app-proxy/application-proxy-security.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 34380df6-f430-21cd-a8c8-765adb8cbc03
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/app-proxy/application-proxy-security.md
 ---
 
-# Security considerations for Microsoft Entra application proxy - Microsoft Entra ID | Microsoft Learn
+# Security considerations for Microsoft Entra application proxy - Microsoft Entra ID
 
 ## Overview
 

@@ -1,41 +1,40 @@
 ---
-layout: Conceptual
 title: SSO requirements for Microsoft Entra App Gallery - Microsoft Entra ID | Microsoft Learn
+description: Review the SAML and OpenID Connect requirements for publishing an application in Microsoft Entra App Gallery.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/app-gallery-sso-requirements
+platformId: 66e122fa-ff98-8d92-8cac-60bce46d3905
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: HildaK-pm
+ms.author: hkinyunyu
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: HildaK-pm
-ms.author: hkinyunyu
 ms.service: entra-id
 ms.subservice: enterprise-apps
-manager: msteele
-description: Review the SAML and OpenID Connect requirements for publishing an application in Microsoft Entra App Gallery.
+manager: arcrowe
 ms.topic: concept-article
-ms.date: 2026-08-26T00:00:00.0000000Z
+ms.date: 2026-08-26T00:00:00Z
 ms.reviewer: hkinyunyu
 ms.custom: enterprise-apps-article, msecd-doc-authoring-1013
 ai-usage: ai-assisted
-locale: en-us
 document_id: 358e4453-0d34-c361-c875-26fd8ca87c12
 document_version_independent_id: 358e4453-0d34-c361-c875-26fd8ca87c12
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/enterprise-apps/app-gallery-sso-requirements.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/enterprise-apps/app-gallery-sso-requirements
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/enterprise-apps/app-gallery-sso-requirements.md
-platformId: 66e122fa-ff98-8d92-8cac-60bce46d3905
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/enterprise-apps/app-gallery-sso-requirements.md
 ---
 
-# SSO requirements for Microsoft Entra App Gallery - Microsoft Entra ID | Microsoft Learn
+# SSO requirements for Microsoft Entra App Gallery - Microsoft Entra ID
 
 Review these requirements before you validate and publish an application that supports single sign-on (SSO) in Microsoft Entra App Gallery. For requirements that apply to every submission, see [Prerequisites to validate and publish your app](v2-howto-app-gallery-listing).
 

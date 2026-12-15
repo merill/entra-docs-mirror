@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: How to configure custom HTTP headers in Global Secure Access - Global Secure Access | Microsoft Learn
+description: Add custom HTTP headers to outbound web requests with Global Secure Access web filtering policies to enforce tenant restrictions and configure other header-aware services.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-configure-custom-headers
+platformId: d9678ad0-0e8b-2f5a-dae7-fa692ccf3e92
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: alexpav
 ms.service: global-secure-access
-manager: dougeby
-description: Add custom HTTP headers to outbound web requests with Global Secure Access web filtering policies to enforce tenant restrictions and configure other header-aware services.
+manager: alexpav
 ms.topic: how-to
-ms.date: 2026-09-16T00:00:00.0000000Z
+ms.date: 2026-09-16T00:00:00Z
 ms.reviewer: alexpav
 ms.subservice: entra-internet-access
 ai-usage: ai-assisted
-locale: en-us
 document_id: 87b27fa0-78cb-7c80-eccb-a7033e47a0ba
 document_version_independent_id: 87b27fa0-78cb-7c80-eccb-a7033e47a0ba
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/how-to-configure-custom-headers.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/how-to-configure-custom-headers
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/how-to-configure-custom-headers.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: d9678ad0-0e8b-2f5a-dae7-fa692ccf3e92
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/how-to-configure-custom-headers.md
 ---
 
-# How to configure custom HTTP headers in Global Secure Access - Global Secure Access | Microsoft Learn
+# How to configure custom HTTP headers in Global Secure Access - Global Secure Access
 
 Custom headers in Global Secure Access (GSA) lets you add custom HTTP headers to outbound web requests for specific destinations. You configure headers as part of a web filtering policy rule, so the headers are added only to traffic that matches the fully qualified domain names (FQDNs) that you select.
 

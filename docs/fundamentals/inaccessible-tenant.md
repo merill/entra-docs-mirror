@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Troubleshoot inaccessible tenants - Microsoft Entra | Microsoft Learn
+description: Instructions about how to unblock a tenant.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/fundamentals/inaccessible-tenant
+platformId: db070987-fe41-3493-510f-d9315157806a
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: Priyankatyagi1705
+ms.author: ptyagi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: kenwith
 ms.service: entra
 ms.subservice: fundamentals
-manager: dougeby
-description: Instructions about how to unblock a tenant.
+manager: ptyagi
 ms.topic: troubleshooting
-ms.date: 2025-01-15T00:00:00.0000000Z
+ms.date: 2025-01-15T00:00:00Z
 ms.reviewer: Sunayana
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 686bd342-0d16-f681-7ed0-e0702354745c
 document_version_independent_id: 686bd342-0d16-f681-7ed0-e0702354745c
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/fundamentals/inaccessible-tenant.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: fundamentals/inaccessible-tenant
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/fundamentals/inaccessible-tenant.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: db070987-fe41-3493-510f-d9315157806a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/fundamentals/inaccessible-tenant.md
 ---
 
-# Troubleshoot inaccessible tenants - Microsoft Entra | Microsoft Learn
+# Troubleshoot inaccessible tenants - Microsoft Entra
 
 ## Overview
 

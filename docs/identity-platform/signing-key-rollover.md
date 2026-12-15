@@ -1,47 +1,36 @@
 ---
-layout: Conceptual
 title: Signing Key Rollover in Microsoft identity platform - Microsoft identity platform | Microsoft Learn
+description: This article discusses the best practices for signing key rollover in Microsoft Entra ID.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/signing-key-rollover
+platformId: b27dc088-4168-c3ef-c9a9-0e42855bbe4b
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: This article discusses the best practices for signing key rollover in Microsoft Entra ID.
-manager: pmwongera
-ms.custom: 
-ms.date: 2024-10-28T00:00:00.0000000Z
-ms.reviewer: paulgarn, ludwignick
+manager: adamstoffel
+ms.date: 2024-10-28T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: 609a07b8-4c70-edb5-d384-dbdaaef25f25
 document_version_independent_id: a50751eb-5103-8f79-2d1b-f2a3783c20c4
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/signing-key-rollover.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/signing-key-rollover
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/signing-key-rollover.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/4628cbd9-6f47-4ae1-b371-d34636609eaf
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/43ab1a66-ffe1-45dd-a4cb-6580218ef802
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/be21deb8-8c64-44b0-b71f-2dc56ca7364f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bbc4fbf6-70c4-4d12-b47f-9360080c4977
-platformId: b27dc088-4168-c3ef-c9a9-0e42855bbe4b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/signing-key-rollover.md
 ---
 
-# Signing Key Rollover in Microsoft identity platform - Microsoft identity platform | Microsoft Learn
+# Signing Key Rollover in Microsoft identity platform - Microsoft identity platform
 
 This article discusses what you need to know about the public keys that are used by the Microsoft identity platform to sign security tokens. It's important to note that these keys roll over on a periodic basis and, in an emergency, could be rolled over immediately. All applications that use the Microsoft identity platform should be able to programmatically handle the key rollover process. You'll understand how the keys work, how to assess the impact of the rollover to your application. You'll also learn how to update your application or establish a periodic manual rollover process to handle key rollover if necessary.
 

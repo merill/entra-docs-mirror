@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: Manage external access to resources with Conditional Access - Microsoft Entra | Microsoft Learn
+description: Learn to use Conditional Access policies to secure external access to resources.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/architecture/7-secure-access-conditional-access
+platformId: 8dbd985f-b241-f336-b211-55471b8157f2
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: janicericketts
-ms.author: jricketts
 ms.service: entra
-manager: martinco
-description: Learn to use Conditional Access policies to secure external access to resources.
+manager: adamstoffel
 ms.topic: how-to
-ms.date: 2023-02-23T00:00:00.0000000Z
+ms.date: 2023-02-23T00:00:00Z
 ms.subservice: architecture
-locale: en-us
 document_id: 808c5ef4-b3fb-eb0f-1d72-05137b9939b3
 document_version_independent_id: d555df00-bd80-cc58-b1f6-2521ff0a2fb1
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/architecture/7-secure-access-conditional-access.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: architecture/7-secure-access-conditional-access
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/architecture/7-secure-access-conditional-access.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: 8dbd985f-b241-f336-b211-55471b8157f2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/architecture/7-secure-access-conditional-access.md
 ---
 
-# Manage external access to resources with Conditional Access - Microsoft Entra | Microsoft Learn
+# Manage external access to resources with Conditional Access - Microsoft Entra
 
 Conditional Access interprets signals, enforces policies, and determines if a user is granted access to resources. In this article, learn about applying Conditional Access policies to external users. The article assumes you might not have access to entitlement management, a feature you can use with Conditional Access.
 

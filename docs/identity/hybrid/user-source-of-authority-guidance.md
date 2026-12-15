@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Guidance for using user Source of Authority (SOA) in Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+description: Streamline user management with User Source of Authority (SOA) in Microsoft Entra ID. Minimize your AD footprint and ensure a smooth migration to the cloud.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/hybrid/user-source-of-authority-guidance
+platformId: 26c38dff-8ba3-4c00-5012-7874cc00c480
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: darshanmaiya
+ms.author: damaiya
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: omondiatieno
-ms.author: jomondi
 ms.service: entra-id
-manager: dougeby
-description: Streamline user management with User Source of Authority (SOA) in Microsoft Entra ID. Minimize your AD footprint and ensure a smooth migration to the cloud.
+manager: damaiya
 ms.topic: concept-article
 ms.subservice: hybrid-cloud-sync
-ms.date: 2025-09-30T00:00:00.0000000Z
+ms.date: 2025-09-30T00:00:00Z
 ms.reviewer: dhanyahk
-locale: en-us
 document_id: 3bf1a807-f6b1-ef15-0bbf-47461269a383
 document_version_independent_id: 3bf1a807-f6b1-ef15-0bbf-47461269a383
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/hybrid/user-source-of-authority-guidance.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/hybrid/user-source-of-authority-guidance
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/hybrid/user-source-of-authority-guidance.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 26c38dff-8ba3-4c00-5012-7874cc00c480
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/hybrid/user-source-of-authority-guidance.md
 ---
 
-# Guidance for using user Source of Authority (SOA) in Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+# Guidance for using user Source of Authority (SOA) in Microsoft Entra ID - Microsoft Entra ID
 
 Managing user identities effectively is critical for organizations transitioning to the cloud. This article provides guidance on using user Source of Authority (SOA) to help transition users from on-premises to the cloud. How to minimize your Active Directory (AD) footprint after SOA transfer, adopt best practices for transitioning user management, and ensure a smooth migration of user management to the cloud are also covered in this article.
 

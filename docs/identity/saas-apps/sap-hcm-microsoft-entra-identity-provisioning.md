@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Provision users from SAP Human Capital Management (HCM) to Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+description: Learn how to provision users from SAP Human Capital Management (HCM) to Microsoft Entra ID.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/saas-apps/sap-hcm-microsoft-entra-identity-provisioning
+platformId: a7261b1a-41e0-24fd-0b99-386ccdcabab4
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: jeevansd
-ms.author: jeedes
 ms.reviewer: chmutali
 ms.service: entra-id
 ms.subservice: saas-apps
-manager: pmwongera
-description: Learn how to provision users from SAP Human Capital Management (HCM) to Microsoft Entra ID.
+manager: arvinh
 ms.topic: how-to
-ms.date: 2025-07-18T00:00:00.0000000Z
+ms.date: 2025-07-18T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 698eadc3-b500-a4fb-10cf-3b07e90f69fb
 document_version_independent_id: 698eadc3-b500-a4fb-10cf-3b07e90f69fb
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/saas-apps/sap-hcm-microsoft-entra-identity-provisioning.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/saas-apps/sap-hcm-microsoft-entra-identity-provisioning
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/saas-apps/sap-hcm-microsoft-entra-identity-provisioning.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e60d1924-c4ad-4104-bd1b-973758bbac7a
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/91d5f984-ee3d-43c4-9daf-bb09a6bc4e1a
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-platformId: a7261b1a-41e0-24fd-0b99-386ccdcabab4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/saas-apps/sap-hcm-microsoft-entra-identity-provisioning.md
 ---
 
-# Provision users from SAP Human Capital Management (HCM) to Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+# Provision users from SAP Human Capital Management (HCM) to Microsoft Entra ID - Microsoft Entra ID
 
 This article helps with planning to provision users from SAP HCM to Microsoft Entra ID, including architectural considerations for organizations [migrating from SAP IDM to Microsoft Entra](../../id-governance/scenarios/migrate-from-sap-idm).
 

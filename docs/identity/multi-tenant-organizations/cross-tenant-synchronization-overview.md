@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: What is cross-tenant synchronization in Microsoft Entra ID? - Microsoft Entra ID | Microsoft Learn
+description: Learn about cross-tenant synchronization in Microsoft Entra ID.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/multi-tenant-organizations/cross-tenant-synchronization-overview
+platformId: a9f3d792-d17b-d6c2-d411-25273ebc18c8
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: akhil-potturi
+ms.author: potturiakhil
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: akhil-potturi
-ms.author: potturiakhil
 ms.reviewer: hafowler
 ms.service: entra-id
 ms.subservice: multitenant-organizations
-manager: dougeby
-description: Learn about cross-tenant synchronization in Microsoft Entra ID.
+manager: potturiakhil
 ms.topic: overview
-ms.date: 2026-11-02T00:00:00.0000000Z
+ms.date: 2026-11-02T00:00:00Z
 ms.custom: it-pro, msecd-doc-authoring-1032
 ai-usage: ai-assisted
-locale: en-us
 document_id: f85ee4b9-27cf-8dd6-15cf-4c3b4489b371
 document_version_independent_id: 735ec160-05cf-c910-f9e1-f031b7c110e7
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/multi-tenant-organizations/cross-tenant-synchronization-overview.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/multi-tenant-organizations/cross-tenant-synchronization-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/multi-tenant-organizations/cross-tenant-synchronization-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: a9f3d792-d17b-d6c2-d411-25273ebc18c8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/multi-tenant-organizations/cross-tenant-synchronization-overview.md
 ---
 
-# What is cross-tenant synchronization in Microsoft Entra ID? - Microsoft Entra ID | Microsoft Learn
+# What is cross-tenant synchronization in Microsoft Entra ID? - Microsoft Entra ID
 
 ## Overview
 

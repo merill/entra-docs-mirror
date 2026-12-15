@@ -1,42 +1,36 @@
 ---
-layout: Conceptual
 title: Secure applications and APIs by validating claims - Microsoft identity platform | Microsoft Learn
+description: Learn about securing the business logic of your applications and APIs by validating claims in tokens.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/claims-validation
+platformId: 0ec6b964-1b59-11c0-5d2c-b9a1bc58f834
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Learn about securing the business logic of your applications and APIs by validating claims in tokens.
-manager: pmwongera
-ms.custom: 
-ms.date: 2025-03-21T00:00:00.0000000Z
+manager: adamstoffel
+ms.date: 2025-03-21T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: e5e267a4-887e-7892-7ba9-ff1d66456084
 document_version_independent_id: ca88579b-110a-5c68-e3c0-9d5ab7f4e4ba
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/claims-validation.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/claims-validation
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/claims-validation.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 0ec6b964-1b59-11c0-5d2c-b9a1bc58f834
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/claims-validation.md
 ---
 
-# Secure applications and APIs by validating claims - Microsoft identity platform | Microsoft Learn
+# Secure applications and APIs by validating claims - Microsoft identity platform
 
 Interacting with tokens is a core piece of building applications to authorize users. In accordance with the [Zero Trust principle](zero-trust-for-developers) for least privileged access, it's essential that applications validate the values of certain claims present in the access token when performing authorization.
 

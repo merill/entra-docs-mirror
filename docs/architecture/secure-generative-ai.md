@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Secure Generative AI with Microsoft Entra - Microsoft Entra | Microsoft Learn
+description: Learn how to mitigate specific security challenges that Generative AI (Gen AI) poses to ensure organizational security with Microsoft Entra.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/architecture/secure-generative-ai
+platformId: 40ff9a17-2657-3e8c-8bcf-16aa14f3f2fa
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: janicericketts
-ms.author: jricketts
 ms.service: entra
-manager: martinco
-description: Learn how to mitigate specific security challenges that Generative AI (Gen AI) poses to ensure organizational security with Microsoft Entra.
+manager: adamstoffel
 ms.reviewer: gasinh
 ms.topic: best-practice
-ms.date: 2025-06-20T00:00:00.0000000Z
+ms.date: 2025-06-20T00:00:00Z
 ms.custom: sfi-ga-nochange
 ms.subservice: architecture
-locale: en-us
 document_id: 2bf1cf69-8848-2425-9415-a4944a543c03
 document_version_independent_id: 2bf1cf69-8848-2425-9415-a4944a543c03
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/architecture/secure-generative-ai.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: architecture/secure-generative-ai
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/architecture/secure-generative-ai.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 40ff9a17-2657-3e8c-8bcf-16aa14f3f2fa
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/architecture/secure-generative-ai.md
 ---
 
-# Secure Generative AI with Microsoft Entra - Microsoft Entra | Microsoft Learn
+# Secure Generative AI with Microsoft Entra - Microsoft Entra
 
 As the digital landscape rapidly evolves, organizations across various industries increasingly adopt [Generative Artificial Intelligence](/en-us/ai/playbook/technology-guidance/generative-ai/) (Gen AI) to drive innovation and enhance productivity. A recent [research study](https://techcommunity.microsoft.com/t5/security-compliance-and-identity/security-for-ai-how-to-secure-and-govern-ai-usage/ba-p/4082269) indicates that 93% of businesses are implementing or developing an AI strategy. Approximately the same percentage of risk leaders report feeling under-prepared or only somewhat prepared to address the associated risks. As you integrate Gen AI into your operations, you must mitigate significant security and governance risks.
 

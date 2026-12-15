@@ -1,46 +1,36 @@
 ---
-layout: Conceptual
 title: 'Tutorial: Authenticate users to your WPF desktop application - Microsoft identity platform | Microsoft Learn'
+description: Learn how to sign in and sign out user to your WPF desktop app.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/tutorial-desktop-wpf-dotnet-sign-in-build-app
+platformId: f1cfd764-aa75-44f1-3268-3fb719172292
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Learn how to sign in and sign out user to your WPF desktop app.
-manager: pmwongera
-ms.custom: 
+manager: adamstoffel
 ms.topic: tutorial
-ms.date: 2025-04-16T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-04-16T00:00:00Z
 document_id: e2c1aef9-769c-1a80-ed7d-eda66a13f4ad
 document_version_independent_id: e2c1aef9-769c-1a80-ed7d-eda66a13f4ad
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/tutorial-desktop-wpf-dotnet-sign-in-build-app.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/tutorial-desktop-wpf-dotnet-sign-in-build-app
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/tutorial-desktop-wpf-dotnet-sign-in-build-app.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5f286262-a4cb-47f4-92d3-dc24f172492b
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90571f66-8410-4272-8117-79ce87fc2dcc
-platformId: f1cfd764-aa75-44f1-3268-3fb719172292
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/tutorial-desktop-wpf-dotnet-sign-in-build-app.md
 ---
 
-# Tutorial: Authenticate users to your WPF desktop application - Microsoft identity platform | Microsoft Learn
+# Tutorial: Authenticate users to your WPF desktop application - Microsoft identity platform
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to external tenants.](../external-id/media/common/applies-to-yes.png) External tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

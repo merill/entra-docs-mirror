@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: Bulk changes to usernames during verified domain changes - Microsoft Entra ID | Microsoft Learn
+description: Learn how Microsoft Entra audit logs display UserManagement updates from Core Directory during verified domain changes.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/monitoring-health/troubleshoot-audit-data-verified-domain
+platformId: d5884431-8932-3998-837d-85b375fc3b50
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: dkershaw10
+ms.author: dkershaw
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: jenniferf-skc
-ms.author: jfields
 ms.service: entra-id
 ms.subservice: monitoring-health
-manager: dougeby
-description: Learn how Microsoft Entra audit logs display UserManagement updates from Core Directory during verified domain changes.
+manager: dkershaw
 ms.topic: troubleshooting
-ms.date: 2025-02-25T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-02-25T00:00:00Z
 document_id: 186e8992-4382-2ffa-8244-6f945c6587c8
 document_version_independent_id: 04d7efd0-daf8-8d86-0d00-35d541a0cddc
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/monitoring-health/troubleshoot-audit-data-verified-domain.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/monitoring-health/troubleshoot-audit-data-verified-domain
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/monitoring-health/troubleshoot-audit-data-verified-domain.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: d5884431-8932-3998-837d-85b375fc3b50
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/monitoring-health/troubleshoot-audit-data-verified-domain.md
 ---
 
-# Bulk changes to usernames during verified domain changes - Microsoft Entra ID | Microsoft Learn
+# Bulk changes to usernames during verified domain changes - Microsoft Entra ID
 
 This article describes a common scenario where the audit logs display many `UserPrincipalName` updates triggered by a verified domain change. This article explains the causes and considerations for UserManagement updates in the audit logs that occur during verified domain changes. The article provides a deep dive into the backend operation that triggers mass object changes in Microsoft Entra ID.
 

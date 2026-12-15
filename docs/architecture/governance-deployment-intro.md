@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Introduction to Microsoft Entra ID Governance deployment guide - Microsoft Entra | Microsoft Learn
+description: Learn how to deploy Microsoft Entra ID Governance.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/architecture/governance-deployment-intro
+platformId: 79166136-d81c-b5a8-dd3e-90dd8decedf0
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: janicericketts
-ms.author: jricketts
 ms.service: entra-id-governance
-manager: martinco
-description: Learn how to deploy Microsoft Entra ID Governance.
+manager: adamstoffel
 ms.topic: concept-article
-ms.date: 2025-03-25T00:00:00.0000000Z
+ms.date: 2025-03-25T00:00:00Z
 ms.reviewer: gasinh
-locale: en-us
 document_id: 2850e0f8-14f8-eae9-eb3c-376433cb1a6b
 document_version_independent_id: 2850e0f8-14f8-eae9-eb3c-376433cb1a6b
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/architecture/governance-deployment-intro.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: architecture/governance-deployment-intro
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/architecture/governance-deployment-intro.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac4b7417-d4c2-43d4-94bf-f22fa1416b34
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68876bab-7da4-4e70-b295-395b3a255a1f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: 79166136-d81c-b5a8-dd3e-90dd8decedf0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/architecture/governance-deployment-intro.md
 ---
 
-# Introduction to Microsoft Entra ID Governance deployment guide - Microsoft Entra | Microsoft Learn
+# Introduction to Microsoft Entra ID Governance deployment guide - Microsoft Entra
 
 [Microsoft Entra ID Governance](../id-governance/identity-governance-overview) is an identity governance solution to improve productivity, strengthen security, and meet compliance and regulatory requirements. It can be used to ensure the right people have the right access to the right resources, enabling identity and access process automation, delegation to business groups, with increased visibility. With Microsoft Entra ID Governance and related Microsoft Security features, organizations can mitigate identity and access risk, protect, monitor, and audit access to their assets. Learn more about Microsoft Entra ID Governance [use cases](../id-governance/scenarios/identity-governance-use-cases) and [documentation](../id-governance/identity-governance-overview).
 

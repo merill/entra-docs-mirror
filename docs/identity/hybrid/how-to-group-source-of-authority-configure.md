@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Configure Group Source of Authority (SOA) in Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+description: Learn how to convert group management from Active Directory Domain Services to Microsoft Entra ID by using Group Source of Authority (SOA).
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/hybrid/how-to-group-source-of-authority-configure
+platformId: a2d396ea-55d7-4dc7-d305-80a676a5362a
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: darshanmaiya
+ms.author: damaiya
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: omondiatieno
-ms.author: jomondi
 ms.service: entra-id
-manager: pmwongera
-description: Learn how to convert group management from Active Directory Domain Services to Microsoft Entra ID by using Group Source of Authority (SOA).
+manager: damaiya
 ms.subservice: hybrid-cloud-sync
 ms.topic: how-to
-ms.date: 2026-11-02T00:00:00.0000000Z
+ms.date: 2026-11-02T00:00:00Z
 ms.reviewer: dhanyahk
 ai-usage: ai-assisted
-locale: en-us
 document_id: 82090af7-7979-65a5-c0bb-59d9e51f2d1d
 document_version_independent_id: 82090af7-7979-65a5-c0bb-59d9e51f2d1d
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/hybrid/how-to-group-source-of-authority-configure.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/hybrid/how-to-group-source-of-authority-configure
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/hybrid/how-to-group-source-of-authority-configure.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-platformId: a2d396ea-55d7-4dc7-d305-80a676a5362a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/hybrid/how-to-group-source-of-authority-configure.md
 ---
 
-# Configure Group Source of Authority (SOA) in Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+# Configure Group Source of Authority (SOA) in Microsoft Entra ID - Microsoft Entra ID
 
 This article explains the prerequisites and steps to configure Group Source of Authority (SOA), how to revert changes, and limitations. For more information about Group SOA, see [Embrace cloud-first posture: Convert Group Source of Authority to the cloud](concept-source-of-authority-overview).
 

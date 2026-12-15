@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Unexpected consent prompt when signing in to an application - Microsoft Entra ID | Microsoft Learn
+description: How to troubleshoot when a user sees a consent prompt for an application you've integrated with Microsoft Entra ID that you didn't expect
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/application-sign-in-unexpected-user-consent-prompt
+platformId: 9e284b2e-da7b-d065-aa34-1b66739838db
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: aricrowe57
+ms.author: arcrowe
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: omondiatieno
-ms.author: jomondi
 ms.service: entra-id
 ms.subservice: enterprise-apps
-manager: dougeby
-description: How to troubleshoot when a user sees a consent prompt for an application you've integrated with Microsoft Entra ID that you didn't expect
+manager: arcrowe
 ms.topic: troubleshooting
-ms.date: 2022-09-07T00:00:00.0000000Z
+ms.date: 2022-09-07T00:00:00Z
 ms.reviewer: phsignor, yuhko
 ms.collection: M365-identity-device-management
 ms.custom: enterprise-apps
-locale: en-us
 document_id: 27339f6f-c63d-d2cc-ec02-8727b5587bf0
 document_version_independent_id: 8edacd13-bbd1-cfc7-e686-7ca7bf4cb2ad
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/enterprise-apps/application-sign-in-unexpected-user-consent-prompt.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/enterprise-apps/application-sign-in-unexpected-user-consent-prompt
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/enterprise-apps/application-sign-in-unexpected-user-consent-prompt.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 9e284b2e-da7b-d065-aa34-1b66739838db
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/enterprise-apps/application-sign-in-unexpected-user-consent-prompt.md
 ---
 
-# Unexpected consent prompt when signing in to an application - Microsoft Entra ID | Microsoft Learn
+# Unexpected consent prompt when signing in to an application - Microsoft Entra ID
 
 Many applications that integrate with Microsoft Entra ID require permissions to various resources in order to run. When these resources are also integrated with Microsoft Entra ID, permission to access them is requested using the Microsoft Entra consent framework. These requests result in a consent prompt being shown the first time an application is used, which is often a one-time operation.
 

@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Troubleshoot High Scale Compatibility (HSC) mode - Microsoft Entra External ID | Microsoft Learn
+description: Diagnose and resolve common errors when using the High Scale Compatibility (HSC) API for migrating from Azure AD B2C to Microsoft Entra External ID.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/external-id/customers/troubleshoot-high-scale-compatibility-mode
+platformId: b3ba1903-e35f-d19c-94c5-fb6565d54d72
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://aka.ms/microsoftentraexternalid
-author: csmulligan
-ms.author: cmulligan
 ms.service: entra-external-id
 ms.subservice: external
-manager: dougeby
-description: Diagnose and resolve common errors when using the High Scale Compatibility (HSC) API for migrating from Azure AD B2C to Microsoft Entra External ID.
+manager: adamstoffel
 ms.topic: troubleshooting
-ms.date: 2026-04-08T00:00:00.0000000Z
+ms.date: 2026-04-08T00:00:00Z
 ms.custom: it-pro
 ai-usage: ai-assisted
-locale: en-us
 document_id: fc68dba1-3eca-c8e3-e323-6bec63947a03
 document_version_independent_id: fc68dba1-3eca-c8e3-e323-6bec63947a03
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/external-id/customers/troubleshoot-high-scale-compatibility-mode.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: external-id/customers/troubleshoot-high-scale-compatibility-mode
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/external-id/customers/troubleshoot-high-scale-compatibility-mode.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c77bc83e-f0b0-4b63-836e-6630e606bf7c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b98eda1f-6af8-444f-bbfb-7f2366948cbc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: b3ba1903-e35f-d19c-94c5-fb6565d54d72
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/external-id/customers/troubleshoot-high-scale-compatibility-mode.md
 ---
 
-# Troubleshoot High Scale Compatibility (HSC) mode - Microsoft Entra External ID | Microsoft Learn
+# Troubleshoot High Scale Compatibility (HSC) mode - Microsoft Entra External ID
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to external tenants.](../media/common/applies-to-yes.png) External tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: Manage external access with Microsoft Entra entitlement management - Microsoft Entra | Microsoft Learn
+description: How to use Microsoft Entra Entitlement Management as a part of your overall external access security plan.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/architecture/6-secure-access-entitlement-managment
+platformId: 67d1f9a5-0aed-338e-5756-67592aaedf93
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: janicericketts
-ms.author: jricketts
 ms.service: entra
-manager: martinco
-description: How to use Microsoft Entra Entitlement Management as a part of your overall external access security plan.
+manager: adamstoffel
 ms.topic: how-to
-ms.date: 2025-04-29T00:00:00.0000000Z
+ms.date: 2025-04-29T00:00:00Z
 ms.reviewer: jercon
 ms.subservice: architecture
-locale: en-us
 document_id: 1340d3e9-a0e0-a429-65e7-9fc8a307ae63
 document_version_independent_id: 3c5b57a4-9906-2c7a-6fa8-289446866c01
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/architecture/6-secure-access-entitlement-managment.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: architecture/6-secure-access-entitlement-managment
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/architecture/6-secure-access-entitlement-managment.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 67d1f9a5-0aed-338e-5756-67592aaedf93
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/architecture/6-secure-access-entitlement-managment.md
 ---
 
-# Manage external access with Microsoft Entra entitlement management - Microsoft Entra | Microsoft Learn
+# Manage external access with Microsoft Entra entitlement management - Microsoft Entra
 
 Use the entitlement management feature to manage the identity and access lifecycle. You can automate access request workflows, access assignments, reviews, and expiration. Delegated non-admins use entitlement management to create access packages that external users, from other organizations, can request access to. One and multistage approval workflows are configurable to evaluate requests, and provision users for time-limited access with recurring reviews. Use entitlement management for policy-based provisioning and deprovisioning of external accounts.
 

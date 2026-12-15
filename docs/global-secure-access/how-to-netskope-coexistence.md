@@ -1,44 +1,38 @@
 ---
-layout: Conceptual
 title: Security Service Edge (SSE) Coexistence With Microsoft and Netskope - Global Secure Access | Microsoft Learn
+description: Learn how to configure and deploy Microsoft Entra and Netskope Security Service Edge (SSE) solutions together for optimized security and connectivity across private applications, Microsoft 365, and internet access.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-netskope-coexistence
+platformId: d96c1b10-dcd4-e03b-a762-78b415c610f1
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: jayrusso
 ms.service: global-secure-access
-manager: dougeby
-description: Learn how to configure and deploy Microsoft Entra and Netskope Security Service Edge (SSE) solutions together for optimized security and connectivity across private applications, Microsoft 365, and internet access.
-contributors: 
+manager: alexpav
 ms.topic: concept-article
-ms.date: 2026-10-18T00:00:00.0000000Z
+ms.date: 2026-10-18T00:00:00Z
 ms.reviewer: shkhalid
 ai-usage: ai-assisted
-locale: en-us
 document_id: bb0a37dc-f258-3c9b-2e6a-b2c4611fb127
 document_version_independent_id: bb0a37dc-f258-3c9b-2e6a-b2c4611fb127
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/how-to-netskope-coexistence.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/how-to-netskope-coexistence
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/how-to-netskope-coexistence.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: d96c1b10-dcd4-e03b-a762-78b415c610f1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/how-to-netskope-coexistence.md
 ---
 
-# Security Service Edge (SSE) Coexistence With Microsoft and Netskope - Global Secure Access | Microsoft Learn
+# Security Service Edge (SSE) Coexistence With Microsoft and Netskope - Global Secure Access
 
 ## Overview
 

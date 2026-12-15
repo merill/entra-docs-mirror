@@ -1,42 +1,37 @@
 ---
-layout: Conceptual
 title: Quarantine unsanctioned tenants - Microsoft Entra | Microsoft Learn
+description: Isolate unsanctioned tenants using Microsoft Entra features. Follow steps to quarantine unapproved tenants and strengthen security.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/fundamentals/quarantine-unsanctioned-tenants
+platformId: 8e2ddbc5-8730-6864-76f1-79af24ffe986
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: Priyankatyagi1705
+ms.author: ptyagi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: kenwith
 ms.service: entra
 ms.subservice: fundamentals
-manager: dougeby
-description: Isolate unsanctioned tenants using Microsoft Entra features. Follow steps to quarantine unapproved tenants and strengthen security.
+manager: ptyagi
 ms.topic: concept-article
-ms.date: 2025-04-14T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-04-14T00:00:00Z
 document_id: e72a3b59-dc5e-c808-d042-2c24ae16efca
 document_version_independent_id: e72a3b59-dc5e-c808-d042-2c24ae16efca
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/fundamentals/quarantine-unsanctioned-tenants.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: fundamentals/quarantine-unsanctioned-tenants
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/fundamentals/quarantine-unsanctioned-tenants.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 8e2ddbc5-8730-6864-76f1-79af24ffe986
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/fundamentals/quarantine-unsanctioned-tenants.md
 ---
 
-# Quarantine unsanctioned tenants - Microsoft Entra | Microsoft Learn
+# Quarantine unsanctioned tenants - Microsoft Entra
 
 ## Overview
 

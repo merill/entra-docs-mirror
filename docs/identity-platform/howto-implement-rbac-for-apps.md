@@ -1,42 +1,36 @@
 ---
-layout: Conceptual
 title: Implement role-based access control in applications - Microsoft identity platform | Microsoft Learn
+description: Learn how to implement role-based access control in your applications.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/howto-implement-rbac-for-apps
+platformId: eeee1c07-a3cb-f511-4833-540b708a1503
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Learn how to implement role-based access control in your applications.
-manager: pmwongera
-ms.date: 2024-10-29T00:00:00.0000000Z
-ms.reviewer: 
+manager: adamstoffel
+ms.date: 2024-10-29T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: dc75dbfb-20e7-2151-ece7-a4518df00ff9
 document_version_independent_id: bf002af9-ac37-c0a7-4e7c-41d923d173bd
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/howto-implement-rbac-for-apps.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/howto-implement-rbac-for-apps
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/howto-implement-rbac-for-apps.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d452572f-6212-498f-9050-ca4a9e50a425
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a12e40b7-59a2-4437-96e2-166ce622b864
-platformId: eeee1c07-a3cb-f511-4833-540b708a1503
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/howto-implement-rbac-for-apps.md
 ---
 
-# Implement role-based access control in applications - Microsoft identity platform | Microsoft Learn
+# Implement role-based access control in applications - Microsoft identity platform
 
 Role-based access control (RBAC) allows users or groups to have specific permissions to access and manage resources. Typically, implementing RBAC to protect a resource includes protecting either a web application, a single-page application (SPA), or an API. This protection could be for the entire application or API, specific areas and features, or API methods. For more information about the basics of authorization, see [Authorization basics](authorization-basics).
 

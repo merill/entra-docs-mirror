@@ -1,67 +1,39 @@
 ---
-layout: FAQ
 title: Self-service password reset FAQ - Microsoft Entra ID | Microsoft Learn
+description: Frequently asked questions about Microsoft Entra self-service password reset
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/authentication/passwords-faq
-summary: >
-  <p>The following are some frequently asked questions (FAQ) for all things related to self-service password reset.</p>
-
-  <p>If you have a general question about Microsoft Entra ID and self-service password reset (SSPR) that's not answered here, you can ask the community for assistance. You can do this on the <a href="/answers/topics/azure-active-directory.html">Microsoft Q&amp;A question page for Microsoft Entra ID</a>. Members of the community include engineers, product managers, MVPs, and fellow IT professionals.</p>
-
-  <p>This FAQ is split into the following sections:</p>
-
-  <ul>
-
-  <li>Questions about password reset registration</li>
-
-  <li>Questions about password reset</li>
-
-  <li>Questions about password change</li>
-
-  <li>Questions about password management reports</li>
-
-  <li>Questions about password writeback</li>
-
-  </ul>
+platformId: deab834b-636d-1120-a54a-0791d4415b87
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: faq
+summary: "<p>The following are some frequently asked questions (FAQ) for all things related to self-service password reset.</p>\n<p>If you have a general question about Microsoft Entra ID and self-service password reset (SSPR) that's not answered here, you can ask the community for assistance. You can do this on the <a href=\"/answers/topics/azure-active-directory.html\">Microsoft Q&amp;A question page for Microsoft Entra ID</a>. Members of the community include engineers, product managers, MVPs, and fellow IT professionals.</p>\n<p>This FAQ is split into the following sections:</p>\n<ul>\n<li>Questions about password reset registration</li>\n<li>Questions about password reset</li>\n<li>Questions about password change</li>\n<li>Questions about password management reports</li>\n<li>Questions about password writeback</li>\n</ul>"
+schema: FAQ
+author: tilarso
+ms.author: tilarso
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: Justinha
-ms.author: justinha
 ms.service: entra-id
 ms.subservice: authentication
-manager: dougeby
-description: Frequently asked questions about Microsoft Entra self-service password reset
+manager: tilarso
 ms.topic: faq
-ms.date: 2025-01-16T00:00:00.0000000Z
+ms.date: 2025-01-16T00:00:00Z
 ms.reviewer: tilarso
-locale: en-us
 document_id: acfb7596-8b4d-2ba5-fe14-c0300a794543
 document_version_independent_id: f4883883-68ab-4fbb-c3f0-8e77e37ff15f
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/authentication/passwords-faq.yml
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: faq
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/authentication/passwords-faq
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/authentication/passwords-faq.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: deab834b-636d-1120-a54a-0791d4415b87
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/authentication/passwords-faq.yml
 ---
 
-# Self-service password reset FAQ - Microsoft Entra ID | Microsoft Learn
+# Self-service password reset FAQ - Microsoft Entra ID
 
 The following are some frequently asked questions (FAQ) for all things related to self-service password reset.
 

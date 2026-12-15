@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Create a Sign-up and Sign-in User Flow - Microsoft Entra External ID | Microsoft Learn
+description: Create a Microsoft Entra External ID user flow to configure sign-up and sign-in methods and collect customer attributes for apps in your external tenant.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/external-id/customers/how-to-user-flow-sign-up-sign-in-customers
+platformId: 28a36c1a-9663-b792-83ad-fd1d151af74a
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://aka.ms/microsoftentraexternalid
-author: csmulligan
-ms.author: cmulligan
 ms.service: entra-external-id
 ms.subservice: external
-manager: dougeby
-description: Create a Microsoft Entra External ID user flow to configure sign-up and sign-in methods and collect customer attributes for apps in your external tenant.
+manager: adamstoffel
 ms.topic: how-to
-ms.date: 2026-11-11T00:00:00.0000000Z
+ms.date: 2026-11-11T00:00:00Z
 ms.reviewer: kengaderdus
 ms.custom: it-pro, seo-july-2024, sfi-image-nochange, msecd-doc-authoring-1030
 ai-usage: ai-assisted
-locale: en-us
 document_id: 1a5b75b2-1997-a166-40b6-243d0b1d8e66
 document_version_independent_id: 53180cc2-558c-8861-6967-66de977ff8c4
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/external-id/customers/how-to-user-flow-sign-up-sign-in-customers.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: external-id/customers/how-to-user-flow-sign-up-sign-in-customers
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/external-id/customers/how-to-user-flow-sign-up-sign-in-customers.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c77bc83e-f0b0-4b63-836e-6630e606bf7c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b98eda1f-6af8-444f-bbfb-7f2366948cbc
-platformId: 28a36c1a-9663-b792-83ad-fd1d151af74a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/external-id/customers/how-to-user-flow-sign-up-sign-in-customers.md
 ---
 
-# Create a Sign-up and Sign-in User Flow - Microsoft Entra External ID | Microsoft Learn
+# Create a Sign-up and Sign-in User Flow - Microsoft Entra External ID
 
 A user flow defines how customers sign up and sign in to your application and which attributes you collect.
 

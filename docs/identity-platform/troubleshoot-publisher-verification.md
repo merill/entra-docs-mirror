@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Troubleshoot publisher verification - Microsoft identity platform | Microsoft Learn
+description: Describes how to troubleshoot publisher verification for the Microsoft identity platform by calling Microsoft Graph APIs.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/troubleshoot-publisher-verification
+platformId: 3824e199-feff-edd7-ae5f-418081ac07ea
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Describes how to troubleshoot publisher verification for the Microsoft identity platform by calling Microsoft Graph APIs.
-manager: dougeby
-ms.date: 2024-07-19T00:00:00.0000000Z
+manager: adamstoffel
+ms.date: 2024-07-19T00:00:00Z
 ms.topic: troubleshooting
 ms.custom: sfi-ga-nochange
-locale: en-us
 document_id: df11cb03-70da-7df3-4941-3c2f8ea022f8
 document_version_independent_id: 96cd8eec-ed94-05bf-1288-86b6ef3db105
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/troubleshoot-publisher-verification.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/troubleshoot-publisher-verification
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/troubleshoot-publisher-verification.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d56bfe0c-ecd5-4d90-854f-35482bbb1314
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/02e99b71-5808-477b-9387-4c6efa24e46b
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-platformId: 3824e199-feff-edd7-ae5f-418081ac07ea
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/troubleshoot-publisher-verification.md
 ---
 
-# Troubleshoot publisher verification - Microsoft identity platform | Microsoft Learn
+# Troubleshoot publisher verification - Microsoft identity platform
 
 If you're unable to complete the process, see error messages, or experience unexpected behavior with [publisher verification](publisher-verification-overview), follow these steps to troubleshoot the issue:
 

@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Customize the browser language - Microsoft Entra External ID | Microsoft Learn
+description: Learn about how to customize the browser language for your app's authentication experience to provide a personalized sign-in.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/external-id/customers/how-to-customize-languages-customers
+platformId: bae80f04-b3bb-cd17-1c70-6c68bb0e3de1
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://aka.ms/microsoftentraexternalid
-author: csmulligan
-ms.author: cmulligan
 ms.service: entra-external-id
 ms.subservice: external
-manager: dougeby
-description: Learn about how to customize the browser language for your app's authentication experience to provide a personalized sign-in.
+manager: adamstoffel
 ms.topic: how-to
-ms.date: 2026-11-11T00:00:00.0000000Z
+ms.date: 2026-11-11T00:00:00Z
 ms.custom: it-pro, msecd-doc-authoring-1030
 ai-usage: ai-assisted
-locale: en-us
 document_id: 2bacf417-cb67-bbae-8bb3-18b229b11f25
 document_version_independent_id: c41c44b8-795d-2332-43f3-32f8d49246df
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/external-id/customers/how-to-customize-languages-customers.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: external-id/customers/how-to-customize-languages-customers
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/external-id/customers/how-to-customize-languages-customers.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c6f99e62-1cf6-4b71-af9b-649b05f80cce
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3f56b378-07a9-4fa1-afe8-9889fdc77628
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: bae80f04-b3bb-cd17-1c70-6c68bb0e3de1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/external-id/customers/how-to-customize-languages-customers.md
 ---
 
-# Customize the browser language - Microsoft Entra External ID | Microsoft Learn
+# Customize the browser language - Microsoft Entra External ID
 
 Tip
 
@@ -131,14 +124,56 @@ Language customization in the external tenant lets your user flow accommodate di
 The downloaded file is in JSON format and includes both built-in and custom attributes, as well as other page-level and error strings:
 
 ```http
-{"AttributeCollection_Description": "Wir benötigen nur ein paar weitere Informationen, um Ihr Konto einzurichten.","AttributeCollection_Title": "Details hinzufügen","Attribute_City": "Ort","Attribute_Country": "Land/Region","Attribute_DisplayName": "Anzeigename","Attribute_Email": "E-Mail-Adresse","Attribute_Generic_ConfirmationLabel": "{0} erneut eingeben","Attribute_GivenName": "Vorname","Attribute_JobTitle": "Position","Attribute_Password": "Kennwort","Attribute_Password_MismatchErrorString": "Kennwörter stimmen nicht überein.","Attribute_PostalCode": "Postleitzahl","Attribute_State": "Bundesland/Kanton","Attribute_StreetAddress": "Straße","Attribute_Surname": "Nachname","SignIn_Description": "Melden Sie sich an, um auf {0} zuzugreifen.","SignIn_Title": "Anmelden","SignUp_Description": "Registrieren Sie sich, um auf {0} zuzugreifen.","SignUp_Title": "Konto erstellen","SisuOtc_Title": "Code eingeben","Attribute_extension_a235ca9a0a7c4d33bd69e07bed81c8b1_Shoesize": "Shoe size"
+{
+	"AttributeCollection_Description": "Wir benötigen nur ein paar weitere Informationen, um Ihr Konto einzurichten.",
+	"AttributeCollection_Title": "Details hinzufügen",
+	"Attribute_City": "Ort",
+	"Attribute_Country": "Land/Region",
+	"Attribute_DisplayName": "Anzeigename",
+	"Attribute_Email": "E-Mail-Adresse",
+	"Attribute_Generic_ConfirmationLabel": "{0} erneut eingeben",
+	"Attribute_GivenName": "Vorname",
+	"Attribute_JobTitle": "Position",
+	"Attribute_Password": "Kennwort",
+	"Attribute_Password_MismatchErrorString": "Kennwörter stimmen nicht überein.",
+	"Attribute_PostalCode": "Postleitzahl",
+	"Attribute_State": "Bundesland/Kanton",
+	"Attribute_StreetAddress": "Straße",
+	"Attribute_Surname": "Nachname",
+	"SignIn_Description": "Melden Sie sich an, um auf {0} zuzugreifen.",
+	"SignIn_Title": "Anmelden",
+	"SignUp_Description": "Registrieren Sie sich, um auf {0} zuzugreifen.",
+	"SignUp_Title": "Konto erstellen",
+	"SisuOtc_Title": "Code eingeben",
+	"Attribute_extension_a235ca9a0a7c4d33bd69e07bed81c8b1_Shoesize": "Shoe size"
 }  
 ```
 
 You can modify any or all of these attributes in the downloaded file. For example, you can modify the built-in attribute, **City** and the custom attribute, **Shoesize**:
 
 ```http
-{"AttributeCollection_Description": "Wir benötigen nur ein paar weitere Informationen, um Ihr Konto einzurichten.","AttributeCollection_Title": "Details hinzufügen","Attribute_City": "Ort2","Attribute_Country": "Land/Region","Attribute_DisplayName": "Anzeigename","Attribute_Email": "E-Mail-Adresse","Attribute_Generic_ConfirmationLabel": "{0} erneut eingeben","Attribute_GivenName": "Vorname","Attribute_JobTitle": "Position","Attribute_Password": "Kennwort","Attribute_Password_MismatchErrorString": "Kennwörter stimmen nicht überein.","Attribute_PostalCode": "Postleitzahl","Attribute_State": "Bundesland/Kanton","Attribute_StreetAddress": "Straße","Attribute_Surname": "Nachname","SignIn_Description": "Melden Sie sich an, um auf {0} zuzugreifen.","SignIn_Title": "Anmelden","SignUp_Description": "Registrieren Sie sich, um auf {0} zuzugreifen.","SignUp_Title": "Konto erstellen","SisuOtc_Title": "Code eingeben","Attribute_extension_a235ca9a0a7c4d33bd69e07bed81c8b1_Shoesize": "Schuhgröße"
+{
+	"AttributeCollection_Description": "Wir benötigen nur ein paar weitere Informationen, um Ihr Konto einzurichten.",
+	"AttributeCollection_Title": "Details hinzufügen",
+	"Attribute_City": "Ort2",
+	"Attribute_Country": "Land/Region",
+	"Attribute_DisplayName": "Anzeigename",
+	"Attribute_Email": "E-Mail-Adresse",
+	"Attribute_Generic_ConfirmationLabel": "{0} erneut eingeben",
+	"Attribute_GivenName": "Vorname",
+	"Attribute_JobTitle": "Position",
+	"Attribute_Password": "Kennwort",
+	"Attribute_Password_MismatchErrorString": "Kennwörter stimmen nicht überein.",
+	"Attribute_PostalCode": "Postleitzahl",
+	"Attribute_State": "Bundesland/Kanton",
+	"Attribute_StreetAddress": "Straße",
+	"Attribute_Surname": "Nachname",
+	"SignIn_Description": "Melden Sie sich an, um auf {0} zuzugreifen.",
+	"SignIn_Title": "Anmelden",
+	"SignUp_Description": "Registrieren Sie sich, um auf {0} zuzugreifen.",
+	"SignUp_Title": "Konto erstellen",
+	"SisuOtc_Title": "Code eingeben",
+	"Attribute_extension_a235ca9a0a7c4d33bd69e07bed81c8b1_Shoesize": "Schuhgröße"
 }  
 ```
 

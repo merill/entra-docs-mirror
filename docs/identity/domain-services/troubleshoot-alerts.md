@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Common alerts and resolutions in Microsoft Entra Domain Services - Microsoft Entra ID | Microsoft Learn
+description: Learn how to resolve common alerts generated as part of the health status for Microsoft Entra Domain Services
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/domain-services/troubleshoot-alerts
+platformId: 207b0358-0f1f-5b6f-d998-1961f262c65d
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: BenMannMicrosoft2
+ms.author: benmann
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: Justinha
-ms.author: justinha
 ms.service: entra-id
 ms.subservice: domain-services
-manager: dougeby
-description: Learn how to resolve common alerts generated as part of the health status for Microsoft Entra Domain Services
+manager: benmann
 ms.assetid: 54319292-6aa0-4a08-846b-e3c53ecca483
 ms.topic: troubleshooting
-ms.date: 2025-02-19T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-02-19T00:00:00Z
 document_id: 94938549-12ce-d9b3-fa2b-22d2fe1b8466
 document_version_independent_id: 9bbdfcb1-e9a4-243c-490e-352219758346
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/domain-services/troubleshoot-alerts.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/domain-services/troubleshoot-alerts
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/domain-services/troubleshoot-alerts.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/20ed8455-bc18-4537-87a4-83784e7b2a39
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9a7f703b-30bb-4d62-9eb4-97213f571849
-platformId: 207b0358-0f1f-5b6f-d998-1961f262c65d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/domain-services/troubleshoot-alerts.md
 ---
 
-# Common alerts and resolutions in Microsoft Entra Domain Services - Microsoft Entra ID | Microsoft Learn
+# Common alerts and resolutions in Microsoft Entra Domain Services - Microsoft Entra ID
 
 As a central part of identity and authentication for applications, Microsoft Entra Domain Services sometimes has problems. If you run into issues, there are some common alerts and associated troubleshooting steps to help you get things running again. At any time, you can also [open an Azure support request](/en-us/azure/active-directory/fundamentals/how-to-get-support) for more troubleshooting help.
 

@@ -1,47 +1,36 @@
 ---
-layout: Conceptual
 title: Configurable Token Lifetimes - Microsoft identity platform | Microsoft Learn
+description: Learn how to configure token lifetimes for access, SAML, and ID tokens in Microsoft Identity Platform to enhance security.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/configurable-token-lifetimes
+platformId: 49745efe-f207-05af-9c21-078d5d9923b2
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Learn how to configure token lifetimes for access, SAML, and ID tokens in Microsoft Identity Platform to enhance security.
-manager: pmwongera
-ms.custom: 
-ms.date: 2026-04-08T00:00:00.0000000Z
-ms.reviewer: sreyanthmora
+manager: adamstoffel
+ms.date: 2026-04-08T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: 91a7cf26-4ebf-b9b5-099d-c43bfa33beb4
 document_version_independent_id: 8566e04b-ee06-cc27-ab07-3e9fef576d6c
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/configurable-token-lifetimes.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/configurable-token-lifetimes
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/configurable-token-lifetimes.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-platformId: 49745efe-f207-05af-9c21-078d5d9923b2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/configurable-token-lifetimes.md
 ---
 
-# Configurable Token Lifetimes - Microsoft identity platform | Microsoft Learn
+# Configurable Token Lifetimes - Microsoft identity platform
 
 You can configure the lifetime of access, ID, or Security Assertion Markup Language (SAML) tokens issued by the Microsoft identity platform. Token lifetimes can be set for all apps in your organization, multitenant applications, or specific service principals. Configuring token lifetimes for [managed identity service principals](../identity/managed-identities-azure-resources/overview) isn't supported.
 

@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Control external access to resources in Microsoft Entra ID with sensitivity labels - Microsoft Entra | Microsoft Learn
+description: Use sensitivity labels as a part of your overall security plan for external access
 canonicalUrl: https://learn.microsoft.com/en-us/entra/architecture/8-secure-access-sensitivity-labels
+platformId: 73fb873b-f8ee-aab0-d54f-60e7daf67062
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: janicericketts
-ms.author: jricketts
 ms.service: entra
-manager: martinco
-description: Use sensitivity labels as a part of your overall security plan for external access
+manager: adamstoffel
 ms.topic: how-to
-ms.date: 2023-02-23T00:00:00.0000000Z
+ms.date: 2023-02-23T00:00:00Z
 ms.custom: sfi-ga-nochange
 ms.subservice: architecture
-locale: en-us
 document_id: f01f7cda-1178-f395-87f2-58ad17c02e6e
 document_version_independent_id: 4ac926e1-e6da-91ec-ee57-fe99e18927ce
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/architecture/8-secure-access-sensitivity-labels.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: architecture/8-secure-access-sensitivity-labels
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/architecture/8-secure-access-sensitivity-labels.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: 73fb873b-f8ee-aab0-d54f-60e7daf67062
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/architecture/8-secure-access-sensitivity-labels.md
 ---
 
-# Control external access to resources in Microsoft Entra ID with sensitivity labels - Microsoft Entra | Microsoft Learn
+# Control external access to resources in Microsoft Entra ID with sensitivity labels - Microsoft Entra
 
 Use sensitivity labels to help control access to your content in Office 365 applications, and in containers like Microsoft Teams, Microsoft 365 Groups, and SharePoint sites. They protect content without hindering user collaboration. Use sensitivity labels to send organization-wide content across devices, apps, and services, while protecting data. Sensitivity labels help organizations meet compliance and security policies.
 

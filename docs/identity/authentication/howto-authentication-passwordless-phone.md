@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Passwordless sign-in with Authenticator - Microsoft Entra ID | Microsoft Learn
+description: Learn how to enable passwordless sign-in to Microsoft Entra ID by using Microsoft Authenticator.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/authentication/howto-authentication-passwordless-phone
+platformId: b0daa060-91f5-b64e-30d2-19886a0d440a
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tilarso
+ms.author: tilarso
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: Justinha
-ms.author: justinha
 ms.service: entra-id
 ms.subservice: authentication
-manager: dougeby
-description: Learn how to enable passwordless sign-in to Microsoft Entra ID by using Microsoft Authenticator.
+manager: tilarso
 ms.custom: has-azure-ad-ps-ref, sfi-image-nochange
 ms.topic: how-to
-ms.date: 2025-03-04T00:00:00.0000000Z
+ms.date: 2025-03-04T00:00:00Z
 ms.reviewer: jogro
-locale: en-us
 document_id: ee6ac70d-5853-6a3a-0964-23b46910b4c4
 document_version_independent_id: a5beda87-9845-8807-6221-7fdc64079587
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/authentication/howto-authentication-passwordless-phone.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/authentication/howto-authentication-passwordless-phone
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/authentication/howto-authentication-passwordless-phone.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5686b492-7c45-4088-8291-ecc0458747d3
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/838f4f15-80c1-4d49-b873-501fe4ed2d28
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: b0daa060-91f5-b64e-30d2-19886a0d440a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/authentication/howto-authentication-passwordless-phone.md
 ---
 
-# Passwordless sign-in with Authenticator - Microsoft Entra ID | Microsoft Learn
+# Passwordless sign-in with Authenticator - Microsoft Entra ID
 
 Authenticator is used to sign in to any Microsoft Entra account without using a password. Authenticator uses key-based authentication to enable a user credential that's tied to a device, where the device uses a PIN or biometric. [Windows Hello for Business](/en-us/windows/security/identity-protection/hello-for-business/hello-identity-verification) uses a similar technology.
 

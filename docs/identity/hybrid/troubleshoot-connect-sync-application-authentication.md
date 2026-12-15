@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: Troubleshoot Microsoft Entra Connect Sync application-based authentication - Microsoft Entra ID | Microsoft Learn
+description: Learn how to troubleshoot known issues with application-based authentication (ABA) in Microsoft Entra Connect Sync, including missing connectivity parameters and multiple servers using the same connector account.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/hybrid/troubleshoot-connect-sync-application-authentication
+platformId: e587a1b2-060e-5472-b2cd-ed5a29926951
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: darshanmaiya
+ms.author: damaiya
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: omondiatieno
-ms.author: jomondi
 ms.service: entra-id
-manager: pmwongera
-description: Learn how to troubleshoot known issues with application-based authentication (ABA) in Microsoft Entra Connect Sync, including missing connectivity parameters and multiple servers using the same connector account.
-ms.subservice: hybrid
+manager: damaiya
+ms.subservice: hybrid-connect
 ms.topic: troubleshooting
-ms.date: 2025-01-15T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-01-15T00:00:00Z
 document_id: a8958a05-68c0-7795-22cc-b79fdd19e202
 document_version_independent_id: a8958a05-68c0-7795-22cc-b79fdd19e202
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/hybrid/troubleshoot-connect-sync-application-authentication.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/hybrid/troubleshoot-connect-sync-application-authentication
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/hybrid/troubleshoot-connect-sync-application-authentication.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: e587a1b2-060e-5472-b2cd-ed5a29926951
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/hybrid/troubleshoot-connect-sync-application-authentication.md
 ---
 
-# Troubleshoot Microsoft Entra Connect Sync application-based authentication - Microsoft Entra ID | Microsoft Learn
+# Troubleshoot Microsoft Entra Connect Sync application-based authentication - Microsoft Entra ID
 
 Application-based authentication (ABA) for Microsoft Entra Connect Sync uses an application identity (a service principal with a certificate) instead of a username and password to authenticate to Microsoft Entra ID. This method improves security by eliminating the need for storing admin credentials on the sync server. This article helps you troubleshoot known issues with ABA in Microsoft Entra Connect Sync and provides steps to resolve them.
 

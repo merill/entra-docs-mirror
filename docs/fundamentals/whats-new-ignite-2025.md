@@ -1,42 +1,37 @@
 ---
-layout: Conceptual
 title: 'Microsoft Entra Ignite 2025: Key Announcements and Updates - Microsoft Entra | Microsoft Learn'
+description: Get the latest Microsoft Entra release notes, including updates on authentication, governance, and AI-powered identity protection for modern enterprises.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/fundamentals/whats-new-ignite-2025
+platformId: 6d3aa8eb-af8d-8d00-449a-e81a74c1d895
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: Priyankatyagi1705
+ms.author: ptyagi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: kenwith
 ms.service: entra
 ms.subservice: fundamentals
-manager: dougeby
-description: Get the latest Microsoft Entra release notes, including updates on authentication, governance, and AI-powered identity protection for modern enterprises.
+manager: ptyagi
 ms.topic: reference
-ms.date: 2025-11-10T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-11-10T00:00:00Z
 document_id: 324bd6e0-da5e-61f6-3e95-7e047511de64
 document_version_independent_id: 324bd6e0-da5e-61f6-3e95-7e047511de64
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/fundamentals/whats-new-ignite-2025.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: fundamentals/whats-new-ignite-2025
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/fundamentals/whats-new-ignite-2025.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 6d3aa8eb-af8d-8d00-449a-e81a74c1d895
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/fundamentals/whats-new-ignite-2025.md
 ---
 
-# Microsoft Entra Ignite 2025: Key Announcements and Updates - Microsoft Entra | Microsoft Learn
+# Microsoft Entra Ignite 2025: Key Announcements and Updates - Microsoft Entra
 
 Microsoft Ignite 2025 delivers groundbreaking innovations across the Microsoft Entra portfolio, with the flagship introduction of Microsoft Entra Agent ID bringing first-class identity and access management to AI agents. This release represents the largest expansion of Microsoft Entra capabilities to date, extending Zero Trust principles to AI workloads while delivering major enhancements across authentication, governance, security, and access management.
 

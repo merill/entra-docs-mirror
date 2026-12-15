@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Protecting Tokens in Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+description: To protect against token theft and replay attacks, explore the types of tokens used in Microsoft Entra and their role in authentication.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/devices/protecting-tokens-microsoft-entra-id
+platformId: f886dbd7-2b7c-c726-0aaa-ad21f8b3ed44
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: mipetriu
+ms.author: mipetriu
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id
 ms.subservice: devices
-manager: dougeby
-description: To protect against token theft and replay attacks, explore the types of tokens used in Microsoft Entra and their role in authentication.
+manager: mipetriu
 ms.topic: concept-article
-ms.date: 2025-04-24T00:00:00.0000000Z
+ms.date: 2025-04-24T00:00:00Z
 ms.reviewer: jbley
-locale: en-us
 document_id: 43d313ce-b5d7-99e3-838a-b6972a4afec2
 document_version_independent_id: 43d313ce-b5d7-99e3-838a-b6972a4afec2
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/devices/protecting-tokens-microsoft-entra-id.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/devices/protecting-tokens-microsoft-entra-id
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/devices/protecting-tokens-microsoft-entra-id.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: f886dbd7-2b7c-c726-0aaa-ad21f8b3ed44
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/devices/protecting-tokens-microsoft-entra-id.md
 ---
 
-# Protecting Tokens in Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+# Protecting Tokens in Microsoft Entra ID - Microsoft Entra ID
 
 This article is a continuation to [Understanding tokens in Microsoft Entra ID](concept-tokens-microsoft-entra-id). This article assumes you've read Understanding tokens in Microsoft Entra ID and provides concrete steps you can take to mitigate the risk of successful token theft/replay attacks in your environment.
 

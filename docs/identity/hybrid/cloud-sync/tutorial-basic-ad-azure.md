@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Tutorial - Basic Active Directory on-premises and Microsoft Entra environment. - Microsoft Entra ID | Microsoft Learn
+description: Learn how to create a basic AD and Microsoft Entra environment.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/tutorial-basic-ad-azure
+platformId: d8bc0446-3249-062f-df90-f39e4b99fb1a
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: darshanmaiya
+ms.author: damaiya
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: omondiatieno
-ms.author: jomondi
 ms.service: entra-id
-manager: pmwongera
-description: Learn how to create a basic AD and Microsoft Entra environment.
+manager: damaiya
 ms.topic: tutorial
-ms.date: 2025-04-09T00:00:00.0000000Z
+ms.date: 2025-04-09T00:00:00Z
 ms.subservice: hybrid-cloud-sync
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 64be58a8-d24e-1475-e422-5334c747309b
 document_version_independent_id: 7ee4fd16-e51f-e6c4-4367-414a514db062
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/hybrid/cloud-sync/tutorial-basic-ad-azure.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/hybrid/cloud-sync/tutorial-basic-ad-azure
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/hybrid/cloud-sync/tutorial-basic-ad-azure.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-platformId: d8bc0446-3249-062f-df90-f39e4b99fb1a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/hybrid/cloud-sync/tutorial-basic-ad-azure.md
 ---
 
-# Tutorial - Basic Active Directory on-premises and Microsoft Entra environment. - Microsoft Entra ID | Microsoft Learn
+# Tutorial - Basic Active Directory on-premises and Microsoft Entra environment. - Microsoft Entra ID
 
 This tutorial walks you through creating a basic Active Directory environment.
 

@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Agent OAuth flows - On-behalf-of flow - Microsoft Entra Agent ID | Microsoft Learn
+description: Learn how agent applications operate on behalf of signed-in users using OAuth 2.0 On-Behalf-Of flows with agent identity blueprints and agent identities.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/agent-id/agent-on-behalf-of-oauth-flow
+platformId: b0496786-2082-d728-532d-c2c882d80440
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: Dickson-Mwendia
-ms.author: dmwendia
 ms.service: entra-id
 ms.subservice: agent-id
-manager: pmwongera
-description: Learn how agent applications operate on behalf of signed-in users using OAuth 2.0 On-Behalf-Of flows with agent identity blueprints and agent identities.
+manager: rogulati
 ms.topic: concept-article
-ms.date: 2026-11-03T00:00:00.0000000Z
+ms.date: 2026-11-03T00:00:00Z
 ms.reviewer: jmprieur
 ai-usage: ai-assisted
-locale: en-us
 document_id: 2ce787b9-ee65-aeb6-5e31-c3db2b5b7852
 document_version_independent_id: 2ce787b9-ee65-aeb6-5e31-c3db2b5b7852
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/agent-id/agent-on-behalf-of-oauth-flow.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: agent-id/agent-on-behalf-of-oauth-flow
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/agent-id/agent-on-behalf-of-oauth-flow.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: b0496786-2082-d728-532d-c2c882d80440
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/agent-id/agent-on-behalf-of-oauth-flow.md
 ---
 
-# Agent OAuth flows - On-behalf-of flow - Microsoft Entra Agent ID | Microsoft Learn
+# Agent OAuth flows - On-behalf-of flow - Microsoft Entra Agent ID
 
 This article describes hosted, confidential-client agents operating on behalf of regular, signed-in users. The protocol below applies to **multi-instance** Agent IDs and uses blueprint impersonation. The agent identity needs delegated permissions and user or administrator consent to access the downstream API.
 

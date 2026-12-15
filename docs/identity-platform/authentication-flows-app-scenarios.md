@@ -1,47 +1,37 @@
 ---
-layout: Conceptual
 title: Microsoft identity platform app types and authentication flows - Microsoft identity platform | Microsoft Learn
+description: Learn about application scenarios for the Microsoft identity platform, including authenticating identities, acquiring tokens, and calling protected APIs.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/authentication-flows-app-scenarios
+platformId: 3b7c7f9a-e272-ac6a-6605-1bf0a8114653
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Learn about application scenarios for the Microsoft identity platform, including authenticating identities, acquiring tokens, and calling protected APIs.
-manager: pmwongera
-ms.date: 2025-04-14T00:00:00.0000000Z
-ms.reviewer: jmprieur
+manager: adamstoffel
+ms.date: 2025-04-14T00:00:00Z
 ms.topic: concept-article
 ms.custom: sfi-ropc-nochange
-locale: en-us
 document_id: f7f1af72-01ef-2a13-8498-e2c21261c1e0
 document_version_independent_id: 33f65db3-8bd6-33ad-675e-b0337c56596f
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/authentication-flows-app-scenarios.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/authentication-flows-app-scenarios
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/authentication-flows-app-scenarios.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7ebba99b-05c3-4387-8883-f7bbf6632cb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5f286262-a4cb-47f4-92d3-dc24f172492b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1e31b9be-b6e9-4221-a20b-d1460dbd5dfa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/006ab567-b18c-4cf1-9a25-c24daa46ede1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90571f66-8410-4272-8117-79ce87fc2dcc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8d63a4c4-4889-43b4-a98e-8e50dbfdb083
-platformId: 3b7c7f9a-e272-ac6a-6605-1bf0a8114653
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/authentication-flows-app-scenarios.md
 ---
 
-# Microsoft identity platform app types and authentication flows - Microsoft identity platform | Microsoft Learn
+# Microsoft identity platform app types and authentication flows - Microsoft identity platform
 
 The Microsoft identity platform supports authentication for different kinds of modern application architectures. All of the architectures are based on the industry-standard protocols [OAuth 2.0 and OpenID Connect](v2-protocols). By using the [authentication libraries for the Microsoft identity platform](reference-v2-libraries), applications authenticate identities and acquire tokens to access protected APIs.
 

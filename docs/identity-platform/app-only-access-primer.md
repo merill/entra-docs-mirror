@@ -1,45 +1,37 @@
 ---
-layout: Conceptual
 title: Microsoft identity platform app-only access scenario - Microsoft identity platform | Microsoft Learn
+description: Learn about when and how to use app-only access in the Microsoft identity platform endpoint.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/app-only-access-primer
+platformId: 0bb5260b-9a98-8861-c12e-ac94291b9d98
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Learn about when and how to use app-only access in the Microsoft identity platform endpoint.
-manager: pmwongera
-ms.date: 2025-05-21T00:00:00.0000000Z
-ms.reviewer: jawoods, ludwignick, phsignor
+manager: adamstoffel
+ms.date: 2025-05-21T00:00:00Z
 ms.subservice: workforce
 ms.topic: concept-article
-locale: en-us
 document_id: 73596bc3-21bd-8511-2710-be93358b729a
 document_version_independent_id: 6d7e9716-265a-fdbd-163f-807cdcdcd4f2
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/app-only-access-primer.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/app-only-access-primer
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/app-only-access-primer.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 0bb5260b-9a98-8861-c12e-ac94291b9d98
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/app-only-access-primer.md
 ---
 
-# Microsoft identity platform app-only access scenario - Microsoft identity platform | Microsoft Learn
+# Microsoft identity platform app-only access scenario - Microsoft identity platform
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to workforce tenants.](../external-id/media/common/applies-to-yes.png) Workforce tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

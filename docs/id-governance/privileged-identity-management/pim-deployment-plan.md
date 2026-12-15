@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Plan a Privileged Identity Management deployment - Microsoft Entra ID Governance | Microsoft Learn
+description: Learn how to deploy Privileged Identity Management (PIM) in your Microsoft Entra organization.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/pim-deployment-plan
+platformId: d8b56b22-6206-baa7-29fe-70bcbaefe5f3
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tamimsangrar
+ms.author: tamimsangrar
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: kenwith
 ms.service: entra-id-governance
 ms.subservice: privileged-identity-management
-manager: dougeby
-description: Learn how to deploy Privileged Identity Management (PIM) in your Microsoft Entra organization.
+manager: tamimsangrar
 ms.topic: how-to
-ms.date: 2026-04-23T00:00:00.0000000Z
+ms.date: 2026-04-23T00:00:00Z
 ms.reviewer: shaunliu
 ms.custom: pim, sfi-ga-nochange
-locale: en-us
 document_id: 66c20f5e-ca50-337e-8fc1-1d3d434178a7
 document_version_independent_id: 4f7c30ee-a49c-a79e-e06d-2c788ae91e39
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/privileged-identity-management/pim-deployment-plan.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/privileged-identity-management/pim-deployment-plan
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/privileged-identity-management/pim-deployment-plan.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: d8b56b22-6206-baa7-29fe-70bcbaefe5f3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/privileged-identity-management/pim-deployment-plan.md
 ---
 
-# Plan a Privileged Identity Management deployment - Microsoft Entra ID Governance | Microsoft Learn
+# Plan a Privileged Identity Management deployment - Microsoft Entra ID Governance
 
 ## Overview
 

@@ -1,52 +1,43 @@
 ---
-layout: Conceptual
 title: Continuous access evaluation in Microsoft Entra - Microsoft Entra ID | Microsoft Learn
+description: Learn how continuous access evaluation in Microsoft Entra enhances security by responding to user state changes in near real time.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/conditional-access/concept-continuous-access-evaluation
+platformId: 84ac38fa-a871-d15d-3fa1-eeb126918316
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: kenwith
-ms.author: kenwith
 ms.service: entra-id
 ms.subservice: conditional-access
-manager: dougeby
-description: Learn how continuous access evaluation in Microsoft Entra enhances security by responding to user state changes in near real time.
+manager: adamstoffel
 ms.topic: concept-article
-ms.date: 2026-04-08T00:00:00.0000000Z
+ms.date: 2026-04-08T00:00:00Z
 ms.reviewer: sreyanthmora
 ms.custom:
 - has-adal-ref
 - ai-gen-docs-bap
 - ai-gen-description
 - ai-seo-date:07/22/2025
-locale: en-us
 document_id: b5cf71de-20a1-6056-01cf-f44d9ef60ed3
 document_version_independent_id: 67cb36dd-918d-e41d-7890-53750957d2d6
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/conditional-access/concept-continuous-access-evaluation.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/conditional-access/concept-continuous-access-evaluation
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/conditional-access/concept-continuous-access-evaluation.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: 84ac38fa-a871-d15d-3fa1-eeb126918316
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/conditional-access/concept-continuous-access-evaluation.md
 ---
 
-# Continuous access evaluation in Microsoft Entra - Microsoft Entra ID | Microsoft Learn
+# Continuous access evaluation in Microsoft Entra - Microsoft Entra ID
 
 ## Overview
 

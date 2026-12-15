@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Partner Ecosystem Overview - Global Secure Access | Microsoft Learn
+description: Learn about the Microsoft Secure Access Service Edge (SASE) partner ecosystem. Learn about partner integrations and partner coexistence.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/partner-ecosystems-overview
+platformId: 1eaf4427-0d18-9f74-0a39-43407805ab83
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: jayrusso
 ms.service: global-secure-access
-manager: dougeby
-description: Learn about the Microsoft Secure Access Service Edge (SASE) partner ecosystem. Learn about partner integrations and partner coexistence.
+manager: alexpav
 ms.topic: overview
-ms.date: 2026-03-13T00:00:00.0000000Z
+ms.date: 2026-03-13T00:00:00Z
 ms.reviewer: abhijeetsinha
 ai-usage: ai-assisted
-locale: en-us
 document_id: 002ca21e-bb16-f8c3-7551-5a5d9c01ccea
 document_version_independent_id: 002ca21e-bb16-f8c3-7551-5a5d9c01ccea
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/partner-ecosystems-overview.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/partner-ecosystems-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/partner-ecosystems-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5287f575-02f0-405f-92b7-800456526b0c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-- https://authoring-docs-microsoft.poolparty.biz/devrel/06e86142-34c2-4b94-ab9c-9477c21f7152
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: 1eaf4427-0d18-9f74-0a39-43407805ab83
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/partner-ecosystems-overview.md
 ---
 
-# Partner Ecosystem Overview - Global Secure Access | Microsoft Learn
+# Partner Ecosystem Overview - Global Secure Access
 
 ## Overview
 

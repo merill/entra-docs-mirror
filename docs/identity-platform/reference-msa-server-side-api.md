@@ -1,45 +1,36 @@
 ---
-layout: Conceptual
 title: Microsoft account (MSA) Server Side API Reference - Microsoft identity platform | Microsoft Learn
+description: Comprehensive guide for understanding and using the Microsoft Authentication Library (MSAL) and Microsoft Account (MSA) Server Side APIs.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/reference-msa-server-side-api
+platformId: 263b180c-1225-32bd-a2c8-0b8eb9278fd0
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Comprehensive guide for understanding and using the Microsoft Authentication Library (MSAL) and Microsoft Account (MSA) Server Side APIs.
-manager: pmwongera
+manager: adamstoffel
 ms.topic: reference
-ms.date: 2024-03-19T00:00:00.0000000Z
-ms.reviewer: asteen
-ms.custom: 
-locale: en-us
+ms.date: 2024-03-19T00:00:00Z
 document_id: 8a2bc3a6-5894-25aa-1d72-a1230ec3f31a
 document_version_independent_id: 8a2bc3a6-5894-25aa-1d72-a1230ec3f31a
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/reference-msa-server-side-api.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/reference-msa-server-side-api
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/reference-msa-server-side-api.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5f286262-a4cb-47f4-92d3-dc24f172492b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90571f66-8410-4272-8117-79ce87fc2dcc
-platformId: 263b180c-1225-32bd-a2c8-0b8eb9278fd0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/reference-msa-server-side-api.md
 ---
 
-# Microsoft account (MSA) Server Side API Reference - Microsoft identity platform | Microsoft Learn
+# Microsoft account (MSA) Server Side API Reference - Microsoft identity platform
 
 Microsoft accounts (MSA) are a single sign-on web service that allows users to log in to websites, applications, and services using a single set of credentials. The Microsoft Account (MSA) Server Side API provides a range of parameters that can be used to customize the authentication process and enhance the user experience.
 

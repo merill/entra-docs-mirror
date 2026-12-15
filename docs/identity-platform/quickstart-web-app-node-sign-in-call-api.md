@@ -1,45 +1,37 @@
 ---
-layout: Conceptual
 title: Quickstart - Call a web API from a sample Nodejs web app - Microsoft identity platform | Microsoft Learn
+description: Learn how to configure a Node.js web app code sample to sign in users and call an API in an external tenant.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/quickstart-web-app-node-sign-in-call-api
+platformId: 30cbf0d7-9724-e0a3-12c9-af520a4e10a6
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Learn how to configure a Node.js web app code sample to sign in users and call an API in an external tenant.
-manager: dougeby
+manager: adamstoffel
 ms.subservice: external
 ms.topic: quickstart
-ms.date: 2025-03-10T00:00:00.0000000Z
-ms.custom: 
-locale: en-us
+ms.date: 2025-03-10T00:00:00Z
 document_id: e2dbbd2f-437a-2baa-0e00-3d2054d0c8d8
 document_version_independent_id: e2dbbd2f-437a-2baa-0e00-3d2054d0c8d8
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/quickstart-web-app-node-sign-in-call-api.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/quickstart-web-app-node-sign-in-call-api
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/quickstart-web-app-node-sign-in-call-api.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7ebba99b-05c3-4387-8883-f7bbf6632cb8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/006ab567-b18c-4cf1-9a25-c24daa46ede1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 30cbf0d7-9724-e0a3-12c9-af520a4e10a6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/quickstart-web-app-node-sign-in-call-api.md
 ---
 
-# Quickstart - Call a web API from a sample Nodejs web app - Microsoft identity platform | Microsoft Learn
+# Quickstart - Call a web API from a sample Nodejs web app - Microsoft identity platform
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to external tenants.](../external-id/media/common/applies-to-yes.png) External tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Microsoft Entra Connect Health operations - Microsoft Entra ID | Microsoft Learn
+description: This article describes additional operations that can be performed after you have deployed Microsoft Entra Connect Health.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-health-operations
+platformId: 78401489-f244-2bcc-50a5-610bb4e2843a
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: boscoMW
-ms.author: bmutunga
 ms.service: entra-id
-manager: pmwongera
-description: This article describes additional operations that can be performed after you have deployed Microsoft Entra Connect Health.
+manager: arvinh
 ms.assetid: 86cc3840-60fb-43f9-8b2a-8598a9df5c94
 ms.subservice: hybrid-connect
 ms.tgt_pltfrm: na
 ms.topic: how-to
-ms.date: 2026-09-10T00:00:00.0000000Z
+ms.date: 2026-09-10T00:00:00Z
 ms.custom: sfi-ga-nochange
-locale: en-us
 document_id: c0b95e24-8a5f-f136-5c14-fcc71c498c3b
 document_version_independent_id: 5b12f1c9-e63a-5e1a-0818-ff94ddb8a156
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/hybrid/connect/how-to-connect-health-operations.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/hybrid/connect/how-to-connect-health-operations
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/hybrid/connect/how-to-connect-health-operations.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: 78401489-f244-2bcc-50a5-610bb4e2843a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/hybrid/connect/how-to-connect-health-operations.md
 ---
 
-# Microsoft Entra Connect Health operations - Microsoft Entra ID | Microsoft Learn
+# Microsoft Entra Connect Health operations - Microsoft Entra ID
 
 This topic describes the various operations you can perform by using Microsoft Entra Connect Health.
 

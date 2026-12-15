@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: 'Entra Suite Scenario: Using Entra Private Access with Entitlement Management   | Microsoft Learn'
+description: Describes how to use Entitlement Management with Private Access
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/scenarios/entitlement-management-private-access
+platformId: 44653dfe-c239-28db-46b6-bab86c2e29ca
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: AlexFilipin
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: Describes how to use Entitlement Management with Private Access
+manager: alfilipi
 ms.subservice: entitlement-management
 ms.workload: identity
 ms.topic: overview
-ms.date: 2025-04-09T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-04-09T00:00:00Z
 document_id: 9bc4d8c5-a3f7-794c-b8b0-e120174f8cda
 document_version_independent_id: 9bc4d8c5-a3f7-794c-b8b0-e120174f8cda
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/scenarios/entitlement-management-private-access.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/scenarios/entitlement-management-private-access
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/scenarios/entitlement-management-private-access.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 44653dfe-c239-28db-46b6-bab86c2e29ca
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/scenarios/entitlement-management-private-access.md
 ---
 
-# Entra Suite Scenario: Using Entra Private Access with Entitlement Management   | Microsoft Learn
+# Entra Suite Scenario: Using Entra Private Access with Entitlement Management
 
 The Microsoft Entra Suite provides capabilities to deploy a robust solution to govern who can access on-premises and legacy applications in modern remote work scenarios. Microsoft Entra Private Access enables organizations to modernize how users securely connect to existing web apps, legacy apps and other resources on private networks whether the user is on-premises or accessing remotely. Entitlement management enables organizations to manage identity and access lifecycle at scale, by automating access request workflows, access assignments, reviews, and expiration.
 

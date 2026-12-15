@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Configure LinkedIn Sales Navigator for automatic user provisioning - Microsoft Entra ID | Microsoft Learn
+description: Learn how to configure Microsoft Entra ID to automatically provision and deprovision user accounts to LinkedIn Sales Navigator.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/saas-apps/linkedinsalesnavigator-provisioning-tutorial
+platformId: 5ef81bda-71d6-4820-e508-12489d2b78ac
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: jeevansd
-ms.author: jeedes
 ms.reviewer: jomondi
 ms.service: entra-id
 ms.subservice: saas-apps
-manager: pmwongera
-description: Learn how to configure Microsoft Entra ID to automatically provision and deprovision user accounts to LinkedIn Sales Navigator.
+manager: arvinh
 ms.topic: how-to
-ms.date: 2026-03-12T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-03-12T00:00:00Z
 document_id: 81b15ebd-eca1-f311-00fc-1a9abe364ab8
 document_version_independent_id: 25623b8b-214f-852a-ee78-7b6d7e182924
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/saas-apps/linkedinsalesnavigator-provisioning-tutorial.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/saas-apps/linkedinsalesnavigator-provisioning-tutorial
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/saas-apps/linkedinsalesnavigator-provisioning-tutorial.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/aec7dc3e-0dad-4b82-accf-63218d8767d5
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f260444a-7ec6-4768-8e41-ad2438092724
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 5ef81bda-71d6-4820-e508-12489d2b78ac
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/saas-apps/linkedinsalesnavigator-provisioning-tutorial.md
 ---
 
-# Configure LinkedIn Sales Navigator for automatic user provisioning - Microsoft Entra ID | Microsoft Learn
+# Configure LinkedIn Sales Navigator for automatic user provisioning - Microsoft Entra ID
 
 The objective of this article is to show you the steps you need to perform in LinkedIn Sales Navigator and Microsoft Entra ID to automatically provision and deprovision user accounts from Microsoft Entra ID to LinkedIn Sales Navigator.
 

@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Configure Microsoft Entra External ID with Azure Web Application Firewall - Microsoft Entra External ID | Microsoft Learn
+description: Learn how to configure Microsoft Entra External ID with Azure Web Application Firewall.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/external-id/customers/tutorial-configure-external-id-web-app-firewall
+platformId: b0508259-a1f3-2e3d-40d0-cfef3aaad48d
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://aka.ms/microsoftentraexternalid
-author: csmulligan
-ms.author: cmulligan
 ms.service: entra-external-id
 ms.subservice: external
-manager: dougeby
-description: Learn how to configure Microsoft Entra External ID with Azure Web Application Firewall.
+manager: adamstoffel
 ms.reviewer: kengaderdus
 ms.topic: how-to
 ms.custom: it-pro
-ms.date: 2025-01-09T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-01-09T00:00:00Z
 document_id: 95e8f95f-f650-17c5-021d-4dd2e03d8078
 document_version_independent_id: 95e8f95f-f650-17c5-021d-4dd2e03d8078
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/external-id/customers/tutorial-configure-external-id-web-app-firewall.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: external-id/customers/tutorial-configure-external-id-web-app-firewall
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/external-id/customers/tutorial-configure-external-id-web-app-firewall.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e8fdebed-2921-4997-a75a-fa863723a535
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c77bc83e-f0b0-4b63-836e-6630e606bf7c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf1e63a8-325f-42be-b60c-d84a95a42b1f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b98eda1f-6af8-444f-bbfb-7f2366948cbc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: b0508259-a1f3-2e3d-40d0-cfef3aaad48d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/external-id/customers/tutorial-configure-external-id-web-app-firewall.md
 ---
 
-# Configure Microsoft Entra External ID with Azure Web Application Firewall - Microsoft Entra External ID | Microsoft Learn
+# Configure Microsoft Entra External ID with Azure Web Application Firewall - Microsoft Entra External ID
 
 In this article, you learn how to enable the [Azure Web Application Firewall](/en-us/azure/web-application-firewall/ag/ag-overview) (WAF) service for a Microsoft Entra External ID tenant. Azure WAF protects web applications from common exploits and vulnerabilities such as cross-site scripting, Distributed Denial-of-Service (DDoS) attacks, and malicious bot activity.
 

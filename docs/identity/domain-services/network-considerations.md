@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Network planning and connections for Microsoft Entra Domain Services - Microsoft Entra ID | Microsoft Learn
+description: Learn about some of the virtual network design considerations and resources used for connectivity when you run Microsoft Entra Domain Services.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/domain-services/network-considerations
+platformId: 4345ec3b-be72-458a-5b31-4b042f7a3825
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: BenMannMicrosoft2
+ms.author: benmann
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: Justinha
-ms.author: justinha
 ms.service: entra-id
 ms.subservice: domain-services
-manager: dougeby
-description: Learn about some of the virtual network design considerations and resources used for connectivity when you run Microsoft Entra Domain Services.
+manager: benmann
 ms.topic: concept-article
-ms.date: 2025-02-05T00:00:00.0000000Z
+ms.date: 2025-02-05T00:00:00Z
 ms.reviewer: xyuan
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 7013d117-4c2e-1b3e-0b67-d3eec67dc490
 document_version_independent_id: c948be62-abef-57bb-232c-970ccfec504c
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/domain-services/network-considerations.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/domain-services/network-considerations
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/domain-services/network-considerations.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/20ed8455-bc18-4537-87a4-83784e7b2a39
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9a7f703b-30bb-4d62-9eb4-97213f571849
-platformId: 4345ec3b-be72-458a-5b31-4b042f7a3825
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/domain-services/network-considerations.md
 ---
 
-# Network planning and connections for Microsoft Entra Domain Services - Microsoft Entra ID | Microsoft Learn
+# Network planning and connections for Microsoft Entra Domain Services - Microsoft Entra ID
 
 Microsoft Entra Domain Services provides authentication and management services to other applications and workloads. Network connectivity is a key component. Without correctly configured virtual network resources, applications and workloads can't communicate with and use the features provided by Domain Services. Plan your virtual network requirements to make sure that Domain Services can serve your applications and workloads as needed.
 

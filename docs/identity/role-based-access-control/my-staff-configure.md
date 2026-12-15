@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Use My Staff to delegate user management - Microsoft Entra ID | Microsoft Learn
+description: Delegate user management using My Staff and administrative units
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/my-staff-configure
+platformId: 6b44a867-7deb-f84f-24da-6760a2a93570
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: dkershaw10
+ms.author: dkershaw
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: rolyon
-ms.author: rolyon
 ms.service: entra-id
 ms.subservice: role-based-access-control
-manager: pmwongera
-description: Delegate user management using My Staff and administrative units
+manager: dkershaw
 ms.topic: how-to
-ms.date: 2026-09-04T00:00:00.0000000Z
+ms.date: 2026-09-04T00:00:00Z
 ms.reviewer: lenalepa
 ms.custom: oldportal;it-pro;, sfi-image-nochange
 ai-usage: ai-assisted
-locale: en-us
 document_id: c68db81b-c293-dc2f-0ff7-e21ead484367
 document_version_independent_id: 2aff9bbb-585e-a154-7748-5d48582d701b
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/role-based-access-control/my-staff-configure.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/role-based-access-control/my-staff-configure
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/role-based-access-control/my-staff-configure.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 6b44a867-7deb-f84f-24da-6760a2a93570
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/role-based-access-control/my-staff-configure.md
 ---
 
-# Use My Staff to delegate user management - Microsoft Entra ID | Microsoft Learn
+# Use My Staff to delegate user management - Microsoft Entra ID
 
 My Staff enables you to delegate permissions to a figure of authority, such as a store manager or a team lead, ensuring that staff members are able to access their Microsoft Entra accounts. Instead of relying on a central helpdesk, organizations can delegate common tasks such as resetting passwords or changing phone numbers to a local team manager. With My Staff, a user who can't access their account can regain access in just a couple of clicks, with no helpdesk or IT staff required.
 

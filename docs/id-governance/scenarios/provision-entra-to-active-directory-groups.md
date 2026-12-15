@@ -1,45 +1,36 @@
 ---
-layout: Conceptual
 title: Govern on-premises Active Directory based apps (Kerberos) with Microsoft Entra Cloud Sync | Microsoft Learn
+description: This article a tutorial on how to provision users and groups from and managed in Microsoft Entra ID to Active Directory.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/scenarios/provision-entra-to-active-directory-groups
+platformId: 61b7002c-d3f0-269b-edaa-dca52e8e4c83
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: AlexFilipin
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: This article a tutorial on how to provision users and groups from and managed in Microsoft Entra ID to Active Directory.
+manager: alfilipi
 ms.topic: how-to
-ms.date: 2025-06-09T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-06-09T00:00:00Z
 document_id: 8325e63d-51f1-7924-cce6-f082be216be9
 document_version_independent_id: 8325e63d-51f1-7924-cce6-f082be216be9
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/scenarios/provision-entra-to-active-directory-groups.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/scenarios/provision-entra-to-active-directory-groups
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/scenarios/provision-entra-to-active-directory-groups.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: 61b7002c-d3f0-269b-edaa-dca52e8e4c83
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/scenarios/provision-entra-to-active-directory-groups.md
 ---
 
-# Govern on-premises Active Directory based apps (Kerberos) with Microsoft Entra Cloud Sync | Microsoft Learn
+# Govern on-premises Active Directory based apps (Kerberos) with Microsoft Entra Cloud Sync
 
 **Scenario:** Manage on-premises applications with Active Directory groups that are provisioned from and managed in the cloud. Microsoft Entra Cloud Sync allows you to fully govern application assignments in AD while taking advantage of Microsoft Entra ID Governance features to control and remediate any access related requests.
 

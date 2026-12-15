@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Enable remote access to Power BI with Microsoft Entra application proxy - Microsoft Entra ID | Microsoft Learn
+description: Enable Power BI mobile app users to access Power BI Report Server and SQL Server Reporting Services from outside the corporate network using Microsoft Entra application proxy.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/app-proxy/application-proxy-integrate-with-power-bi
+platformId: e97410e8-cf8c-9657-b517-ac7a4559ae33
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: KaTabish
+ms.author: katabish
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: kenwith
-ms.author: kenwith
 ms.service: entra-id
 ms.subservice: app-proxy
-manager: dougeby
-description: Enable Power BI mobile app users to access Power BI Report Server and SQL Server Reporting Services from outside the corporate network using Microsoft Entra application proxy.
+manager: katabish
 ms.topic: how-to
-ms.date: 2026-03-25T00:00:00.0000000Z
+ms.date: 2026-03-25T00:00:00Z
 ms.reviewer: KaTabish
 ms.custom: has-adal-ref
 ai-usage: ai-assisted
-locale: en-us
 document_id: c87e873b-bd3e-519c-cb42-c9083e615e4d
 document_version_independent_id: fa4945cb-c947-cfc9-76f0-f0fd8f25614e
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/app-proxy/application-proxy-integrate-with-power-bi.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/app-proxy/application-proxy-integrate-with-power-bi
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/app-proxy/application-proxy-integrate-with-power-bi.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d3197845-b4ce-44c6-a237-cd4be160e76c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7cbaac1e-1137-4825-819f-cd751d73c036
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aea905fb-0a9d-4d46-b30f-e9cbaf772d1b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/eda7d4a5-11e2-4d6f-b379-0d496f2a17a5
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: e97410e8-cf8c-9657-b517-ac7a4559ae33
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/app-proxy/application-proxy-integrate-with-power-bi.md
 ---
 
-# Enable remote access to Power BI with Microsoft Entra application proxy - Microsoft Entra ID | Microsoft Learn
+# Enable remote access to Power BI with Microsoft Entra application proxy - Microsoft Entra ID
 
 ## Overview
 

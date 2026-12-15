@@ -1,46 +1,36 @@
 ---
-layout: Conceptual
 title: Use role-based access control in your Node.js web app - Microsoft identity platform | Microsoft Learn
+description: Learn how to configure groups and user roles in your external tenant, so you can receive them as claims in a security token for your Node.js application
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/how-to-web-app-role-based-access-control
+platformId: 251a035e-b13f-ffaf-a702-363d846c6df5
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Learn how to configure groups and user roles in your external tenant, so you can receive them as claims in a security token for your Node.js application
-manager: dougeby
+manager: adamstoffel
 ms.topic: how-to
-ms.date: 2025-03-16T00:00:00.0000000Z
-ms.custom: 
-locale: en-us
+ms.date: 2025-03-16T00:00:00Z
 document_id: e37de24c-9781-4dca-066f-5c2f4381e11e
 document_version_independent_id: e37de24c-9781-4dca-066f-5c2f4381e11e
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/how-to-web-app-role-based-access-control.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/how-to-web-app-role-based-access-control
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/how-to-web-app-role-based-access-control.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7ebba99b-05c3-4387-8883-f7bbf6632cb8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c77bc83e-f0b0-4b63-836e-6630e606bf7c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/006ab567-b18c-4cf1-9a25-c24daa46ede1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b98eda1f-6af8-444f-bbfb-7f2366948cbc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 251a035e-b13f-ffaf-a702-363d846c6df5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/how-to-web-app-role-based-access-control.md
 ---
 
-# Use role-based access control in your Node.js web app - Microsoft identity platform | Microsoft Learn
+# Use role-based access control in your Node.js web app - Microsoft identity platform
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to external tenants.](../external-id/media/common/applies-to-yes.png) External tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

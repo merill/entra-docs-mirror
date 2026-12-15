@@ -1,46 +1,36 @@
 ---
-layout: Conceptual
 title: Acquire an access token in your Node.js web app - Microsoft identity platform | Microsoft Learn
+description: Learn how to acquire an access token for calling an API in your own Node.js web application.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/how-to-web-app-node-sign-in-call-api-sign-in-acquire-access-token
+platformId: 618b4a9a-2dc8-73aa-687d-0fb732f17e68
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Learn how to acquire an access token for calling an API in your own Node.js web application.
-manager: dougeby
+manager: adamstoffel
 ms.topic: how-to
-ms.date: 2025-03-16T00:00:00.0000000Z
-ms.custom: 
-locale: en-us
+ms.date: 2025-03-16T00:00:00Z
 document_id: 81b41699-a377-b3ff-da43-53aac14fb824
 document_version_independent_id: 81b41699-a377-b3ff-da43-53aac14fb824
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/how-to-web-app-node-sign-in-call-api-sign-in-acquire-access-token.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/how-to-web-app-node-sign-in-call-api-sign-in-acquire-access-token
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/how-to-web-app-node-sign-in-call-api-sign-in-acquire-access-token.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7ebba99b-05c3-4387-8883-f7bbf6632cb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5f286262-a4cb-47f4-92d3-dc24f172492b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1e31b9be-b6e9-4221-a20b-d1460dbd5dfa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/006ab567-b18c-4cf1-9a25-c24daa46ede1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90571f66-8410-4272-8117-79ce87fc2dcc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8d63a4c4-4889-43b4-a98e-8e50dbfdb083
-platformId: 618b4a9a-2dc8-73aa-687d-0fb732f17e68
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/how-to-web-app-node-sign-in-call-api-sign-in-acquire-access-token.md
 ---
 
-# Acquire an access token in your Node.js web app - Microsoft identity platform | Microsoft Learn
+# Acquire an access token in your Node.js web app - Microsoft identity platform
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to external tenants.](../external-id/media/common/applies-to-yes.png) External tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

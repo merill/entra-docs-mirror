@@ -1,47 +1,36 @@
 ---
-layout: Conceptual
 title: Best practices to protect frontline workers - Microsoft identity platform | Microsoft Learn
+description: Learn about the best practices and general guidance for protecting frontline workers in an organization
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/security-best-practices-for-frontline-workers
+platformId: 38e6fc90-363a-a899-ff84-7fad70c702e9
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Learn about the best practices and general guidance for protecting frontline workers in an organization
-manager: dougeby
-ms.custom: 
-ms.date: 2025-02-14T00:00:00.0000000Z
-ms.reviewer: akgoel
+manager: adamstoffel
+ms.date: 2025-02-14T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: aba6d5f4-9fc7-b7f1-19e0-3353b173d6eb
 document_version_independent_id: aba6d5f4-9fc7-b7f1-19e0-3353b173d6eb
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/security-best-practices-for-frontline-workers.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/security-best-practices-for-frontline-workers
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/security-best-practices-for-frontline-workers.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: 38e6fc90-363a-a899-ff84-7fad70c702e9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/security-best-practices-for-frontline-workers.md
 ---
 
-# Best practices to protect frontline workers - Microsoft identity platform | Microsoft Learn
+# Best practices to protect frontline workers - Microsoft identity platform
 
 Frontline workers are the backbone of every organization. They keep warehouses stocked, ensure machines run smoothly, organize store locations, and serve as the first contact point for customers. We depend on them to deliver consistent quality at an accelerated pace while managing personal safety risks, increased theft, and ongoing supply chain disruptions.
 

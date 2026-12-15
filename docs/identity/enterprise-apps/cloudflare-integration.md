@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Configure Cloudflare with Microsoft Entra ID for secure hybrid access - Microsoft Entra ID | Microsoft Learn
+description: In this tutorial, learn how to integrate Cloudflare with Microsoft Entra ID for secure hybrid access
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/cloudflare-integration
+platformId: c0378865-8e2e-cf8c-0d69-b85f930f9e73
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: aricrowe57
+ms.author: arcrowe
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: omondiatieno
-ms.author: jomondi
 ms.service: entra-id
 ms.subservice: enterprise-apps
-manager: martinco
-description: In this tutorial, learn how to integrate Cloudflare with Microsoft Entra ID for secure hybrid access
+manager: arcrowe
 ms.topic: how-to
-ms.date: 2025-05-21T00:00:00.0000000Z
+ms.date: 2025-05-21T00:00:00Z
 ms.reviewer: gasinh
 ms.collection: M365-identity-device-management
 ms.custom: not-enterprise-apps, sfi-image-nochange
-locale: en-us
 document_id: 1448d841-4852-07bd-0abf-0a1160fe3ee6
 document_version_independent_id: 57b849d0-7ae6-b2ba-7588-8d139e4a9acc
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/enterprise-apps/cloudflare-integration.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/enterprise-apps/cloudflare-integration
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/enterprise-apps/cloudflare-integration.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: c0378865-8e2e-cf8c-0d69-b85f930f9e73
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/enterprise-apps/cloudflare-integration.md
 ---
 
-# Configure Cloudflare with Microsoft Entra ID for secure hybrid access - Microsoft Entra ID | Microsoft Learn
+# Configure Cloudflare with Microsoft Entra ID for secure hybrid access - Microsoft Entra ID
 
 In this tutorial, learn to integrate Microsoft Entra ID with Cloudflare Zero Trust. Build rules based on user identity and group membership. Users authenticate with Microsoft Entra credentials and connect to Zero Trust protected applications.
 

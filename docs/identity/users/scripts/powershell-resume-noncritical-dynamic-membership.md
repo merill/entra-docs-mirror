@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: PowerShell sample - Resume noncritical groups and administrative units with dynamic membership in batches - Microsoft Entra ID | Microsoft Learn
+description: PowerShell sample that resumes dynamic membership processing for noncritical groups and administrative units in your Microsoft Entra tenant, up to 100 of each per run.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/users/scripts/powershell-resume-noncritical-dynamic-membership
+platformId: eaddafe0-2304-b22e-7f80-ac5efcfe1de0
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: myra-ramdenbourg
+ms.author: mramdenbourg
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: kenwith
-ms.author: kenwith
 ms.service: entra-id
 ms.subservice: users
-manager: dougeby
-description: PowerShell sample that resumes dynamic membership processing for noncritical groups and administrative units in your Microsoft Entra tenant, up to 100 of each per run.
+manager: mramdenbourg
 ms.topic: sample
-ms.date: 2026-06-11T00:00:00.0000000Z
+ms.date: 2026-06-11T00:00:00Z
 ms.reviewer: mbhargava
 ai-usage: ai-assisted
-locale: en-us
 document_id: 693bde35-eb03-b879-9d84-78d5d2834cf7
 document_version_independent_id: 693bde35-eb03-b879-9d84-78d5d2834cf7
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/users/scripts/powershell-resume-noncritical-dynamic-membership.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/users/scripts/powershell-resume-noncritical-dynamic-membership
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/users/scripts/powershell-resume-noncritical-dynamic-membership.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: eaddafe0-2304-b22e-7f80-ac5efcfe1de0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/users/scripts/powershell-resume-noncritical-dynamic-membership.md
 ---
 
-# PowerShell sample - Resume noncritical groups and administrative units with dynamic membership in batches - Microsoft Entra ID | Microsoft Learn
+# PowerShell sample - Resume noncritical groups and administrative units with dynamic membership in batches - Microsoft Entra ID
 
 After your critical collections are back online, resume the remaining noncritical collections in controlled batches to avoid overwhelming dynamic membership processing.
 

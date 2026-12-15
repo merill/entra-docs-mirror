@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Quickstart for API-driven inbound provisioning with cURL - Microsoft Entra ID | Microsoft Learn
+description: This tutorial provides step-by-step instructions so you can get started with API-driven inbound provisioning using cURL.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/app-provisioning/inbound-provisioning-api-curl-tutorial
+platformId: 2566ff86-459d-c401-b15c-3b8444b7b734
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: jenniferf-skc
-ms.author: jfields
 ms.service: entra-id
 ms.subservice: app-provisioning
-manager: dougeby
-description: This tutorial provides step-by-step instructions so you can get started with API-driven inbound provisioning using cURL.
+manager: arvinh
 ms.topic: how-to
-ms.date: 2025-03-04T00:00:00.0000000Z
+ms.date: 2025-03-04T00:00:00Z
 ms.reviewer: cmmdesai
-locale: en-us
 document_id: de216396-0262-c3f0-fb2f-86db613cd1cf
 document_version_independent_id: 6ad22cff-3675-47ed-05d0-9c599e92bb95
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/app-provisioning/inbound-provisioning-api-curl-tutorial.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/app-provisioning/inbound-provisioning-api-curl-tutorial
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/app-provisioning/inbound-provisioning-api-curl-tutorial.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e0ffb20c-01c6-407b-a9bd-29111652a1dc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3904bce4-d817-48cf-85fd-b6146fca83b7
-platformId: 2566ff86-459d-c401-b15c-3b8444b7b734
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/app-provisioning/inbound-provisioning-api-curl-tutorial.md
 ---
 
-# Quickstart for API-driven inbound provisioning with cURL - Microsoft Entra ID | Microsoft Learn
+# Quickstart for API-driven inbound provisioning with cURL - Microsoft Entra ID
 
 ## Introduction
 

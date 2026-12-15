@@ -1,44 +1,36 @@
 ---
-layout: Conceptual
 title: Microsoft Entra Private DNS - Configure Secure Internal Name Resolution - Global Secure Access | Microsoft Learn
+description: Learn how to configure Microsoft Entra Private DNS for secure and efficient internal DNS query resolution, replacing legacy VPNs with granular access.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/concept-private-name-resolution
+platformId: e21fc1d8-9407-ae7d-c37a-b5a289e2249d
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: jayrusso
 ms.service: global-secure-access
-manager: dougeby
-description: Learn how to configure Microsoft Entra Private DNS for secure and efficient internal DNS query resolution, replacing legacy VPNs with granular access.
-contributors: 
+manager: alexpav
 ms.topic: how-to
-ms.date: 2026-03-25T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-03-25T00:00:00Z
 document_id: c44f3622-1c24-e9dd-df74-ef4d84d6cb55
 document_version_independent_id: c44f3622-1c24-e9dd-df74-ef4d84d6cb55
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/concept-private-name-resolution.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/concept-private-name-resolution
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/concept-private-name-resolution.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5287f575-02f0-405f-92b7-800456526b0c
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/06e86142-34c2-4b94-ab9c-9477c21f7152
-platformId: e21fc1d8-9407-ae7d-c37a-b5a289e2249d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/concept-private-name-resolution.md
 ---
 
-# Microsoft Entra Private DNS - Configure Secure Internal Name Resolution - Global Secure Access | Microsoft Learn
+# Microsoft Entra Private DNS - Configure Secure Internal Name Resolution - Global Secure Access
 
 ## Private DNS overview
 

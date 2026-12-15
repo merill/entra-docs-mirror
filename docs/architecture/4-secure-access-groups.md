@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Secure external access with groups in Microsoft Entra ID and Microsoft 365 - Microsoft Entra | Microsoft Learn
+description: Microsoft Entra ID and Microsoft 365 Groups can be used to increase security when external users access your resources.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/architecture/4-secure-access-groups
+platformId: 51d2587c-014d-33c9-392e-3b81619f93d9
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: janicericketts
-ms.author: jricketts
 ms.service: entra
-manager: martinco
-description: Microsoft Entra ID and Microsoft 365 Groups can be used to increase security when external users access your resources.
+manager: adamstoffel
 ms.topic: how-to
-ms.date: 2023-02-09T00:00:00.0000000Z
+ms.date: 2023-02-09T00:00:00Z
 ms.custom: sfi-image-nochange
 ms.subservice: architecture
-locale: en-us
 document_id: 04380f76-b771-d79c-c58a-0704cccfebc6
 document_version_independent_id: 9075450a-ca6b-a68a-550a-61b9aefb1d65
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/architecture/4-secure-access-groups.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: architecture/4-secure-access-groups
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/architecture/4-secure-access-groups.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 51d2587c-014d-33c9-392e-3b81619f93d9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/architecture/4-secure-access-groups.md
 ---
 
-# Secure external access with groups in Microsoft Entra ID and Microsoft 365 - Microsoft Entra | Microsoft Learn
+# Secure external access with groups in Microsoft Entra ID and Microsoft 365 - Microsoft Entra
 
 Groups are part of an access control strategy. You can use Microsoft Entra security groups and Microsoft 365 Groups as the basis for securing access to resources. Use groups for the following access-control mechanisms:
 

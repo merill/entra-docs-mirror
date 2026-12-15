@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Create a security plan for external access to resources - Microsoft Entra | Microsoft Learn
+description: Plan the security for external access to your organization's resources.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/architecture/3-secure-access-plan
+platformId: d71a107b-02cf-a945-462c-7547cc5249e0
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: janicericketts
-ms.author: jricketts
 ms.service: entra
-manager: martinco
-description: Plan the security for external access to your organization's resources.
+manager: adamstoffel
 ms.topic: how-to
-ms.date: 2023-02-23T00:00:00.0000000Z
+ms.date: 2023-02-23T00:00:00Z
 ms.reviewer: gasinh
 ms.subservice: architecture
-locale: en-us
 document_id: ca33aefd-ea4d-f62b-091f-05d04ccac343
 document_version_independent_id: 1c95c089-02cd-3934-7e4d-b0cb8fb7462f
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/architecture/3-secure-access-plan.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: architecture/3-secure-access-plan
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/architecture/3-secure-access-plan.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: d71a107b-02cf-a945-462c-7547cc5249e0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/architecture/3-secure-access-plan.md
 ---
 
-# Create a security plan for external access to resources - Microsoft Entra | Microsoft Learn
+# Create a security plan for external access to resources - Microsoft Entra
 
 Before you create an external-access security plan, review the following two articles, which add context and information for the security plan.
 

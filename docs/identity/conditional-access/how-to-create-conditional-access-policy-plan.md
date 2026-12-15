@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Create a Conditional Access policy plan (preview) - Microsoft Entra ID | Microsoft Learn
+description: Learn how to create a Conditional Access policy plan from a template or from scratch in the Microsoft Entra admin center.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/conditional-access/how-to-create-conditional-access-policy-plan
+platformId: 492b522c-edc0-1008-8247-1d22069afc37
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ebasseri
+ms.author: etbasser
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: ebasseri
-ms.author: etbasser
 ms.service: entra-id
 ms.subservice: conditional-access
-manager: dougeby
-description: Learn how to create a Conditional Access policy plan from a template or from scratch in the Microsoft Entra admin center.
+manager: adamstoffel
 ms.topic: how-to
-ms.date: 2026-10-21T00:00:00.0000000Z
+ms.date: 2026-10-21T00:00:00Z
 ms.reviewer: celested
 ai-usage: ai-assisted
-locale: en-us
 document_id: a7d2d04e-cebe-016d-163f-6b88c7161a0d
 document_version_independent_id: a7d2d04e-cebe-016d-163f-6b88c7161a0d
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/conditional-access/how-to-create-conditional-access-policy-plan.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/conditional-access/how-to-create-conditional-access-policy-plan
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/conditional-access/how-to-create-conditional-access-policy-plan.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 492b522c-edc0-1008-8247-1d22069afc37
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/conditional-access/how-to-create-conditional-access-policy-plan.md
 ---
 
-# Create a Conditional Access policy plan (preview) - Microsoft Entra ID | Microsoft Learn
+# Create a Conditional Access policy plan (preview) - Microsoft Entra ID
 
 This article shows you how to create a Conditional Access policy plan in the Microsoft Entra admin center, either from a built-in template or from scratch. For background on how plans work and why to use them, see [What are Conditional Access policy plans?](concept-conditional-access-policy-plans).
 

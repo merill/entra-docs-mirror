@@ -1,18 +1,20 @@
 ---
-layout: Conceptual
 title: Transition to Microsoft Entra External ID for CIAM - Microsoft Entra External ID | Microsoft Learn
+description: 'Transition to Microsoft Entra External ID for CIAM: Learn how to migrate your legacy customer identity solutions to enhance security, compliance, and scalability.'
 canonicalUrl: https://learn.microsoft.com/en-us/entra/external-id/customers/migrate-to-external-id
+platformId: dad78ca2-9299-e4ee-9670-8a879e39a92d
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://aka.ms/microsoftentraexternalid
-author: csmulligan
-ms.author: cmulligan
 ms.service: entra-external-id
 ms.subservice: external
-manager: dougeby
-description: 'Transition to Microsoft Entra External ID for CIAM: Learn how to migrate your legacy customer identity solutions to enhance security, compliance, and scalability.'
-ms.date: 2025-07-30T00:00:00.0000000Z
+manager: adamstoffel
+ms.date: 2025-07-30T00:00:00Z
 ms.topic: concept-article
 ms.collection:
 - migration
@@ -22,29 +24,22 @@ ms.custom:
 - ai-gen-title
 - ai-seo-date:07/07/2025
 - ai-gen-description
-locale: en-us
 document_id: 5c1347a1-23f7-098c-bd6a-6eea4fe690cc
 document_version_independent_id: 5c1347a1-23f7-098c-bd6a-6eea4fe690cc
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/external-id/customers/migrate-to-external-id.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: external-id/customers/migrate-to-external-id
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/external-id/customers/migrate-to-external-id.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c77bc83e-f0b0-4b63-836e-6630e606bf7c
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b98eda1f-6af8-444f-bbfb-7f2366948cbc
-platformId: dad78ca2-9299-e4ee-9670-8a879e39a92d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/external-id/customers/migrate-to-external-id.md
 ---
 
-# Transition to Microsoft Entra External ID for CIAM - Microsoft Entra External ID | Microsoft Learn
+# Transition to Microsoft Entra External ID for CIAM - Microsoft Entra External ID
 
 Developers building applications often control authentication and authorization for customers accessing their applications. They use customer identity access management (CIAM) solutions to avoid building and maintaining a full identity and access management (IAM) solution. Microsoft Entra External ID lets developers connect their applications to a customer-focused version of Microsoft Entra ID, a standard IAM solution. This guide gives a migration path and resources for developers and identity teams.
 

@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: 'Phase 1: Discover and scope apps - Microsoft Entra ID | Microsoft Learn'
+description: This article describes phase 1 of planning migration of applications from AD FS to Microsoft Entra ID
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/migrate-adfs-discover-scope-apps
+platformId: 5a7da6b6-7303-f9f2-26c7-d36afe23fc0c
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: aricrowe57
+ms.author: arcrowe
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: omondiatieno
-ms.author: jomondi
 ms.service: entra-id
 ms.subservice: enterprise-apps
-manager: dougeby
-description: This article describes phase 1 of planning migration of applications from AD FS to Microsoft Entra ID
+manager: arcrowe
 ms.topic: concept-article
-ms.date: 2025-01-31T00:00:00.0000000Z
+ms.date: 2025-01-31T00:00:00Z
 ms.reviewer: gasinh
 ms.collection: M365-identity-device-management
-locale: en-us
 document_id: 033f1403-d7df-5d39-0bbd-cea1288bc68f
 document_version_independent_id: befecdb8-64be-43a6-2fc6-d82907e41c82
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/enterprise-apps/migrate-adfs-discover-scope-apps.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/enterprise-apps/migrate-adfs-discover-scope-apps
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/enterprise-apps/migrate-adfs-discover-scope-apps.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-platformId: 5a7da6b6-7303-f9f2-26c7-d36afe23fc0c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/enterprise-apps/migrate-adfs-discover-scope-apps.md
 ---
 
-# Phase 1: Discover and scope apps - Microsoft Entra ID | Microsoft Learn
+# Phase 1: Discover and scope apps - Microsoft Entra ID
 
 Application discovery and analysis are a fundamental exercise to give you a good start. You may not know everything so be prepared to accommodate the unknown apps.
 

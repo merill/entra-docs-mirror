@@ -1,19 +1,21 @@
 ---
-layout: Conceptual
 title: Activate Microsoft Entra roles in PIM - Microsoft Entra ID Governance | Microsoft Learn
+description: Learn how to activate eligible Microsoft Entra roles with Privileged Identity Management (PIM) to perform administrative tasks when needed.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/pim-how-to-activate-role
+platformId: caccf3ec-47aa-0504-9acb-caa9bf5a1d9f
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tamimsangrar
+ms.author: tamimsangrar
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: tamimsangrar
 ms.service: entra-id-governance
 ms.subservice: privileged-identity-management
-manager: dougeby
-description: Learn how to activate eligible Microsoft Entra roles with Privileged Identity Management (PIM) to perform administrative tasks when needed.
+manager: tamimsangrar
 ms.reviewer: ilyal
-ms.date: 2026-11-17T00:00:00.0000000Z
+ms.date: 2026-11-17T00:00:00Z
 ms.topic: how-to
 ai-usage: ai-assisted
 ms.custom:
@@ -21,33 +23,22 @@ ms.custom:
 - sfi-image-nochange
 - msecd-doc-authoring-1032
 zone_pivot_groups: pim-entra-role-activation-methods
-locale: en-us
 document_id: 43125fc1-f1fb-fa8c-69a6-7866a1b3a1fe
 document_version_independent_id: 174dbe2c-7469-a63a-ffd6-757272ce5c50
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/privileged-identity-management/pim-how-to-activate-role.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/privileged-identity-management/pim-how-to-activate-role
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/privileged-identity-management/pim-how-to-activate-role.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: caccf3ec-47aa-0504-9acb-caa9bf5a1d9f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/privileged-identity-management/pim-how-to-activate-role.md
 ---
 
-# Activate Microsoft Entra roles in PIM - Microsoft Entra ID Governance | Microsoft Learn
+# Activate Microsoft Entra roles in PIM - Microsoft Entra ID Governance
 
 Microsoft Entra Privileged Identity Management (PIM) simplifies how enterprises manage privileged access to resources in Microsoft Entra ID and other Microsoft online services like Microsoft 365 or Microsoft Intune.
 

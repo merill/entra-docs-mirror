@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Authenticate users with the Auth SDK sidecar - Microsoft Entra Agent ID | Microsoft Learn
+description: Validate an access token sent by an upstream client and read the signed-in user's claims with the Auth SDK sidecar.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/agent-id/sidecar-authenticate-users
+platformId: 5185b4c5-0e3a-59ba-4a8e-f3a767c7ccd7
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: Dickson-Mwendia
-ms.author: dmwendia
 ms.service: entra-id
 ms.subservice: agent-id
-manager: pmwongera
-description: Validate an access token sent by an upstream client and read the signed-in user's claims with the Auth SDK sidecar.
+manager: rogulati
 ms.topic: how-to
-ms.date: 2026-11-06T00:00:00.0000000Z
+ms.date: 2026-11-06T00:00:00Z
 ai-usage: ai-assisted
 ms.reviewer: dastrock
-locale: en-us
 document_id: 4b23042d-214c-588c-481c-9599d2f41073
 document_version_independent_id: 4b23042d-214c-588c-481c-9599d2f41073
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/agent-id/sidecar-authenticate-users.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: agent-id/sidecar-authenticate-users
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/agent-id/sidecar-authenticate-users.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-platformId: 5185b4c5-0e3a-59ba-4a8e-f3a767c7ccd7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/agent-id/sidecar-authenticate-users.md
 ---
 
-# Authenticate users with the Auth SDK sidecar - Microsoft Entra Agent ID | Microsoft Learn
+# Authenticate users with the Auth SDK sidecar - Microsoft Entra Agent ID
 
 An upstream client signs in the user and sends an access token to the agent. The agent passes that token to the sidecar for validation before it uses the user's claims or performs an On-Behalf-Of (OBO) exchange.
 

@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: 'Microsoft Entra Connect: msExchUserHoldPolicies and cloudMsExchUserHoldPolicies - Microsoft Entra ID | Microsoft Learn'
+description: This topic describes attribute behavior of the msExchUserHoldPolicies and cloudMsExchUserHoldPolicies attributes
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/reference-connect-msexchuserholdpolicies
+platformId: faa04996-4509-b3a5-e998-58b9e0da8f9e
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: boscoMW
-ms.author: bmutunga
 ms.service: entra-id
-manager: pmwongera
-description: This topic describes attribute behavior of the msExchUserHoldPolicies and cloudMsExchUserHoldPolicies attributes
+manager: arvinh
 ms.tgt_pltfrm: na
 ms.topic: reference
-ms.date: 2025-04-09T00:00:00.0000000Z
+ms.date: 2025-04-09T00:00:00Z
 ms.subservice: hybrid-connect
-locale: en-us
 document_id: 9d37dea8-9611-d1a6-a505-596c55464f8f
 document_version_independent_id: 01a47298-0196-a1b4-cea8-52740c549b24
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/hybrid/connect/reference-connect-msexchuserholdpolicies.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/hybrid/connect/reference-connect-msexchuserholdpolicies
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/hybrid/connect/reference-connect-msexchuserholdpolicies.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: faa04996-4509-b3a5-e998-58b9e0da8f9e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/hybrid/connect/reference-connect-msexchuserholdpolicies.md
 ---
 
-# Microsoft Entra Connect: msExchUserHoldPolicies and cloudMsExchUserHoldPolicies - Microsoft Entra ID | Microsoft Learn
+# Microsoft Entra Connect: msExchUserHoldPolicies and cloudMsExchUserHoldPolicies - Microsoft Entra ID
 
 The following reference document describes these attributes used by Exchange and the proper way to edit the default sync rules.
 

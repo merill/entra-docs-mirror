@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: Training, demos, and videos - Microsoft Entra External ID | Microsoft Learn
+description: Explore Microsoft Entra External ID training, live demos, and videos. Learn to create secure sign-up experiences and protect access with multifactor authentication.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/external-id/customers/reference-training-videos
+platformId: 6b1e102e-292d-6eb7-52c3-75e934b7665a
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://aka.ms/microsoftentraexternalid
-author: csmulligan
-ms.author: cmulligan
 ms.service: entra-external-id
 ms.subservice: external
-manager: dougeby
-description: Explore Microsoft Entra External ID training, live demos, and videos. Learn to create secure sign-up experiences and protect access with multifactor authentication.
+manager: adamstoffel
 ms.topic: concept-article
-ms.date: 2025-09-16T00:00:00.0000000Z
+ms.date: 2025-09-16T00:00:00Z
 ms.custom: it-pro
-locale: en-us
 document_id: 9b6f41bd-270c-7f2f-483e-881b2c2c7493
 document_version_independent_id: 9b6f41bd-270c-7f2f-483e-881b2c2c7493
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/external-id/customers/reference-training-videos.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: external-id/customers/reference-training-videos
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/external-id/customers/reference-training-videos.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c77bc83e-f0b0-4b63-836e-6630e606bf7c
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b98eda1f-6af8-444f-bbfb-7f2366948cbc
-platformId: 6b1e102e-292d-6eb7-52c3-75e934b7665a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/external-id/customers/reference-training-videos.md
 ---
 
-# Training, demos, and videos - Microsoft Entra External ID | Microsoft Learn
+# Training, demos, and videos - Microsoft Entra External ID
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to external tenants.](../media/common/applies-to-yes.png) External tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

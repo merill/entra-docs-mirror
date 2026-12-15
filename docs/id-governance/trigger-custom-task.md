@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: Trigger Logic Apps based on custom task extensions - Microsoft Entra ID Governance | Microsoft Learn
+description: Trigger Logic Apps based on custom task extensions
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/trigger-custom-task
+platformId: f2cb37bd-248b-4537-c511-17d490c0e0bc
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: AlexFilipin
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: Trigger Logic Apps based on custom task extensions
+manager: alfilipi
 ms.subservice: lifecycle-workflows
 ms.topic: how-to
-ms.date: 2024-12-10T00:00:00.0000000Z
+ms.date: 2024-12-10T00:00:00Z
 ms.custom: template-howto
-locale: en-us
 document_id: 9924b154-a523-1fed-e4fc-3709412df8ab
 document_version_independent_id: 69fa3c4b-aecb-c8d3-3231-acca0480ed03
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/trigger-custom-task.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/trigger-custom-task
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/trigger-custom-task.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e60d1924-c4ad-4104-bd1b-973758bbac7a
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/91d5f984-ee3d-43c4-9daf-bb09a6bc4e1a
-platformId: f2cb37bd-248b-4537-c511-17d490c0e0bc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/trigger-custom-task.md
 ---
 
-# Trigger Logic Apps based on custom task extensions - Microsoft Entra ID Governance | Microsoft Learn
+# Trigger Logic Apps based on custom task extensions - Microsoft Entra ID Governance
 
 Lifecycle Workflows can be used to trigger custom tasks via an extension to Azure Logic Apps. This can be used to extend the capabilities of Lifecycle Workflow beyond the built-in tasks. The steps for triggering a Logic App based on a custom task extension are as follows:
 

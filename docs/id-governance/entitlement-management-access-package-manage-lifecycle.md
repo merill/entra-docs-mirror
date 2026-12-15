@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Convert guest user lifecycle in entitlement management - Microsoft Entra - Microsoft Entra ID Governance | Microsoft Learn
+description: Learn how to convert guest user access package assignments for an access package in entitlement management.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-access-package-manage-lifecycle
+platformId: 84066603-0b2d-af07-a50a-c5414c5d324d
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: AlexFilipin
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: Learn how to convert guest user access package assignments for an access package in entitlement management.
+manager: alfilipi
 ms.subservice: entitlement-management
 ms.topic: how-to
-ms.date: 2025-06-25T00:00:00.0000000Z
+ms.date: 2025-06-25T00:00:00Z
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: b3be25e9-c3d9-0aa8-1862-aed34f613b0a
 document_version_independent_id: a9866c80-ded3-0cad-5d13-44116ee517b3
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/entitlement-management-access-package-manage-lifecycle.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/entitlement-management-access-package-manage-lifecycle
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/entitlement-management-access-package-manage-lifecycle.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac4b7417-d4c2-43d4-94bf-f22fa1416b34
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68876bab-7da4-4e70-b295-395b3a255a1f
-platformId: 84066603-0b2d-af07-a50a-c5414c5d324d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/entitlement-management-access-package-manage-lifecycle.md
 ---
 
-# Convert guest user lifecycle in entitlement management - Microsoft Entra - Microsoft Entra ID Governance | Microsoft Learn
+# Convert guest user lifecycle in entitlement management - Microsoft Entra - Microsoft Entra ID Governance
 
 Entitlement management allows you to gain visibility into the state of a guest user's lifecycle through the following viewpoints:
 

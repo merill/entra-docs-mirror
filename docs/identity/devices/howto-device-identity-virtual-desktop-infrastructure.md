@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Device identity and desktop virtualization - Microsoft Entra ID | Microsoft Learn
+description: Learn how to manage Microsoft Entra device identities in virtual desktop infrastructure (VDI) environments to prevent stale devices and tenant quota consumption.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/devices/howto-device-identity-virtual-desktop-infrastructure
+platformId: e80a6eac-bdc4-e504-217a-53b4b7beec15
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: mipetriu
+ms.author: mipetriu
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id
 ms.subservice: devices
-manager: dougeby
-description: Learn how to manage Microsoft Entra device identities in virtual desktop infrastructure (VDI) environments to prevent stale devices and tenant quota consumption.
+manager: mipetriu
 ms.topic: concept-article
-ms.date: 2026-06-04T00:00:00.0000000Z
+ms.date: 2026-06-04T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1013
 ms.reviewer: sandeo
-locale: en-us
 document_id: 0e8f55d4-539c-7835-010b-34026860f699
 document_version_independent_id: 4f8db376-bed9-6fd2-2e65-ac11c0952540
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/devices/howto-device-identity-virtual-desktop-infrastructure.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/devices/howto-device-identity-virtual-desktop-infrastructure
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/devices/howto-device-identity-virtual-desktop-infrastructure.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7814ca69-56be-4667-8a46-86327796c328
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f15dfcd0-2664-48ba-bb88-f1f86eadbfd1
-platformId: e80a6eac-bdc4-e504-217a-53b4b7beec15
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/devices/howto-device-identity-virtual-desktop-infrastructure.md
 ---
 
-# Device identity and desktop virtualization - Microsoft Entra ID | Microsoft Learn
+# Device identity and desktop virtualization - Microsoft Entra ID
 
 Administrators commonly deploy virtual desktop infrastructure (VDI) platforms that host Windows operating systems in their organizations. VDI helps to:
 

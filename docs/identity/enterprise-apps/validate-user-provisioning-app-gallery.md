@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Validate user provisioning for Microsoft Entra App Gallery (preview) - Microsoft Entra ID | Microsoft Learn
+description: Validate your SCIM provisioning integration with the Azure Logic Apps template, then submit the results for Microsoft Entra App Gallery onboarding.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/validate-user-provisioning-app-gallery
+platformId: 4ed9516c-e3c4-5183-53b7-f71f28ff2580
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: himanshusainig
+ms.author: hsaini
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: himanshusainig
-ms.author: hsaini
 ms.service: entra-id
 ms.subservice: enterprise-apps
-manager: msteele
-description: Validate your SCIM provisioning integration with the Azure Logic Apps template, then submit the results for Microsoft Entra App Gallery onboarding.
+manager: arcrowe
 ms.topic: how-to
-ms.date: 2026-08-26T00:00:00.0000000Z
+ms.date: 2026-08-26T00:00:00Z
 ms.reviewer: hsaini
 ms.custom: enterprise-apps-article, msecd-doc-authoring-1023
 ai-usage: ai-generated
-locale: en-us
 document_id: 58e0a9e3-5282-f62b-2b38-ba29b00ceca9
 document_version_independent_id: 58e0a9e3-5282-f62b-2b38-ba29b00ceca9
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/enterprise-apps/validate-user-provisioning-app-gallery.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/enterprise-apps/validate-user-provisioning-app-gallery
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/enterprise-apps/validate-user-provisioning-app-gallery.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e60d1924-c4ad-4104-bd1b-973758bbac7a
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/91d5f984-ee3d-43c4-9daf-bb09a6bc4e1a
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: 4ed9516c-e3c4-5183-53b7-f71f28ff2580
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/enterprise-apps/validate-user-provisioning-app-gallery.md
 ---
 
-# Validate user provisioning for Microsoft Entra App Gallery (preview) - Microsoft Entra ID | Microsoft Learn
+# Validate user provisioning for Microsoft Entra App Gallery (preview) - Microsoft Entra ID
 
 To publish an application that supports user provisioning in Microsoft Entra App Gallery, you need to show that your System for Cross-Domain Identity Management (SCIM) endpoint works with the Microsoft Entra provisioning service. You do that yourself, on your own schedule, by running a set of automated tests against your endpoint and submitting the results with your gallery submission.
 

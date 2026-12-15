@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Risk policies - Microsoft Entra ID Protection | Microsoft Learn
+description: Enable and configure risk policies in Microsoft Entra ID Protection.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-protection/howto-identity-protection-configure-risk-policies
+platformId: f38a88a8-4a2a-1e1b-5c9c-ba9156b382f0
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tilarso
+ms.author: tilarso
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: tilarso
-ms.author: tilarso
 ms.service: entra-id-protection
-manager: dougeby
-description: Enable and configure risk policies in Microsoft Entra ID Protection.
+manager: tilarso
 ms.topic: how-to
-ms.date: 2026-10-08T00:00:00.0000000Z
+ms.date: 2026-10-08T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-108
 ms.reviewer: cokoopma
-locale: en-us
 document_id: 75919910-c2c4-b678-44c0-62ed63fe8a1a
 document_version_independent_id: c82be269-3182-f9f5-2d88-c95b258f969e
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-protection/howto-identity-protection-configure-risk-policies.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-protection/howto-identity-protection-configure-risk-policies
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-protection/howto-identity-protection-configure-risk-policies.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: f38a88a8-4a2a-1e1b-5c9c-ba9156b382f0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-protection/howto-identity-protection-configure-risk-policies.md
 ---
 
-# Risk policies - Microsoft Entra ID Protection | Microsoft Learn
+# Risk policies - Microsoft Entra ID Protection
 
 There are two types of [risk policies](concept-identity-protection-policies) in Microsoft Entra Conditional Access you can set up. You can use these policies to automate the response to risks allowing users to self-remediate when risk is detected:
 

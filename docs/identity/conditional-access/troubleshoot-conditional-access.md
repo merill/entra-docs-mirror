@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Troubleshooting sign-in problems with Conditional Access - Microsoft Entra ID | Microsoft Learn
+description: This article describes what to do when your Conditional Access policies result in unexpected outcomes.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/conditional-access/troubleshoot-conditional-access
+platformId: a1525a22-3cc2-e8d1-901b-3dc030ac35d1
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: kenwith
-ms.author: kenwith
 ms.service: entra-id
 ms.subservice: conditional-access
-manager: dougeby
-description: This article describes what to do when your Conditional Access policies result in unexpected outcomes.
+manager: adamstoffel
 ms.topic: troubleshooting
-ms.date: 2026-03-24T00:00:00.0000000Z
+ms.date: 2026-03-24T00:00:00Z
 ms.reviewer: kvenkit
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: ead81634-268b-c870-9cc2-a3982fb66487
 document_version_independent_id: 5826f4f7-dd27-1204-7348-ad5f4b8456c3
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/conditional-access/troubleshoot-conditional-access.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/conditional-access/troubleshoot-conditional-access
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/conditional-access/troubleshoot-conditional-access.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: a1525a22-3cc2-e8d1-901b-3dc030ac35d1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/conditional-access/troubleshoot-conditional-access.md
 ---
 
-# Troubleshooting sign-in problems with Conditional Access - Microsoft Entra ID | Microsoft Learn
+# Troubleshooting sign-in problems with Conditional Access - Microsoft Entra ID
 
 ## Overview
 

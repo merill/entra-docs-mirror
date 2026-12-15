@@ -1,38 +1,33 @@
 ---
-layout: Hub
 title: Microsoft Entra ID documentation - Microsoft Entra ID | Microsoft Learn
+description: Microsoft Entra ID is Microsoft's multitenant, cloud-based directory, and identity management service that combines core directory services, application access management, and identity protection into a single solution.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/
-summary: Use Microsoft Entra ID to manage user identities and control access to your apps, data, and resources.
+platformId: 5b68aa02-57ce-3fbc-e65e-51615154b379
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: hub
+summary: Use Microsoft Entra ID to manage user identities and control access to your apps, data, and resources.
+schema: Hub
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-manager: dougeby
-description: Microsoft Entra ID is Microsoft's multitenant, cloud-based directory, and identity management service that combines core directory services, application access management, and identity protection into a single solution.
+manager: rogulati
 ms.service: entra-id
 ms.topic: hub-page
-author: Justinha
-ms.author: justinha
-ms.date: 2025-10-23T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-10-23T00:00:00Z
 document_id: 68f6d040-9b7c-19bf-14ac-40eb2f80a47a
 document_version_independent_id: 68f6d040-9b7c-19bf-14ac-40eb2f80a47a
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/index.yml
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: hub
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/index
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/index.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 5b68aa02-57ce-3fbc-e65e-51615154b379
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/index.yml
 ---
 
 # Microsoft Entra ID documentation

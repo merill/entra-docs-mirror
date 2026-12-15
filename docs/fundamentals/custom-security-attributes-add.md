@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Add or deactivate custom security attribute definitions in Microsoft Entra ID - Microsoft Entra | Microsoft Learn
+description: Learn how to add new custom security attribute definitions or deactivate custom security attribute definitions in Microsoft Entra ID.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/fundamentals/custom-security-attributes-add
+platformId: 32f3c5c1-a09e-3f7a-73b2-8813931e6160
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: Priyankatyagi1705
+ms.author: ptyagi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: kenwith
 ms.service: entra
 ms.subservice: fundamentals
-manager: dougeby
-description: Learn how to add new custom security attribute definitions or deactivate custom security attribute definitions in Microsoft Entra ID.
+manager: ptyagi
 ms.topic: how-to
-ms.date: 2025-05-30T00:00:00.0000000Z
+ms.date: 2025-05-30T00:00:00Z
 ms.collection: M365-identity-device-management
-locale: en-us
 document_id: 8e93707f-159e-a74f-cd26-5f382864ddf9
 document_version_independent_id: 1ca1c5b0-91d3-9c71-c923-70d0e62a687e
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/fundamentals/custom-security-attributes-add.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: fundamentals/custom-security-attributes-add
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/fundamentals/custom-security-attributes-add.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 32f3c5c1-a09e-3f7a-73b2-8813931e6160
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/fundamentals/custom-security-attributes-add.md
 ---
 
-# Add or deactivate custom security attribute definitions in Microsoft Entra ID - Microsoft Entra | Microsoft Learn
+# Add or deactivate custom security attribute definitions in Microsoft Entra ID - Microsoft Entra
 
 [Custom security attributes](custom-security-attributes-overview) in Microsoft Entra ID are business-specific attributes (key-value pairs) that you can define and assign to Microsoft Entra objects. This article describes how to add, edit, or deactivate custom security attribute definitions.
 

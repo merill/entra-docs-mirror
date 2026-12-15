@@ -1,47 +1,37 @@
 ---
-layout: Conceptual
 title: How to Register an App in Microsoft Entra ID" - Microsoft identity platform | Microsoft Learn
+description: Learn how to register your app in Microsoft Entra ID and configure it for single-tenant or multitenant use.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/quickstart-register-app
+platformId: 3c608975-4529-a003-b4c2-84a21d270068
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Learn how to register your app in Microsoft Entra ID and configure it for single-tenant or multitenant use.
-manager: pmwongera
-ms.custom: 
-ms.date: 2026-05-14T00:00:00.0000000Z
+manager: adamstoffel
+ms.date: 2026-05-14T00:00:00Z
 ms.topic: how-to
 ai-usage: ai-assisted
-locale: en-us
 document_id: c9642c47-826b-017f-eff3-ab3b25e4e454
 document_version_independent_id: 091f26e7-6543-ef0f-b575-b44519943391
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/quickstart-register-app.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/quickstart-register-app
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/quickstart-register-app.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: 3c608975-4529-a003-b4c2-84a21d270068
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/quickstart-register-app.md
 ---
 
-# How to Register an App in Microsoft Entra ID" - Microsoft identity platform | Microsoft Learn
+# How to Register an App in Microsoft Entra ID" - Microsoft identity platform
 
 In this how-to guide, you learn how to register an application in Microsoft Entra ID. This process is essential for establishing a trust relationship between your application and the Microsoft identity platform. By completing this quickstart, you enable identity and access management (IAM) for your app, allowing it to securely interact with Microsoft services and APIs.
 

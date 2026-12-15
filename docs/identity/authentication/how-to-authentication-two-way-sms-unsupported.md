@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Two-way SMS no longer supported - Microsoft Entra ID | Microsoft Learn
+description: Explains how to enable another method for users who still use two-way SMS.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-authentication-two-way-sms-unsupported
+platformId: 45d43e96-56ae-63a7-d384-18e953fc4052
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tilarso
+ms.author: tilarso
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: Justinha
-ms.author: justinha
 ms.service: entra-id
 ms.subservice: authentication
-manager: dougeby
-description: Explains how to enable another method for users who still use two-way SMS.
+manager: tilarso
 ms.topic: how-to
-ms.date: 2025-03-04T00:00:00.0000000Z
+ms.date: 2025-03-04T00:00:00Z
 ms.reviewer: dawoo
-locale: en-us
 document_id: d9ca6a61-ba3e-12da-9251-2e969bc33e5c
 document_version_independent_id: 017f8369-6136-6425-adad-891715223ba1
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/authentication/how-to-authentication-two-way-sms-unsupported.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/authentication/how-to-authentication-two-way-sms-unsupported
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/authentication/how-to-authentication-two-way-sms-unsupported.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7ebba99b-05c3-4387-8883-f7bbf6632cb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5686b492-7c45-4088-8291-ecc0458747d3
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/006ab567-b18c-4cf1-9a25-c24daa46ede1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/838f4f15-80c1-4d49-b873-501fe4ed2d28
-platformId: 45d43e96-56ae-63a7-d384-18e953fc4052
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/authentication/how-to-authentication-two-way-sms-unsupported.md
 ---
 
-# Two-way SMS no longer supported - Microsoft Entra ID | Microsoft Learn
+# Two-way SMS no longer supported - Microsoft Entra ID
 
 Two-way SMS for Azure Multi-Factor Authentication Server was originally deprecated in 2018, and no longer supported after February 24, 2021, except for organizations that received a support extension until August 2, 2021. Administrators should enable another method for users who still use two-way SMS.
 

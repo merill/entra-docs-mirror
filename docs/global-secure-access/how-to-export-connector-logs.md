@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Export connector logs to the Log Analytics workspace - Global Secure Access | Microsoft Learn
+description: Extract connector logs and send those logs to the Log Analytics workspace in the customer’s Azure subscription.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-export-connector-logs
+platformId: 16556694-060e-a4f6-ab4f-d07aa07756c7
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: jayrusso
 ms.service: global-secure-access
-manager: dougeby
-description: Extract connector logs and send those logs to the Log Analytics workspace in the customer’s Azure subscription.
+manager: alexpav
 ms.topic: how-to
-ms.date: 2024-12-03T00:00:00.0000000Z
+ms.date: 2024-12-03T00:00:00Z
 ms.reviewer: sumeetmittal
-locale: en-us
 document_id: d388fb47-f904-3a2c-e2e9-cebb6f6443bb
 document_version_independent_id: d388fb47-f904-3a2c-e2e9-cebb6f6443bb
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/how-to-export-connector-logs.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/how-to-export-connector-logs
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/how-to-export-connector-logs.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/beac614b-f66d-40ed-a947-3996de709333
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9da05372-4706-43ec-a899-f436adab380d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-platformId: 16556694-060e-a4f6-ab4f-d07aa07756c7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/how-to-export-connector-logs.md
 ---
 
-# Export connector logs to the Log Analytics workspace - Global Secure Access | Microsoft Learn
+# Export connector logs to the Log Analytics workspace - Global Secure Access
 
 This article describes how to extract private network connector logs from connector machines that are deployed on the customer's network. Once extracted, those logs can be sent to the Log Analytics workspace in the customer’s Azure subscription. Extracting these logs is performed using Azure Arc and its extensions. Customers retain control and management of the logs in their Azure environment, which ensures that customers keep full ownership and security of their data.
 
@@ -178,7 +169,18 @@ When verbose logging isn't enabled, the default log file location is stored at `
         - **Create**: Review and Create the Table
 
 ```json
-		[			{				"RawData": "MicrosoftEntraPrivateNetworkConnectorService.exe Information: 0 : Main was called"			},			{				"RawData": "MicrosoftEntraPrivateNetworkConnectorService.exe Warning: 0 : TraceMaxMessages must be an integer value and minimum of '50000'"			},			{				"RawData": "MicrosoftEntraPrivateNetworkConnectorService.exe Information: 0 : Tracing to text file: 'Error'"			}		] 
+
+			[
+				{
+					"RawData": "MicrosoftEntraPrivateNetworkConnectorService.exe Information: 0 : Main was called"
+				},
+				{
+					"RawData": "MicrosoftEntraPrivateNetworkConnectorService.exe Warning: 0 : TraceMaxMessages must be an integer value and minimum of '50000'"
+				},
+				{
+					"RawData": "MicrosoftEntraPrivateNetworkConnectorService.exe Information: 0 : Tracing to text file: 'Error'"
+				}
+			] 
 
 ```
 

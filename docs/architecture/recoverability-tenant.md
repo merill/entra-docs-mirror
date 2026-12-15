@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Plan for tenant recoverability - Microsoft Entra | Microsoft Learn
+description: Learn how to prepare for and execute tenant-scoped recovery under the shared responsibility model.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/architecture/recoverability-tenant
+platformId: 62503c1b-944d-e4df-65bc-0971a1a8e06a
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: bathawes
+ms.author: beathawe
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: bathawes
-ms.author: beathawe
 ms.service: entra
-manager: martinco
-description: Learn how to prepare for and execute tenant-scoped recovery under the shared responsibility model.
+manager: adamstoffel
 ms.reviewer: ramical
 ms.subservice: architecture
 ms.topic: concept-article
-ms.date: 2026-06-25T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-06-25T00:00:00Z
 document_id: 94dc12ab-9c14-0448-51f1-9f6d7236ff31
 document_version_independent_id: 94dc12ab-9c14-0448-51f1-9f6d7236ff31
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/architecture/recoverability-tenant.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: architecture/recoverability-tenant
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/architecture/recoverability-tenant.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aebdc4a3-c54b-4eea-94e3-663d5e166f57
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1baec8e6-ab38-4b56-bb59-f6282d94f311
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 62503c1b-944d-e4df-65bc-0971a1a8e06a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/architecture/recoverability-tenant.md
 ---
 
-# Plan for tenant recoverability - Microsoft Entra | Microsoft Learn
+# Plan for tenant recoverability - Microsoft Entra
 
 Accidental deletion, misconfiguration, or malicious change to Microsoft Entra tenant objects can disrupt user sign-in, block access to business-critical applications, and rapidly affect downstream operations. This article explains how you can prepare for and execute tenant-scoped recovery under the [shared responsibility model](recoverability-overview). The following diagram illustrates a layered approach that maximizes coverage across failure modes.
 

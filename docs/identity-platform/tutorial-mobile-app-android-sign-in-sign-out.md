@@ -1,46 +1,36 @@
 ---
-layout: Conceptual
 title: Add sign-in in your Android app by using Microsoft identity platform - Microsoft identity platform | Microsoft Learn
+description: Learn how to add sign-in in your Android app with an external tenant or workforce tenant by using Microsoft identity platform.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/tutorial-mobile-app-android-sign-in-sign-out
+platformId: e58327c2-7565-db22-777d-7e5011899808
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Learn how to add sign-in in your Android app with an external tenant or workforce tenant by using Microsoft identity platform.
-manager: pmwongera
+manager: adamstoffel
 ms.topic: tutorial
-ms.date: 2025-01-27T00:00:00.0000000Z
-ms.custom: 
-locale: en-us
+ms.date: 2025-01-27T00:00:00Z
 document_id: 09459472-f6dc-0607-06cf-d9c74ae314d5
 document_version_independent_id: 09459472-f6dc-0607-06cf-d9c74ae314d5
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/tutorial-mobile-app-android-sign-in-sign-out.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/tutorial-mobile-app-android-sign-in-sign-out
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/tutorial-mobile-app-android-sign-in-sign-out.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5f286262-a4cb-47f4-92d3-dc24f172492b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1e31b9be-b6e9-4221-a20b-d1460dbd5dfa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90571f66-8410-4272-8117-79ce87fc2dcc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8d63a4c4-4889-43b4-a98e-8e50dbfdb083
-platformId: e58327c2-7565-db22-777d-7e5011899808
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/tutorial-mobile-app-android-sign-in-sign-out.md
 ---
 
-# Add sign-in in your Android app by using Microsoft identity platform - Microsoft identity platform | Microsoft Learn
+# Add sign-in in your Android app by using Microsoft identity platform - Microsoft identity platform
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to workforce tenants.](../external-id/media/common/applies-to-yes.png) Workforce tenants ![Green circle with a white check mark symbol that indicates the following content applies to external tenants.](../external-id/media/common/applies-to-yes.png) External tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

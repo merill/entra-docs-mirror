@@ -1,47 +1,39 @@
 ---
-layout: Conceptual
 title: Restricted management administrative units in Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+description: Use restricted management administrative units for more sensitive resources in Microsoft Entra ID.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/admin-units-restricted-management
+platformId: cfc10382-f72c-141f-768b-653a436c6a64
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: dkershaw10
+ms.author: dkershaw
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: rolyon
-ms.author: rolyon
 ms.service: entra-id
 ms.subservice: role-based-access-control
-manager: pmwongera
-description: Use restricted management administrative units for more sensitive resources in Microsoft Entra ID.
+manager: dkershaw
 ms.topic: concept-article
-ms.date: 2026-03-04T00:00:00.0000000Z
+ms.date: 2026-12-07T00:00:00Z
 ms.custom: oldportal, it-pro;, sfi-ga-nochange
-locale: en-us
+ai-usage: ai-assisted
 document_id: 3e507877-02a1-ce25-3100-fa6a85f0b5d8
 document_version_independent_id: 7e89d1db-47aa-2846-147b-27f3553da1c6
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/role-based-access-control/admin-units-restricted-management.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/role-based-access-control/admin-units-restricted-management
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/role-based-access-control/admin-units-restricted-management.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: cfc10382-f72c-141f-768b-653a436c6a64
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/role-based-access-control/admin-units-restricted-management.md
 ---
 
-# Restricted management administrative units in Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+# Restricted management administrative units in Microsoft Entra ID - Microsoft Entra ID
 
 Organizations have resources that need strict security, like the CEO's user account. Currently, a Helpdesk Administrator can potentially gain access to a CEO's account by resetting its password, and a tenant-level Groups Administrator can add users to security groups with financial data access on SharePoint.
 
@@ -143,6 +135,14 @@ This management includes the following tasks:
 - Assign roles to themselves with restricted management administrative units scope
 
 If an administrator with restricted management administrative unit scope changes jobs or leaves the organization, to regain access, a Global Administrator or Privileged Role Administrator can assign another administrator or themselves to the restricted management administrative unit.
+
+### Delegate membership management with a custom role
+
+You can also delegate membership management through a custom role containing `microsoft.directory/administrativeUnits/members/update`. A user assigned this role at tenant scope can add members to or remove members from restricted management administrative units. The user doesn't need to be a Global Administrator or Privileged Role Administrator.
+
+This permission applies to the membership of the administrative unit itself. It doesn't, by itself, grant permission to modify the protected properties of member objects or assign roles at the restricted management administrative unit scope.
+
+For more information, see [Administrative unit permissions for Microsoft Entra custom roles](custom-administrative-unit-permissions).
 
 ## Audit logs
 

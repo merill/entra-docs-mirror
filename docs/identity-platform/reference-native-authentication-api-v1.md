@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Microsoft Entra External ID Native Authentication API V1 reference - Microsoft identity platform | Microsoft Learn
+description: Use the Native Authentication API V1 to integrate existing customer-facing apps with sign-up and sign-in in Microsoft Entra External ID.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/reference-native-authentication-api-v1
+platformId: cec1a679-14f2-5f1a-980f-3812be78543f
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: adamstoffel
-ms.author: adamstoffel
 ms.service: identity-platform
-description: Use the Native Authentication API V1 to integrate existing customer-facing apps with sign-up and sign-in in Microsoft Entra External ID.
-manager: dougeby
+manager: adamstoffel
 ms.subservice: external
 ms.topic: reference
-ms.date: 2026-11-13T00:00:00.0000000Z
+ms.date: 2026-11-13T00:00:00Z
 ms.custom: sfi-ropc-nochange, sfi-image-nochange, msecd-doc-authoring-1030
 ai-usage: ai-assisted
-locale: en-us
 document_id: d22ed36a-de5c-a002-6b69-0d8c9e3747c8
 document_version_independent_id: d22ed36a-de5c-a002-6b69-0d8c9e3747c8
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/reference-native-authentication-api-v1.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/reference-native-authentication-api-v1
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/reference-native-authentication-api-v1.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: cec1a679-14f2-5f1a-980f-3812be78543f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/reference-native-authentication-api-v1.md
 ---
 
-# Microsoft Entra External ID Native Authentication API V1 reference - Microsoft identity platform | Microsoft Learn
+# Microsoft Entra External ID Native Authentication API V1 reference - Microsoft identity platform
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to external tenants.](../external-id/media/common/applies-to-yes.png) External tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

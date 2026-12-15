@@ -1,42 +1,37 @@
 ---
-layout: Conceptual
 title: Restrictions on identifier URIs of Microsoft Entra applications - Microsoft identity platform | Microsoft Learn
+description: Understand why an app management policy may block the addition of an identifier URI, and learn more about the policy and the restrictions it enforces on identifier URIs
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/identifier-uri-restrictions
+platformId: 2ee8405e-2d00-a691-6621-c48a86532048
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Understand why an app management policy may block the addition of an identifier URI, and learn more about the policy and the restrictions it enforces on identifier URIs
-ms.date: 2025-01-29T00:00:00.0000000Z
-editor: 
-ms.reviewer: arcrowe
+manager: adamstoffel
+ms.date: 2026-12-05T00:00:00Z
 ms.topic: concept-article
-locale: en-us
+ai-usage: ai-assisted
 document_id: b60c564e-eafc-1a79-597b-8ea8faa4a843
 document_version_independent_id: b60c564e-eafc-1a79-597b-8ea8faa4a843
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/identifier-uri-restrictions.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/identifier-uri-restrictions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/identifier-uri-restrictions.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 2ee8405e-2d00-a691-6621-c48a86532048
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/identifier-uri-restrictions.md
 ---
 
-# Restrictions on identifier URIs of Microsoft Entra applications - Microsoft identity platform | Microsoft Learn
+# Restrictions on identifier URIs of Microsoft Entra applications - Microsoft identity platform
 
 The `identifierUri` - also referred to as `Application ID URI` - property of a Microsoft Entra application is a property typically configured on resource (API) applications. Configuring this property securely is critical to the resource's security.
 
@@ -92,11 +87,23 @@ When it isn't enabled, some insecure patterns can still be used. For example, UR
 
 ### Enabling and managing the policy
 
-Microsoft may have already enabled this policy in your organization to improve its security. You can check by running [this script](https://aka.ms/check-identifier-uri-protection-state).
+Microsoft might have already enabled this policy in your organization to improve its security. Check its configuration in the Microsoft Entra admin center:
 
-Even if Microsoft enabled the policy in your organization, a tenant administrator still has full control over it. They can [grant exemptions](https://aka.ms/identifier-uri-protection-grant-exemptions) to a specific Microsoft Entra application, to themselves, to another user in the organization, or to any service or process the organization uses. Or, an administrator can [disable the policy](https://aka.ms/disable-identifier-uri-protection) (**not recommended**).
+1. Open [Application policies in the Microsoft Entra admin center](https://entra.microsoft.com/#view/Microsoft_AAD_RegisteredApps/AppPolicies.ReactView). You can also browse to **Entra ID** &gt; **Enterprise apps** &gt; **Application policies**.
+2. Under **Identifier URI restrictions**, select **Block identifier URIs without unique tenant identifiers**. This setting corresponds to the `uriAdditionWithoutUniqueTenantIdentifier` restriction.
+3. Review **Status** to see whether the policy is on. Review **Applies to**, any exclusions, and **Only apply to apps created after** to understand its scope.
 
-Microsoft won't enable the policy in your organization if it detects your organization has processes that might be disrupted by the change. Instead, an administrator in your organization can [enable it themselves](https://aka.ms/enable-identifier-uri-protection) (**recommended**).
+If **Mode** is shown, **Enforce mode (block operations)** enforces the restriction, while **Report mode (log but don't block)** only logs operations.
+
+Even if Microsoft enabled the policy, your administrator retains control over it. Use the **Microsoft Entra admin center** instructions in [Configure app management policies](../identity/enterprise-apps/configure-app-management-policies), including its [prerequisites](../identity/enterprise-apps/configure-app-management-policies#prerequisites). Select **Block identifier URIs without unique tenant identifiers** when following those instructions:
+
+- [Enable a restriction for all applications](../identity/enterprise-apps/configure-app-management-policies#enable-a-restriction-for-all-applications) to turn on the protection (**recommended**).
+- [Grant an exception to an application](../identity/enterprise-apps/configure-app-management-policies#grant-an-exception-to-an-application) to exclude a specific app.
+- [Grant an exception to a user or service](../identity/enterprise-apps/configure-app-management-policies#grant-an-exception-to-a-user-or-service) to exclude calls made by a user or service principal. This procedure requires additional roles.
+
+To disable the protection, set **Status** to **Off** and save your changes (**not recommended**). Prefer a scoped exception for a blocked business scenario.
+
+Microsoft won't enable the policy in your organization if it detects processes that might be disrupted by the change. An administrator can enable it using the same admin-center instructions.
 
 ### Guidance for developers
 
@@ -110,7 +117,7 @@ There are three possible ways that you can add an identifier URI to your app. We
     [![Screenshot of update token version experience.](media/identifier-uri-restrictions/update-access-token-version-cropped.png)](media/identifier-uri-restrictions/update-access-token-version.png#lightbox)
 
     However, you should **proceed with caution when making this change**. This is because once the app has been updated to the v2.0 token format, it won't be able to switch back to v1.0 tokens if it has noncompliant identifier URIs configured, unless it's been granted an exemption (see option 3).
-3. If you need to add a noncompliant identifier URI to your app before you're able to update to the v2.0 token format, you can request your administrator to [grant your app an exemption](https://aka.ms/identifier-uri-protection-grant-exemptions).
+3. If you need to add a noncompliant identifier URI to your app before you're able to update to the v2.0 token format, ask your administrator to [grant your app an exception using the Microsoft Entra admin center](../identity/enterprise-apps/configure-app-management-policies#grant-an-exception-to-an-application). For this policy, select **Block identifier URIs without unique tenant identifiers**.
 
 ## Additional security settings
 
@@ -121,7 +128,7 @@ When this protection is enabled, new custom identifier URIs can't be added to an
 - The identifier URI being added to the app is one of the 'default' URIs, meaning it is in the format of `api://{appId}` or `api://{tenantId}/{appId}`
 - The app accepts `v2.0` Entra tokens. This is true if the app's `api.requestedAccessTokenVersion` property is set to `2`.
 - The app uses the SAML protocol for single sign-on (SSO). This is true if the service principal for the app has its `preferredSingleSignOnMode` property set to `SAML`.
-- An [exemption](https://aka.ms/exempt-identifier-uri-additional-restriction) has been granted by an administrator to the app the URI is being added to, or to the user or service performing the addition.
+- An administrator has granted an [exception to the app](../identity/enterprise-apps/configure-app-management-policies#grant-an-exception-to-an-application), or to the [user or service performing the addition](../identity/enterprise-apps/configure-app-management-policies#grant-an-exception-to-a-user-or-service).
 
 Once this protection is enabled, if anyone in your organization attempts to add a custom identifier URI to a v1 application, they'll receive an error like:
 
@@ -129,9 +136,9 @@ Once this protection is enabled, if anyone in your organization attempts to add 
 
 This more restrictive policy can help protect your organization from common token validation errors in the `audience` claim. We recommend enabling it if possible, but Microsoft won't enable it on your behalf.
 
-To enable this more restrictive policy in your organization, you can run [this script](https://aka.ms/enable-identifier-uri-additional-restriction).
+To check or manage this restriction, open [Application policies in the Microsoft Entra admin center](https://entra.microsoft.com/#view/Microsoft_AAD_RegisteredApps/AppPolicies.ReactView). Under **Identifier URI restrictions**, select **Block custom identifier URIs**. Review **Status** and the scope settings as described in Enabling and managing the policy.
 
-Like the other policy, administrators can also [grant exemptions](https://aka.ms/exempt-identifier-uri-additional-restriction) to this policy, or [disable it](https://aka.ms/disable-identifier-uri-additional-restriction) after it's been enabled.
+Follow the **Microsoft Entra admin center** instructions to [enable the restriction](../identity/enterprise-apps/configure-app-management-policies#enable-a-restriction-for-all-applications), [grant an app an exception](../identity/enterprise-apps/configure-app-management-policies#grant-an-exception-to-an-application), or [grant a user or service an exception](../identity/enterprise-apps/configure-app-management-policies#grant-an-exception-to-a-user-or-service). Select **Block custom identifier URIs** for this restriction. To disable it, set **Status** to **Off** and save your changes (**not recommended**).
 
 ## FAQ
 
@@ -145,11 +152,9 @@ Identifier URIs are configured using the 'Expose an API' page in [App registrati
 
 ### How do these policies work?
 
-The enforcements are turned on by configuring an organization's [app management policies](/en-us/graph/api/resources/applicationauthenticationmethodpolicy?view=graph-rest-beta&amp;preserve-view=true). A tenant administrator can turn it on or off. Microsoft is enabling it by default in some organizations during the months of June and July 2025.
+The restrictions are configured through your organization's [app management policies](../identity/enterprise-apps/configure-app-management-policies). An administrator can check their status, turn them on or off, and grant exceptions in [Application policies in the Microsoft Entra admin center](https://entra.microsoft.com/#view/Microsoft_AAD_RegisteredApps/AppPolicies.ReactView).
 
-[Learn how to check if the protection has been enabled in your organization](https://aka.ms/check-identifier-uri-protection-state)
-
-Even though Microsoft is enabling this setting by default, tenant administrators retain control over it. They can turn it on, off, or grant exceptions to it.
+For the policy names and where to check their configuration, see Enabling and managing the policy and Additional security settings.
 
 ### Why am I hitting this error when configuring my SAML application?
 

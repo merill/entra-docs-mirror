@@ -1,45 +1,36 @@
 ---
-layout: Conceptual
 title: Interpret tenant discovery data - Microsoft Entra ID Governance | Microsoft Learn
+description: Learn how to interpret tenant discovery data, signals, and metrics in Microsoft Entra Tenant Governance to assess related tenants
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/tenant-governance/how-to-interpret-discovery-data
+platformId: 6cd9ef93-7cc6-b7c2-b9fa-741415900755
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: AlexFilipin
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: Learn how to interpret tenant discovery data, signals, and metrics in Microsoft Entra Tenant Governance to assess related tenants
+manager: alfilipi
 ms.topic: how-to
-ms.date: 2026-07-14T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-07-14T00:00:00Z
 document_id: b71048b8-fb1f-9f30-50b6-4af1a5e1bceb
 document_version_independent_id: b71048b8-fb1f-9f30-50b6-4af1a5e1bceb
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/tenant-governance/how-to-interpret-discovery-data.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/tenant-governance/how-to-interpret-discovery-data
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/tenant-governance/how-to-interpret-discovery-data.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/062d60c9-ee0f-402e-a046-b4e67c3572d6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/17d3b3f6-a66e-4c69-9774-14a73c38e669
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 6cd9ef93-7cc6-b7c2-b9fa-741415900755
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/tenant-governance/how-to-interpret-discovery-data.md
 ---
 
-# Interpret tenant discovery data - Microsoft Entra ID Governance | Microsoft Learn
+# Interpret tenant discovery data - Microsoft Entra ID Governance
 
 This article helps administrators and security teams analyze related tenants discovered through Microsoft Entra Tenant Governance. It explains how to interpret related tenant signals and metrics to decide when to:
 

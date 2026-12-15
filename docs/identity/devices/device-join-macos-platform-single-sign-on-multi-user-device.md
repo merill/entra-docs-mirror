@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Join a Mac device with Microsoft Entra ID and configure it for shared device scenarios - Microsoft Entra ID | Microsoft Learn
+description: How users can set up a Microsoft Entra Joined Mac that supports multiple users for shared device scenarios with macOS Platform Single Sign-on
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/devices/device-join-macos-platform-single-sign-on-multi-user-device
+platformId: a5f758bc-2683-98a4-7936-06e6b98331a2
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: mipetriu
+ms.author: mipetriu
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id
 ms.subservice: devices
-manager: leventbesik
-description: How users can set up a Microsoft Entra Joined Mac that supports multiple users for shared device scenarios with macOS Platform Single Sign-on
+manager: mipetriu
 ms.topic: tutorial
-ms.date: 2026-02-23T00:00:00.0000000Z
+ms.date: 2026-02-23T00:00:00Z
 ms.reviewer: jploegert
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 9289465b-86f4-fb0f-31cb-f2e73ff14b99
 document_version_independent_id: 9289465b-86f4-fb0f-31cb-f2e73ff14b99
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/devices/device-join-macos-platform-single-sign-on-multi-user-device.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/devices/device-join-macos-platform-single-sign-on-multi-user-device
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/devices/device-join-macos-platform-single-sign-on-multi-user-device.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: a5f758bc-2683-98a4-7936-06e6b98331a2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/devices/device-join-macos-platform-single-sign-on-multi-user-device.md
 ---
 
-# Join a Mac device with Microsoft Entra ID and configure it for shared device scenarios - Microsoft Entra ID | Microsoft Learn
+# Join a Mac device with Microsoft Entra ID and configure it for shared device scenarios - Microsoft Entra ID
 
 In this tutorial, you will learn how to configure a Microsoft Entra Joined Mac via Mobile Device Management (MDM) to support multiple users. There are three methods in which you can register a Mac device with Platform SSO (PSSO), secure enclave, smart card, or password. We recommend using secure enclave or smart card for the best passwordless experience, however shared or multi-user Macs may benefit from using the password method instead. Common scenarios for shared Macs with passwords would be computer labs in schools or universities. In these scenarios, students use multiple devices, multiple students use the same device, and they only have passwords and no MFA or passwordless credentials.
 

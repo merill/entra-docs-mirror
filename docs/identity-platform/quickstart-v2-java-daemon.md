@@ -1,39 +1,37 @@
 ---
-layout: Conceptual
 title: 'Quickstart: Call Microsoft Graph from a Java daemon - Microsoft identity platform | Microsoft Learn'
+description: In this quickstart, you learn how a Java app can get an access token and call an API protected by Microsoft identity platform endpoint, using the app's own identity
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/quickstart-v2-java-daemon
+platformId: b2fc348c-e968-7790-ca5a-0a9dd71c8547
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: In this quickstart, you learn how a Java app can get an access token and call an API protected by Microsoft identity platform endpoint, using the app's own identity
+manager: adamstoffel
 ROBOTS: NOINDEX
-manager: dougeby
-ms.custom: 
-ms.date: 2022-01-10T00:00:00.0000000Z
+ms.date: 2022-01-10T00:00:00Z
 ms.topic: quickstart
-locale: en-us
 document_id: f1a99007-b8a7-d427-cbf0-7fc271fbdd8f
 document_version_independent_id: 481857a4-0451-9f84-6599-1260eaff752c
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/quickstart-v2-java-daemon.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/quickstart-v2-java-daemon
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/quickstart-v2-java-daemon.md
-platformId: b2fc348c-e968-7790-ca5a-0a9dd71c8547
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/quickstart-v2-java-daemon.md
 ---
 
-# Quickstart: Call Microsoft Graph from a Java daemon - Microsoft identity platform | Microsoft Learn
+# Quickstart: Call Microsoft Graph from a Java daemon - Microsoft identity platform
 
 Welcome! This probably isn't the page you were expecting. While we work on a fix, this link should take you to the right article:
 

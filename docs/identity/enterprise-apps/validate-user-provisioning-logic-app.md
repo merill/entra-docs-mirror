@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Set up the validation Logic App in the Azure portal (preview) - Microsoft Entra ID | Microsoft Learn
+description: Create the ISV Onboarding app and deploy the Azure Logic Apps validation template to test your SCIM provisioning integration for Microsoft Entra App Gallery.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/validate-user-provisioning-logic-app
+platformId: 19fd7ca7-fece-4d4c-fbd1-0f05454aceb2
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: himanshusainig
+ms.author: hsaini
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: himanshusainig
-ms.author: hsaini
 ms.service: entra-id
 ms.subservice: enterprise-apps
-manager: msteele
-description: Create the ISV Onboarding app and deploy the Azure Logic Apps validation template to test your SCIM provisioning integration for Microsoft Entra App Gallery.
+manager: arcrowe
 ms.topic: how-to
-ms.date: 2026-08-26T00:00:00.0000000Z
+ms.date: 2026-08-26T00:00:00Z
 ms.reviewer: hsaini
 ms.custom: enterprise-apps-article, msecd-doc-authoring-1023
 ai-usage: ai-generated
-locale: en-us
 document_id: 4237d193-5b37-811b-4fb3-5698e25bd2a1
 document_version_independent_id: 4237d193-5b37-811b-4fb3-5698e25bd2a1
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/enterprise-apps/validate-user-provisioning-logic-app.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/enterprise-apps/validate-user-provisioning-logic-app
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/enterprise-apps/validate-user-provisioning-logic-app.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e60d1924-c4ad-4104-bd1b-973758bbac7a
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/91d5f984-ee3d-43c4-9daf-bb09a6bc4e1a
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 19fd7ca7-fece-4d4c-fbd1-0f05454aceb2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/enterprise-apps/validate-user-provisioning-logic-app.md
 ---
 
-# Set up the validation Logic App in the Azure portal (preview) - Microsoft Entra ID | Microsoft Learn
+# Set up the validation Logic App in the Azure portal (preview) - Microsoft Entra ID
 
 The Azure Logic Apps validation template tests your System for Cross-Domain Identity Management (SCIM) provisioning integration against the Microsoft Entra provisioning service. This article shows you how to create the resources and deploy the template yourself, so you keep full control over every step.
 

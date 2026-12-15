@@ -1,42 +1,37 @@
 ---
-layout: Conceptual
 title: Update or delete a monitor - Microsoft Entra ID Governance | Microsoft Learn
+description: Learn how to update or delete home-tenant and governed-tenant monitors, including the impact on results and drift records.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/tenant-governance/how-to-update-delete-monitor
+platformId: 5cfdcd15-a834-e0fd-3bb6-ca8e37224929
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: AlexFilipin
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: Learn how to update or delete home-tenant and governed-tenant monitors, including the impact on results and drift records.
+manager: alfilipi
 ms.topic: how-to
-ms.date: 2026-11-12T00:00:00.0000000Z
+ms.date: 2026-11-12T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: eaef8f10-735f-2825-16f2-692ee082a4da
 document_version_independent_id: eaef8f10-735f-2825-16f2-692ee082a4da
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/tenant-governance/how-to-update-delete-monitor.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/tenant-governance/how-to-update-delete-monitor
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/tenant-governance/how-to-update-delete-monitor.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: 5cfdcd15-a834-e0fd-3bb6-ca8e37224929
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/tenant-governance/how-to-update-delete-monitor.md
 ---
 
-# Update or delete a monitor - Microsoft Entra ID Governance | Microsoft Learn
+# Update or delete a monitor - Microsoft Entra ID Governance
 
 This article describes how to update or delete a configuration monitor in the [Microsoft Entra admin center](https://entra.microsoft.com). You might update a monitor when your configuration baseline changes. Delete a monitor when the monitored resources are no longer important for your organization's security or compliance requirements.
 

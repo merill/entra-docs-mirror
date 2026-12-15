@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Configure a Microsoft Edge Application Management Policy for Explicit Forward Proxy - Global Secure Access | Microsoft Learn
+description: Learn how to configure a Microsoft Intune app management policy for Microsoft Edge to use the Explicit Forward Proxy feature of Global Secure Access.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-configure-explicit-forward-proxy-intune-policy
+platformId: eed08a49-bb7a-12d0-4913-47b842f1d008
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: alexpav
 ms.service: global-secure-access
-manager: dougeby
-description: Learn how to configure a Microsoft Intune app management policy for Microsoft Edge to use the Explicit Forward Proxy feature of Global Secure Access.
+manager: alexpav
 ms.topic: how-to
-ms.date: 2026-11-13T00:00:00.0000000Z
+ms.date: 2026-11-13T00:00:00Z
 ms.custom: msecd-doc-authoring-1026
 ai-usage: ai-assisted
 ms.subservice: entra-internet-access
-locale: en-us
 document_id: 595dc0e4-ee63-f059-3b56-678d9f0f005c
 document_version_independent_id: 595dc0e4-ee63-f059-3b56-678d9f0f005c
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/how-to-configure-explicit-forward-proxy-intune-policy.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/how-to-configure-explicit-forward-proxy-intune-policy
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/how-to-configure-explicit-forward-proxy-intune-policy.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5287f575-02f0-405f-92b7-800456526b0c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/06e86142-34c2-4b94-ab9c-9477c21f7152
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: eed08a49-bb7a-12d0-4913-47b842f1d008
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/how-to-configure-explicit-forward-proxy-intune-policy.md
 ---
 
-# Configure a Microsoft Edge Application Management Policy for Explicit Forward Proxy - Global Secure Access | Microsoft Learn
+# Configure a Microsoft Edge Application Management Policy for Explicit Forward Proxy - Global Secure Access
 
 Important
 

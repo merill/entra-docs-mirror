@@ -1,47 +1,36 @@
 ---
-layout: Conceptual
 title: Microsoft Enterprise SSO plug-in for Apple devices - Microsoft identity platform | Microsoft Learn
+description: Learn about the Microsoft Entra SSO plug-in for Apple devices using iOS, iPadOS, and macOS devices.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/apple-sso-plugin
+platformId: 9839ec8c-793b-326d-2aae-5bbed7bfddaf
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Learn about the Microsoft Entra SSO plug-in for Apple devices using iOS, iPadOS, and macOS devices.
-manager: pmwongera
-ms.custom: 
-ms.date: 2025-01-28T00:00:00.0000000Z
-ms.reviewer: 
+manager: adamstoffel
+ms.date: 2025-01-28T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: f3aa0933-44ee-6c0f-caf2-defe2b90c3f9
 document_version_independent_id: 7a281e52-2e8d-cae3-34b8-8ce5f6b78c03
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/apple-sso-plugin.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/apple-sso-plugin
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/apple-sso-plugin.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5f286262-a4cb-47f4-92d3-dc24f172492b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1e31b9be-b6e9-4221-a20b-d1460dbd5dfa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5686b492-7c45-4088-8291-ecc0458747d3
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90571f66-8410-4272-8117-79ce87fc2dcc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8d63a4c4-4889-43b4-a98e-8e50dbfdb083
-- https://authoring-docs-microsoft.poolparty.biz/devrel/838f4f15-80c1-4d49-b873-501fe4ed2d28
-platformId: 9839ec8c-793b-326d-2aae-5bbed7bfddaf
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/apple-sso-plugin.md
 ---
 
-# Microsoft Enterprise SSO plug-in for Apple devices - Microsoft identity platform | Microsoft Learn
+# Microsoft Enterprise SSO plug-in for Apple devices - Microsoft identity platform
 
 The **Microsoft Enterprise SSO plug-in for Apple devices** provides single sign-on (SSO) for Microsoft Entra accounts on macOS, iOS, and iPadOS across all applications that support Apple's [enterprise single sign-on](https://developer.apple.com/documentation/authenticationservices) feature. The plug-in provides SSO for even old applications that your business might depend on but that don't yet support the latest identity libraries or protocols. Microsoft worked closely with Apple to develop this plug-in to increase your application's usability while providing the best protection available.
 

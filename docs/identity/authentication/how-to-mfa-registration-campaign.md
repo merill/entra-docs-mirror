@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Run a Registration Campaign to Set Up a Passkey or Microsoft Authenticator - Microsoft Entra ID | Microsoft Learn
+description: Learn how to run a registration campaign in Microsoft Entra ID to nudge users toward passkeys or Microsoft Authenticator for stronger sign-in security.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-mfa-registration-campaign
+platformId: d9ca3ff7-f2f2-98d6-7b68-70ccc13a4e85
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tilarso
+ms.author: tilarso
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: Justinha
-ms.author: justinha
 ms.service: entra-id
 ms.subservice: authentication
-manager: dougeby
-description: Learn how to run a registration campaign in Microsoft Entra ID to nudge users toward passkeys or Microsoft Authenticator for stronger sign-in security.
+manager: tilarso
 ms.topic: how-to
-ms.date: 2026-12-03T00:00:00.0000000Z
+ms.date: 2026-12-09T00:00:00Z
 ms.reviewer: marisanchez
 ai-usage: ai-assisted
-ms.custom: sfi-ga-nochange, sfi-image-nochange, msecd-doc-authoring-1030
-locale: en-us
+ms.custom: sfi-ga-nochange, sfi-image-nochange, msecd-doc-authoring-1026
 document_id: 1c8810aa-a874-83bd-1ce6-42617b75557e
 document_version_independent_id: c5c460d5-e255-40a5-a8bf-2d930d39c392
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/authentication/how-to-mfa-registration-campaign.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/authentication/how-to-mfa-registration-campaign
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/authentication/how-to-mfa-registration-campaign.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5686b492-7c45-4088-8291-ecc0458747d3
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/838f4f15-80c1-4d49-b873-501fe4ed2d28
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: d9ca3ff7-f2f2-98d6-7b68-70ccc13a4e85
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/authentication/how-to-mfa-registration-campaign.md
 ---
 
-# Run a Registration Campaign to Set Up a Passkey or Microsoft Authenticator - Microsoft Entra ID | Microsoft Learn
+# Run a Registration Campaign to Set Up a Passkey or Microsoft Authenticator - Microsoft Entra ID
 
 The registration campaign allows you to nudge users to set up a passkey or Microsoft Authenticator during sign-in. When a user performs an interactive sign-in with multifactor authentication (MFA), they can be prompted to set up the targeted authentication method. You can include or exclude users or groups to control who gets nudged and create targeted campaigns that move users from less secure authentication methods to passkeys or Authenticator.
 
@@ -186,6 +179,10 @@ When you're targeted for an Authenticator registration campaign, you experience 
     ![Screenshot that shows the Skip for now option to snooze the registration campaign prompt.](media/how-to-mfa-registration-campaign/snooze.png)
 
 ### Passkey campaign
+
+Note
+
+The passkey registration campaign doesn't prompt users to register a passkey when they sign in to the Microsoft Authenticator app.
 
 When you're targeted for a passkey registration campaign, you experience the following flow:
 
@@ -496,6 +493,10 @@ Under Microsoft managed passkey targeting, a scoped user is nudged only if they'
 ### Can users be nudged within an application?
 
 Yes. Registration campaigns support embedded browser views in certain applications. The campaign doesn't nudge users in out-of-the-box experiences or in browser views embedded in Windows settings.
+
+### Are users nudged to register a passkey when they sign in to the Microsoft Authenticator app?
+
+No. The passkey registration campaign doesn't prompt users to register a passkey when they sign in to the Microsoft Authenticator app.
 
 ### Can users be nudged within an SSO session?
 

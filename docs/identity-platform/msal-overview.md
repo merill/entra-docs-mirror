@@ -1,45 +1,37 @@
 ---
-layout: Conceptual
 title: Overview of the Microsoft Authentication Library (MSAL) - Microsoft identity platform | Microsoft Learn
+description: The Microsoft Authentication Library (MSAL) enables application developers to acquire tokens in order to call secured web APIs. These web APIs can be the Microsoft Graph, other Microsoft APIs, third-party web APIs, or your own web API. MSAL supports multiple application architectures and platforms.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/msal-overview
+platformId: 9cd57bcb-6568-de2f-09eb-74d7ddc8cd23
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: The Microsoft Authentication Library (MSAL) enables application developers to acquire tokens in order to call secured web APIs. These web APIs can be the Microsoft Graph, other Microsoft APIs, third-party web APIs, or your own web API. MSAL supports multiple application architectures and platforms.
-manager: pmwongera
+manager: adamstoffel
 ms.custom: has-adal-ref
-ms.date: 2024-11-13T00:00:00.0000000Z
-ms.reviewer: 
+ms.date: 2024-11-13T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: 52984432-b89a-b94b-fd37-af459880cb45
 document_version_independent_id: d2e775ac-03db-ea51-087f-294c13da7582
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/msal-overview.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/msal-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/msal-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1e31b9be-b6e9-4221-a20b-d1460dbd5dfa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5f286262-a4cb-47f4-92d3-dc24f172492b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8d63a4c4-4889-43b4-a98e-8e50dbfdb083
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90571f66-8410-4272-8117-79ce87fc2dcc
-platformId: 9cd57bcb-6568-de2f-09eb-74d7ddc8cd23
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/msal-overview.md
 ---
 
-# Overview of the Microsoft Authentication Library (MSAL) - Microsoft identity platform | Microsoft Learn
+# Overview of the Microsoft Authentication Library (MSAL) - Microsoft identity platform
 
 The Microsoft Authentication Library (MSAL) enables developers to acquire [security tokens](developer-glossary#security-token) from the Microsoft identity platform to authenticate users and access secured web APIs. It can be used to provide secure access to Microsoft Graph, other Microsoft APIs, third-party web APIs, or your own web API. MSAL supports many different application architectures and platforms including .NET, JavaScript, Java, Python, Android, and iOS.
 

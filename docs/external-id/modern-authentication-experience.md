@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
-title: Microsoft Entra External ID Sign-In Experience | Microsoft Learn
+title: Microsoft Entra External ID Sign-In Experience - Microsoft Entra External ID | Microsoft Learn
+description: Give your users a recognizable, clearly guided sign-in experience with modern controls, light and dark modes, and new branding and content properties.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/external-id/modern-authentication-experience
+platformId: 147fdbad-0677-ca03-e94b-f83c6e6a8fd0
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://aka.ms/microsoftentraexternalid
-author: csmulligan
-ms.author: cmulligan
 ms.service: entra-external-id
 ms.subservice: external
-manager: dougeby
-description: Give your users a recognizable, clearly guided sign-in experience with modern controls, light and dark modes, and new branding and content properties.
+manager: adamstoffel
 ms.topic: concept-article
-ms.date: 2026-11-16T00:00:00.0000000Z
+ms.date: 2026-11-16T00:00:00Z
 ms.custom: msecd-doc-authoring-1026
 ai-usage: ai-generated
-locale: en-us
 document_id: 33b2c226-b8b6-a4c9-a5cb-60100ec1dfd1
 document_version_independent_id: 33b2c226-b8b6-a4c9-a5cb-60100ec1dfd1
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/external-id/modern-authentication-experience.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: external-id/modern-authentication-experience
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/external-id/modern-authentication-experience.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c77bc83e-f0b0-4b63-836e-6630e606bf7c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c6f99e62-1cf6-4b71-af9b-649b05f80cce
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b98eda1f-6af8-444f-bbfb-7f2366948cbc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3f56b378-07a9-4fa1-afe8-9889fdc77628
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-platformId: 147fdbad-0677-ca03-e94b-f83c6e6a8fd0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/external-id/modern-authentication-experience.md
 ---
 
-# Microsoft Entra External ID Sign-In Experience | Microsoft Learn
+# Microsoft Entra External ID Sign-In Experience - Microsoft Entra External ID
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to external tenants.](media/common/applies-to-yes.png) External tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

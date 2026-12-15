@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Install the Global Secure Access Client for macOS - Global Secure Access | Microsoft Learn
+description: The Global Secure Access client helps secure network traffic at the user device. This article describes how to download and install the macOS client.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-install-macos-client
+platformId: f102e68d-cabe-3e7c-b121-25d3e44ffdab
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: jayrusso
 ms.service: global-secure-access
-manager: dougeby
-description: The Global Secure Access client helps secure network traffic at the user device. This article describes how to download and install the macOS client.
+manager: alexpav
 ms.topic: how-to
-ms.date: 2026-08-21T00:00:00.0000000Z
+ms.date: 2026-08-21T00:00:00Z
 ms.reviewer: lirazbarak
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1024
-locale: en-us
 document_id: 3ab84be9-c912-e2f5-b1b9-24edcd37d6ed
 document_version_independent_id: 3ab84be9-c912-e2f5-b1b9-24edcd37d6ed
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/how-to-install-macos-client.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/how-to-install-macos-client
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/how-to-install-macos-client.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: f102e68d-cabe-3e7c-b121-25d3e44ffdab
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/how-to-install-macos-client.md
 ---
 
-# Install the Global Secure Access Client for macOS - Global Secure Access | Microsoft Learn
+# Install the Global Secure Access Client for macOS - Global Secure Access
 
 The Global Secure Access client, an essential component of Global Secure Access, helps organizations manage and secure network traffic on user devices. The client's main role is to route traffic that needs to be secured by Global Secure Access to the cloud service. All other traffic goes directly to the network. The [forwarding profiles](concept-traffic-forwarding) that you configure in the portal determine which traffic the Global Secure Access client routes to the cloud service.
 

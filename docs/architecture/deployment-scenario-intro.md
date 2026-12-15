@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Microsoft Entra Suite deployment scenarios introduction - Microsoft Entra | Microsoft Learn
+description: The Microsoft Entra Suite deployment scenarios article series provides guidance regarding the Microsoft Entra Suite.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/architecture/deployment-scenario-intro
+platformId: 965d982d-a9f3-8f5c-78d2-e788d8303391
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: janicericketts
-ms.author: jricketts
 ms.service: entra
-manager: martinco
-description: The Microsoft Entra Suite deployment scenarios article series provides guidance regarding the Microsoft Entra Suite.
+manager: adamstoffel
 ms.reviewer: gasinh
 ms.topic: concept-article
-ms.date: 2024-06-13T00:00:00.0000000Z
+ms.date: 2024-06-13T00:00:00Z
 ms.subservice: architecture
-locale: en-us
 document_id: 3df3d933-f708-16ca-0667-b6aca4c7e276
 document_version_independent_id: 3df3d933-f708-16ca-0667-b6aca4c7e276
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/architecture/deployment-scenario-intro.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: architecture/deployment-scenario-intro
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/architecture/deployment-scenario-intro.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac4b7417-d4c2-43d4-94bf-f22fa1416b34
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/079cf7bf-da09-4bd3-ab74-bd5a5da031d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68876bab-7da4-4e70-b295-395b3a255a1f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b606cead-f1a2-4925-9a71-5fbd7a0d9b81
-platformId: 965d982d-a9f3-8f5c-78d2-e788d8303391
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/architecture/deployment-scenario-intro.md
 ---
 
-# Microsoft Entra Suite deployment scenarios introduction - Microsoft Entra | Microsoft Learn
+# Microsoft Entra Suite deployment scenarios introduction - Microsoft Entra
 
 The Microsoft Entra Suite deployment scenarios provide you with detailed guidance on how to combine and test these Microsoft Entra Suite products:
 

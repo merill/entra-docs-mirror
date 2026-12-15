@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: How to use group Source of Authority (SOA) to manage Active Directory Domain Services (AD DS) groups in Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+description: Learn how to convert group management from Active Directory Domain Services (AD DS) to Microsoft Entra ID using group source of authority (SOA).
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/hybrid/concept-group-source-of-authority-how-it-works
+platformId: d945a0bf-5fd2-fe3e-cd9d-2cf60cfa1f28
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: darshanmaiya
+ms.author: damaiya
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: omondiatieno
-ms.author: jomondi
 ms.service: entra-id
-manager: pmwongera
-description: Learn how to convert group management from Active Directory Domain Services (AD DS) to Microsoft Entra ID using group source of authority (SOA).
+manager: damaiya
 ms.subservice: hybrid-cloud-sync
 ms.topic: concept-article
-ms.date: 2025-08-01T00:00:00.0000000Z
+ms.date: 2025-08-01T00:00:00Z
 ms.reviewer: dhanyahk
-locale: en-us
 document_id: 67b994ed-1ed9-a2a5-afca-a53a37dda300
 document_version_independent_id: 67b994ed-1ed9-a2a5-afca-a53a37dda300
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/hybrid/concept-group-source-of-authority-how-it-works.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/hybrid/concept-group-source-of-authority-how-it-works
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/hybrid/concept-group-source-of-authority-how-it-works.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: d945a0bf-5fd2-fe3e-cd9d-2cf60cfa1f28
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/hybrid/concept-group-source-of-authority-how-it-works.md
 ---
 
-# How to use group Source of Authority (SOA) to manage Active Directory Domain Services (AD DS) groups in Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+# How to use group Source of Authority (SOA) to manage Active Directory Domain Services (AD DS) groups in Microsoft Entra ID - Microsoft Entra ID
 
 You can convert the Source of Authority (SOA) of a group from Active Directory Domain Services (AD DS) to Microsoft Entra ID. After you convert the SOA, the group becomes cloud-owned, and you can map it to a corresponding cloud group type in the cloud. For a list of supported groups types, see [How to manage cloud security groups](concept-group-source-of-authority-guidance#how-to-manage-cloud-security-groups).
 

@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Browser authentication for external identity providers in Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+description: Learn how browser authentication for external identity providers moves federated sign-in from an embedded WebView to the system browser.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/authentication/concept-passkey-browser-authentication-federated-identity-provider
+platformId: a3a4e633-57f2-3b05-63f1-4caa8439285c
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ploegert
+ms.author: jploegert
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: ploegert
-ms.author: jploegert
 ms.service: entra-id
 ms.subservice: authentication
-manager: dougeby
-description: Learn how browser authentication for external identity providers moves federated sign-in from an embedded WebView to the system browser.
+manager: tilarso
 ms.topic: concept-article
-ms.date: 2026-08-21T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-08-21T00:00:00Z
 document_id: 2693ab66-f2ea-f1e4-a993-48dfc6d5173e
 document_version_independent_id: 2693ab66-f2ea-f1e4-a993-48dfc6d5173e
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/authentication/concept-passkey-browser-authentication-federated-identity-provider.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/authentication/concept-passkey-browser-authentication-federated-identity-provider
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/authentication/concept-passkey-browser-authentication-federated-identity-provider.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c77bc83e-f0b0-4b63-836e-6630e606bf7c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b98eda1f-6af8-444f-bbfb-7f2366948cbc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: a3a4e633-57f2-3b05-63f1-4caa8439285c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/authentication/concept-passkey-browser-authentication-federated-identity-provider.md
 ---
 
-# Browser authentication for external identity providers in Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+# Browser authentication for external identity providers in Microsoft Entra ID - Microsoft Entra ID
 
 Browser authentication for external identity providers (IdPs) moves the external federated identity provider authentication step from an embedded WebView to the system browser. This change enables authentication experiences that depend on browser capabilities, including FIDO2 security keys, passkeys, WebAuthn, and existing browser single sign-on.
 

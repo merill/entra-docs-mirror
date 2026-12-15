@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: Use Microsoft Entra ID Governance to review and remove external users who no longer have resource access - Microsoft Entra ID Governance | Microsoft Learn
+description: Use Access Reviews to extend or remove access from members of partner organizations.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/access-reviews-external-users
+platformId: d5417f3e-f694-5800-f30c-84e227ec0e4d
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: AlexFilipin
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: Use Access Reviews to extend or remove access from members of partner organizations.
+manager: alfilipi
 ms.subservice: access-reviews
 ms.topic: how-to
-ms.date: 2026-03-12T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-03-12T00:00:00Z
 document_id: db53fe70-d918-4e01-7c58-960eaf2957e1
 document_version_independent_id: 8f0e76c7-7b99-f74c-6657-272632f9179d
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/access-reviews-external-users.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/access-reviews-external-users
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/access-reviews-external-users.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c77bc83e-f0b0-4b63-836e-6630e606bf7c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b98eda1f-6af8-444f-bbfb-7f2366948cbc
-platformId: d5417f3e-f694-5800-f30c-84e227ec0e4d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/access-reviews-external-users.md
 ---
 
-# Use Microsoft Entra ID Governance to review and remove external users who no longer have resource access - Microsoft Entra ID Governance | Microsoft Learn
+# Use Microsoft Entra ID Governance to review and remove external users who no longer have resource access - Microsoft Entra ID Governance
 
 This article describes features and methods that allow you to pinpoint and select external identities so that you can review them and remove them from Microsoft Entra ID if they're no longer needed. The cloud makes it easier than ever to collaborate with internal or external users. When embracing Office 365, organizations start to see the proliferation of external identities (including guests), as users work together on data, documents, or digital workspaces such as Teams. Organizations need to balance, enabling collaboration and meeting security and governance requirements. Part of these efforts should include evaluating and cleaning out external users, who were invited for collaboration into your tenant, that originate from partner organizations, and removing them from your Microsoft Entra ID when they're no longer needed.
 

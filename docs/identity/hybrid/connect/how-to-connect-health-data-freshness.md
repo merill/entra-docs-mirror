@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: Microsoft Entra Connect Health - Health service data isn't up to date alert - Microsoft Entra ID | Microsoft Learn
+description: This document describes the cause of "Health service data isn't up to date" alert and how to troubleshoot it.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-health-data-freshness
+platformId: 2ae86390-0dce-3ca3-027f-a6f747cd4140
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: boscoMW
-ms.author: bmutunga
 ms.service: entra-id
-manager: pmwongera
-description: This document describes the cause of "Health service data isn't up to date" alert and how to troubleshoot it.
+manager: arvinh
 ms.subservice: hybrid-connect
 ms.tgt_pltfrm: na
 ms.topic: how-to
-ms.date: 2026-09-10T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-09-10T00:00:00Z
 document_id: 712b4701-f919-6bd4-72a4-8988f37c92b2
 document_version_independent_id: 3ad47282-1957-7704-4355-f20433efb8e1
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/hybrid/connect/how-to-connect-health-data-freshness.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/hybrid/connect/how-to-connect-health-data-freshness
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/hybrid/connect/how-to-connect-health-data-freshness.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 2ae86390-0dce-3ca3-027f-a6f747cd4140
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/hybrid/connect/how-to-connect-health-data-freshness.md
 ---
 
-# Microsoft Entra Connect Health - Health service data isn't up to date alert - Microsoft Entra ID | Microsoft Learn
+# Microsoft Entra Connect Health - Health service data isn't up to date alert - Microsoft Entra ID
 
 ## Overview
 

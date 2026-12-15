@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Continuous access evaluation strict location enforcement in Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+description: Responding to changes in user state faster with continuous access evaluation strict location enforcement in Microsoft Entra ID
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/conditional-access/concept-continuous-access-evaluation-strict-enforcement
+platformId: 0e8c29f5-08f0-e3b9-6945-fc1ae530f7bf
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: kenwith
-ms.author: kenwith
 ms.service: entra-id
 ms.subservice: conditional-access
-manager: dougeby
-description: Responding to changes in user state faster with continuous access evaluation strict location enforcement in Microsoft Entra ID
+manager: adamstoffel
 ms.topic: how-to
-ms.date: 2026-03-24T00:00:00.0000000Z
+ms.date: 2026-03-24T00:00:00Z
 ms.reviewer: sreyanthmora
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 59216ba9-0ea9-5af1-16db-4764f5d952b1
 document_version_independent_id: 011521ae-8bd8-02cf-2ae9-530b86b9f40c
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/conditional-access/concept-continuous-access-evaluation-strict-enforcement.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/conditional-access/concept-continuous-access-evaluation-strict-enforcement
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/conditional-access/concept-continuous-access-evaluation-strict-enforcement.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 0e8c29f5-08f0-e3b9-6945-fc1ae530f7bf
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/conditional-access/concept-continuous-access-evaluation-strict-enforcement.md
 ---
 
-# Continuous access evaluation strict location enforcement in Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+# Continuous access evaluation strict location enforcement in Microsoft Entra ID - Microsoft Entra ID
 
 ## Overview
 

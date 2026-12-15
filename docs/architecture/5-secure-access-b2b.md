@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: Transition to governed collaboration with Microsoft Entra B2B collaboration - Microsoft Entra | Microsoft Learn
+description: Move to governed collaboration with Microsoft Entra B2B collaboration by using controls, tools, and settings.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/architecture/5-secure-access-b2b
+platformId: 8195c6f4-424d-05e9-d3c3-7cf56f5ea923
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: janicericketts
-ms.author: jricketts
 ms.service: entra
-manager: martinco
-description: Move to governed collaboration with Microsoft Entra B2B collaboration by using controls, tools, and settings.
+manager: adamstoffel
 ms.topic: how-to
-ms.date: 2023-02-22T00:00:00.0000000Z
+ms.date: 2023-02-22T00:00:00Z
 ms.reviewer: gasinh
 ms.subservice: architecture
-locale: en-us
 document_id: 5cb3bfa8-1361-9881-2b38-afad79e43d5e
 document_version_independent_id: d5ddae56-1025-b412-cb4e-3dfb2dde0248
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/architecture/5-secure-access-b2b.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: architecture/5-secure-access-b2b
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/architecture/5-secure-access-b2b.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 8195c6f4-424d-05e9-d3c3-7cf56f5ea923
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/architecture/5-secure-access-b2b.md
 ---
 
-# Transition to governed collaboration with Microsoft Entra B2B collaboration - Microsoft Entra | Microsoft Learn
+# Transition to governed collaboration with Microsoft Entra B2B collaboration - Microsoft Entra
 
 Understanding collaboration helps secure external access to your resources. Use the information in this article to move external collaboration into Microsoft Entra B2B collaboration.
 

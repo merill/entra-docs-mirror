@@ -1,43 +1,36 @@
 ---
-layout: Conceptual
 title: Issues on Internet Explorer & Microsoft Edge (MSAL.js) - Microsoft identity platform | Microsoft Learn
+description: Learn about know issues when using the Microsoft Authentication Library for JavaScript (MSAL.js) with Internet Explorer and Microsoft Edge browsers.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/msal-js-known-issues-ie-edge-browsers
+platformId: 77e158b4-3907-4402-9bb0-98c1269eb516
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Learn about know issues when using the Microsoft Authentication Library for JavaScript (MSAL.js) with Internet Explorer and Microsoft Edge browsers.
-manager: pmwongera
-ms.custom: 
-ms.date: 2020-05-18T00:00:00.0000000Z
-ms.reviewer: 
+manager: adamstoffel
+ms.date: 2020-05-18T00:00:00Z
 ms.topic: troubleshooting
-locale: en-us
 document_id: 7f2eafe2-28c3-1b5b-26bf-adf17d01b82e
 document_version_independent_id: 13c6fbce-9b73-f08e-ef9a-7f8f7d28ff87
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/msal-js-known-issues-ie-edge-browsers.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/msal-js-known-issues-ie-edge-browsers
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/msal-js-known-issues-ie-edge-browsers.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5287f575-02f0-405f-92b7-800456526b0c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/06e86142-34c2-4b94-ab9c-9477c21f7152
-platformId: 77e158b4-3907-4402-9bb0-98c1269eb516
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/msal-js-known-issues-ie-edge-browsers.md
 ---
 
-# Issues on Internet Explorer & Microsoft Edge (MSAL.js) - Microsoft identity platform | Microsoft Learn
+# Issues on Internet Explorer & Microsoft Edge (MSAL.js) - Microsoft identity platform
 
 ## Issues due to security zones
 

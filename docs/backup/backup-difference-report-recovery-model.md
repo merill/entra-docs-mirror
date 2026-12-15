@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Backup, difference report, and recovery model in Microsoft Entra Backup and Recovery - Microsoft Entra | Microsoft Learn
+description: Understand how Microsoft Entra Backup and Recovery creates backups, generates difference reports, and recovers tenant objects to a previous state
 canonicalUrl: https://learn.microsoft.com/en-us/entra/backup/backup-difference-report-recovery-model
+platformId: 06b86416-4fef-c871-11a8-b32a07581c1d
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tafra00
+ms.author: tazkiaafra
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: kenwith
 ms.service: entra-id
-manager: dougeby
-description: Understand how Microsoft Entra Backup and Recovery creates backups, generates difference reports, and recovers tenant objects to a previous state
-ms.date: 2026-10-19T00:00:00.0000000Z
+manager: tazkiaafra
+ms.date: 2026-10-19T00:00:00Z
 ms.topic: concept-article
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1026
-locale: en-us
 document_id: c8de0803-3665-8d68-e778-09848f7b0312
 document_version_independent_id: c8de0803-3665-8d68-e778-09848f7b0312
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/backup/backup-difference-report-recovery-model.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: backup/backup-difference-report-recovery-model
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/backup/backup-difference-report-recovery-model.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aebdc4a3-c54b-4eea-94e3-663d5e166f57
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1baec8e6-ab38-4b56-bb59-f6282d94f311
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 06b86416-4fef-c871-11a8-b32a07581c1d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/backup/backup-difference-report-recovery-model.md
 ---
 
-# Backup, difference report, and recovery model in Microsoft Entra Backup and Recovery - Microsoft Entra | Microsoft Learn
+# Backup, difference report, and recovery model in Microsoft Entra Backup and Recovery - Microsoft Entra
 
 Microsoft Entra Backup and Recovery automatically backs up supported tenant objects so you can compare changes and recover to a previous state. Supported objects include:
 

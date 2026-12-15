@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: 'Tutorial: Sign in users and call the Microsoft Graph API in an Electron desktop app - Microsoft identity platform | Microsoft Learn'
+description: In this tutorial, you build an Electron desktop app that can sign in users and use the auth code flow to obtain an access token from the Microsoft identity platform and call the Microsoft Graph API.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/tutorial-v2-nodejs-desktop
+platformId: d133fd3a-ae4d-781f-5124-16f0614d857b
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: In this tutorial, you build an Electron desktop app that can sign in users and use the auth code flow to obtain an access token from the Microsoft identity platform and call the Microsoft Graph API.
-manager: pmwongera
-ms.date: 2021-02-17T00:00:00.0000000Z
+manager: adamstoffel
+ms.date: 2021-02-17T00:00:00Z
 ms.subservice: workforce
 ms.topic: tutorial
-locale: en-us
 document_id: 513e58c2-8752-9286-415e-b3dc1e5fba54
 document_version_independent_id: b9a6ea0d-8eac-42b7-0a48-387ca491e6ea
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/tutorial-v2-nodejs-desktop.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/tutorial-v2-nodejs-desktop
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/tutorial-v2-nodejs-desktop.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5f286262-a4cb-47f4-92d3-dc24f172492b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1e31b9be-b6e9-4221-a20b-d1460dbd5dfa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90571f66-8410-4272-8117-79ce87fc2dcc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8d63a4c4-4889-43b4-a98e-8e50dbfdb083
-platformId: d133fd3a-ae4d-781f-5124-16f0614d857b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/tutorial-v2-nodejs-desktop.md
 ---
 
-# Tutorial: Sign in users and call the Microsoft Graph API in an Electron desktop app - Microsoft identity platform | Microsoft Learn
+# Tutorial: Sign in users and call the Microsoft Graph API in an Electron desktop app - Microsoft identity platform
 
 In this tutorial, you build an Electron desktop application that signs in users and calls Microsoft Graph by using the authorization code flow with PKCE. The desktop app you build uses the [Microsoft Authentication Library (MSAL) for Node.js](/en-us/javascript/api/@azure/msal-node/).
 

@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Configure OIDC SSO for gallery and custom applications - Microsoft Entra ID | Microsoft Learn
+description: Learn how to configure OpenID Connect-based single sign-on (SSO) in Microsoft Entra ID for both gallery applications and your own custom (non-gallery) applications.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/add-application-portal-setup-oidc-sso
+platformId: 56f953a5-b118-dbb0-43f5-97902ec861e3
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: aricrowe57
+ms.author: arcrowe
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: omondiatieno
-ms.author: jomondi
 ms.service: entra-id
 ms.subservice: enterprise-apps
-manager: dougeby
-description: Learn how to configure OpenID Connect-based single sign-on (SSO) in Microsoft Entra ID for both gallery applications and your own custom (non-gallery) applications.
+manager: arcrowe
 ms.topic: how-to
-ms.date: 2025-07-22T00:00:00.0000000Z
+ms.date: 2025-07-22T00:00:00Z
 ms.reviewer: ergreenl
 ms.custom: enterprise-apps
-locale: en-us
 document_id: 92406442-8660-21d8-c0ce-a29e91351739
 document_version_independent_id: 70ce205a-9019-2a4a-087e-6b0239e77a21
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/enterprise-apps/add-application-portal-setup-oidc-sso.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/enterprise-apps/add-application-portal-setup-oidc-sso
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/enterprise-apps/add-application-portal-setup-oidc-sso.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 56f953a5-b118-dbb0-43f5-97902ec861e3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/enterprise-apps/add-application-portal-setup-oidc-sso.md
 ---
 
-# Configure OIDC SSO for gallery and custom applications - Microsoft Entra ID | Microsoft Learn
+# Configure OIDC SSO for gallery and custom applications - Microsoft Entra ID
 
 This article shows you how to configure OpenID Connect (OIDC) Single sign-on (SSO) in Microsoft Entra ID for both gallery applications and custom (non-gallery) applications. With OIDC SSO, your users can sign in to applications using their Microsoft Entra credentials, providing a seamless authentication experience.
 
@@ -183,7 +174,7 @@ After registration and configuration, collect the following information needed f
     - **Application (client) ID**: Your app's unique identifier
     - **Directory (tenant) ID**: Your tenant's unique identifier
 2. Select **Endpoints**to view the OIDC metadata and endpoints:
-    - **OIDC metadata document**: `https://login.microsoftonline.com/{tenant}/v2.0/.well-known/openid_configuration`
+    - **OIDC metadata document**: `https://login.microsoftonline.com/{tenant}/v2.0/.well-known/openid-configuration`
     - **Authorization endpoint**: For initiating sign-in flows
     - **Token endpoint**: For exchanging authorization codes for tokens
     - **JWKS URI**: For token signature validation

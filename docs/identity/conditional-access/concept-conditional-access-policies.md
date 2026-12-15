@@ -1,48 +1,43 @@
 ---
-layout: Conceptual
 title: Build Conditional Access policies in Microsoft Entra - Microsoft Entra ID | Microsoft Learn
+description: Understand the phases of Conditional Access policy enforcement in Microsoft Entra and how to apply them to secure user access.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/conditional-access/concept-conditional-access-policies
+platformId: 0b4f066a-d1da-a7ae-ada6-254baa596cb7
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: kenwith
-ms.author: kenwith
 ms.service: entra-id
 ms.subservice: conditional-access
-manager: dougeby
-description: Understand the phases of Conditional Access policy enforcement in Microsoft Entra and how to apply them to secure user access.
+manager: adamstoffel
 ms.topic: concept-article
-ms.date: 2026-03-24T00:00:00.0000000Z
+ms.date: 2026-03-24T00:00:00Z
 ms.reviewer: lhuangnorth
 ms.custom:
 - ai-gen-docs-bap
 - ai-gen-title
 - ai-seo-date:07/22/2025
 - ai-gen-description
-locale: en-us
 document_id: 2d043ad9-0da6-de81-d1ae-be0de39abe66
 document_version_independent_id: 2f4a4508-4968-9681-01e7-1cc8bc1dfad4
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/conditional-access/concept-conditional-access-policies.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/conditional-access/concept-conditional-access-policies
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/conditional-access/concept-conditional-access-policies.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 0b4f066a-d1da-a7ae-ada6-254baa596cb7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/conditional-access/concept-conditional-access-policies.md
 ---
 
-# Build Conditional Access policies in Microsoft Entra - Microsoft Entra ID | Microsoft Learn
+# Build Conditional Access policies in Microsoft Entra - Microsoft Entra ID
 
 ## Overview
 

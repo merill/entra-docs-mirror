@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Configure Bizagi for Digital Process Automation for Single sign-on with Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+description: Learn how to configure single sign-on between Microsoft Entra ID and Bizagi for Digital Process Automation.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/saas-apps/bizagi-studio-for-digital-process-automation-tutorial
+platformId: ec5c199d-fb7a-65ae-e9aa-79317b8ee19d
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: jeevansd
-ms.author: jeedes
 ms.reviewer: jomondi
 ms.service: entra-id
 ms.subservice: saas-apps
-manager: pmwongera
-description: Learn how to configure single sign-on between Microsoft Entra ID and Bizagi for Digital Process Automation.
+manager: arvinh
 ms.topic: how-to
-ms.date: 2025-03-25T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-03-25T00:00:00Z
 document_id: edb3daae-437f-4f2a-539d-76638652e0e0
 document_version_independent_id: 3758c464-fc23-bb18-f4d2-3afe33887c1d
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/saas-apps/bizagi-studio-for-digital-process-automation-tutorial.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/saas-apps/bizagi-studio-for-digital-process-automation-tutorial
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/saas-apps/bizagi-studio-for-digital-process-automation-tutorial.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43093068-2dda-408b-b3fe-dfd705c84f78
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e453d60d-ba7e-43bc-8028-ec38e6b62512
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: ec5c199d-fb7a-65ae-e9aa-79317b8ee19d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/saas-apps/bizagi-studio-for-digital-process-automation-tutorial.md
 ---
 
-# Configure Bizagi for Digital Process Automation for Single sign-on with Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+# Configure Bizagi for Digital Process Automation for Single sign-on with Microsoft Entra ID - Microsoft Entra ID
 
 In this article, you learn how to integrate Bizagi for Digital Process Automation Services or Server with Microsoft Entra ID. When you integrate Bizagi for Digital Process Automation with Microsoft Entra ID, you can:
 

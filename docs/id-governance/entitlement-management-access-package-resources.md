@@ -1,42 +1,37 @@
 ---
-layout: Conceptual
 title: Change resource roles for an access package in entitlement management - Microsoft Entra ID Governance | Microsoft Learn
+description: Learn how to change the resource roles for an existing access package in entitlement management.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-access-package-resources
+platformId: 9140a52b-ae4f-15f8-a27b-1af63d2d2b10
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: AlexFilipin
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: Learn how to change the resource roles for an existing access package in entitlement management.
+manager: alfilipi
 ms.subservice: entitlement-management
 ms.topic: how-to
-ms.date: 2025-06-25T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-06-25T00:00:00Z
 document_id: f925338f-e219-4fae-3ef7-460bcfc40d4e
 document_version_independent_id: 4b2d9db3-90a2-e4d1-282f-44ebce285412
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/entitlement-management-access-package-resources.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/entitlement-management-access-package-resources
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/entitlement-management-access-package-resources.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 9140a52b-ae4f-15f8-a27b-1af63d2d2b10
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/entitlement-management-access-package-resources.md
 ---
 
-# Change resource roles for an access package in entitlement management - Microsoft Entra ID Governance | Microsoft Learn
+# Change resource roles for an access package in entitlement management - Microsoft Entra ID Governance
 
 As an access package manager, you can change the resources in an access package at any time without worrying about provisioning the user's access to the new resources, or removing their access from the previous resources. This article describes how to change the resource roles for an existing access package.
 

@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: View available backups in Microsoft Entra Backup and Recovery - Microsoft Entra | Microsoft Learn
+description: Learn how to view available backups for your tenant in Microsoft Entra Backup and Recovery, including backup frequency, retention, and next steps
 canonicalUrl: https://learn.microsoft.com/en-us/entra/backup/view-available-backups
+platformId: af2a55c0-7941-75b7-c3f6-d027d0aeeb27
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tafra00
+ms.author: tazkiaafra
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: kenwith
 ms.service: entra-id
-manager: dougeby
-description: Learn how to view available backups for your tenant in Microsoft Entra Backup and Recovery, including backup frequency, retention, and next steps
-ms.date: 2026-11-16T00:00:00.0000000Z
+manager: tazkiaafra
+ms.date: 2026-11-16T00:00:00Z
 ms.topic: how-to
 ai-usage: ai-assisted
-locale: en-us
 document_id: efea1fa0-779a-040d-f032-ffd9e745fbe2
 document_version_independent_id: efea1fa0-779a-040d-f032-ffd9e745fbe2
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/backup/view-available-backups.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: backup/view-available-backups
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/backup/view-available-backups.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aebdc4a3-c54b-4eea-94e3-663d5e166f57
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1baec8e6-ab38-4b56-bb59-f6282d94f311
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: af2a55c0-7941-75b7-c3f6-d027d0aeeb27
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/backup/view-available-backups.md
 ---
 
-# View available backups in Microsoft Entra Backup and Recovery - Microsoft Entra | Microsoft Learn
+# View available backups in Microsoft Entra Backup and Recovery - Microsoft Entra
 
 This article describes how to view available backups for your tenant in Microsoft Entra Backup and Recovery.
 

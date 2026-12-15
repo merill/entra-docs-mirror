@@ -1,47 +1,36 @@
 ---
-layout: Conceptual
 title: Create a self-signed public certificate to authenticate your application - Microsoft identity platform | Microsoft Learn
+description: Create a self-signed public certificate to authenticate your application.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/howto-create-self-signed-certificate
+platformId: 6d37cb97-3da3-3199-a7c7-1e2bb9511a45
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Create a self-signed public certificate to authenticate your application.
-manager: pmwongera
-ms.custom: 
-ms.date: 2025-01-14T00:00:00.0000000Z
-ms.reviewer: jmprieur, sureshja, ludwignick
+manager: adamstoffel
+ms.date: 2025-01-14T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: dc9bed86-d11a-8f1f-4e58-dfa693f0c8df
 document_version_independent_id: 65163c9f-40ad-ea33-e589-cc5a9b7b2d77
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/howto-create-self-signed-certificate.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/howto-create-self-signed-certificate
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/howto-create-self-signed-certificate.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-platformId: 6d37cb97-3da3-3199-a7c7-1e2bb9511a45
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/howto-create-self-signed-certificate.md
 ---
 
-# Create a self-signed public certificate to authenticate your application - Microsoft identity platform | Microsoft Learn
+# Create a self-signed public certificate to authenticate your application - Microsoft identity platform
 
 Microsoft Entra ID supports two types of authentication for service principals: **password-based authentication** (app secret) and **certificate-based authentication**. While app secrets can easily be created in the Azure portal or using a Microsoft API like Microsoft Graph, they're long-lived, and not as secure as certificates. It's therefore recommended that your application uses a certificate rather than a secret.
 

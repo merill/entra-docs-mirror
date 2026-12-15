@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Sign in to an Azure Arc-enabled server using Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+description: Learn how to sign in to an Azure arc enabled server running Windows by using Microsoft Entra authentication.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/devices/howto-arc-sign-in-windows
+platformId: 1773b2ec-f7b0-54cb-6559-5140927c5f1c
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: mipetriu
+ms.author: mipetriu
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id
 ms.subservice: devices
-manager: dougeby
-description: Learn how to sign in to an Azure arc enabled server running Windows by using Microsoft Entra authentication.
+manager: mipetriu
 ms.topic: how-to
-ms.date: 2026-03-01T00:00:00.0000000Z
+ms.date: 2026-03-01T00:00:00Z
 ms.reviewer: sandeo
 ms.custom: references_regions, devx-track-azurecli, subject-rbac-steps, has-azure-ad-ps-ref, sfi-image-nochange
-locale: en-us
 document_id: b2ec2233-bb56-e0ac-2c65-a7a238be17f4
 document_version_independent_id: b2ec2233-bb56-e0ac-2c65-a7a238be17f4
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/devices/howto-arc-sign-in-windows.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/devices/howto-arc-sign-in-windows
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/devices/howto-arc-sign-in-windows.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 1773b2ec-f7b0-54cb-6559-5140927c5f1c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/devices/howto-arc-sign-in-windows.md
 ---
 
-# Sign in to an Azure Arc-enabled server using Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+# Sign in to an Azure Arc-enabled server using Microsoft Entra ID - Microsoft Entra ID
 
 Organizations can improve the security of on-premises Azure Arc enabled servers by integrating with Microsoft Entra authentication. You can now use Microsoft Entra ID as a core authentication platform to Remote Desktop Protocol (RDP) into Windows Server 2025 or later and Windows 11 24H2 or later. You can then centrally control and enforce Azure role-based access control policies that allow or deny access to the servers.
 

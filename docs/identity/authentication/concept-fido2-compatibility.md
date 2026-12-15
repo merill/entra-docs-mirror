@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: Passkey (FIDO2) authentication matrix with Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+description: Web browser and native app support for FIDO2 passwordless authentication using Microsoft Entra ID.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/authentication/concept-fido2-compatibility
+platformId: cda9862c-87a2-8769-7f40-938ba7ec0588
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tilarso
+ms.author: tilarso
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: Justinha
-ms.author: justinha
 ms.service: entra-id
 ms.subservice: authentication
-manager: dougeby
-description: Web browser and native app support for FIDO2 passwordless authentication using Microsoft Entra ID.
+manager: tilarso
 ms.topic: reference
-ms.date: 2026-04-16T00:00:00.0000000Z
+ms.date: 2026-04-16T00:00:00Z
 ms.reviewer: kimhana
-locale: en-us
 document_id: f9abd21e-a500-e23e-4a3f-fecaa77844b7
 document_version_independent_id: f9abd21e-a500-e23e-4a3f-fecaa77844b7
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/authentication/concept-fido2-compatibility.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/authentication/concept-fido2-compatibility
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/authentication/concept-fido2-compatibility.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: cda9862c-87a2-8769-7f40-938ba7ec0588
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/authentication/concept-fido2-compatibility.md
 ---
 
-# Passkey (FIDO2) authentication matrix with Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+# Passkey (FIDO2) authentication matrix with Microsoft Entra ID - Microsoft Entra ID
 
 This article provides a comprehensive overview of passkey (FIDO2) authentication support in Microsoft Entra ID. It outlines compatibility across web browsers, native apps, and operating systems, enabling passwordless multifactor authentication. You'll also find platform-specific considerations, known issues, and guidance for third-party app and identity provider (IdP) support. Use this information to ensure seamless integration and optimal user experiences with passkeys in your environment.
 

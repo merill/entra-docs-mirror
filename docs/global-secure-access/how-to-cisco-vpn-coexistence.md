@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Security Service Edge (SSE) Coexistence With Microsoft and Cisco VPNs - Global Secure Access | Microsoft Learn
+description: Configure Microsoft Global Secure Access alongside Cisco AnyConnect and ASA VPNs for unified SASE. Covers deployment scenarios with step-by-step configuration for private access, Microsoft 365 traffic, and internet access.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-cisco-vpn-coexistence
+platformId: ba88a2f9-0022-f405-f93c-4be55c9caff2
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: jayrusso
 ms.service: global-secure-access
-manager: dougeby
-description: Configure Microsoft Global Secure Access alongside Cisco AnyConnect and ASA VPNs for unified SASE. Covers deployment scenarios with step-by-step configuration for private access, Microsoft 365 traffic, and internet access.
+manager: alexpav
 ms.topic: how-to
-ms.date: 2026-05-26T00:00:00.0000000Z
+ms.date: 2026-05-26T00:00:00Z
 ms.subservice: entra-private-access
 ms.reviewer: shkhalid
 ai-usage: ai-assisted
-locale: en-us
 document_id: c7af86c8-7102-6ab3-1201-761fae3e51f3
 document_version_independent_id: c7af86c8-7102-6ab3-1201-761fae3e51f3
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/how-to-cisco-vpn-coexistence.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/how-to-cisco-vpn-coexistence
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/how-to-cisco-vpn-coexistence.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bad69977-db6a-44f3-b752-d2bee7de49ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/440fefb2-823b-44b8-a593-35604cde23b7
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9f747546-6aa0-47b1-90d7-ee9646fdb207
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31d7aff-61be-45e2-a324-a578cf0c3360
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1b2df129-9f07-41b8-9038-0761a41d8a21
-- https://authoring-docs-microsoft.poolparty.biz/devrel/c49cc9cb-c0e4-4c7c-8e26-9ab61f52e8b0
-platformId: ba88a2f9-0022-f405-f93c-4be55c9caff2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/how-to-cisco-vpn-coexistence.md
 ---
 
-# Security Service Edge (SSE) Coexistence With Microsoft and Cisco VPNs - Global Secure Access | Microsoft Learn
+# Security Service Edge (SSE) Coexistence With Microsoft and Cisco VPNs - Global Secure Access
 
 ## Overview
 

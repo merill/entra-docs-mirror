@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: 'Microsoft Entra Connect: Automatic upgrade - Microsoft Entra ID | Microsoft Learn'
+description: This topic describes the built-in automatic upgrade feature in Microsoft Entra Connect Sync.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-install-automatic-upgrade
+platformId: 32190b50-ed83-7013-fe92-80f2e5bd598f
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: boscoMW
-ms.author: bmutunga
 ms.service: entra-id
-manager: pmwongera
-description: This topic describes the built-in automatic upgrade feature in Microsoft Entra Connect Sync.
+manager: arvinh
 ms.assetid: 6b395e8f-fa3c-4e55-be54-392dd303c472
 ms.topic: how-to
 ms.tgt_pltfrm: na
-ms.date: 2025-04-09T00:00:00.0000000Z
+ms.date: 2025-04-09T00:00:00Z
 ms.subservice: hybrid-connect
-locale: en-us
 document_id: a3dc0603-5e25-4ee4-ace4-884814b71a3c
 document_version_independent_id: 0248fb72-074b-1f3e-3ac8-fcde56369d39
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/hybrid/connect/how-to-connect-install-automatic-upgrade.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/hybrid/connect/how-to-connect-install-automatic-upgrade
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/hybrid/connect/how-to-connect-install-automatic-upgrade.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 32190b50-ed83-7013-fe92-80f2e5bd598f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/hybrid/connect/how-to-connect-install-automatic-upgrade.md
 ---
 
-# Microsoft Entra Connect: Automatic upgrade - Microsoft Entra ID | Microsoft Learn
+# Microsoft Entra Connect: Automatic upgrade - Microsoft Entra ID
 
 Microsoft Entra Connect automatic upgrade is a feature that regularly checks for newer versions of Microsoft Entra Connect. If your server is enabled for automatic upgrade and a newer version is available, it performs an automatic upgrade to the newer version. For security reasons the agent that performs the automatic upgrade validates the new build of Microsoft Entra Connect based on the digital signature of the downloaded version.
 

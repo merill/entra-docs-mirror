@@ -1,47 +1,37 @@
 ---
-layout: Conceptual
 title: Client application configuration (MSAL) - Microsoft identity platform | Microsoft Learn
+description: Learn about configuration options for public client and confidential client applications using the Microsoft Authentication Library (MSAL).
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/msal-client-application-configuration
+platformId: 5244265a-cd16-f1c9-5358-30d3ab136032
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Learn about configuration options for public client and confidential client applications using the Microsoft Authentication Library (MSAL).
-manager: pmwongera
-ms.date: 2025-05-14T00:00:00.0000000Z
-ms.reviewer: 
+manager: adamstoffel
+ms.date: 2025-05-14T00:00:00Z
 ms.topic: concept-article
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 3e94cea7-351d-8ab1-134f-ee3097b11e7f
 document_version_independent_id: 91a6dc17-1c85-2771-9ca5-0c7b5b8c7408
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/msal-client-application-configuration.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/msal-client-application-configuration
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/msal-client-application-configuration.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5f286262-a4cb-47f4-92d3-dc24f172492b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1e31b9be-b6e9-4221-a20b-d1460dbd5dfa
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90571f66-8410-4272-8117-79ce87fc2dcc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8d63a4c4-4889-43b4-a98e-8e50dbfdb083
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 5244265a-cd16-f1c9-5358-30d3ab136032
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/msal-client-application-configuration.md
 ---
 
-# Client application configuration (MSAL) - Microsoft identity platform | Microsoft Learn
+# Client application configuration (MSAL) - Microsoft identity platform
 
 To authenticate and acquire tokens, you initialize a new public or confidential client application in your code. You can set several configuration options when you initialize the client app in the Microsoft Authentication Library (MSAL). These options fall into two groups:
 

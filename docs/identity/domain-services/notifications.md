@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Email notifications for Microsoft Entra Domain Services - Microsoft Entra ID | Microsoft Learn
+description: Learn how to configure email notifications to alert you about issues in a Microsoft Entra Domain Services managed domain
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/domain-services/notifications
+platformId: 24e5aa2c-52db-f9e5-b3fd-1984ab6fe650
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: BenMannMicrosoft2
+ms.author: benmann
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: Justinha
-ms.author: justinha
 ms.service: entra-id
 ms.subservice: domain-services
-manager: dougeby
-description: Learn how to configure email notifications to alert you about issues in a Microsoft Entra Domain Services managed domain
+manager: benmann
 ms.assetid: b9af1792-0b7f-4f3e-827a-9426cdb33ba6
 ms.topic: how-to
-ms.date: 2025-02-05T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-02-05T00:00:00Z
 document_id: 2d065155-fd7a-40b8-453e-5c580873e351
 document_version_independent_id: 70614d48-e287-2a6c-1e74-12acfa9190c1
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/domain-services/notifications.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/domain-services/notifications
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/domain-services/notifications.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 24e5aa2c-52db-f9e5-b3fd-1984ab6fe650
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/domain-services/notifications.md
 ---
 
-# Email notifications for Microsoft Entra Domain Services - Microsoft Entra ID | Microsoft Learn
+# Email notifications for Microsoft Entra Domain Services - Microsoft Entra ID
 
 The health of a Microsoft Entra Domain Services managed domain is monitored by the Azure platform. The health status page in the Microsoft Entra admin center shows any alerts for the managed domain. To make sure issues are responded to in a timely manner, email notifications can be configured to report on health alerts as soon as they're detected in the Domain Services managed domain.
 

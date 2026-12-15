@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: 'Tutorial: Configure Content Policies - Global Secure Access | Microsoft Learn'
+description: Learn how to configure content policies in Global Secure Access to block file uploads and downloads to unauthorized destinations.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/tutorial-internet-access-content-policies
+platformId: e7e40d7c-76ae-9143-86bb-92104d1a7054
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: jayrusso
 ms.service: global-secure-access
-manager: dougeby
-description: Learn how to configure content policies in Global Secure Access to block file uploads and downloads to unauthorized destinations.
+manager: alexpav
 ms.topic: tutorial
-ms.date: 2026-04-16T00:00:00.0000000Z
+ms.date: 2026-04-16T00:00:00Z
 ms.subservice: entra-internet-access
 ms.reviewer: jebley
 ai-usage: ai-assisted
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 44e30010-907b-a4a1-5fb9-9c8e426a39e9
 document_version_independent_id: 44e30010-907b-a4a1-5fb9-9c8e426a39e9
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/tutorial-internet-access-content-policies.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/tutorial-internet-access-content-policies
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/tutorial-internet-access-content-policies.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/05a837ba-792f-460a-9e68-3842c0ffd1c0
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6640a16a-1cc5-458f-8945-86702f70af60
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-platformId: e7e40d7c-76ae-9143-86bb-92104d1a7054
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/tutorial-internet-access-content-policies.md
 ---
 
-# Tutorial: Configure Content Policies - Global Secure Access | Microsoft Learn
+# Tutorial: Configure Content Policies - Global Secure Access
 
 Network content filtering in Microsoft Entra Internet Access allows administrators to use content policies to prevent the transport of specific file types over the network. This feature helps protect sensitive data by blocking uploads and downloads of certain file formats (such as .doc, .docx, .pdf, and .zip) to and from web applications like ChatGPT, Gmail, and file-sharing apps. It can also use Microsoft Purview to scan files and apply network-level policies based on document sensitivity labels.
 

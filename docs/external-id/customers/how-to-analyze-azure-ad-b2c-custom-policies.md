@@ -1,46 +1,38 @@
 ---
-layout: Conceptual
 title: Analyze Azure AD B2C custom policies for Microsoft Entra External ID migration - Microsoft Entra External ID | Microsoft Learn
+description: Use the Migration Policy Analyzer to scan Azure AD B2C custom policies and generate a detailed migration assessment for Microsoft Entra External ID. Start your migration today.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/external-id/customers/how-to-analyze-azure-ad-b2c-custom-policies
+platformId: e647a8ca-5cfa-f045-e9e3-54ba1444a5a9
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://aka.ms/microsoftentraexternalid
-author: garrodonnell
-ms.author: godonnell
 ms.service: entra-external-id
 ms.subservice: external
-manager: dougeby
-description: Use the Migration Policy Analyzer to scan Azure AD B2C custom policies and generate a detailed migration assessment for Microsoft Entra External ID. Start your migration today.
-ms.reviewer: godonnell
-ms.date: 2026-07-02T00:00:00.0000000Z
+manager: adamstoffel
+ms.date: 2026-07-02T00:00:00Z
 ms.topic: how-to
 ai-usage: ai-assisted
-locale: en-us
 document_id: 8093f143-ac44-d6d9-7e06-f3c522ab00aa
 document_version_independent_id: 8093f143-ac44-d6d9-7e06-f3c522ab00aa
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/external-id/customers/how-to-analyze-azure-ad-b2c-custom-policies.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: external-id/customers/how-to-analyze-azure-ad-b2c-custom-policies
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/external-id/customers/how-to-analyze-azure-ad-b2c-custom-policies.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c77bc83e-f0b0-4b63-836e-6630e606bf7c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b98eda1f-6af8-444f-bbfb-7f2366948cbc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: e647a8ca-5cfa-f045-e9e3-54ba1444a5a9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/external-id/customers/how-to-analyze-azure-ad-b2c-custom-policies.md
 ---
 
-# Analyze Azure AD B2C custom policies for Microsoft Entra External ID migration - Microsoft Entra External ID | Microsoft Learn
+# Analyze Azure AD B2C custom policies for Microsoft Entra External ID migration - Microsoft Entra External ID
 
 The Migration Policy Analyzer is available directly in your Azure AD B2C tenant. It scans your custom policies and produces a migration assessment for Microsoft Entra External ID, mapping each detected feature to a migration path so you can scope the work required to move from Azure AD B2C to External ID.
 

@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: What are custom security attributes in Microsoft Entra ID? - Microsoft Entra | Microsoft Learn
+description: Learn about custom security attributes in Microsoft Entra ID.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/fundamentals/custom-security-attributes-overview
+platformId: a723c886-1c44-d3b6-b55d-a98cc36bf02a
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: Priyankatyagi1705
+ms.author: ptyagi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: kenwith
 ms.service: entra
 ms.subservice: fundamentals
-manager: dougeby
-description: Learn about custom security attributes in Microsoft Entra ID.
+manager: ptyagi
 ms.topic: concept-article
-ms.date: 2024-10-28T00:00:00.0000000Z
+ms.date: 2024-10-28T00:00:00Z
 ms.collection: M365-identity-device-management
-locale: en-us
 document_id: 2896aa11-53c5-722b-aabf-e59dda55cf38
 document_version_independent_id: 7291a3a0-24d6-0e88-9105-29001f7e3ed1
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/fundamentals/custom-security-attributes-overview.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: fundamentals/custom-security-attributes-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/fundamentals/custom-security-attributes-overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: a723c886-1c44-d3b6-b55d-a98cc36bf02a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/fundamentals/custom-security-attributes-overview.md
 ---
 
-# What are custom security attributes in Microsoft Entra ID? - Microsoft Entra | Microsoft Learn
+# What are custom security attributes in Microsoft Entra ID? - Microsoft Entra
 
 Custom security attributes in Microsoft Entra ID are business-specific attributes (key-value pairs) that you can define and assign to Microsoft Entra objects. These attributes can be used to store information, categorize objects, or enforce fine-grained access control over specific Azure resources. Custom security attributes can be used with [Azure attribute-based access control (ABAC)](/en-us/azure/role-based-access-control/conditions-overview).
 

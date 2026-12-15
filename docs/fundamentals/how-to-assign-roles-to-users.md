@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Manage Microsoft Entra user roles - Microsoft Entra | Microsoft Learn
+description: Learn how to assign and update user roles with Microsoft Entra ID.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/fundamentals/how-to-assign-roles-to-users
+platformId: ee4b9aed-e06f-1840-7c8b-7bc8a2b36a2d
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: Priyankatyagi1705
+ms.author: ptyagi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: kenwith
 ms.service: entra
 ms.subservice: fundamentals
-manager: dougeby
-description: Learn how to assign and update user roles with Microsoft Entra ID.
+manager: ptyagi
 ms.reviewer: jeffsta
-ms.date: 2026-06-19T00:00:00.0000000Z
+ms.date: 2026-06-19T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 525a66c8-448c-5aa1-752b-c84039cdb65b
 document_version_independent_id: 525a66c8-448c-5aa1-752b-c84039cdb65b
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/fundamentals/how-to-assign-roles-to-users.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: fundamentals/how-to-assign-roles-to-users
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/fundamentals/how-to-assign-roles-to-users.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac4b7417-d4c2-43d4-94bf-f22fa1416b34
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68876bab-7da4-4e70-b295-395b3a255a1f
-platformId: ee4b9aed-e06f-1840-7c8b-7bc8a2b36a2d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/fundamentals/how-to-assign-roles-to-users.md
 ---
 
-# Manage Microsoft Entra user roles - Microsoft Entra | Microsoft Learn
+# Manage Microsoft Entra user roles - Microsoft Entra
 
 The ability to manage resources is granted by assigning roles that provide the required permissions. Roles can be assigned to individual users or groups. To align with the [Zero Trust guiding principles](/en-us/azure/security/fundamentals/zero-trust), use Just-In-Time and Just-Enough-Access policies when assigning roles.
 

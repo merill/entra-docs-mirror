@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: Configure workload identity for SAP SuccessFactors provisioning - Microsoft Entra ID | Microsoft Learn
+description: Learn how to replace basic authentication with short-lived, federated OpenID Connect tokens for Microsoft Entra provisioning to SAP SuccessFactors.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/app-provisioning/configure-workload-identity-sap-successfactors-provisioning
+platformId: 0cb4df6e-f499-4274-107d-a1cafa421267
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: jenniferf-skc
-ms.author: jfields
 ms.service: entra-id
 ms.subservice: app-provisioning
-manager: pmwongera
-description: Learn how to replace basic authentication with short-lived, federated OpenID Connect tokens for Microsoft Entra provisioning to SAP SuccessFactors.
+manager: arvinh
 ms.topic: how-to
-ms.date: 2026-10-01T00:00:00.0000000Z
+ms.date: 2026-10-01T00:00:00Z
 ms.reviewer: cmmdesai
 ms.custom: sap-successfactors, workload-identity, provisioning, msecd-doc-authoring-1026
 ai-usage: ai-assisted
-locale: en-us
 document_id: 24e4563c-336f-1d63-15a5-d84501614761
 document_version_independent_id: 24e4563c-336f-1d63-15a5-d84501614761
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/app-provisioning/configure-workload-identity-sap-successfactors-provisioning.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/app-provisioning/configure-workload-identity-sap-successfactors-provisioning
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/app-provisioning/configure-workload-identity-sap-successfactors-provisioning.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 0cb4df6e-f499-4274-107d-a1cafa421267
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/app-provisioning/configure-workload-identity-sap-successfactors-provisioning.md
 ---
 
-# Configure workload identity for SAP SuccessFactors provisioning - Microsoft Entra ID | Microsoft Learn
+# Configure workload identity for SAP SuccessFactors provisioning - Microsoft Entra ID
 
 This article is for administrators who configure Microsoft Entra provisioning integrations with SAP SuccessFactors. It explains how to replace the provisioning service's long-lived basic authentication credential with short-lived OpenID Connect (OIDC) tokens issued by your Microsoft Entra tenant. SAP Cloud Identity Services (SAP IAS) validates these tokens and exchanges them for access tokens used to call SAP SuccessFactors APIs. Before you begin, make sure you have a configured SAP SuccessFactors provisioning app and access to Microsoft Entra, SAP IAS, and SAP SuccessFactors administration.
 

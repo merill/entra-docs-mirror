@@ -1,54 +1,47 @@
 ---
-layout: Conceptual
 title: Voice call authentication method - Microsoft Entra ID | Microsoft Learn
+description: Learn about using the voice call authentication method in Microsoft Entra ID to help improve and secure sign-in events
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-phone-options
+platformId: b02658f6-3301-f494-3801-a9444f4169bd
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tilarso
+ms.author: tilarso
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: Justinha
-ms.author: justinha
 ms.service: entra-id
 ms.subservice: authentication
-manager: dougeby
-description: Learn about using the voice call authentication method in Microsoft Entra ID to help improve and secure sign-in events
+manager: tilarso
 ms.topic: concept-article
-ms.date: 2025-10-26T00:00:00.0000000Z
+ms.date: 2025-10-26T00:00:00Z
 ms.reviewer: jupetter
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: cd8e9708-dae9-55bb-4bcf-b2bad768b695
 document_version_independent_id: e78950ad-e28a-a3be-b526-c77bfba7e82c
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/authentication/concept-authentication-phone-options.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/authentication/concept-authentication-phone-options
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/authentication/concept-authentication-phone-options.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5686b492-7c45-4088-8291-ecc0458747d3
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/838f4f15-80c1-4d49-b873-501fe4ed2d28
 2PlusCloud:
 - Azure
 - M365
 - Power
-__autotagging_hash:
-- CCB353B9D563C7288C34DF373AA0D41C0ED927AD7505FE2A8FA6D69E35A70B67
-platformId: b02658f6-3301-f494-3801-a9444f4169bd
+- Azure
+- M365
+- Power
+__autotagging_hash: CCB353B9D563C7288C34DF373AA0D41C0ED927AD7505FE2A8FA6D69E35A70B67
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/authentication/concept-authentication-phone-options.md
 ---
 
-# Voice call authentication method - Microsoft Entra ID | Microsoft Learn
+# Voice call authentication method - Microsoft Entra ID
 
 Microsoft recommends users move away from using text messages or voice calls for multifactor authentication. Modern authentication methods like [Microsoft Authenticator](concept-authentication-authenticator-app) are a recommended alternative. For more information, see [It's Time to Hang Up on Phone Transports for Authentication](https://aka.ms/hangup). Users can still verify themselves using a mobile phone or office phone as secondary form of authentication used for multifactor authentication or self-service password reset (SSPR).
 

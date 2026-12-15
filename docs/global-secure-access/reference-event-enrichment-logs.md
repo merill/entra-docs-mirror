@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Event enrichment in Microsoft 365 enriched logs - Global Secure Access | Microsoft Learn
+description: Global Secure Access includes Microsoft Entra Private Access and Microsoft Entra Internet Access. This article references event enrichment in Microsoft 365 enriched logs.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/reference-event-enrichment-logs
+platformId: 312241bf-3543-1b46-1d62-29ac06a5ad27
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: jayrusso
 ms.service: global-secure-access
-manager: dougeby
-description: Global Secure Access includes Microsoft Entra Private Access and Microsoft Entra Internet Access. This article references event enrichment in Microsoft 365 enriched logs.
+manager: alexpav
 ms.topic: reference
-ms.date: 2026-03-13T00:00:00.0000000Z
+ms.date: 2026-03-13T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 6a938491-fbec-991d-389c-0cb45c523768
 document_version_independent_id: 6a938491-fbec-991d-389c-0cb45c523768
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/reference-event-enrichment-logs.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/reference-event-enrichment-logs
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/reference-event-enrichment-logs.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7428317a-e6c2-4461-ad3e-8a8ad3608734
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e4f59707-f107-48f2-8d75-0afd91868cd7
-platformId: 312241bf-3543-1b46-1d62-29ac06a5ad27
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/reference-event-enrichment-logs.md
 ---
 
-# Event enrichment in Microsoft 365 enriched logs - Global Secure Access | Microsoft Learn
+# Event enrichment in Microsoft 365 enriched logs - Global Secure Access
 
 ## Overview
 

@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Parallel and combined identity infrastructure options - Microsoft Entra | Microsoft Learn
+description: This article describes the various options available for organizations to run multiple tenants and multicloud scenarios
 canonicalUrl: https://learn.microsoft.com/en-us/entra/architecture/parallel-identity-options
+platformId: d38623ec-6322-1259-5ea0-1efb1ebcc196
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: janicericketts
-ms.author: jricketts
 ms.service: entra
-manager: martinco
-description: This article describes the various options available for organizations to run multiple tenants and multicloud scenarios
+manager: adamstoffel
 ms.topic: concept-article
-ms.date: 2022-08-17T00:00:00.0000000Z
+ms.date: 2022-08-17T00:00:00Z
 ms.reviewer: martinco
 ms.subservice: architecture
-locale: en-us
 document_id: 4fa64823-9484-803e-89a6-d77a6f8278fd
 document_version_independent_id: 59cd26b3-dc3c-eb34-0e49-d5313209d587
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/architecture/parallel-identity-options.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: architecture/parallel-identity-options
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/architecture/parallel-identity-options.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: d38623ec-6322-1259-5ea0-1efb1ebcc196
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/architecture/parallel-identity-options.md
 ---
 
-# Parallel and combined identity infrastructure options - Microsoft Entra | Microsoft Learn
+# Parallel and combined identity infrastructure options - Microsoft Entra
 
 Microsoft delivers a range of technologies and solutions to integrate between their different on-premises and cloud components of their identity infrastructure. Often customers are unclear on which technologies are most right and may incorrectly think "the most recent release covers all scenarios of earlier technology releases."
 

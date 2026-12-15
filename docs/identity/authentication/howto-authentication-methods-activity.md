@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Authentication Methods Activity - Microsoft Entra ID | Microsoft Learn
+description: Overview of the authentication methods that users register to sign in and reset passwords.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/authentication/howto-authentication-methods-activity
+platformId: 5759ca74-10d1-3ddb-002a-2312ebe25f12
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tilarso
+ms.author: tilarso
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: tilarso
-ms.author: tilarso
 ms.service: entra-id
 ms.subservice: authentication
-manager: dougeby
-description: Overview of the authentication methods that users register to sign in and reset passwords.
+manager: tilarso
 ms.topic: how-to
-ms.date: 2026-11-09T00:00:00.0000000Z
+ms.date: 2026-11-09T00:00:00Z
 ms.reviewer: dawoo
 ms.custom: sfi-ga-nochange, sfi-image-nochange, msecd-doc-authoring-108
 ai-usage: ai-assisted
-locale: en-us
 document_id: cf2e7f7f-792d-3063-b672-f54f1e769cf3
 document_version_independent_id: fca17480-6c8d-d067-1469-2771953de47e
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/authentication/howto-authentication-methods-activity.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/authentication/howto-authentication-methods-activity
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/authentication/howto-authentication-methods-activity.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 5759ca74-10d1-3ddb-002a-2312ebe25f12
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/authentication/howto-authentication-methods-activity.md
 ---
 
-# Authentication Methods Activity - Microsoft Entra ID | Microsoft Learn
+# Authentication Methods Activity - Microsoft Entra ID
 
 The new authentication methods activity dashboard enables admins to monitor authentication method registration and usage across their organization. This reporting capability provides your organization with the means to understand what methods are being registered and how they're being used.
 

@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Securing service principals in Microsoft Entra ID - Microsoft Entra | Microsoft Learn
+description: Find, assess, and secure service principals.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/architecture/service-accounts-principal
+platformId: ec60b61d-086f-71a6-54c7-1cbca3eba080
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: janicericketts
-ms.author: jricketts
 ms.service: entra
-manager: martinco
-description: Find, assess, and secure service principals.
+manager: adamstoffel
 ms.topic: concept-article
-ms.date: 2023-02-08T00:00:00.0000000Z
+ms.date: 2023-02-08T00:00:00Z
 ms.custom: sfi-image-nochange
 ms.subservice: architecture
-locale: en-us
 document_id: 1bfd6f1b-cd06-5db7-a5e6-25f1fb84e0c3
 document_version_independent_id: 356504b9-85c1-168c-9b75-363a0a3c0ea4
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/architecture/service-accounts-principal.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: architecture/service-accounts-principal
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/architecture/service-accounts-principal.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f488294d-f483-456e-94e3-755f933b811b
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/02662057-0b9b-40f4-a3c7-537125b6d283
-platformId: ec60b61d-086f-71a6-54c7-1cbca3eba080
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/architecture/service-accounts-principal.md
 ---
 
-# Securing service principals in Microsoft Entra ID - Microsoft Entra | Microsoft Learn
+# Securing service principals in Microsoft Entra ID - Microsoft Entra
 
 A Microsoft Entra service principal is the local representation of an application object in a tenant or directory. It's the identity of the application instance. Service principals define application access and resources the application accesses. A service principal is created in each tenant where the application is used and references the globally unique application object. The tenant secures the service principal sign-in and access to resources.
 

@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Global Secure Access Client for macOS Release Notes - Global Secure Access | Microsoft Learn
+description: This article tracks the release notes and download instructions for the Global Secure Access client for macOS.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/reference-macos-client-release-history
+platformId: 844aa622-9cb9-42f7-edda-e77cfdf2f17d
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: jayrusso
 ms.service: global-secure-access
-manager: dougeby
-description: This article tracks the release notes and download instructions for the Global Secure Access client for macOS.
+manager: alexpav
 ms.topic: reference
-ms.date: 2026-08-21T00:00:00.0000000Z
+ms.date: 2026-08-21T00:00:00Z
 ms.reviewer: lirazbarak
 ms.custom: msecd-doc-authoring-1024
 ai-usage: ai-assisted
-locale: en-us
 document_id: ec95de65-8dc2-aca0-ab10-f22eb417fe43
 document_version_independent_id: ec95de65-8dc2-aca0-ab10-f22eb417fe43
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/reference-macos-client-release-history.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/reference-macos-client-release-history
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/reference-macos-client-release-history.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/486161dc-fa28-4625-9b1c-1a21d690bc8d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5dd28c86-729c-4723-ab5a-57e26fcec2a8
-platformId: 844aa622-9cb9-42f7-edda-e77cfdf2f17d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/reference-macos-client-release-history.md
 ---
 
-# Global Secure Access Client for macOS Release Notes - Global Secure Access | Microsoft Learn
+# Global Secure Access Client for macOS Release Notes - Global Secure Access
 
 This article lists the released versions of the Global Secure Access client for macOS and the changes in each version.
 

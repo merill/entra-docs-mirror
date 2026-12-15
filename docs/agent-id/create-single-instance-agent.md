@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Create an identity for your agent (preview) | Microsoft Learn
+description: Set up your agent's identity with Microsoft Graph, including its registration, redirect URIs, credential, and API permission declarations.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/agent-id/create-single-instance-agent
+platformId: 9035eb3a-3eba-cb4c-ccf9-2018ee140cfb
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: Dickson-Mwendia
-ms.author: dmwendia
 ms.service: entra-id
 ms.subservice: agent-id
-manager: pmwongera
-description: Set up your agent's identity with Microsoft Graph, including its registration, redirect URIs, credential, and API permission declarations.
+manager: rogulati
 ms.topic: how-to
-ms.date: 2026-11-06T00:00:00.0000000Z
+ms.date: 2026-11-06T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 58c17603-0aaa-a497-3e5f-e56220bd5210
 document_version_independent_id: 58c17603-0aaa-a497-3e5f-e56220bd5210
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/agent-id/create-single-instance-agent.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: agent-id/create-single-instance-agent
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/agent-id/create-single-instance-agent.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 9035eb3a-3eba-cb4c-ccf9-2018ee140cfb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/agent-id/create-single-instance-agent.md
 ---
 
-# Create an identity for your agent (preview) | Microsoft Learn
+# Create an identity for your agent (preview)
 
 Register your agent so it can authenticate with Microsoft Entra ID and request access to APIs. This setup creates one identity for your agent, shared by its installations or replicas.
 

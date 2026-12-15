@@ -1,52 +1,43 @@
 ---
-layout: Conceptual
 title: Onboard users with identity verification (Preview) - Microsoft Entra ID Governance | Microsoft Learn
+description: Configure identity verification onboarding workflows, choose an inline or TAP registration path, and review device and guest-account constraints.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/how-to-onboard-users-with-identity-verification
+platformId: d2bec733-95c8-12f6-185d-2502f9750eb5
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: rogulati
-ms.author: rogulati
 ms.service: entra-id-governance
-manager: dougeby
-description: Configure identity verification onboarding workflows, choose an inline or TAP registration path, and review device and guest-account constraints.
+manager: alfilipi
 ms.subservice: lifecycle-workflows
 ms.topic: how-to
-ms.date: 2026-11-12T00:00:00.0000000Z
-ms.custom: template-how-to, msecd-doc-authoring-1026
+ms.date: 2026-12-08T00:00:00Z
+ms.custom: template-how-to, msecd-doc-authoring-108
 ai-usage: ai-generated
-locale: en-us
 document_id: 78e68e42-0af7-851b-1c5d-637b653972bc
 document_version_independent_id: 78e68e42-0af7-851b-1c5d-637b653972bc
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/how-to-onboard-users-with-identity-verification.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/how-to-onboard-users-with-identity-verification
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/how-to-onboard-users-with-identity-verification.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/19011fa1-e010-495a-a1ea-74b88af5b9b1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac4b7417-d4c2-43d4-94bf-f22fa1416b34
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3dc5b4eb-8015-403d-9d1b-ae51b20067fe
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68876bab-7da4-4e70-b295-395b3a255a1f
-platformId: d2bec733-95c8-12f6-185d-2502f9750eb5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/how-to-onboard-users-with-identity-verification.md
 ---
 
-# Onboard users with identity verification (Preview) - Microsoft Entra ID Governance | Microsoft Learn
+# Onboard users with identity verification (Preview) - Microsoft Entra ID Governance
 
 Use Lifecycle Workflows in Microsoft Entra ID Governance to initiate identity verification before onboarding and configure credential registration when users start. This guide covers pre-hire and new-hire identity-verification templates, inline passkey registration, and a Temporary Access Pass (TAP) alternative with recommended Conditional Access protection.
 
-The identity-verification and passkey-registration walkthrough uses employee onboarding as its example. Guest onboarding is covered separately through the existing TAP flow; TAP support doesn't enable passkey registration for guest accounts.
+The identity-verification and passkey-registration walkthrough uses employee onboarding as its example. Invited or external guest users and users who authenticate through federation aren't supported for these identity-verified onboarding journeys during preview. Existing TAP-based guest access is separate from these journeys.
 
 Before you start, review the roles, policies, and pilot-account settings in Prerequisites.
 
@@ -69,9 +60,13 @@ Before testing onboarding, review [Configure an onboarding and recovery policy](
 
 Review the [global onboarding and recovery exclusion](../identity/conditional-access/policy-require-identity-verification#enable-the-global-onboarding-and-recovery-exclusion-preview) with your Conditional Access policy owner. This tenant-wide setting excludes the combined user action from **All resources** policies. Policies targeting the user action still apply, and ordinary application access remains subject to resource-access policies. Configure and test the intended user-action policy rather than using the exclusion as a replacement for protecting onboarding.
 
-## Check guest-account eligibility
+## Check user eligibility
 
-Lifecycle Workflows supports [member and guest accounts](workflows-faqs#can-i-create-custom-workflows-for-guests), but authentication-method eligibility is separate from workflow support. Keep the guest TAP flow separate from the employee passkey-registration walkthrough. Selecting **User** and **otherMails** as email delivery settings doesn't change TAP eligibility.
+Confirm [high assurance user eligibility](../verified-id/high-assurance#user-eligibility) before including users in an identity-verification workflow. Invited or external guest users, including B2B collaboration guests, and users who authenticate through federation aren't supported during preview.
+
+Lifecycle Workflows supports [member and guest accounts](workflows-faqs#can-i-create-custom-workflows-for-guests) for other workflows. That support doesn't establish eligibility for the identity-verification journeys in this guide. Selecting **User** and **otherMails** as email delivery settings doesn't change account or TAP eligibility.
+
+For existing TAP-based guest access outside these identity-verified journeys:
 
 1. Determine whether the guest account is internal or external. For the account-type distinctions, see [B2B guest user properties](../external-id/user-properties).
 2. Review the [TAP guest-access requirements](../identity/authentication/howto-authentication-temporary-access-pass#guest-access).
@@ -82,7 +77,7 @@ Lifecycle Workflows supports [member and guest accounts](workflows-faqs#can-i-cr
     | **External guest** | You can't issue a TAP to the external guest account in the resource tenant. A TAP issued by the user's home tenant can support sign-in under the documented home-tenant and cross-tenant trust conditions. This isn't the resource-tenant TAP task described in this guide. |
 3. Use the existing [TAP setup and sign-in guidance](../identity/authentication/howto-authentication-temporary-access-pass) for eligible internal guests. Don't apply the employee passkey-registration walkthrough to guest accounts. [Passkey (FIDO2) registration isn't supported for internal or external guests](../identity/authentication/how-to-authentication-passkeys-fido2#guest-users), and the current preview doesn't add an exception.
 
-The procedures below don't define a guest-specific Verified ID presentation journey.
+The standalone TAP guidance isn't a workaround for the high assurance guest or federation restrictions.
 
 ## Choose a Day 1 registration path
 

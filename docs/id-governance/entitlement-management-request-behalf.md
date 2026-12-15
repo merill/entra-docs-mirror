@@ -1,42 +1,37 @@
 ---
-layout: Conceptual
 title: Request access packages on-behalf-of other identities - Microsoft Entra ID Governance | Microsoft Learn
+description: This article describes how to set up an access package so that managers can approve, or deny, requests for identities they own, sponsor, or are reporting to them.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-request-behalf
+platformId: dc690b0a-c065-8a53-e772-b4699be05364
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: AlexFilipin
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: This article describes how to set up an access package so that managers can approve, or deny, requests for identities they own, sponsor, or are reporting to them.
+manager: alfilipi
 ms.subservice: entitlement-management
 ms.topic: how-to
-ms.date: 2025-06-18T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-06-18T00:00:00Z
 document_id: 9d8db191-8399-6819-c5aa-a35e517aed96
 document_version_independent_id: 9d8db191-8399-6819-c5aa-a35e517aed96
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/entitlement-management-request-behalf.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/entitlement-management-request-behalf
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/entitlement-management-request-behalf.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: dc690b0a-c065-8a53-e772-b4699be05364
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/entitlement-management-request-behalf.md
 ---
 
-# Request access packages on-behalf-of other identities - Microsoft Entra ID Governance | Microsoft Learn
+# Request access packages on-behalf-of other identities - Microsoft Entra ID Governance
 
 Entitlement Management enables admins to create access packages to manage their organization’s resources. Admins can either directly assign identities to an access package, or configure an access package policy that allows users and group members to request access. The option to create self-service processes is useful, especially as organizations scale and hire more employees. However, new employees joining an organization might not always know what they need access to, or how they can request access. In this case, a new employee would likely rely on their manager to guide them through the access request process. Instead of having new employees navigate the request process, managers can request access packages for their employees, making onboarding faster and more seamless. To enable this functionality for managers, admins can select an option when setting up an access package policy that allows managers to request access on their employees' behalf.
 

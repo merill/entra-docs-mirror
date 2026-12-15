@@ -1,47 +1,36 @@
 ---
-layout: Conceptual
 title: Initialize MSAL.js client apps - Microsoft identity platform | Microsoft Learn
+description: Learn about initializing client applications using the Microsoft Authentication Library for JavaScript (MSAL.js).
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/msal-js-initializing-client-applications
+platformId: d1993ea4-d24d-c47f-fe06-c6aea985c1bb
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Learn about initializing client applications using the Microsoft Authentication Library for JavaScript (MSAL.js).
-manager: pmwongera
-ms.custom: 
-ms.date: 2025-05-12T00:00:00.0000000Z
-ms.reviewer: 
+manager: adamstoffel
+ms.date: 2025-05-12T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 69b44d91-f31e-b934-dbb0-fc7e69954b44
 document_version_independent_id: 76a2ef76-270a-e6f9-d13a-88b04be315d7
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/msal-js-initializing-client-applications.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/msal-js-initializing-client-applications
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/msal-js-initializing-client-applications.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fe39cd45-39de-4047-953d-db268d7c71d9
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ca56ff04-5597-4109-9f5d-17812bae2fac
-platformId: d1993ea4-d24d-c47f-fe06-c6aea985c1bb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/msal-js-initializing-client-applications.md
 ---
 
-# Initialize MSAL.js client apps - Microsoft identity platform | Microsoft Learn
+# Initialize MSAL.js client apps - Microsoft identity platform
 
 This article describes initializing the Microsoft Authentication Library for JavaScript (MSAL.js) with an instance of a user-agent application.
 

@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Sign in users in a Node.js/Express web app - Microsoft identity platform | Microsoft Learn
+description: In this tutorial, you add support for signing-in users in a web app.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/tutorial-v2-nodejs-webapp-msal
+platformId: e938e714-0eb7-81a0-bff0-0bb391d43b25
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: In this tutorial, you add support for signing-in users in a web app.
-manager: pmwongera
-ms.date: 2022-11-09T00:00:00.0000000Z
+manager: adamstoffel
+ms.date: 2022-11-09T00:00:00Z
 ms.topic: tutorial
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 6486232e-d58e-fe4e-1d88-2b3d3d281dc3
 document_version_independent_id: d5e93d37-d132-27e0-ff95-72cfde1653d6
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/tutorial-v2-nodejs-webapp-msal.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/tutorial-v2-nodejs-webapp-msal
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/tutorial-v2-nodejs-webapp-msal.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7ebba99b-05c3-4387-8883-f7bbf6632cb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1e31b9be-b6e9-4221-a20b-d1460dbd5dfa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/006ab567-b18c-4cf1-9a25-c24daa46ede1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8d63a4c4-4889-43b4-a98e-8e50dbfdb083
-platformId: e938e714-0eb7-81a0-bff0-0bb391d43b25
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/tutorial-v2-nodejs-webapp-msal.md
 ---
 
-# Sign in users in a Node.js/Express web app - Microsoft identity platform | Microsoft Learn
+# Sign in users in a Node.js/Express web app - Microsoft identity platform
 
 In this tutorial, you build a web app that signs-in users and acquires access tokens for calling Microsoft Graph. The web app you build uses the [Microsoft Authentication Library (MSAL) for Node](https://github.com/AzureAD/microsoft-authentication-library-for-js/tree/dev/lib/msal-node).
 

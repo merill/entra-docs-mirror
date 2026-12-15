@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Conditional Access and Microsoft Entra activity logs - Microsoft Entra ID | Microsoft Learn
+description: Learn how to view Conditional Access details in Microsoft Entra activity logs so that you can assess the effect of your policies.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/monitoring-health/how-to-view-applied-conditional-access-policies
+platformId: 29a450ab-7a62-5a03-df56-2a89b1cbb64b
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: dkershaw10
+ms.author: dkershaw
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: jenniferf-skc
-ms.author: jfields
 ms.service: entra-id
 ms.subservice: monitoring-health
-manager: dougeby
-description: Learn how to view Conditional Access details in Microsoft Entra activity logs so that you can assess the effect of your policies.
+manager: dkershaw
 ms.topic: how-to
-ms.date: 2024-11-19T00:00:00.0000000Z
+ms.date: 2024-11-19T00:00:00Z
 ms.reviewer: egreenberg
-locale: en-us
 document_id: 649454c0-8974-5662-99a1-826c71d93353
 document_version_independent_id: 4ae2b83d-95d7-78a9-0583-790a2a52a504
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/monitoring-health/how-to-view-applied-conditional-access-policies.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/monitoring-health/how-to-view-applied-conditional-access-policies
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/monitoring-health/how-to-view-applied-conditional-access-policies.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/5cf46315-b33f-4e99-8224-a1592697eff9
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/715d24c3-3683-4219-82c5-1e3c813fb7fc
-platformId: 29a450ab-7a62-5a03-df56-2a89b1cbb64b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/monitoring-health/how-to-view-applied-conditional-access-policies.md
 ---
 
-# Conditional Access and Microsoft Entra activity logs - Microsoft Entra ID | Microsoft Learn
+# Conditional Access and Microsoft Entra activity logs - Microsoft Entra ID
 
 With Conditional Access policies, you can control how your users get access to your Azure and Microsoft Entra resources. As a tenant admin, you need to be able to determine what effect your Conditional Access policies have on sign-ins to your tenant, so that you can take action if necessary. You might also need to view audit logs for recent changes to Conditional Access policies.
 

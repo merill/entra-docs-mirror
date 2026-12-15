@@ -1,39 +1,35 @@
 ---
-layout: Conceptual
 title: 'Quickstart: Add authentication to a Node.js web app with MSAL Node - Microsoft identity platform | Microsoft Learn'
+description: In this quickstart, you learn how to implement authentication with a Node.js web app and the Microsoft Authentication Library (MSAL) for Node.js.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/web-app-quickstart-portal-node-js
+platformId: 5c919db7-fdd5-3e31-ca32-95338799910d
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: In this quickstart, you learn how to implement authentication with a Node.js web app and the Microsoft Authentication Library (MSAL) for Node.js.
+manager: adamstoffel
 ROBOTS: NOINDEX
-manager: dougeby
-ms.custom: 
-ms.date: 2022-08-16T00:00:00.0000000Z
+ms.date: 2022-08-16T00:00:00Z
 ms.topic: quickstart
-locale: en-us
 document_id: bc1cd9b8-c11e-f472-94e8-e3678b1a93fe
 document_version_independent_id: c4af624d-f78d-76cc-a8da-0e32d1d24019
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/web-app-quickstart-portal-node-js.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/web-app-quickstart-portal-node-js
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/web-app-quickstart-portal-node-js.md
-platformId: 5c919db7-fdd5-3e31-ca32-95338799910d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/web-app-quickstart-portal-node-js.md
 ---
-
-# Quickstart: Add authentication to a Node.js web app with MSAL Node - Microsoft identity platform | Microsoft Learn
 
 Welcome! This probably isn't the page you were expecting. While we work on a fix, this link should take you to the right article:
 

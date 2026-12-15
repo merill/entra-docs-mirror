@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Recover objects using Microsoft Entra Backup and Recovery - Microsoft Entra | Microsoft Learn
+description: Learn how to recover objects to a previous state using Microsoft Entra Backup and Recovery from difference reports or backups
 canonicalUrl: https://learn.microsoft.com/en-us/entra/backup/recover-objects
+platformId: 5ae35c05-ad20-3404-e914-52f79fc7d836
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tafra00
+ms.author: tazkiaafra
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: kenwith
 ms.service: entra-id
-manager: dougeby
-description: Learn how to recover objects to a previous state using Microsoft Entra Backup and Recovery from difference reports or backups
-ms.date: 2026-10-19T00:00:00.0000000Z
+manager: tazkiaafra
+ms.date: 2026-10-19T00:00:00Z
 ms.topic: how-to
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1026
-locale: en-us
 document_id: 96ecf955-6557-0248-4750-8bf653164001
 document_version_independent_id: 96ecf955-6557-0248-4750-8bf653164001
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/backup/recover-objects.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: backup/recover-objects
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/backup/recover-objects.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aebdc4a3-c54b-4eea-94e3-663d5e166f57
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1baec8e6-ab38-4b56-bb59-f6282d94f311
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 5ae35c05-ad20-3404-e914-52f79fc7d836
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/backup/recover-objects.md
 ---
 
-# Recover objects using Microsoft Entra Backup and Recovery - Microsoft Entra | Microsoft Learn
+# Recover objects using Microsoft Entra Backup and Recovery - Microsoft Entra
 
 Learn how to recover objects to a previously known-good state by using Microsoft Entra Backup and Recovery. Recovery includes restoring, soft-deleting, and updating supported objects and attributes.
 

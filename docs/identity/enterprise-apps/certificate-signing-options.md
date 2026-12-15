@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: Certificate signing options in a SAML token - Microsoft Entra ID | Microsoft Learn
+description: Learn how to use advanced certificate signing options in the SAML token for preintegrated apps in Microsoft Entra ID
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/certificate-signing-options
+platformId: 8e4d43b8-82c0-8336-bca3-223bd0794c52
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: aricrowe57
+ms.author: arcrowe
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: omondiatieno
-ms.author: jomondi
 ms.service: entra-id
 ms.subservice: enterprise-apps
-manager: dougeby
-description: Learn how to use advanced certificate signing options in the SAML token for preintegrated apps in Microsoft Entra ID
+manager: arcrowe
 ms.topic: concept-article
-ms.date: 2025-07-10T00:00:00.0000000Z
+ms.date: 2025-07-10T00:00:00Z
 ms.reviewer: saumadan
 ms.collection: M365-identity-device-management
 ms.custom: enterprise-apps, sfi-image-nochange
-locale: en-us
 document_id: 8aac55fa-1799-ee74-543d-4f1477c024a0
 document_version_independent_id: 44e91059-fd03-ea15-5568-a708979b56f7
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/enterprise-apps/certificate-signing-options.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/enterprise-apps/certificate-signing-options
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/enterprise-apps/certificate-signing-options.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 8e4d43b8-82c0-8336-bca3-223bd0794c52
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/enterprise-apps/certificate-signing-options.md
 ---
 
-# Certificate signing options in a SAML token - Microsoft Entra ID | Microsoft Learn
+# Certificate signing options in a SAML token - Microsoft Entra ID
 
 Today Microsoft Entra ID supports thousands of preintegrated applications in the Microsoft Entra App Gallery. Over 500 of the applications support single sign-on by using the [Security Assertion Markup Language (SAML)](https://wikipedia.org/wiki/Security_Assertion_Markup_Language) 2.0 protocol, such as the [NetSuite](https://azuremarketplace.microsoft.com/marketplace/apps/aad.netsuite) application. When a customer authenticates to an application through Microsoft Entra ID by using SAML, Microsoft Entra ID sends a token to the application (via an HTTP POST). The application then validates and uses the token to sign in the customer instead of prompting for a username and password. These SAML tokens are signed with the unique certificate generated in Microsoft Entra ID and by specific standard algorithms.
 

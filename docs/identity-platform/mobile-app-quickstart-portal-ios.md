@@ -1,40 +1,35 @@
 ---
-layout: Conceptual
 title: 'Quickstart: Add sign in with Microsoft to an iOS or macOS app - Microsoft identity platform | Microsoft Learn'
+description: In this quickstart, learn how an iOS or macOS app can sign in users, get an access token from the Microsoft identity platform, and call the Microsoft Graph API.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/mobile-app-quickstart-portal-ios
+platformId: fa5705e1-67fd-fe8c-5964-332367f66d2e
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: In this quickstart, learn how an iOS or macOS app can sign in users, get an access token from the Microsoft identity platform, and call the Microsoft Graph API.
+manager: adamstoffel
 ROBOTS: NOINDEX
-manager: pmwongera
-ms.custom: 
-ms.date: 2022-02-15T00:00:00.0000000Z
-ms.reviewer: jmprieur
+ms.date: 2022-02-15T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: 472037f1-e16b-c1c3-4d99-e071eb00e13a
 document_version_independent_id: 6389445a-0dc4-8182-8d28-e2fd3d901f06
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/mobile-app-quickstart-portal-ios.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/mobile-app-quickstart-portal-ios
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/mobile-app-quickstart-portal-ios.md
-platformId: fa5705e1-67fd-fe8c-5964-332367f66d2e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/mobile-app-quickstart-portal-ios.md
 ---
-
-# Quickstart: Add sign in with Microsoft to an iOS or macOS app - Microsoft identity platform | Microsoft Learn
 
 Welcome! This probably isn't the page you were expecting. While we work on a fix, this link should take you to the right article:
 

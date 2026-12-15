@@ -1,43 +1,39 @@
 ---
-layout: Conceptual
 title: Native authentication flow concepts - Microsoft identity platform | Microsoft Learn
+description: Understand authorization, continuation tokens, actions, method selection, and policy-driven interactions in the Native Authentication API.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/concept-native-authentication-flow
+platformId: eadaed85-afb8-44fa-7957-33c0a7663101
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: adamstoffel
-ms.author: adamstoffel
 ms.service: identity-platform
-description: Understand authorization, continuation tokens, actions, method selection, and policy-driven interactions in the Native Authentication API.
+manager: adamstoffel
 ms.subservice: external
 ms.topic: concept-article
 ms.custom: msecd-doc-authoring-1030
-ms.date: 2026-11-17T00:00:00.0000000Z
+ms.date: 2026-11-17T00:00:00Z
 ai-usage: ai-generated
-locale: en-us
 document_id: bae26919-d282-e30f-d359-4716a31f1b2c
 document_version_independent_id: bae26919-d282-e30f-d359-4716a31f1b2c
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/concept-native-authentication-flow.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/concept-native-authentication-flow
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/concept-native-authentication-flow.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: eadaed85-afb8-44fa-7957-33c0a7663101
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/concept-native-authentication-flow.md
 ---
 
-# Native authentication flow concepts - Microsoft identity platform | Microsoft Learn
+# Native authentication flow concepts - Microsoft identity platform
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to external tenants.](../external-id/media/common/applies-to-yes.png) External tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: How to investigate Health monitoring alerts (Preview) - Microsoft Entra ID | Microsoft Learn
+description: Learn how to investigate Microsoft Entra health monitoring alerts to monitor and improve the health of your tenant.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/monitoring-health/howto-investigate-health-scenario-alerts
+platformId: d02da9cd-6277-696a-80c1-31a0e7beed6a
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: dkershaw10
+ms.author: dkershaw
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: jenniferf-skc
-ms.author: jfields
 ms.service: entra-id
 ms.subservice: monitoring-health
-manager: dougeby
-description: Learn how to investigate Microsoft Entra health monitoring alerts to monitor and improve the health of your tenant.
+manager: dkershaw
 ms.topic: how-to
-ms.date: 2026-04-02T00:00:00.0000000Z
+ms.date: 2026-04-02T00:00:00Z
 ai-usage: ai-assisted
 ms.reviewer: sarbar
-locale: en-us
 document_id: 717243e3-53dd-e505-19a9-8af6d21f8cf5
 document_version_independent_id: 717243e3-53dd-e505-19a9-8af6d21f8cf5
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/monitoring-health/howto-investigate-health-scenario-alerts.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/monitoring-health/howto-investigate-health-scenario-alerts
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/monitoring-health/howto-investigate-health-scenario-alerts.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: d02da9cd-6277-696a-80c1-31a0e7beed6a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/monitoring-health/howto-investigate-health-scenario-alerts.md
 ---
 
-# How to investigate Health monitoring alerts (Preview) - Microsoft Entra ID | Microsoft Learn
+# How to investigate Health monitoring alerts (Preview) - Microsoft Entra ID
 
 Microsoft Entra Health monitoring helps you monitor the health of your Microsoft Entra tenant through a set of health metrics and intelligent alerts. Health metrics are fed into our anomaly detection service, which uses machine learning to understand the patterns for your tenant. When the anomaly detection service identifies a significant change in one of the tenant-level patterns, it triggers an alert.
 

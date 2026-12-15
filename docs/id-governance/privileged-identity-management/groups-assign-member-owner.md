@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Assign eligibility for a group in Privileged Identity Management - Microsoft Entra ID Governance | Microsoft Learn
+description: Learn how to assign eligibility for a group in Privileged Identity Management.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/groups-assign-member-owner
+platformId: 65912d17-15fe-52f6-1590-a6d6dd2bd862
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tamimsangrar
+ms.author: tamimsangrar
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: tamimsangrar
 ms.service: entra-id-governance
 ms.subservice: privileged-identity-management
-manager: dougeby
-description: Learn how to assign eligibility for a group in Privileged Identity Management.
+manager: tamimsangrar
 ms.topic: how-to
-ms.date: 2026-11-17T00:00:00.0000000Z
+ms.date: 2026-11-17T00:00:00Z
 ms.reviewer: ilyal
 ms.custom: pim, sfi-image-nochange, msecd-doc-authoring-1032
 ai-usage: ai-assisted
-locale: en-us
 document_id: f4da66b2-36f2-753f-4170-bcbf51824033
 document_version_independent_id: c9e72e4f-effc-37f0-f418-c92af00f0523
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/privileged-identity-management/groups-assign-member-owner.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/privileged-identity-management/groups-assign-member-owner
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/privileged-identity-management/groups-assign-member-owner.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 65912d17-15fe-52f6-1590-a6d6dd2bd862
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/privileged-identity-management/groups-assign-member-owner.md
 ---
 
-# Assign eligibility for a group in Privileged Identity Management - Microsoft Entra ID Governance | Microsoft Learn
+# Assign eligibility for a group in Privileged Identity Management - Microsoft Entra ID Governance
 
 ## Overview
 

@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Cross-tenant access overview - Microsoft Entra External ID | Microsoft Learn
+description: Learn how to manage cross-tenant access in Microsoft Entra External ID. Configure B2B collaboration and direct connect settings to control access and trust for external organizations.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/external-id/cross-tenant-access-overview
+platformId: 9fe7fa95-ccad-95de-76d9-6f1632e762c6
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://aka.ms/microsoftentraexternalid
-author: csmulligan
-ms.author: cmulligan
 ms.service: entra-external-id
 ms.subservice: external
-manager: dougeby
-description: Learn how to manage cross-tenant access in Microsoft Entra External ID. Configure B2B collaboration and direct connect settings to control access and trust for external organizations.
+manager: adamstoffel
 ms.topic: overview
-ms.date: 2025-03-28T00:00:00.0000000Z
+ms.date: 2025-03-28T00:00:00Z
 ms.collection: M365-identity-device-management
 ms.custom: it-pro, sfi-image-nochange
-locale: en-us
 document_id: b6138502-6a71-9671-fd88-312884ffb14c
 document_version_independent_id: 1f3137c1-8ab1-e493-4dbe-49562aebe5dc
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/external-id/cross-tenant-access-overview.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: external-id/cross-tenant-access-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/external-id/cross-tenant-access-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 9fe7fa95-ccad-95de-76d9-6f1632e762c6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/external-id/cross-tenant-access-overview.md
 ---
 
-# Cross-tenant access overview - Microsoft Entra External ID | Microsoft Learn
+# Cross-tenant access overview - Microsoft Entra External ID
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to workforce tenants.](media/common/applies-to-yes.png) Workforce tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

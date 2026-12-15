@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Microsoft Entra Backup and Recovery overview - Microsoft Entra | Microsoft Learn
+description: Compare Microsoft Entra Backup and Recovery Standard and Premium plans, including retention, performance, billing, and object recovery.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/backup/overview
+platformId: ff24cfdf-fe4e-fb2f-515c-c36da847b809
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tafra00
+ms.author: tazkiaafra
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: kenwith
 ms.service: entra-id
-manager: dougeby
-description: Compare Microsoft Entra Backup and Recovery Standard and Premium plans, including retention, performance, billing, and object recovery.
-ms.date: 2026-10-19T00:00:00.0000000Z
+manager: tazkiaafra
+ms.date: 2026-10-19T00:00:00Z
 ms.topic: overview
 ms.custom: msecd-doc-authoring-1026
 ai-usage: ai-assisted
-locale: en-us
 document_id: adb10229-e9b1-33ea-9f06-834e1d0059cd
 document_version_independent_id: adb10229-e9b1-33ea-9f06-834e1d0059cd
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/backup/overview.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: backup/overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/backup/overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aebdc4a3-c54b-4eea-94e3-663d5e166f57
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1baec8e6-ab38-4b56-bb59-f6282d94f311
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: ff24cfdf-fe4e-fb2f-515c-c36da847b809
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/backup/overview.md
 ---
 
-# Microsoft Entra Backup and Recovery overview - Microsoft Entra | Microsoft Learn
+# Microsoft Entra Backup and Recovery overview - Microsoft Entra
 
 Microsoft Entra Backup and Recovery is a built-in solution that lets you recover critical Microsoft Entra directory objects to a previously known good state after accidental changes or security compromises. This overview explains how daily backups work, the differences between the Standard and Premium plans, and the prerequisites for each plan.
 

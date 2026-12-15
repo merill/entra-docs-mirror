@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Configure Maverics Identity Orchestrator SAML Connector for Single sign-on - Microsoft Entra ID | Microsoft Learn
+description: Learn how to configure single sign-on between Microsoft Entra ID and Maverics Identity Orchestrator SAML Connector.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/saas-apps/maverics-identity-orchestrator-saml-connector-tutorial
+platformId: 24eca47c-fc58-82b4-27f4-b751fc0d3cf7
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: jeevansd
-ms.author: jeedes
 ms.reviewer: jomondi
 ms.service: entra-id
 ms.subservice: saas-apps
-manager: pmwongera
-description: Learn how to configure single sign-on between Microsoft Entra ID and Maverics Identity Orchestrator SAML Connector.
+manager: arvinh
 ms.topic: how-to
-ms.date: 2024-06-05T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-06-05T00:00:00Z
 document_id: ee9ecea0-6114-d6e7-1d70-9318fab8631d
 document_version_independent_id: fe5b6040-f7cb-4559-c89b-8db87515e6dc
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/saas-apps/maverics-identity-orchestrator-saml-connector-tutorial.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/saas-apps/maverics-identity-orchestrator-saml-connector-tutorial
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/saas-apps/maverics-identity-orchestrator-saml-connector-tutorial.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5bfc2259-d89d-4d6b-97d7-584a51208ec1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/4e3dafb9-38f2-4708-bb18-eecf2c0a9843
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 24eca47c-fc58-82b4-27f4-b751fc0d3cf7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/saas-apps/maverics-identity-orchestrator-saml-connector-tutorial.md
 ---
 
-# Configure Maverics Identity Orchestrator SAML Connector for Single sign-on - Microsoft Entra ID | Microsoft Learn
+# Configure Maverics Identity Orchestrator SAML Connector for Single sign-on - Microsoft Entra ID
 
 Strata's Maverics Orchestrator provides a simple way to integrate on-premises applications with Microsoft Entra ID for authentication and access control. The Maverics Orchestrator is capable of modernizing authentication and authorization for apps that currently rely on headers, cookies, and other proprietary authentication methods. Maverics Orchestrator instances can be deployed on-premises or in the cloud.
 

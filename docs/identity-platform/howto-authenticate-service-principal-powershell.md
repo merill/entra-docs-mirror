@@ -1,45 +1,36 @@
 ---
-layout: Conceptual
 title: Create an Azure app identity (PowerShell) - Microsoft identity platform | Microsoft Learn
+description: Describes how to use Azure PowerShell to create a Microsoft Entra application and service principal, and grant it access to resources through role-based access control. It shows how to authenticate application with a certificate.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/howto-authenticate-service-principal-powershell
+platformId: a983c186-72c8-ef6f-5d6c-e5f5ffe8524d
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Describes how to use Azure PowerShell to create a Microsoft Entra application and service principal, and grant it access to resources through role-based access control. It shows how to authenticate application with a certificate.
-manager: pmwongera
-ms.custom: 
-ms.date: 2025-04-16T00:00:00.0000000Z
-ms.reviewer: 
+manager: adamstoffel
+ms.date: 2025-04-16T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 6329b3a8-32d6-c327-d3bc-2f6805d22ec8
 document_version_independent_id: a3fcf4d5-fb74-6f38-97f6-80dfafa66e06
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/howto-authenticate-service-principal-powershell.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/howto-authenticate-service-principal-powershell
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/howto-authenticate-service-principal-powershell.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: a983c186-72c8-ef6f-5d6c-e5f5ffe8524d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/howto-authenticate-service-principal-powershell.md
 ---
 
-# Create an Azure app identity (PowerShell) - Microsoft identity platform | Microsoft Learn
+# Create an Azure app identity (PowerShell) - Microsoft identity platform
 
 When you have an app or script that needs to access resources, you can set up an identity for the app and authenticate the app with its own credentials. This identity is known as a service principal. This approach enables you to:
 

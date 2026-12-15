@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Remediate risks and unblock users - Microsoft Entra ID Protection | Microsoft Learn
+description: Learn how to configure user self-remediation and manually remediate risky users in Microsoft Entra ID Protection.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-protection/howto-identity-protection-remediate-unblock
+platformId: 13b33749-3a11-db48-597a-a491cbc5f073
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tilarso
+ms.author: tilarso
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: tilarso
-ms.author: tilarso
 ms.service: entra-id-protection
-manager: dougeby
-description: Learn how to configure user self-remediation and manually remediate risky users in Microsoft Entra ID Protection.
+manager: tilarso
 ms.topic: how-to
-ms.date: 2026-10-08T00:00:00.0000000Z
+ms.date: 2026-10-08T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-108
 ms.reviewer: ebasseri
-locale: en-us
 document_id: bff3e81f-1107-2b97-8ae1-c85cf2314c95
 document_version_independent_id: 63d5a109-a072-4442-972c-87a5f6bc35bd
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-protection/howto-identity-protection-remediate-unblock.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-protection/howto-identity-protection-remediate-unblock
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-protection/howto-identity-protection-remediate-unblock.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/079cf7bf-da09-4bd3-ab74-bd5a5da031d1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b606cead-f1a2-4925-9a71-5fbd7a0d9b81
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: 13b33749-3a11-db48-597a-a491cbc5f073
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-protection/howto-identity-protection-remediate-unblock.md
 ---
 
-# Remediate risks and unblock users - Microsoft Entra ID Protection | Microsoft Learn
+# Remediate risks and unblock users - Microsoft Entra ID Protection
 
 After completing your [risk investigation](howto-identity-protection-investigate-risk), you need to take action to remediate risky users or unblock them. You can set up [risk-based policies](howto-identity-protection-configure-risk-policies) to enable automatic remediation or manually update the user's risk status. Microsoft recommends acting quickly because time matters when working with risks.
 

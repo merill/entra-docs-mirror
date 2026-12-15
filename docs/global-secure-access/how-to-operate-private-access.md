@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Operate Microsoft Entra Private Access - Global Secure Access | Microsoft Learn
+description: Post-deployment operations guide for Microsoft Entra Private Access, the Zero Trust network access (ZTNA) capability, covering alerting, health checks, integration, automation, and operational metrics.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-operate-private-access
+platformId: c89b7e2a-3365-81f9-8612-313604fa00f5
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: jayrusso
 ms.service: global-secure-access
-manager: dougeby
-description: Post-deployment operations guide for Microsoft Entra Private Access, the Zero Trust network access (ZTNA) capability, covering alerting, health checks, integration, automation, and operational metrics.
+manager: alexpav
 ms.topic: how-to
-ms.date: 2026-05-04T00:00:00.0000000Z
+ms.date: 2026-05-04T00:00:00Z
 ms.reviewer: plenzke
 ai-usage: ai-assisted
-locale: en-us
 document_id: 646e3c88-a0bb-a6e5-7ff3-122ff6f483c3
 document_version_independent_id: 646e3c88-a0bb-a6e5-7ff3-122ff6f483c3
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/how-to-operate-private-access.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/how-to-operate-private-access
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/how-to-operate-private-access.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d5321f31-a36c-484d-a808-69f9088f4f84
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6032d191-3b2e-4df1-9108-c955546973aa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: c89b7e2a-3365-81f9-8612-313604fa00f5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/how-to-operate-private-access.md
 ---
 
-# Operate Microsoft Entra Private Access - Global Secure Access | Microsoft Learn
+# Operate Microsoft Entra Private Access - Global Secure Access
 
 ## Overview
 

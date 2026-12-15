@@ -1,39 +1,35 @@
 ---
-layout: Conceptual
 title: 'Quickstart: Call Microsoft Graph from a Node.js desktop app - Microsoft identity platform | Microsoft Learn'
+description: In this quickstart, you learn how a Node.js Electron desktop application can sign-in users and get an access token to call an API protected by a Microsoft identity platform endpoint
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/desktop-quickstart-portal-nodejs-desktop
+platformId: fa544639-5a11-1243-98c3-e3ba99061f52
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: In this quickstart, you learn how a Node.js Electron desktop application can sign-in users and get an access token to call an API protected by a Microsoft identity platform endpoint
+manager: adamstoffel
 ROBOTS: NOINDEX
-manager: pmwongera
-ms.custom: 
-ms.date: 2022-08-18T00:00:00.0000000Z
+ms.date: 2022-08-18T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: 1941e6f9-3d5d-de12-846b-3e8a6d6e2a62
 document_version_independent_id: 0c6d83c1-deb8-8464-51c8-39e9a1372883
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/desktop-quickstart-portal-nodejs-desktop.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/desktop-quickstart-portal-nodejs-desktop
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/desktop-quickstart-portal-nodejs-desktop.md
-platformId: fa544639-5a11-1243-98c3-e3ba99061f52
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/desktop-quickstart-portal-nodejs-desktop.md
 ---
-
-# Quickstart: Call Microsoft Graph from a Node.js desktop app - Microsoft identity platform | Microsoft Learn
 
 Welcome! This probably isn't the page you were expecting. While we work on a fix, this link should take you to the right article:
 

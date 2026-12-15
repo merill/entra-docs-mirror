@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Service limits and restrictions - Microsoft Entra External ID | Microsoft Learn
+description: Learn about the service limits and restrictions in an external tenant.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/external-id/customers/reference-service-limits
+platformId: 89b2b233-cf9c-550e-ccc3-db4a909dc13e
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://aka.ms/microsoftentraexternalid
-author: csmulligan
-ms.author: cmulligan
 ms.service: entra-external-id
 ms.subservice: external
-manager: dougeby
-description: Learn about the service limits and restrictions in an external tenant.
+manager: adamstoffel
 ms.topic: reference
-ms.date: 2025-07-07T00:00:00.0000000Z
+ms.date: 2025-07-07T00:00:00Z
 ms.custom: it-pro
-locale: en-us
 document_id: be7fee42-fd78-bd4d-a524-5fe35f1cc031
 document_version_independent_id: be7fee42-fd78-bd4d-a524-5fe35f1cc031
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/external-id/customers/reference-service-limits.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: external-id/customers/reference-service-limits
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/external-id/customers/reference-service-limits.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c77bc83e-f0b0-4b63-836e-6630e606bf7c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b98eda1f-6af8-444f-bbfb-7f2366948cbc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
-platformId: 89b2b233-cf9c-550e-ccc3-db4a909dc13e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/external-id/customers/reference-service-limits.md
 ---
 
-# Service limits and restrictions - Microsoft Entra External ID | Microsoft Learn
+# Service limits and restrictions - Microsoft Entra External ID
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to external tenants.](../media/common/applies-to-yes.png) External tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

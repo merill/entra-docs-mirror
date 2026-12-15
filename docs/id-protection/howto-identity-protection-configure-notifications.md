@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Configure Microsoft Entra ID Protection notifications - Microsoft Entra ID Protection | Microsoft Learn
+description: Learn how to configure Microsoft Entra ID Protection notifications, including users at risk alerts and weekly digest emails, to support your investigation activities.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-protection/howto-identity-protection-configure-notifications
+platformId: 835f1cf5-3737-c262-9cc3-dc01bef1f006
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tilarso
+ms.author: tilarso
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: shlipsey3
-ms.author: sarahlipsey
 ms.service: entra-id-protection
-manager: dougeby
-description: Learn how to configure Microsoft Entra ID Protection notifications, including users at risk alerts and weekly digest emails, to support your investigation activities.
+manager: tilarso
 ms.topic: how-to
-ms.date: 2026-05-27T00:00:00.0000000Z
+ms.date: 2026-05-27T00:00:00Z
 ms.reviewer: chuqiaoshi
 ai-usage: ai-assisted
 ms.custom: sfi-ga-nochange, msecd-doc-authoring-101
-locale: en-us
 document_id: f5d52308-2421-2397-6773-6e786e685aa9
 document_version_independent_id: 447c42d5-9627-2e56-54c8-ce39f25d9cf2
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-protection/howto-identity-protection-configure-notifications.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-protection/howto-identity-protection-configure-notifications
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-protection/howto-identity-protection-configure-notifications.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/079cf7bf-da09-4bd3-ab74-bd5a5da031d1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b606cead-f1a2-4925-9a71-5fbd7a0d9b81
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 835f1cf5-3737-c262-9cc3-dc01bef1f006
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-protection/howto-identity-protection-configure-notifications.md
 ---
 
-# Configure Microsoft Entra ID Protection notifications - Microsoft Entra ID Protection | Microsoft Learn
+# Configure Microsoft Entra ID Protection notifications - Microsoft Entra ID Protection
 
 Microsoft Entra ID Protection sends two types of automated notification emails to help you manage user risk and risk detections:
 

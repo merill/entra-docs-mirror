@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Global Secure Access Certifications - Global Secure Access | Microsoft Learn
+description: Global Secure Access maintains a compliance portfolio. This article lists the current, supported certifications.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/reference-global-secure-access-certifications
+platformId: 7e5b058e-4eda-944a-d0b1-c56d0cf28c13
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: jayrusso
 ms.service: global-secure-access
-manager: dougeby
-description: Global Secure Access maintains a compliance portfolio. This article lists the current, supported certifications.
+manager: alexpav
 ms.topic: reference
-ms.date: 2026-03-30T00:00:00.0000000Z
+ms.date: 2026-03-30T00:00:00Z
 ms.reviewer: abhijeetsinha
-locale: en-us
 document_id: 49c06631-ebff-86e0-5895-b74eac70af2f
 document_version_independent_id: 49c06631-ebff-86e0-5895-b74eac70af2f
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/reference-global-secure-access-certifications.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/reference-global-secure-access-certifications
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/reference-global-secure-access-certifications.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/486161dc-fa28-4625-9b1c-1a21d690bc8d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5dd28c86-729c-4723-ab5a-57e26fcec2a8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: 7e5b058e-4eda-944a-d0b1-c56d0cf28c13
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/reference-global-secure-access-certifications.md
 ---
 
-# Global Secure Access Certifications - Global Secure Access | Microsoft Learn
+# Global Secure Access Certifications - Global Secure Access
 
 Global Secure Access supports compliance across different regulated industries and global markets. This article lists the current certifications and updates as Global Secure Access acquires new certifications.
 

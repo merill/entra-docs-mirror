@@ -1,41 +1,36 @@
 ---
-layout: Conceptual
 title: Investigate related tenant signals by using Microsoft Graph (preview) - Microsoft Entra ID Governance | Microsoft Learn
+description: Learn how to use Microsoft Graph to retrieve the underlying users and applications behind Tenant Governance related tenant discovery signals.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/tenant-governance/how-to-investigate-related-tenants-api
+platformId: aa3e23e1-1378-ecb6-ba4c-b395e2d3cabe
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: AlexFilipin
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: Learn how to use Microsoft Graph to retrieve the underlying users and applications behind Tenant Governance related tenant discovery signals.
+manager: alfilipi
 ms.topic: how-to
-ms.date: 2026-07-14T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-07-14T00:00:00Z
 document_id: e1fe88da-07ce-11f5-dedb-4b903142a55d
 document_version_independent_id: e1fe88da-07ce-11f5-dedb-4b903142a55d
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/tenant-governance/how-to-investigate-related-tenants-api.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/tenant-governance/how-to-investigate-related-tenants-api
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/tenant-governance/how-to-investigate-related-tenants-api.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-platformId: aa3e23e1-1378-ecb6-ba4c-b395e2d3cabe
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/tenant-governance/how-to-investigate-related-tenants-api.md
 ---
 
-# Investigate related tenant signals by using Microsoft Graph (preview) - Microsoft Entra ID Governance | Microsoft Learn
+# Investigate related tenant signals by using Microsoft Graph (preview) - Microsoft Entra ID Governance
 
 Important
 

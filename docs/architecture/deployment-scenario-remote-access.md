@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Microsoft Entra Suite deployment scenario - Modernize remote access - Microsoft Entra | Microsoft Learn
+description: Configure Microsoft Entra Suite products for upgrading existing VPN solution to a scalable cloud-based solution and move towards Secure Access Service Edge (SASE).
 canonicalUrl: https://learn.microsoft.com/en-us/entra/architecture/deployment-scenario-remote-access
+platformId: 40e45cf8-6e79-add9-0c62-d1afa37d2299
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: janicericketts
-ms.author: jricketts
 ms.service: entra
-manager: martinco
-description: Configure Microsoft Entra Suite products for upgrading existing VPN solution to a scalable cloud-based solution and move towards Secure Access Service Edge (SASE).
+manager: adamstoffel
 ms.reviewer: gasinh
 ms.topic: concept-article
-ms.date: 2024-06-13T00:00:00.0000000Z
+ms.date: 2024-06-13T00:00:00Z
 ms.custom: sfi-ga-nochange, sfi-image-nochange
 ms.subservice: architecture
-locale: en-us
 document_id: 4c13357a-34f5-3bd0-bea2-7c52b71a4b57
 document_version_independent_id: 4c13357a-34f5-3bd0-bea2-7c52b71a4b57
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/architecture/deployment-scenario-remote-access.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: architecture/deployment-scenario-remote-access
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/architecture/deployment-scenario-remote-access.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d5321f31-a36c-484d-a808-69f9088f4f84
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6032d191-3b2e-4df1-9108-c955546973aa
-platformId: 40e45cf8-6e79-add9-0c62-d1afa37d2299
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/architecture/deployment-scenario-remote-access.md
 ---
 
-# Microsoft Entra Suite deployment scenario - Modernize remote access - Microsoft Entra | Microsoft Learn
+# Microsoft Entra Suite deployment scenario - Modernize remote access - Microsoft Entra
 
 The Microsoft Entra Suite deployment scenarios provide you with detailed guidance on how to combine and test these Microsoft Entra Suite products:
 

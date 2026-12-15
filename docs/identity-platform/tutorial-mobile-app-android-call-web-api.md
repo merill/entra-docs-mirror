@@ -1,46 +1,36 @@
 ---
-layout: Conceptual
 title: Call a protected web API in an Android app using the Microsoft identity platform - Microsoft identity platform | Microsoft Learn
+description: The tutorials provide a step-by-step guide on how to call a protected web API in Android app for authentication.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/tutorial-mobile-app-android-call-web-api
+platformId: 32fae5e6-b240-ae2d-2c4a-c530b0d4a86d
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: The tutorials provide a step-by-step guide on how to call a protected web API in Android app for authentication.
-manager: pmwongera
+manager: adamstoffel
 ms.topic: tutorial
-ms.date: 2025-01-27T00:00:00.0000000Z
-ms.custom: 
-locale: en-us
+ms.date: 2025-01-27T00:00:00Z
 document_id: 721e1691-43aa-57dc-37f0-9e281836576f
 document_version_independent_id: 721e1691-43aa-57dc-37f0-9e281836576f
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/tutorial-mobile-app-android-call-web-api.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/tutorial-mobile-app-android-call-web-api
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/tutorial-mobile-app-android-call-web-api.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d452572f-6212-498f-9050-ca4a9e50a425
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a12e40b7-59a2-4437-96e2-166ce622b864
-platformId: 32fae5e6-b240-ae2d-2c4a-c530b0d4a86d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/tutorial-mobile-app-android-call-web-api.md
 ---
 
-# Call a protected web API in an Android app using the Microsoft identity platform - Microsoft identity platform | Microsoft Learn
+# Call a protected web API in an Android app using the Microsoft identity platform - Microsoft identity platform
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to workforce tenants.](../external-id/media/common/applies-to-yes.png) Workforce tenants ![Green circle with a white check mark symbol that indicates the following content applies to external tenants.](../external-id/media/common/applies-to-yes.png) External tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

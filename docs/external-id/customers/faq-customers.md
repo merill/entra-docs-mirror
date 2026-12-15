@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Frequently Asked Questions - Microsoft Entra External ID | Microsoft Learn
+description: Find answers to frequently asked questions about Microsoft Entra External ID pricing, tenant configurations, authentication options, and developer resources.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/external-id/customers/faq-customers
+platformId: 3f086b6d-c4b0-394a-f5ca-44204587b2b9
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://aka.ms/microsoftentraexternalid
-author: csmulligan
-ms.author: cmulligan
 ms.service: entra-external-id
 ms.subservice: external
-manager: dougeby
-description: Find answers to frequently asked questions about Microsoft Entra External ID pricing, tenant configurations, authentication options, and developer resources.
+manager: adamstoffel
 ms.topic: faq
-ms.date: 2026-11-12T00:00:00.0000000Z
+ms.date: 2026-11-12T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: it-pro, msecd-doc-authoring-1030
-locale: en-us
 document_id: e407c207-e1d7-f901-e184-f0daa7bd3d02
 document_version_independent_id: a503616f-3fb2-4530-589b-9c421fd829c0
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/external-id/customers/faq-customers.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: external-id/customers/faq-customers
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/external-id/customers/faq-customers.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c77bc83e-f0b0-4b63-836e-6630e606bf7c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b98eda1f-6af8-444f-bbfb-7f2366948cbc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 3f086b6d-c4b0-394a-f5ca-44204587b2b9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/external-id/customers/faq-customers.md
 ---
 
-# Frequently Asked Questions - Microsoft Entra External ID | Microsoft Learn
+# Frequently Asked Questions - Microsoft Entra External ID
 
 Find answers to common questions about Microsoft Entra External ID pricing, tenant configurations, authentication options, and developer resources.
 

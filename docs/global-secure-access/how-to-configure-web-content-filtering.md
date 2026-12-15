@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: How to configure Global Secure Access web content filtering - Global Secure Access | Microsoft Learn
+description: Control internet access based on website categories, URLs, and FQDNs. Configure granular, user-aware filtering policies using security profiles and Conditional Access.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-configure-web-content-filtering
+platformId: 1137ce89-c761-a617-3060-4ee143643fbb
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: jayrusso
 ms.service: global-secure-access
-manager: dougeby
-description: Control internet access based on website categories, URLs, and FQDNs. Configure granular, user-aware filtering policies using security profiles and Conditional Access.
+manager: alexpav
 ms.topic: how-to
-ms.date: 2026-09-16T00:00:00.0000000Z
+ms.date: 2026-09-16T00:00:00Z
 ms.subservice: entra-internet-access
 ai-usage: ai-assisted
-locale: en-us
 document_id: f5e3a3e4-8d56-3fb7-d0f0-38fe9b88a49f
 document_version_independent_id: f5e3a3e4-8d56-3fb7-d0f0-38fe9b88a49f
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/how-to-configure-web-content-filtering.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/how-to-configure-web-content-filtering
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/how-to-configure-web-content-filtering.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5287f575-02f0-405f-92b7-800456526b0c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/06e86142-34c2-4b94-ab9c-9477c21f7152
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 1137ce89-c761-a617-3060-4ee143643fbb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/how-to-configure-web-content-filtering.md
 ---
 
-# How to configure Global Secure Access web content filtering - Global Secure Access | Microsoft Learn
+# How to configure Global Secure Access web content filtering - Global Secure Access
 
 ## Overview
 

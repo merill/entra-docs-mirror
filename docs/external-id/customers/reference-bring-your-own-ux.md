@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Bring Your Own UX API and protocol reference - Microsoft Entra External ID | Microsoft Learn
+description: Reference the browser handoff, initialization envelopes, continuation-token transport, and finish contract for Bring Your Own UX.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/external-id/customers/reference-bring-your-own-ux
+platformId: d6b9d309-3e31-235d-8bdc-6feea941708a
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://aka.ms/microsoftentraexternalid
-author: adamstoffel
-ms.author: adamstoffel
 ms.service: entra-external-id
 ms.subservice: external
-manager: dougeby
-description: Reference the browser handoff, initialization envelopes, continuation-token transport, and finish contract for Bring Your Own UX.
+manager: adamstoffel
 ms.topic: reference
-ms.date: 2026-11-13T00:00:00.0000000Z
+ms.date: 2026-11-13T00:00:00Z
 ms.custom: msecd-doc-authoring-1030
 ai-usage: ai-generated
-locale: en-us
 document_id: b7a69692-646c-4fff-2b3e-5143213a981b
 document_version_independent_id: b7a69692-646c-4fff-2b3e-5143213a981b
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/external-id/customers/reference-bring-your-own-ux.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: external-id/customers/reference-bring-your-own-ux
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/external-id/customers/reference-bring-your-own-ux.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/97159432-14a9-4307-a469-d2f2c75f0e33
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c77bc83e-f0b0-4b63-836e-6630e606bf7c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/50565c62-5f6b-4687-be38-323113c72c2e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b98eda1f-6af8-444f-bbfb-7f2366948cbc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: d6b9d309-3e31-235d-8bdc-6feea941708a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/external-id/customers/reference-bring-your-own-ux.md
 ---
 
-# Bring Your Own UX API and protocol reference - Microsoft Entra External ID | Microsoft Learn
+# Bring Your Own UX API and protocol reference - Microsoft Entra External ID
 
 Bring Your Own UX (BYO UX) connects an OAuth 2.0 or OpenID Connect authorization-code request to a self-hosted authentication page. This reference describes the browser handoff and finish contract, and the boundaries around the page's Native Authentication API calls.
 

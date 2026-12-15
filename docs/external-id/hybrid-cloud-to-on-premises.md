@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Grant B2B users access to your on-premises apps - Microsoft Entra External ID | Microsoft Learn
+description: Learn how to give cloud B2B users access to on-premises apps with Microsoft Entra B2B collaboration.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/external-id/hybrid-cloud-to-on-premises
+platformId: 281d3880-7461-e249-678f-fd6b7b6babd7
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://aka.ms/microsoftentraexternalid
-author: csmulligan
-ms.author: cmulligan
 ms.service: entra-external-id
 ms.subservice: external
-manager: dougeby
-description: Learn how to give cloud B2B users access to on-premises apps with Microsoft Entra B2B collaboration.
+manager: adamstoffel
 ms.topic: how-to
-ms.date: 2026-04-24T00:00:00.0000000Z
+ms.date: 2026-04-24T00:00:00Z
 ms.collection: M365-identity-device-management
 ai-usage: ai-assisted
-locale: en-us
 document_id: f8e1cf65-2201-42ab-7513-de1833ad1c66
 document_version_independent_id: e6e10378-90cf-6e9f-41ae-10510e35e012
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/external-id/hybrid-cloud-to-on-premises.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: external-id/hybrid-cloud-to-on-premises
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/external-id/hybrid-cloud-to-on-premises.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 281d3880-7461-e249-678f-fd6b7b6babd7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/external-id/hybrid-cloud-to-on-premises.md
 ---
 
-# Grant B2B users access to your on-premises apps - Microsoft Entra External ID | Microsoft Learn
+# Grant B2B users access to your on-premises apps - Microsoft Entra External ID
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to workforce tenants.](media/common/applies-to-yes.png) Workforce tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

@@ -1,44 +1,38 @@
 ---
-layout: Conceptual
 title: Common scenarios in entitlement management - Microsoft Entra ID Governance | Microsoft Learn
+description: Learn the high-level steps you should follow for common scenarios in Microsoft Entra entitlement management.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-scenarios
+platformId: 09897b65-cfbc-cb89-ee15-c70cf27e7b0e
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: markwahl-msft
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: Learn the high-level steps you should follow for common scenarios in Microsoft Entra entitlement management.
-editor: markwahl-msft
+manager: alfilipi
 ms.subservice: entitlement-management
 ms.topic: how-to
-ms.date: 2024-07-15T00:00:00.0000000Z
+ms.date: 2024-07-15T00:00:00Z
 ms.reviewer: mwahl
-locale: en-us
 document_id: e4ef6137-abb7-b678-afb1-9550abb722a5
 document_version_independent_id: 7274105f-2f2c-38ab-b482-a8cd1e24f6e4
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/entitlement-management-scenarios.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/entitlement-management-scenarios
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/entitlement-management-scenarios.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 09897b65-cfbc-cb89-ee15-c70cf27e7b0e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/entitlement-management-scenarios.md
 ---
 
-# Common scenarios in entitlement management - Microsoft Entra ID Governance | Microsoft Learn
+# Common scenarios in entitlement management - Microsoft Entra ID Governance
 
 There are several ways that you can configure entitlement management for your organization. However, if you're just getting started, it's helpful to understand the common scenarios for administrators, catalog owners, access package managers, approvers, and requestors.
 

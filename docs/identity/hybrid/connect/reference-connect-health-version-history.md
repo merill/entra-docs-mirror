@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Microsoft Entra Connect Health Version History - Microsoft Entra ID | Microsoft Learn
+description: This document describes the releases for Microsoft Entra Connect Health and what has been included in those releases.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/reference-connect-health-version-history
+platformId: f23109c5-07cd-6666-b2dc-865fc588a7e3
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: boscoMW
-ms.author: bmutunga
 ms.service: entra-id
-manager: pmwongera
-description: This document describes the releases for Microsoft Entra Connect Health and what has been included in those releases.
+manager: arvinh
 ms.assetid: 8dd4e998-747b-4c52-b8d3-3900fe77d88f
 ms.subservice: hybrid-connect
 ms.tgt_pltfrm: na
 ms.topic: reference
-ms.date: 2026-02-25T00:00:00.0000000Z
+ms.date: 2026-02-25T00:00:00Z
 ms.custom: sfi-ga-nochange
-locale: en-us
 document_id: b2d1ecac-26a9-5113-cd89-6c5342f9bb6a
 document_version_independent_id: 0b837856-b25d-bb6e-6ac8-482e0a4b5f96
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/hybrid/connect/reference-connect-health-version-history.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/hybrid/connect/reference-connect-health-version-history
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/hybrid/connect/reference-connect-health-version-history.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: f23109c5-07cd-6666-b2dc-865fc588a7e3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/hybrid/connect/reference-connect-health-version-history.md
 ---
 
-# Microsoft Entra Connect Health Version History - Microsoft Entra ID | Microsoft Learn
+# Microsoft Entra Connect Health Version History - Microsoft Entra ID
 
 The Microsoft Entra team regularly updates Microsoft Entra Connect Health with new features and functionality. This article lists the versions and features that have been released.
 

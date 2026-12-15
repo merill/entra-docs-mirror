@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Email notifications in Privileged Identity Management (PIM) - Microsoft Entra ID Governance | Microsoft Learn
+description: Describes email notifications in Microsoft Entra Privileged Identity Management (PIM).
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/pim-email-notifications
+platformId: 7fba8e88-56fd-5900-37a1-27df01d6cce9
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tamimsangrar
+ms.author: tamimsangrar
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: kenwith
 ms.service: entra-id-governance
 ms.subservice: privileged-identity-management
-manager: dougeby
-description: Describes email notifications in Microsoft Entra Privileged Identity Management (PIM).
+manager: tamimsangrar
 ms.topic: concept-article
-ms.date: 2026-04-23T00:00:00.0000000Z
+ms.date: 2026-04-23T00:00:00Z
 ms.reviewer: shaunliu
 ms.custom: pim, sfi-ga-nochange, sfi-image-nochange
-locale: en-us
 document_id: f5a932ce-6046-f6a9-9b85-188c8530174c
 document_version_independent_id: 196cb921-fbf8-6819-e0e2-8cd03fda4505
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/privileged-identity-management/pim-email-notifications.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/privileged-identity-management/pim-email-notifications
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/privileged-identity-management/pim-email-notifications.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 7fba8e88-56fd-5900-37a1-27df01d6cce9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/privileged-identity-management/pim-email-notifications.md
 ---
 
-# Email notifications in Privileged Identity Management (PIM) - Microsoft Entra ID Governance | Microsoft Learn
+# Email notifications in Privileged Identity Management (PIM) - Microsoft Entra ID Governance
 
 ## Overview
 

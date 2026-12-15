@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Manage DNS for Microsoft Entra Domain Services - Microsoft Entra ID | Microsoft Learn
+description: Learn how to install the DNS Server Tools to manage DNS and create conditional forwarders for a Microsoft Entra Domain Services managed domain.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/domain-services/manage-dns
+platformId: 5ac5e49e-7f2a-56b0-d704-ec2f760e1278
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: BenMannMicrosoft2
+ms.author: benmann
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: Justinha
-ms.author: justinha
 ms.service: entra-id
 ms.subservice: domain-services
-manager: dougeby
-description: Learn how to install the DNS Server Tools to manage DNS and create conditional forwarders for a Microsoft Entra Domain Services managed domain.
+manager: benmann
 ms.assetid: 938a5fbc-2dd1-4759-bcce-628a6e19ab9d
 ms.topic: how-to
-ms.date: 2025-02-05T00:00:00.0000000Z
+ms.date: 2025-02-05T00:00:00Z
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: f23ba67e-5544-77f8-b6e0-1c7b653f68d9
 document_version_independent_id: 2639d2fc-fefd-f3ad-621d-cc27ebe78576
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/domain-services/manage-dns.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/domain-services/manage-dns
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/domain-services/manage-dns.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 5ac5e49e-7f2a-56b0-d704-ec2f760e1278
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/domain-services/manage-dns.md
 ---
 
-# Manage DNS for Microsoft Entra Domain Services - Microsoft Entra ID | Microsoft Learn
+# Manage DNS for Microsoft Entra Domain Services - Microsoft Entra ID
 
 Microsoft Entra Domain Services includes a Domain Name System (DNS) server that provides name resolution for the managed domain. This DNS server includes built-in DNS records and updates for the key components that allow the service to run.
 

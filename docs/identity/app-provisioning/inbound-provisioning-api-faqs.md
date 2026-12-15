@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Frequently asked questions (FAQs) about API-driven inbound provisioning - Microsoft Entra ID | Microsoft Learn
+description: Learn more about the capabilities and integration scenarios supported by API-driven inbound provisioning.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/app-provisioning/inbound-provisioning-api-faqs
+platformId: dc5197e4-82c9-ccd3-a1bd-98bb7f9a0243
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: jenniferf-skc
-ms.author: jfields
 ms.service: entra-id
 ms.subservice: app-provisioning
-manager: dougeby
-description: Learn more about the capabilities and integration scenarios supported by API-driven inbound provisioning.
+manager: arvinh
 ms.topic: faq
-ms.date: 2025-03-04T00:00:00.0000000Z
+ms.date: 2025-03-04T00:00:00Z
 ms.reviewer: chmutali
-locale: en-us
 document_id: 79442fb5-bbf4-31da-3f12-daa9434cf19a
 document_version_independent_id: b591ff9f-115f-71b0-0faf-a600ee12d4cf
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/app-provisioning/inbound-provisioning-api-faqs.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/app-provisioning/inbound-provisioning-api-faqs
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/app-provisioning/inbound-provisioning-api-faqs.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: dc5197e4-82c9-ccd3-a1bd-98bb7f9a0243
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/app-provisioning/inbound-provisioning-api-faqs.md
 ---
 
-# Frequently asked questions (FAQs) about API-driven inbound provisioning - Microsoft Entra ID | Microsoft Learn
+# Frequently asked questions (FAQs) about API-driven inbound provisioning - Microsoft Entra ID
 
 This article answers frequently asked questions (FAQs) about API-driven inbound provisioning.
 

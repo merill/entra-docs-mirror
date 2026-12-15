@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: 'Microsoft Entra Connect Sync: Functions Reference - Microsoft Entra ID | Microsoft Learn'
+description: Reference of declarative provisioning expressions in Microsoft Entra Connect Sync.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/reference-connect-sync-functions-reference
+platformId: eb1a77cc-9be8-acbc-b782-8580376e8608
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: boscoMW
-ms.author: bmutunga
 ms.service: entra-id
-manager: pmwongera
-description: Reference of declarative provisioning expressions in Microsoft Entra Connect Sync.
+manager: arvinh
 ms.assetid: 4f525ca0-be0e-4a2e-8da1-09b6b567ed5f
 ms.tgt_pltfrm: na
 ms.topic: reference
-ms.date: 2025-04-09T00:00:00.0000000Z
+ms.date: 2025-04-09T00:00:00Z
 ms.subservice: hybrid-connect
-locale: en-us
 document_id: c928160b-d8be-a83d-fa55-1d1370ca3b75
 document_version_independent_id: 5cc7a65a-7ddc-7e9d-7a0b-d50a2cc0367e
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/hybrid/connect/reference-connect-sync-functions-reference.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/hybrid/connect/reference-connect-sync-functions-reference
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/hybrid/connect/reference-connect-sync-functions-reference.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8b896464-3b7d-4e1f-84b0-9bb45aeb5f64
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1d2d671-9549-46e8-918c-24349120dbf5
-platformId: eb1a77cc-9be8-acbc-b782-8580376e8608
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/hybrid/connect/reference-connect-sync-functions-reference.md
 ---
 
-# Microsoft Entra Connect Sync: Functions Reference - Microsoft Entra ID | Microsoft Learn
+# Microsoft Entra Connect Sync: Functions Reference - Microsoft Entra ID
 
 In Microsoft Entra Connect, functions are used to manipulate an attribute value during synchronization. The Syntax of the functions is expressed using the following format:`<output type> FunctionName(<input type> <position name>, ..)`
 

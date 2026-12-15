@@ -1,45 +1,36 @@
 ---
-layout: Conceptual
 title: Web API app registration and API permissions - Microsoft identity platform | Microsoft Learn
+description: In this quickstart, you learn how to configure app registration and API permissions for a Web API, and how to grant admin consent to these permissions.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/quickstart-configure-app-access-web-apis
+platformId: 632aed2e-ac48-acf3-7af7-a30dee5806ee
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: In this quickstart, you learn how to configure app registration and API permissions for a Web API, and how to grant admin consent to these permissions.
-manager: pmwongera
-ms.custom: 
-ms.date: 2025-01-27T00:00:00.0000000Z
-ms.reviewer: sureshja
+manager: adamstoffel
+ms.date: 2025-01-27T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 006699d8-d208-ec2e-9b14-ec6c5d4bd71f
 document_version_independent_id: b9ad346f-2140-8d7b-c5aa-b5e4d7bae866
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/quickstart-configure-app-access-web-apis.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/quickstart-configure-app-access-web-apis
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/quickstart-configure-app-access-web-apis.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 632aed2e-ac48-acf3-7af7-a30dee5806ee
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/quickstart-configure-app-access-web-apis.md
 ---
 
-# Web API app registration and API permissions - Microsoft identity platform | Microsoft Learn
+# Web API app registration and API permissions - Microsoft identity platform
 
 In this how-to guide, you provide a client app registered with the Microsoft identity platform with scoped, permissions-based access to your own web API. You also provide the client app access to Microsoft Graph.
 

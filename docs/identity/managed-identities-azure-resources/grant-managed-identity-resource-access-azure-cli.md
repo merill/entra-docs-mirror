@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Use Azure CLI to grant a managed identity access to a resource - Managed identities for Azure resources | Microsoft Learn
+description: Step-by-step instructions on using Azure CLI to assign a managed identity access to an Azure resource or another resource.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/managed-identities-azure-resources/grant-managed-identity-resource-access-azure-cli
+platformId: fcd10361-e38b-0c68-2525-4eb1f6a966a8
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: linkhp
+ms.author: lipar
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: kengaderdus
-ms.author: kengaderdus
 ms.service: entra-id
 ms.subservice: managed-identities
-manager: dougeby
-description: Step-by-step instructions on using Azure CLI to assign a managed identity access to an Azure resource or another resource.
+manager: lipar
 ms.topic: how-to
-ms.date: 2025-09-09T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-09-09T00:00:00Z
 document_id: 4693a6c3-1bef-3188-1bfc-6fd6a3167037
 document_version_independent_id: 4693a6c3-1bef-3188-1bfc-6fd6a3167037
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/managed-identities-azure-resources/grant-managed-identity-resource-access-azure-cli.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 interactive_type: azurecli
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/managed-identities-azure-resources/grant-managed-identity-resource-access-azure-cli
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/managed-identities-azure-resources/grant-managed-identity-resource-access-azure-cli.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/089c8ba6-d135-43ff-bfaf-b8197fb72fb9
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/32516e21-6665-416f-be21-413febe47d91
-platformId: fcd10361-e38b-0c68-2525-4eb1f6a966a8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/managed-identities-azure-resources/grant-managed-identity-resource-access-azure-cli.md
 ---
 
-# Use Azure CLI to grant a managed identity access to a resource - Managed identities for Azure resources | Microsoft Learn
+# Use Azure CLI to grant a managed identity access to a resource - Managed identities for Azure resources
 
 This article shows you how to use the Azure CLI to give a managed identity access to an Azure resource. In this article, we use the example of an Azure virtual machine (Azure VM) managed identity accessing an Azure storage account. Once you've configured an Azure resource with a managed identity, you can then give the managed identity access to another resource, similar to any security principal.
 

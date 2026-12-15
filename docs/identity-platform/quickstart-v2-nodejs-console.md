@@ -1,39 +1,37 @@
 ---
-layout: Conceptual
 title: 'Quickstart: Call Microsoft Graph from a Node.js console app - Microsoft identity platform | Microsoft Learn'
+description: In this quickstart, you download and run a code sample that shows how a Node.js console application can get an access token and call an API protected by a Microsoft identity platform endpoint, using the app's own identity
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/quickstart-v2-nodejs-console
+platformId: d43ae680-17fe-4013-4262-3dfe5d020a1f
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: In this quickstart, you download and run a code sample that shows how a Node.js console application can get an access token and call an API protected by a Microsoft identity platform endpoint, using the app's own identity
+manager: adamstoffel
 ROBOTS: NOINDEX
-manager: pmwongera
-ms.custom: 
-ms.date: 2022-01-10T00:00:00.0000000Z
+ms.date: 2022-01-10T00:00:00Z
 ms.topic: quickstart
-locale: en-us
 document_id: 542de611-7cdf-b23a-3375-1353676a7e22
 document_version_independent_id: 5c0e8f6e-ee12-4a7e-638f-8b46ef8ec8a6
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/quickstart-v2-nodejs-console.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/quickstart-v2-nodejs-console
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/quickstart-v2-nodejs-console.md
-platformId: d43ae680-17fe-4013-4262-3dfe5d020a1f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/quickstart-v2-nodejs-console.md
 ---
 
-# Quickstart: Call Microsoft Graph from a Node.js console app - Microsoft identity platform | Microsoft Learn
+# Quickstart: Call Microsoft Graph from a Node.js console app - Microsoft identity platform
 
 Welcome! This probably isn't the page you were expecting. While we work on a fix, this link should take you to the right article:
 

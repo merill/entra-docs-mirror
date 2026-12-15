@@ -1,48 +1,40 @@
 ---
-layout: FAQ
 title: Migrate from Microsoft Entra Connect Sync to Cloud Sync FAQ - Microsoft Entra ID | Microsoft Learn
+description: Frequently asked questions about migrating from Microsoft Entra Connect Sync to Microsoft Entra Cloud Sync, including eligibility, timelines, feature parity, and post-migration behavior.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/cloud-sync-migration-faq
-summary: >
-  <p>This article answers frequently asked questions about migrating from Microsoft Entra Connect Sync to Microsoft Entra Cloud Sync. For platform capabilities, see the <a href="connect-to-cloud-sync-decision-guide">decision guide</a>. For guided-tool eligibility and procedures, see the <a href="migrate-connect-sync-cloud-sync-tool#prerequisites">guided migration tool</a>. To choose a guided or documented manual path, see <a href="migrate-azure-ad-connect-to-cloud-sync#choose-a-migration-path">Choose a migration path</a>.</p>
+platformId: e562428b-3a74-fe18-5f24-1d905c747417
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: faq
+summary: <p>This article answers frequently asked questions about migrating from Microsoft Entra Connect Sync to Microsoft Entra Cloud Sync. For platform capabilities, see the <a href="connect-to-cloud-sync-decision-guide">decision guide</a>. For guided-tool eligibility and procedures, see the <a href="migrate-connect-sync-cloud-sync-tool#prerequisites">guided migration tool</a>. To choose a guided or documented manual path, see <a href="migrate-azure-ad-connect-to-cloud-sync#choose-a-migration-path">Choose a migration path</a>.</p>
+schema: FAQ
+author: darshanmaiya
+ms.author: damaiya
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: omondiatieno
-ms.author: jomondi
 ms.service: entra-id
-manager: mwongerapk
-description: Frequently asked questions about migrating from Microsoft Entra Connect Sync to Microsoft Entra Cloud Sync, including eligibility, timelines, feature parity, and post-migration behavior.
+manager: damaiya
 ms.topic: faq
-ms.date: 2026-10-21T00:00:00.0000000Z
+ms.date: 2026-10-21T00:00:00Z
 ms.custom: msecd-doc-authoring-1028
 ms.subservice: hybrid-cloud-sync
 ai-usage: ai-assisted
-locale: en-us
 document_id: 8c7ad143-ae27-8fdd-2958-60ea42403728
 document_version_independent_id: 8c7ad143-ae27-8fdd-2958-60ea42403728
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/hybrid/cloud-sync/cloud-sync-migration-faq.yml
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: faq
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/hybrid/cloud-sync/cloud-sync-migration-faq
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/hybrid/cloud-sync/cloud-sync-migration-faq.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-platformId: e562428b-3a74-fe18-5f24-1d905c747417
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/hybrid/cloud-sync/cloud-sync-migration-faq.yml
 ---
 
-# Migrate from Microsoft Entra Connect Sync to Cloud Sync FAQ - Microsoft Entra ID | Microsoft Learn
+# Migrate from Microsoft Entra Connect Sync to Cloud Sync FAQ - Microsoft Entra ID
 
 This article answers frequently asked questions about migrating from Microsoft Entra Connect Sync to Microsoft Entra Cloud Sync. For platform capabilities, see the [decision guide](connect-to-cloud-sync-decision-guide). For guided-tool eligibility and procedures, see the [guided migration tool](migrate-connect-sync-cloud-sync-tool#prerequisites). To choose a guided or documented manual path, see [Choose a migration path](migrate-azure-ad-connect-to-cloud-sync#choose-a-migration-path).
 

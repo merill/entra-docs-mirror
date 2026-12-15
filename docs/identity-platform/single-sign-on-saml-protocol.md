@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Single sign-on SAML (Security Assertion Markup Language) protocol - Microsoft identity platform | Microsoft Learn
+description: This article describes the single sign-on (SSO) SAML protocol in Microsoft Entra ID.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/single-sign-on-saml-protocol
+platformId: d96757c5-1831-0230-81aa-2cf343de08a7
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: This article describes the single sign-on (SSO) SAML protocol in Microsoft Entra ID.
-manager: pmwongera
-ms.custom: 
-ms.date: 2026-11-30T00:00:00.0000000Z
-ms.reviewer: 
+manager: adamstoffel
+ms.date: 2026-11-30T00:00:00Z
 ai-usage: ai-assisted
 ms.topic: reference
-locale: en-us
 document_id: 62bb99a4-4092-0202-48bf-4e61ee424faf
 document_version_independent_id: a066de9a-42fb-2fcc-683d-2ffdc45fdf3d
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/single-sign-on-saml-protocol.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/single-sign-on-saml-protocol
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/single-sign-on-saml-protocol.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: d96757c5-1831-0230-81aa-2cf343de08a7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/single-sign-on-saml-protocol.md
 ---
 
-# Single sign-on SAML (Security Assertion Markup Language) protocol - Microsoft identity platform | Microsoft Learn
+# Single sign-on SAML (Security Assertion Markup Language) protocol - Microsoft identity platform
 
 This article covers the SAML 2.0 (Security Assertion Markup Language) authentication requests and responses that Microsoft Entra ID supports for single sign-on (SSO).
 

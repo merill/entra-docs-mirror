@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: 'Tutorial: Discover applications and shadow IT - Global Secure Access | Microsoft Learn'
+description: Learn how to use application usage analytics in Global Secure Access to discover shadow IT and generative AI applications.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/tutorial-internet-access-application-discovery
+platformId: e5a974e1-cc8c-090d-8868-18903bb33590
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: jayrusso
 ms.service: global-secure-access
-manager: dougeby
-description: Learn how to use application usage analytics in Global Secure Access to discover shadow IT and generative AI applications.
+manager: alexpav
 ms.topic: tutorial
-ms.date: 2026-03-07T00:00:00.0000000Z
+ms.date: 2026-03-07T00:00:00Z
 ms.subservice: entra-internet-access
 ms.reviewer: jebley
 ai-usage: ai-assisted
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: cce723ca-4b01-c57d-9870-5c01ee47608d
 document_version_independent_id: cce723ca-4b01-c57d-9870-5c01ee47608d
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/tutorial-internet-access-application-discovery.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/tutorial-internet-access-application-discovery
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/tutorial-internet-access-application-discovery.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: e5a974e1-cc8c-090d-8868-18903bb33590
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/tutorial-internet-access-application-discovery.md
 ---
 
-# Tutorial: Discover applications and shadow IT - Global Secure Access | Microsoft Learn
+# Tutorial: Discover applications and shadow IT - Global Secure Access
 
 Application usage analytics gives IT admins actionable insights into their organization's app use by analyzing traffic patterns, data usage, and which users access which applications. Admins can use these analytics to identify shadow IT, generative AI apps, and potential security or compliance risks. Usage analytics helps organizations increase visibility, improve their security posture, and optimize app use across their environment.
 

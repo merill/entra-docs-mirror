@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Guest lifecycle policies in Lifecycle Workflows - Microsoft Entra ID Governance | Microsoft Learn
+description: Learn how to configure guest lifecycle policies in Lifecycle Workflows to govern external collaboration.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/guest-lifecycle-policies
+platformId: 69680105-aeba-ffa5-93d7-1acd707b79d4
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: AlexFilipin
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: Learn how to configure guest lifecycle policies in Lifecycle Workflows to govern external collaboration.
+manager: alfilipi
 ms.subservice: lifecycle-workflows
 ms.topic: how-to
-ms.date: 2026-11-13T00:00:00.0000000Z
+ms.date: 2026-11-13T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 6ad26d32-feb3-10fb-2046-0c623f5d7929
 document_version_independent_id: 6ad26d32-feb3-10fb-2046-0c623f5d7929
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/guest-lifecycle-policies.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/guest-lifecycle-policies
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/guest-lifecycle-policies.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac4b7417-d4c2-43d4-94bf-f22fa1416b34
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68876bab-7da4-4e70-b295-395b3a255a1f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 69680105-aeba-ffa5-93d7-1acd707b79d4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/guest-lifecycle-policies.md
 ---
 
-# Guest lifecycle policies in Lifecycle Workflows - Microsoft Entra ID Governance | Microsoft Learn
+# Guest lifecycle policies in Lifecycle Workflows - Microsoft Entra ID Governance
 
 Guest lifecycle policies in Lifecycle Workflows help you govern external collaboration at scale. You can define which Microsoft Entra guest users are covered, configure rules that evaluate guest lifecycle signals, notify sponsors or guests, and automatically disable or delete accounts that no longer meet policy requirements.
 

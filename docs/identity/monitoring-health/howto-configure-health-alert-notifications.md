@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: How to configure Health notifications (preview) - Microsoft Entra ID | Microsoft Learn
+description: Learn how to configure the Microsoft Entra health monitoring email and webhook notifications to monitor and improve the health of your tenant.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/monitoring-health/howto-configure-health-alert-notifications
+platformId: 0355673f-f475-82f6-8c7b-3d53d59eec1b
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: dkershaw10
+ms.author: dkershaw
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: jenniferf-skc
-ms.author: jfields
 ms.service: entra-id
 ms.subservice: monitoring-health
-manager: dougeby
-description: Learn how to configure the Microsoft Entra health monitoring email and webhook notifications to monitor and improve the health of your tenant.
+manager: dkershaw
 ms.topic: how-to
-ms.date: 2025-07-31T00:00:00.0000000Z
+ms.date: 2025-07-31T00:00:00Z
 ms.reviewer: sarbar
-locale: en-us
 document_id: f836b5da-6b47-1ca4-8f2f-f38acddd6e75
 document_version_independent_id: f836b5da-6b47-1ca4-8f2f-f38acddd6e75
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/monitoring-health/howto-configure-health-alert-notifications.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/monitoring-health/howto-configure-health-alert-notifications
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/monitoring-health/howto-configure-health-alert-notifications.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-platformId: 0355673f-f475-82f6-8c7b-3d53d59eec1b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/monitoring-health/howto-configure-health-alert-notifications.md
 ---
 
-# How to configure Health notifications (preview) - Microsoft Entra ID | Microsoft Learn
+# How to configure Health notifications (preview) - Microsoft Entra ID
 
 Microsoft Entra Health provides tenant-level metrics and health signals for several key identity scenarios. These signals are fed into an anomaly detection service, which triggers alerts when significant changes are detected. You can configure email and webhook notifications for when an alert is triggered.
 

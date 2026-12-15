@@ -1,42 +1,37 @@
 ---
-layout: Conceptual
 title: Configuring multitenant user management in Microsoft Entra ID - Microsoft Entra | Microsoft Learn
+description: Learn about the different patterns used to configure user access across Microsoft Entra tenants with guest accounts
 canonicalUrl: https://learn.microsoft.com/en-us/entra/architecture/multi-tenant-user-management-introduction
+platformId: 36d11fec-17ad-18bd-3900-568b96483c4d
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: janicericketts
-ms.author: jricketts
 ms.service: entra
-manager: martinco
-description: Learn about the different patterns used to configure user access across Microsoft Entra tenants with guest accounts
+manager: adamstoffel
 ms.topic: concept-article
-ms.date: 2023-04-19T00:00:00.0000000Z
+ms.date: 2023-04-19T00:00:00Z
 ms.subservice: architecture
-locale: en-us
 document_id: b93d6eda-7ae1-c4c2-708a-d64a36dbf516
 document_version_independent_id: 5792d6bf-fc03-ee93-b243-c0c092ac6e09
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/architecture/multi-tenant-user-management-introduction.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: architecture/multi-tenant-user-management-introduction
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/architecture/multi-tenant-user-management-introduction.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 36d11fec-17ad-18bd-3900-568b96483c4d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/architecture/multi-tenant-user-management-introduction.md
 ---
 
-# Configuring multitenant user management in Microsoft Entra ID - Microsoft Entra | Microsoft Learn
+# Configuring multitenant user management in Microsoft Entra ID - Microsoft Entra
 
 This article is the first in a series of articles that provide guidance for configuring and providing user lifecycle management in Microsoft Entra multitenant environments. The following articles in the series provide more information as described.
 

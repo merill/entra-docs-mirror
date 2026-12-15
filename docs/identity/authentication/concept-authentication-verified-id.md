@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Verified ID identity verification overview in Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+description: Learn how centralized identity verification profiles, profile purposes, and modes support onboarding, recovery, and access verification in Microsoft Entra ID.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-verified-id
+platformId: 8c1842c7-e1bc-60f4-084d-6fde73204920
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tilarso
+ms.author: tilarso
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: tilarso
-ms.author: tilarso
 ms.service: entra-id
 ms.subservice: authentication
-manager: dougeby
-description: Learn how centralized identity verification profiles, profile purposes, and modes support onboarding, recovery, and access verification in Microsoft Entra ID.
+manager: tilarso
 ms.reviewer: tilarso
 ms.topic: concept-article
 ms.custom: msecd-doc-authoring-108
-ms.date: 2026-11-03T00:00:00.0000000Z
+ms.date: 2026-12-08T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 4fec5de1-72d6-9b68-5aa3-40afb67aef7f
 document_version_independent_id: 4fec5de1-72d6-9b68-5aa3-40afb67aef7f
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/authentication/concept-authentication-verified-id.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/authentication/concept-authentication-verified-id
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/authentication/concept-authentication-verified-id.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/19011fa1-e010-495a-a1ea-74b88af5b9b1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3dc5b4eb-8015-403d-9d1b-ae51b20067fe
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 8c1842c7-e1bc-60f4-084d-6fde73204920
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/authentication/concept-authentication-verified-id.md
 ---
 
-# Verified ID identity verification overview in Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+# Verified ID identity verification overview in Microsoft Entra ID - Microsoft Entra ID
 
 Verified ID is an identity verification capability in Microsoft Entra ID — it provides a cryptographic proof of a user's verified identity but can't be used to satisfy authentication requirements like sign-in, MFA, or SSPR. Instead, Verified ID serves as the identity proofing layer for scenarios where a user's identity must be re-established — such as account recovery when all authentication methods are lost.
 
@@ -52,6 +43,8 @@ Identity verification profiles control which users can participate in these flow
 ## Prerequisites
 
 During preview, identity verification profiles and their integrated journeys are available only in the Microsoft public cloud, not in national or sovereign clouds.
+
+The integrated onboarding, recovery, and access-verification journeys don't support invited or external guest users, including B2B collaboration guests, or users who authenticate through federation. Review [high assurance user eligibility](../../verified-id/high-assurance#user-eligibility) before choosing users for a profile. Group assignment doesn't override these restrictions.
 
 To view users' identity verification status and history, enable tenant-wide **Collect identity verification history** in the authentication methods policy under **Authentication methods** &gt; **Verified ID** &gt; **Configure** &gt; **Data collection**.
 

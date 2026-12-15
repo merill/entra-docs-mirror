@@ -1,39 +1,35 @@
 ---
-layout: Conceptual
 title: 'Quickstart: Call Microsoft Graph from a Java daemon - Microsoft identity platform | Microsoft Learn'
+description: In this quickstart, you learn how a Java app can get an access token and call an API protected by Microsoft identity platform endpoint, using the app's own identity
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/daemon-quickstart-portal-java
+platformId: 469608d4-8a6b-ba43-03bb-50ced46a9937
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: In this quickstart, you learn how a Java app can get an access token and call an API protected by Microsoft identity platform endpoint, using the app's own identity
+manager: adamstoffel
 ROBOTS: NOINDEX
-manager: pmwongera
-ms.custom: 
-ms.date: 2025-04-16T00:00:00.0000000Z
+ms.date: 2025-04-16T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: f1a859d7-745d-48bd-3a28-2fa9f6846ddc
 document_version_independent_id: 1e97f276-bef8-8e52-cb28-fe4fe7d61aba
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/daemon-quickstart-portal-java.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/daemon-quickstart-portal-java
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/daemon-quickstart-portal-java.md
-platformId: 469608d4-8a6b-ba43-03bb-50ced46a9937
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/daemon-quickstart-portal-java.md
 ---
-
-# Quickstart: Call Microsoft Graph from a Java daemon - Microsoft identity platform | Microsoft Learn
 
 Welcome! This probably isn't the page you were expecting. While we work on a fix, this link should take you to the right article:
 

@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: 'Microsoft Entra Connect: How to recover from LocalDB 10GB limit issue - Microsoft Entra ID | Microsoft Learn'
+description: This topic describes how to recover Microsoft Entra Connect Synchronization Service when it encounters LocalDB 10GB limit issue.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/tshoot-connect-recover-from-localdb-10gb-limit
+platformId: efd7d7f0-a94d-6d7c-2f1f-d7e5c3203367
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: boscoMW
-ms.author: bmutunga
 ms.service: entra-id
-manager: pmwongera
-description: This topic describes how to recover Microsoft Entra Connect Synchronization Service when it encounters LocalDB 10GB limit issue.
+manager: arvinh
 ms.assetid: 41d081af-ed89-4e17-be34-14f7e80ae358
 ms.tgt_pltfrm: na
 ms.topic: troubleshooting
-ms.date: 2025-04-09T00:00:00.0000000Z
+ms.date: 2025-04-09T00:00:00Z
 ms.subservice: hybrid-connect
-locale: en-us
 document_id: b123ab46-7169-7f3d-9ac8-91ff435c22d5
 document_version_independent_id: 49f5b604-5b7a-872b-0e13-30e6a8ebb3dd
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/hybrid/connect/tshoot-connect-recover-from-localdb-10gb-limit.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/hybrid/connect/tshoot-connect-recover-from-localdb-10gb-limit
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/hybrid/connect/tshoot-connect-recover-from-localdb-10gb-limit.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cbe4ca68-43ac-4375-aba5-5945a6394c20
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ced846cc-6a3c-4c8f-9dfb-3de0e90e2742
-platformId: efd7d7f0-a94d-6d7c-2f1f-d7e5c3203367
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/hybrid/connect/tshoot-connect-recover-from-localdb-10gb-limit.md
 ---
 
-# Microsoft Entra Connect: How to recover from LocalDB 10GB limit issue - Microsoft Entra ID | Microsoft Learn
+# Microsoft Entra Connect: How to recover from LocalDB 10GB limit issue - Microsoft Entra ID
 
 Microsoft Entra Connect requires a SQL Server database to store identity data. You can either use the default SQL Server 2019 Express LocalDB installed with Microsoft Entra Connect or use your own full SQL. SQL Server Express imposes a 10-GB size limit. When using LocalDB and this limit is reached, Microsoft Entra Connect Synchronization Service can no longer start or synchronize properly. This article provides the recovery steps.
 

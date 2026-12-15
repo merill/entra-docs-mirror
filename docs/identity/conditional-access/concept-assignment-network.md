@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: 'Conditional Access Policy: Using Network Signals - Microsoft Entra ID | Microsoft Learn'
+description: Discover how to configure Conditional Access policies with network-based signals, including trusted locations, IP ranges, and GPS-based settings.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/conditional-access/concept-assignment-network
+platformId: 316c32b9-30ac-e939-8c98-20a695ce3ad2
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: kenwith
-ms.author: kenwith
 ms.service: entra-id
 ms.subservice: conditional-access
-manager: dougeby
-description: Discover how to configure Conditional Access policies with network-based signals, including trusted locations, IP ranges, and GPS-based settings.
+manager: adamstoffel
 ms.topic: concept-article
-ms.date: 2026-04-01T00:00:00.0000000Z
+ms.date: 2026-04-01T00:00:00Z
 ms.reviewer: lhuangnorth, inbarc
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 2e67c377-d615-8779-b3f9-420fc4efd81d
 document_version_independent_id: 3bcdc8e6-2ab6-5c62-dd5c-cc9a024f3428
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/conditional-access/concept-assignment-network.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/conditional-access/concept-assignment-network
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/conditional-access/concept-assignment-network.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5686b492-7c45-4088-8291-ecc0458747d3
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/838f4f15-80c1-4d49-b873-501fe4ed2d28
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 316c32b9-30ac-e939-8c98-20a695ce3ad2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/conditional-access/concept-assignment-network.md
 ---
 
-# Conditional Access Policy: Using Network Signals - Microsoft Entra ID | Microsoft Learn
+# Conditional Access Policy: Using Network Signals - Microsoft Entra ID
 
 ## Overview
 

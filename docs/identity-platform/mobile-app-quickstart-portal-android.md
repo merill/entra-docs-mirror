@@ -1,39 +1,35 @@
 ---
-layout: Conceptual
 title: 'Quickstart: Sign in users and call Microsoft Graph from an Android app - Microsoft identity platform | Microsoft Learn'
+description: In this quickstart, learn how Android applications can call an API that requires access tokens issued by the Microsoft identity platform.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/mobile-app-quickstart-portal-android
+platformId: bdcf013e-3bf2-893b-730e-7481d9f6e2bc
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: In this quickstart, learn how Android applications can call an API that requires access tokens issued by the Microsoft identity platform.
+manager: adamstoffel
 ROBOTS: NOINDEX
-manager: pmwongera
-ms.custom: 
-ms.date: 2024-04-09T00:00:00.0000000Z
+ms.date: 2024-04-09T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: 7bccc2d3-8de2-aa07-dbc9-5656bfd48ae5
 document_version_independent_id: 10128ba5-4ff3-4cf0-822b-5841bf05a484
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/mobile-app-quickstart-portal-android.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/mobile-app-quickstart-portal-android
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/mobile-app-quickstart-portal-android.md
-platformId: bdcf013e-3bf2-893b-730e-7481d9f6e2bc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/mobile-app-quickstart-portal-android.md
 ---
-
-# Quickstart: Sign in users and call Microsoft Graph from an Android app - Microsoft identity platform | Microsoft Learn
 
 Welcome! This probably isn't the page you were expecting. We're currently working on a fix, but for now, please use the link below - it should take you to the right article:
 

@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: TLS 1.2 enforcement - Microsoft Entra Registration Service - Microsoft Entra ID | Microsoft Learn
+description: Remove support for TLS 1.0 and 1.1 for the Microsoft Entra Device Registration Service
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/devices/reference-device-registration-tls-1-2
+platformId: 6fbab6df-5ad4-5d76-6c67-051993d71b46
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: mipetriu
+ms.author: mipetriu
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id
 ms.subservice: devices
-manager: dougeby
-description: Remove support for TLS 1.0 and 1.1 for the Microsoft Entra Device Registration Service
+manager: mipetriu
 ms.topic: reference
-ms.date: 2025-06-27T00:00:00.0000000Z
+ms.date: 2025-06-27T00:00:00Z
 ms.reviewer: spunukol
-locale: en-us
 document_id: b766b07d-1acb-66e8-7c75-53b6091c6a6f
 document_version_independent_id: 98f59912-cc2c-1d7f-ffb3-aa7e311d7b8f
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/devices/reference-device-registration-tls-1-2.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/devices/reference-device-registration-tls-1-2
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/devices/reference-device-registration-tls-1-2.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 6fbab6df-5ad4-5d76-6c67-051993d71b46
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/devices/reference-device-registration-tls-1-2.md
 ---
 
-# TLS 1.2 enforcement - Microsoft Entra Registration Service - Microsoft Entra ID | Microsoft Learn
+# TLS 1.2 enforcement - Microsoft Entra Registration Service - Microsoft Entra ID
 
 The Microsoft Entra Device Registration Service is used to connect devices to the cloud with a device identity. The Microsoft Entra Device Registration Service currently supports using Transport Layer Security (TLS) 1.2 for communications with Azure. To ensure security and best-in-class encryption, Microsoft recommends disabling TLS 1.0 and 1.1. This document will provide information on how to ensure machines used to complete registration and communicate with the Microsoft Entra Device Registration Service use TLS 1.2.
 

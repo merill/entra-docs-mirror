@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: Understand Microsoft's SSO model - Microsoft Entra ID | Microsoft Learn
+description: Learn how Microsoft Entra ID implements single sign-on (SSO) as a centralized identity platform for both SAML and OpenID Connect protocols.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/understand-microsoft-sso-model
+platformId: 7f47d134-e3b1-fefd-588b-9f3f42cd9ab4
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: aricrowe57
+ms.author: arcrowe
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: omondiatieno
-ms.author: jomondi
 ms.service: entra-id
 ms.subservice: enterprise-apps
-manager: dougeby
-description: Learn how Microsoft Entra ID implements single sign-on (SSO) as a centralized identity platform for both SAML and OpenID Connect protocols.
+manager: arcrowe
 ms.topic: concept-article
-ms.date: 2026-06-04T00:00:00.0000000Z
+ms.date: 2026-06-04T00:00:00Z
 ms.reviewer: hkinyunyu
 ms.custom: enterprise-apps-article, msecd-doc-authoring-1013
 ai-usage: ai-assisted
-locale: en-us
 document_id: 84d5a6ca-379c-21d1-0320-e6d925cdd40a
 document_version_independent_id: 84d5a6ca-379c-21d1-0320-e6d925cdd40a
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/enterprise-apps/understand-microsoft-sso-model.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/enterprise-apps/understand-microsoft-sso-model
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/enterprise-apps/understand-microsoft-sso-model.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 7f47d134-e3b1-fefd-588b-9f3f42cd9ab4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/enterprise-apps/understand-microsoft-sso-model.md
 ---
 
-# Understand Microsoft's SSO model - Microsoft Entra ID | Microsoft Learn
+# Understand Microsoft's SSO model - Microsoft Entra ID
 
 Microsoft Entra ID is a central identity platform. It provides single sign-on (SSO) across apps that use different authentication protocols. This article explains how Microsoft Entra ID implements SSO at the platform level and what that means for app integration.
 

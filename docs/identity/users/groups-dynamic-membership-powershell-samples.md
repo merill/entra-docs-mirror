@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: PowerShell samples for dynamic membership processing - Microsoft Entra ID | Microsoft Learn
+description: Use these PowerShell samples to pause and resume dynamic membership rule processing for Microsoft Entra groups and administrative units during incident response.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/users/groups-dynamic-membership-powershell-samples
+platformId: 7d090cf9-3102-ecfe-9adf-4721a4ac819b
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: myra-ramdenbourg
+ms.author: mramdenbourg
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: kenwith
-ms.author: kenwith
 ms.service: entra-id
 ms.subservice: users
-manager: dougeby
-description: Use these PowerShell samples to pause and resume dynamic membership rule processing for Microsoft Entra groups and administrative units during incident response.
+manager: mramdenbourg
 ms.topic: sample
-ms.date: 2026-06-11T00:00:00.0000000Z
+ms.date: 2026-06-11T00:00:00Z
 ms.reviewer: mbhargava
 ai-usage: ai-assisted
-locale: en-us
 document_id: 1a7297b0-3ed3-83d4-3d9c-e6f2ed6e77c5
 document_version_independent_id: 1a7297b0-3ed3-83d4-3d9c-e6f2ed6e77c5
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/users/groups-dynamic-membership-powershell-samples.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/users/groups-dynamic-membership-powershell-samples
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/users/groups-dynamic-membership-powershell-samples.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 7d090cf9-3102-ecfe-9adf-4721a4ac819b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/users/groups-dynamic-membership-powershell-samples.md
 ---
 
-# PowerShell samples for dynamic membership processing - Microsoft Entra ID | Microsoft Learn
+# PowerShell samples for dynamic membership processing - Microsoft Entra ID
 
 When dynamic membership rules cause unintended changes or processing delays in your Microsoft Entra tenant, you can pause rule processing to contain the issue and resume it in a controlled order during recovery. These samples cover both dynamic groups and dynamic administrative units.
 

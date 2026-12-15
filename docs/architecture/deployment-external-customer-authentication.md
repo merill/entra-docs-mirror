@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Microsoft Entra External ID deployment guide for customer authentication experience - Microsoft Entra | Microsoft Learn
+description: Learn about implementing self-service flows, native user experience, and more in Microsoft Entra External ID.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/architecture/deployment-external-customer-authentication
+platformId: 04ffe273-9dd4-58ce-bb55-5b4c89413f00
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: janicericketts
-ms.author: jricketts
 ms.service: entra-external-id
-manager: martinco
-description: Learn about implementing self-service flows, native user experience, and more in Microsoft Entra External ID.
+manager: adamstoffel
 ms.topic: concept-article
-ms.date: 2025-05-22T00:00:00.0000000Z
+ms.date: 2025-05-22T00:00:00Z
 ms.reviewer: gasinh
-locale: en-us
 document_id: cbb7fcc3-409b-d69f-a75c-a0beed71ccbf
 document_version_independent_id: cbb7fcc3-409b-d69f-a75c-a0beed71ccbf
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/architecture/deployment-external-customer-authentication.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: architecture/deployment-external-customer-authentication
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/architecture/deployment-external-customer-authentication.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c77bc83e-f0b0-4b63-836e-6630e606bf7c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b98eda1f-6af8-444f-bbfb-7f2366948cbc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 04ffe273-9dd4-58ce-bb55-5b4c89413f00
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/architecture/deployment-external-customer-authentication.md
 ---
 
-# Microsoft Entra External ID deployment guide for customer authentication experience - Microsoft Entra | Microsoft Learn
+# Microsoft Entra External ID deployment guide for customer authentication experience - Microsoft Entra
 
 Customer interface and seamless application integration are a highly visible aspect of a customer identity management solution. Applications integrate the identity experiences with a browser redirect, or you can integrate the user experience by calling the identity APIs.
 

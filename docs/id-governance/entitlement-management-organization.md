@@ -1,46 +1,38 @@
 ---
-layout: Conceptual
 title: Manage connected organizations in entitlement management - Microsoft Entra ID Governance | Microsoft Learn
+description: Learn how to allow people outside your organization to request access packages so that you can collaborate on projects.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-organization
+platformId: c468fb21-648b-ab8f-d767-1836f79216f1
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: markwahl-msft
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: Learn how to allow people outside your organization to request access packages so that you can collaborate on projects.
-editor: markwahl-msft
+manager: alfilipi
 ms.subservice: entitlement-management
 ms.topic: how-to
-ms.date: 2024-07-15T00:00:00.0000000Z
+ms.date: 2024-07-15T00:00:00Z
 ms.reviewer: mwahl
-locale: en-us
 document_id: afcdf8c6-ab32-7a59-f5c1-9e2326b15245
 document_version_independent_id: 2d410a5c-ae95-dfc2-e562-d744499a3d76
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/entitlement-management-organization.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/entitlement-management-organization
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/entitlement-management-organization.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: c468fb21-648b-ab8f-d767-1836f79216f1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/entitlement-management-organization.md
 ---
 
-# Manage connected organizations in entitlement management - Microsoft Entra ID Governance | Microsoft Learn
+# Manage connected organizations in entitlement management - Microsoft Entra ID Governance
 
 With entitlement management, you can collaborate with people outside your organization. If you frequently collaborate with many users from specific external organizations, you can add those organization's identity sources as connected organizations. Having a connected organization simplifies how more people from those organizations can request access. This article describes how to add a connected organization so that you can allow users outside your organization to request resources in your directory.
 

@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Analyze user activity in Microsoft Entra External ID - Microsoft Entra External ID | Microsoft Learn
+description: Learn about how to analyze user activity and engagement for your registered application in the external tenant.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/external-id/customers/how-to-user-insights
+platformId: 4700d6a5-fe0f-dd33-6d89-e92d1113b0ab
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://aka.ms/microsoftentraexternalid
-author: csmulligan
-ms.author: cmulligan
 ms.service: entra-external-id
 ms.subservice: external
-manager: dougeby
-description: Learn about how to analyze user activity and engagement for your registered application in the external tenant.
+manager: adamstoffel
 ms.topic: how-to
-ms.date: 2026-05-19T00:00:00.0000000Z
+ms.date: 2026-05-19T00:00:00Z
 ms.custom: it-pro, sfi-image-nochange
 ai-usage: ai-assisted
-locale: en-us
 document_id: 61519ca9-e9aa-cb25-3b09-d551f21a7c66
 document_version_independent_id: 61519ca9-e9aa-cb25-3b09-d551f21a7c66
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/external-id/customers/how-to-user-insights.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: external-id/customers/how-to-user-insights
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/external-id/customers/how-to-user-insights.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c77bc83e-f0b0-4b63-836e-6630e606bf7c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b98eda1f-6af8-444f-bbfb-7f2366948cbc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 4700d6a5-fe0f-dd33-6d89-e92d1113b0ab
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/external-id/customers/how-to-user-insights.md
 ---
 
-# Analyze user activity in Microsoft Entra External ID - Microsoft Entra External ID | Microsoft Learn
+# Analyze user activity in Microsoft Entra External ID - Microsoft Entra External ID
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to external tenants.](../media/common/applies-to-yes.png) External tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

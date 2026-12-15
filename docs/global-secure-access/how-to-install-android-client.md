@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Install the Global Secure Access Client for Android - Global Secure Access | Microsoft Learn
+description: The Global Secure Access client helps secure network traffic at the user device. This article describes how to download and install the Android client.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-install-android-client
+platformId: edf80820-4388-7f03-783b-35e0795f9e18
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: jayrusso
 ms.service: global-secure-access
-manager: dougeby
-description: The Global Secure Access client helps secure network traffic at the user device. This article describes how to download and install the Android client.
+manager: alexpav
 ms.topic: how-to
-ms.date: 2026-02-21T00:00:00.0000000Z
+ms.date: 2026-02-21T00:00:00Z
 ms.reviewer: cagautham
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: f85eb9f8-ef23-346f-a379-ef98d373f4d2
 document_version_independent_id: f85eb9f8-ef23-346f-a379-ef98d373f4d2
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/how-to-install-android-client.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/how-to-install-android-client
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/how-to-install-android-client.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: edf80820-4388-7f03-783b-35e0795f9e18
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/how-to-install-android-client.md
 ---
 
-# Install the Global Secure Access Client for Android - Global Secure Access | Microsoft Learn
+# Install the Global Secure Access Client for Android - Global Secure Access
 
 This article describes how to deploy the Global Secure Access client to Android devices by using Microsoft Intune and Microsoft Defender for Endpoint on Android. The Android client is built into the Defender for Endpoint Android app, which streamlines how users connect to Global Secure Access. The Global Secure Access Android client makes it easier for your users to connect to the resources that they need without having to manually configure VPN settings on their devices.
 

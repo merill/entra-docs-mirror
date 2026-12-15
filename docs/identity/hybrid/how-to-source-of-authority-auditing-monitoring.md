@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: How to audit and monitor Group Source of Authority (SOA) in Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+description: Learn how to audit and monitor Group Source of Authority (SOA) in Microsoft Entra ID.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/hybrid/how-to-source-of-authority-auditing-monitoring
+platformId: a07af2ee-8599-1cc3-1ee1-aa55a10b9aa5
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: darshanmaiya
+ms.author: damaiya
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: omondiatieno
-ms.author: jomondi
 ms.service: entra-id
-manager: pmwongera
-description: Learn how to audit and monitor Group Source of Authority (SOA) in Microsoft Entra ID.
+manager: damaiya
 ms.topic: concept-article
 ms.subservice: hybrid-cloud-sync
-ms.date: 2025-08-01T00:00:00.0000000Z
+ms.date: 2025-08-01T00:00:00Z
 ms.reviewer: dhanyahk
-locale: en-us
 document_id: 41495551-618c-96f4-6051-7fdb23ef0a1d
 document_version_independent_id: 41495551-618c-96f4-6051-7fdb23ef0a1d
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/hybrid/how-to-source-of-authority-auditing-monitoring.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/hybrid/how-to-source-of-authority-auditing-monitoring
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/hybrid/how-to-source-of-authority-auditing-monitoring.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: a07af2ee-8599-1cc3-1ee1-aa55a10b9aa5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/hybrid/how-to-source-of-authority-auditing-monitoring.md
 ---
 
-# How to audit and monitor Group Source of Authority (SOA) in Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+# How to audit and monitor Group Source of Authority (SOA) in Microsoft Entra ID - Microsoft Entra ID
 
 Admins can use **Audit Logs** in the Azure portal or the onPremisesSyncBehavior Microsoft Graph API to monitor and report SOA changes in their environment. They can also integrate SOA changes with third-party monitoring systems. For more information, see [onPremisesSyncBehavior](/en-us/graph/api/resources/onpremisessyncbehavior).
 

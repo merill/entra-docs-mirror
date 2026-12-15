@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Learn how agent identity deletion works - Microsoft Entra Agent ID | Microsoft Learn
+description: Learn what Microsoft Graph documents about deleting agent identity objects and which related-object behavior requires confirmation.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/agent-id/concept-agent-identity-deletion
+platformId: 72f1f42f-3021-a0d3-63bf-2e56f400f6f0
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: Dickson-Mwendia
-ms.author: dmwendia
 ms.service: entra-id
 ms.subservice: agent-id
-manager: pmwongera
-description: Learn what Microsoft Graph documents about deleting agent identity objects and which related-object behavior requires confirmation.
+manager: rogulati
 ms.topic: concept-article
-ms.date: 2026-11-06T00:00:00.0000000Z
+ms.date: 2026-11-06T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: aca16107-491d-e28c-abcd-ff65cfc7abed
 document_version_independent_id: aca16107-491d-e28c-abcd-ff65cfc7abed
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/agent-id/concept-agent-identity-deletion.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: agent-id/concept-agent-identity-deletion
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/agent-id/concept-agent-identity-deletion.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-platformId: 72f1f42f-3021-a0d3-63bf-2e56f400f6f0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/agent-id/concept-agent-identity-deletion.md
 ---
 
-# Learn how agent identity deletion works - Microsoft Entra Agent ID | Microsoft Learn
+# Learn how agent identity deletion works - Microsoft Entra Agent ID
 
 Microsoft Graph documents soft deletion and recovery for agent identity and application objects. Its public delete API references don't specify whether deleting an agent identity blueprint or blueprint principal also deletes child agent identities or associated agent user accounts. Don't rely on a cascade unless Microsoft confirms the behavior for your scenario.
 

@@ -1,48 +1,38 @@
 ---
-layout: Conceptual
 title: Best practices for securely deploying Microsoft Entra ID Governance  - Microsoft Entra ID Governance | Microsoft Learn
+description: This article provides best practices for securing deploying Microsoft Entra ID Governance.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/best-practices-secure-id-governance
+platformId: e4784ef0-6754-90a7-663e-4d083de2607d
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: AlexFilipin
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: This article provides best practices for securing deploying Microsoft Entra ID Governance.
+manager: alfilipi
 services: entra-id-governance
-documentationcenter: ''
 ms.topic: best-practice
-ms.date: 2025-04-09T00:00:00.0000000Z
+ms.date: 2025-04-09T00:00:00Z
 ms.custom: sfi-ga-nochange
-locale: en-us
 document_id: 5dc78c66-be79-7e13-b845-68971726eda6
 document_version_independent_id: 5dc78c66-be79-7e13-b845-68971726eda6
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/best-practices-secure-id-governance.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/best-practices-secure-id-governance
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/best-practices-secure-id-governance.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: e4784ef0-6754-90a7-663e-4d083de2607d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/best-practices-secure-id-governance.md
 ---
 
-# Best practices for securely deploying Microsoft Entra ID Governance  - Microsoft Entra ID Governance | Microsoft Learn
+# Best practices for securely deploying Microsoft Entra ID Governance  - Microsoft Entra ID Governance
 
 This document provides best practices for securing deploying Microsoft Entra ID Governance.
 

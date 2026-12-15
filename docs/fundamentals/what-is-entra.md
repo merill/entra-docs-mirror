@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: What is Microsoft Entra? - Microsoft Entra | Microsoft Learn
+description: Introduction to the Microsoft Entra product family including links to get started.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/fundamentals/what-is-entra
+platformId: 4ad4fa29-faac-20d3-656e-60a07d9e41f4
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: Priyankatyagi1705
+ms.author: ptyagi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: kenwith
 ms.service: entra
 ms.subservice: fundamentals
-manager: dougeby
-description: Introduction to the Microsoft Entra product family including links to get started.
+manager: ptyagi
 ai-usage: ai-assisted
 ms.topic: overview
-ms.date: 2026-06-18T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-06-18T00:00:00Z
 document_id: 8637c6b4-c7b7-1a50-cbc4-011f867e9208
 document_version_independent_id: 3f9a020a-6aef-2100-19c7-d2ba59756469
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/fundamentals/what-is-entra.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: fundamentals/what-is-entra
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/fundamentals/what-is-entra.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 4ad4fa29-faac-20d3-656e-60a07d9e41f4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/fundamentals/what-is-entra.md
 ---
 
-# What is Microsoft Entra? - Microsoft Entra | Microsoft Learn
+# What is Microsoft Entra? - Microsoft Entra
 
 Microsoft Entra is a family of identity and network access products that helps organizations implement a [Zero Trust](/en-us/security/zero-trust/zero-trust-overview) security strategy. Use Microsoft Entra to verify identities, validate access conditions, check permissions, encrypt connection channels, and monitor for compromise across your environment. Microsoft Entra also integrates with [Security Copilot](../security-copilot/security-copilot-in-entra) to help investigate identity risks and troubleshoot access issues using AI.
 

@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: Troubleshoot Microsoft Entra Backup and Recovery - Microsoft Entra | Microsoft Learn
+description: Diagnose and resolve common issues with Microsoft Entra Backup and Recovery, including backup access, difference reports, and recovery jobs
 canonicalUrl: https://learn.microsoft.com/en-us/entra/backup/troubleshooting
+platformId: 9c89ae26-a940-0b8f-7d3e-89b78182ed92
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tafra00
+ms.author: tazkiaafra
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: kenwith
 ms.service: entra-id
-manager: dougeby
-description: Diagnose and resolve common issues with Microsoft Entra Backup and Recovery, including backup access, difference reports, and recovery jobs
-ms.date: 2026-03-02T00:00:00.0000000Z
+manager: tazkiaafra
+ms.date: 2026-03-02T00:00:00Z
 ms.topic: troubleshooting
 ai-usage: ai-assisted
-locale: en-us
 document_id: 882287b4-d8cb-850e-4e7a-73d1e9b6731d
 document_version_independent_id: 882287b4-d8cb-850e-4e7a-73d1e9b6731d
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/backup/troubleshooting.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: backup/troubleshooting
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/backup/troubleshooting.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aebdc4a3-c54b-4eea-94e3-663d5e166f57
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1baec8e6-ab38-4b56-bb59-f6282d94f311
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 9c89ae26-a940-0b8f-7d3e-89b78182ed92
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/backup/troubleshooting.md
 ---
 
-# Troubleshoot Microsoft Entra Backup and Recovery - Microsoft Entra | Microsoft Learn
+# Troubleshoot Microsoft Entra Backup and Recovery - Microsoft Entra
 
 This article helps you diagnose and resolve common issues when using Microsoft Entra Backup and Recovery, including backup access, difference report jobs, and recovery jobs.
 

@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: How to use Microsoft Entra recommendations - Microsoft Entra ID | Microsoft Learn
+description: Learn how to use the Microsoft Entra recommendations to monitor and improve the health of your tenant.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/monitoring-health/howto-use-recommendations
+platformId: 8819d76b-1084-509e-123c-f243195ee309
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: dkershaw10
+ms.author: dkershaw
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: jenniferf-skc
-ms.author: jfields
 ms.service: entra-id
 ms.subservice: monitoring-health
-manager: dougeby
-description: Learn how to use the Microsoft Entra recommendations to monitor and improve the health of your tenant.
+manager: dkershaw
 ms.topic: how-to
-ms.date: 2025-08-22T00:00:00.0000000Z
+ms.date: 2025-08-22T00:00:00Z
 ms.reviewer: jadedsouza
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 7661c91e-9c91-297f-cb91-2e882806a275
 document_version_independent_id: b8839974-d891-c010-2c63-e57878555992
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/monitoring-health/howto-use-recommendations.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/monitoring-health/howto-use-recommendations
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/monitoring-health/howto-use-recommendations.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-platformId: 8819d76b-1084-509e-123c-f243195ee309
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/monitoring-health/howto-use-recommendations.md
 ---
 
-# How to use Microsoft Entra recommendations - Microsoft Entra ID | Microsoft Learn
+# How to use Microsoft Entra recommendations - Microsoft Entra ID
 
 The Microsoft Entra recommendations feature provides you with personalized insights with actionable guidance to:
 

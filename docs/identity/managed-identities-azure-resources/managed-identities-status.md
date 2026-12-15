@@ -1,42 +1,37 @@
 ---
-layout: Conceptual
 title: Azure Services and resources with managed identities - Managed identities for Azure resources | Microsoft Learn
+description: Explore Azure services and resource types supporting managed identities for secure, credential-free authentication.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/managed-identities-azure-resources/managed-identities-status
+platformId: 069deaab-0bbb-802d-49c2-e1c3c0c2ae56
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: linkhp
+ms.author: lipar
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: kengaderdus
-ms.author: kengaderdus
 ms.service: entra-id
 ms.subservice: managed-identities
-manager: CelesteDG
-description: Explore Azure services and resource types supporting managed identities for secure, credential-free authentication.
-ms.date: 2025-05-09T00:00:00.0000000Z
+manager: lipar
+ms.date: 2025-05-09T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: 93ddd42a-d6a8-ca3c-9666-b1b55675ce71
 document_version_independent_id: 453717cc-7bc5-c4bc-aac9-17fe2f735d8d
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/managed-identities-azure-resources/managed-identities-status.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/managed-identities-azure-resources/managed-identities-status
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/managed-identities-azure-resources/managed-identities-status.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: 069deaab-0bbb-802d-49c2-e1c3c0c2ae56
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/managed-identities-azure-resources/managed-identities-status.md
 ---
 
-# Azure Services and resources with managed identities - Managed identities for Azure resources | Microsoft Learn
+# Azure Services and resources with managed identities - Managed identities for Azure resources
 
 Managed identities for Azure resources provide an automatically managed identity in Microsoft Entra ID, enabling secure, credential-free authentication to Azure services. This article lists Azure services and resource types that support managed identities.
 

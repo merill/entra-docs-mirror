@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Approve requests for Azure resource roles in PIM - Microsoft Entra ID Governance | Microsoft Learn
+description: Learn how to approve or deny requests for Azure resource roles in Privileged Identity Management (PIM).
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/pim-resource-roles-approval-workflow
+platformId: 97379049-938d-fa8c-3671-3198ebf9c3aa
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tamimsangrar
+ms.author: tamimsangrar
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: kenwith
 ms.service: entra-id-governance
 ms.subservice: privileged-identity-management
-manager: dougeby
-description: Learn how to approve or deny requests for Azure resource roles in Privileged Identity Management (PIM).
+manager: tamimsangrar
 ms.topic: how-to
-ms.date: 2026-04-23T00:00:00.0000000Z
+ms.date: 2026-04-23T00:00:00Z
 ms.reviewer: shaunliu
 ms.custom: pim
 zone_pivot_groups: pim-role-approval-methods
-locale: en-us
 document_id: 2db25c00-21a0-2be5-7d78-8b66ec675847
 document_version_independent_id: aa152389-c2ac-867b-e53d-5af5a92a0572
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/privileged-identity-management/pim-resource-roles-approval-workflow.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/privileged-identity-management/pim-resource-roles-approval-workflow
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/privileged-identity-management/pim-resource-roles-approval-workflow.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac4b7417-d4c2-43d4-94bf-f22fa1416b34
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68876bab-7da4-4e70-b295-395b3a255a1f
-platformId: 97379049-938d-fa8c-3671-3198ebf9c3aa
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/privileged-identity-management/pim-resource-roles-approval-workflow.md
 ---
 
-# Approve requests for Azure resource roles in PIM - Microsoft Entra ID Governance | Microsoft Learn
+# Approve requests for Azure resource roles in PIM - Microsoft Entra ID Governance
 
 ## Overview
 

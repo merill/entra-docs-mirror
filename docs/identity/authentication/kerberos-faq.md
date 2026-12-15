@@ -1,50 +1,40 @@
 ---
-layout: FAQ
 title: Microsoft Entra Kerberos FAQ - Microsoft Entra ID | Microsoft Learn
+description: Frequently asked questions and answers for Microsoft Entra Kerberos.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/authentication/kerberos-faq
-summary: >
-  <p>This article addresses frequently asked questions about how Microsoft Entra Kerberos works.</p>
+platformId: 7a2d24d0-abf8-90e2-33bd-9e4c49d6b875
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: faq
+summary: <p>This article addresses frequently asked questions about how Microsoft Entra Kerberos works.</p>
+schema: FAQ
+author: tilarso
+ms.author: tilarso
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: Justinha
-ms.author: justinha
 ms.service: entra-id
 ms.subservice: authentication
-manager: dougeby
-description: Frequently asked questions and answers for Microsoft Entra Kerberos.
+manager: tilarso
 ms.topic: faq
-ms.date: 2026-10-22T00:00:00.0000000Z
+ms.date: 2026-10-22T00:00:00Z
 ms.reviewer: vimrang
 ai-usage: ai-assisted
-locale: en-us
 document_id: 60338b5c-6f68-6d39-4129-0492c85a9f95
 document_version_independent_id: 60338b5c-6f68-6d39-4129-0492c85a9f95
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/authentication/kerberos-faq.yml
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: faq
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/authentication/kerberos-faq
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/authentication/kerberos-faq.yml
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 7a2d24d0-abf8-90e2-33bd-9e4c49d6b875
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/authentication/kerberos-faq.yml
 ---
 
-# Microsoft Entra Kerberos FAQ - Microsoft Entra ID | Microsoft Learn
+# Microsoft Entra Kerberos FAQ - Microsoft Entra ID
 
 This article addresses frequently asked questions about how Microsoft Entra Kerberos works.
 

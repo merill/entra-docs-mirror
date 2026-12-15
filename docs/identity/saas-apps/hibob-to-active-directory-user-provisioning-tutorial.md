@@ -1,40 +1,39 @@
 ---
-layout: Conceptual
 title: Configure HiBob to Active Directory hybrid user provisioning - Microsoft Entra ID | Microsoft Learn
+description: Learn how to configure the Microsoft Active Directory (Hybrid) integration in HiBob to provision and update users in on-premises Active Directory.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/saas-apps/hibob-to-active-directory-user-provisioning-tutorial
+platformId: 8d6df3be-65f3-ec78-5960-ef8c7a4c3f99
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: jeevansd
-ms.author: jeedes
 ms.reviewer: jomondi
 ms.service: entra-id
 ms.subservice: app-provisioning
-manager: pmwongera
-description: Learn how to configure the Microsoft Active Directory (Hybrid) integration in HiBob to provision and update users in on-premises Active Directory.
+manager: arvinh
 ms.topic: how-to
-ms.date: 2026-09-03T00:00:00.0000000Z
+ms.date: 2026-09-03T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 7a34863b-467b-f5d2-9148-8c24105f7987
 document_version_independent_id: 7a34863b-467b-f5d2-9148-8c24105f7987
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/saas-apps/hibob-to-active-directory-user-provisioning-tutorial.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/saas-apps/hibob-to-active-directory-user-provisioning-tutorial
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/saas-apps/hibob-to-active-directory-user-provisioning-tutorial.md
-platformId: 8d6df3be-65f3-ec78-5960-ef8c7a4c3f99
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/saas-apps/hibob-to-active-directory-user-provisioning-tutorial.md
 ---
 
-# Configure HiBob to Active Directory hybrid user provisioning - Microsoft Entra ID | Microsoft Learn
+# Configure HiBob to Active Directory hybrid user provisioning - Microsoft Entra ID
 
 This article describes how to configure HiBob (Bob) to on-premises Active Directory hybrid user provisioning.
 

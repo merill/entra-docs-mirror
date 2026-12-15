@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Best practices for Microsoft Entra roles - Microsoft Entra ID | Microsoft Learn
+description: Best practices for using Microsoft Entra roles.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/best-practices
+platformId: 52916ca4-2fe2-188e-159c-cbb2f3f62db4
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: dkershaw10
+ms.author: dkershaw
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: rolyon
-ms.author: rolyon
 ms.service: entra-id
 ms.subservice: role-based-access-control
-manager: pmwongera
-description: Best practices for using Microsoft Entra roles.
+manager: dkershaw
 ms.topic: best-practice
-ms.date: 2026-06-01T00:00:00.0000000Z
+ms.date: 2026-06-01T00:00:00Z
 ms.reviewer: vincesm
 ms.custom: it-pro, sfi-ga-nochange, sfi-image-nochange
 ai-usage: ai-assisted
-locale: en-us
 document_id: 71c33632-8e34-0ffa-1793-9896d4c9b905
 document_version_independent_id: 60110109-bd6f-e43d-fb2f-1abf1d5af2cf
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/role-based-access-control/best-practices.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/role-based-access-control/best-practices
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/role-based-access-control/best-practices.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 52916ca4-2fe2-188e-159c-cbb2f3f62db4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/role-based-access-control/best-practices.md
 ---
 
-# Best practices for Microsoft Entra roles - Microsoft Entra ID | Microsoft Learn
+# Best practices for Microsoft Entra roles - Microsoft Entra ID
 
 This article describes some of the best practices for using Microsoft Entra role-based access control (Microsoft Entra RBAC). These best practices are derived from our experience with Microsoft Entra RBAC and the experiences of customers like yourself. We encourage you to also read our detailed security guidance at [Securing privileged access for hybrid and cloud deployments in Microsoft Entra ID](security-planning).
 

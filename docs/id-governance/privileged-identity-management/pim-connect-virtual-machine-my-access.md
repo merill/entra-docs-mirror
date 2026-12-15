@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Connect to an Azure Virtual Machine from the My Access portal - Microsoft Entra ID Governance | Microsoft Learn
+description: Use the My Access portal to view Azure Virtual Machine access, activate eligible roles, and connect with Microsoft Entra ID authentication.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/pim-connect-virtual-machine-my-access
+platformId: 24f5fd9d-fd0a-bd86-17f1-20cd4f275f82
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tamimsangrar
+ms.author: tamimsangrar
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: tamimsangrar
-ms.author: tamimsangrar
 ms.service: entra-id-governance
 ms.subservice: privileged-identity-management
-manager: dougeby
-description: Use the My Access portal to view Azure Virtual Machine access, activate eligible roles, and connect with Microsoft Entra ID authentication.
+manager: tamimsangrar
 ms.topic: how-to
-ms.date: 2026-11-17T00:00:00.0000000Z
+ms.date: 2026-11-17T00:00:00Z
 ms.custom: msecd-doc-authoring-1032
 ai-usage: ai-generated
-locale: en-us
 document_id: e4419421-dcb2-7dda-75b6-19b1f7977e73
 document_version_independent_id: e4419421-dcb2-7dda-75b6-19b1f7977e73
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/privileged-identity-management/pim-connect-virtual-machine-my-access.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/privileged-identity-management/pim-connect-virtual-machine-my-access
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/privileged-identity-management/pim-connect-virtual-machine-my-access.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7c01134-b8f3-438c-822d-13471e513908
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-- https://authoring-docs-microsoft.poolparty.biz/devrel/82fff6b2-939d-4e9a-8f9c-d1c41a59749b
-platformId: 24f5fd9d-fd0a-bd86-17f1-20cd4f275f82
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/privileged-identity-management/pim-connect-virtual-machine-my-access.md
 ---
 
-# Connect to an Azure Virtual Machine from the My Access portal - Microsoft Entra ID Governance | Microsoft Learn
+# Connect to an Azure Virtual Machine from the My Access portal - Microsoft Entra ID Governance
 
 Use the My Access portal to view your access to an Azure Virtual Machine, activate eligible role assignments when required, and connect to the Virtual Machine with Microsoft Entra ID authentication. An eligible role assignment lets you request temporary role access for your signed-in identity.
 

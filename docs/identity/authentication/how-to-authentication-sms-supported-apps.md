@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: App support for SMS-based authentication in Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+description: Learn which apps are supported for users to sign in to Microsoft Entra ID using SMS
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-authentication-sms-supported-apps
+platformId: 12af9084-ce8d-7588-a8b4-dd84a4cae273
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tilarso
+ms.author: tilarso
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: Justinha
-ms.author: justinha
 ms.service: entra-id
 ms.subservice: authentication
-manager: dougeby
-description: Learn which apps are supported for users to sign in to Microsoft Entra ID using SMS
+manager: tilarso
 ms.topic: reference
-ms.date: 2025-03-04T00:00:00.0000000Z
+ms.date: 2025-03-04T00:00:00Z
 ms.reviewer: anjusingh
-locale: en-us
 document_id: 5ee9d7f4-1d8d-adc5-c00b-ddccd0225328
 document_version_independent_id: 4eb876ad-f2b6-997f-5413-90205504c34f
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/authentication/how-to-authentication-sms-supported-apps.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/authentication/how-to-authentication-sms-supported-apps
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/authentication/how-to-authentication-sms-supported-apps.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7ebba99b-05c3-4387-8883-f7bbf6632cb8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/006ab567-b18c-4cf1-9a25-c24daa46ede1
-platformId: 12af9084-ce8d-7588-a8b4-dd84a4cae273
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/authentication/how-to-authentication-sms-supported-apps.md
 ---
 
-# App support for SMS-based authentication in Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+# App support for SMS-based authentication in Microsoft Entra ID - Microsoft Entra ID
 
 SMS-based authentication is available to Microsoft apps integrated with the Microsoft identity platform (Microsoft Entra ID). This article lists the web and mobile apps that support SMS-based authentication.
 

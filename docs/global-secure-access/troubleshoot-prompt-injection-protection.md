@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Troubleshoot prompt injection protection - Global Secure Access | Microsoft Learn
+description: Reduce risk from malicious or manipulated prompts sent to generative AI sites and apps with prompt injection protection policies in Global Secure Access.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/troubleshoot-prompt-injection-protection
+platformId: 28396d58-231c-01fd-2d2f-8daa79d260d3
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: jayrusso
 ms.service: global-secure-access
-manager: dougeby
-description: Reduce risk from malicious or manipulated prompts sent to generative AI sites and apps with prompt injection protection policies in Global Secure Access.
+manager: alexpav
 ms.topic: troubleshooting
 ms.subservice: entra-internet-access
 ms.reviewer: KaTabish, jricketts
-ms.date: 2026-11-06T00:00:00.0000000Z
+ms.date: 2026-11-06T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: bec8d8d7-3b09-5b52-21c4-392948049e5c
 document_version_independent_id: bec8d8d7-3b09-5b52-21c4-392948049e5c
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/troubleshoot-prompt-injection-protection.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/troubleshoot-prompt-injection-protection
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/troubleshoot-prompt-injection-protection.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 28396d58-231c-01fd-2d2f-8daa79d260d3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/troubleshoot-prompt-injection-protection.md
 ---
 
-# Troubleshoot prompt injection protection - Global Secure Access | Microsoft Learn
+# Troubleshoot prompt injection protection - Global Secure Access
 
 Prompt injection protection policies in Global Secure Access help reduce risk from malicious or manipulated prompts sent to generative AI sites and apps. When protection doesn't apply or doesn't behave as expected, these issues are the most common causes:
 

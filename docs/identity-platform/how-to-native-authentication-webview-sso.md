@@ -1,44 +1,38 @@
 ---
-layout: Conceptual
 title: Authenticate an embedded webview from a native app - Microsoft identity platform | Microsoft Learn
+description: Use a resource access token to open an authenticated embedded webview and establish a web resource's own session with Microsoft Entra External ID.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/how-to-native-authentication-webview-sso
+platformId: c5c0878e-b787-fd6c-356e-7e4518c61992
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Use a resource access token to open an authenticated embedded webview and establish a web resource's own session with Microsoft Entra External ID.
+manager: adamstoffel
 ms.topic: how-to
 ms.custom: msecd-doc-authoring-1030
-ms.date: 2026-11-13T00:00:00.0000000Z
+ms.date: 2026-11-13T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: b488a0ee-82f2-065e-0cfc-c75c1242ca1e
 document_version_independent_id: b488a0ee-82f2-065e-0cfc-c75c1242ca1e
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/how-to-native-authentication-webview-sso.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/how-to-native-authentication-webview-sso
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/how-to-native-authentication-webview-sso.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: c5c0878e-b787-fd6c-356e-7e4518c61992
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/how-to-native-authentication-webview-sso.md
 ---
 
-# Authenticate an embedded webview from a native app - Microsoft identity platform | Microsoft Learn
+# Authenticate an embedded webview from a native app - Microsoft identity platform
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to external tenants.](../external-id/media/common/applies-to-yes.png) External tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

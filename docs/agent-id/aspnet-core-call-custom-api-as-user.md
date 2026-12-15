@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Call a custom API as a user with ASP.NET Core - Microsoft Entra Agent ID | Microsoft Learn
+description: Call a custom API for a signed-in user from an ASP.NET Core agent.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/agent-id/aspnet-core-call-custom-api-as-user
+platformId: eb426eb0-f293-401a-dbbb-53943ff96e46
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: Dickson-Mwendia
-ms.author: dmwendia
 ms.service: entra-id
 ms.subservice: agent-id
-manager: pmwongera
-description: Call a custom API for a signed-in user from an ASP.NET Core agent.
+manager: rogulati
 ms.topic: how-to
-ms.date: 2026-11-06T00:00:00.0000000Z
+ms.date: 2026-11-06T00:00:00Z
 ms.reviewer: dastrock, jomondi
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1013
-locale: en-us
 document_id: cfe33560-976e-5355-c4df-3ef5b44233e1
 document_version_independent_id: cfe33560-976e-5355-c4df-3ef5b44233e1
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/agent-id/aspnet-core-call-custom-api-as-user.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: agent-id/aspnet-core-call-custom-api-as-user
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/agent-id/aspnet-core-call-custom-api-as-user.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d452572f-6212-498f-9050-ca4a9e50a425
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a12e40b7-59a2-4437-96e2-166ce622b864
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: eb426eb0-f293-401a-dbbb-53943ff96e46
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/agent-id/aspnet-core-call-custom-api-as-user.md
 ---
 
-# Call a custom API as a user with ASP.NET Core - Microsoft Entra Agent ID | Microsoft Learn
+# Call a custom API as a user with ASP.NET Core - Microsoft Entra Agent ID
 
 Call your custom API with the signed-in user's access, rather than the agent's application permissions. This article uses the OAuth On-Behalf-Of (OBO) flow: a client signs in the user, calls your agent, and the agent gets a token for the downstream API.
 

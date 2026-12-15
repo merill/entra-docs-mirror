@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: CSS reference guide for customizing company branding - Microsoft Entra | Microsoft Learn
+description: Reference guide for the CSS template selectors for customizing Microsoft Entra sign-in page company branding.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/fundamentals/reference-company-branding-css-template
+platformId: bac80ad7-ca8a-18c4-8f92-4b9d644516d4
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: Priyankatyagi1705
+ms.author: ptyagi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: kenwith
 ms.service: entra
 ms.subservice: fundamentals
-manager: pmwongera
-description: Reference guide for the CSS template selectors for customizing Microsoft Entra sign-in page company branding.
+manager: ptyagi
 ms.topic: reference
-ms.date: 2026-08-18T00:00:00.0000000Z
+ms.date: 2026-08-18T00:00:00Z
 ms.reviewer: almars
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1015
 ai-usage: ai-assisted
-locale: en-us
 document_id: 1195b356-cae4-4f18-2a80-2d371a9fc0b3
 document_version_independent_id: d0833ad4-5c00-d025-6cdd-0c0dd3e1c286
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/fundamentals/reference-company-branding-css-template.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: fundamentals/reference-company-branding-css-template
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/fundamentals/reference-company-branding-css-template.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-platformId: bac80ad7-ca8a-18c4-8f92-4b9d644516d4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/fundamentals/reference-company-branding-css-template.md
 ---
 
-# CSS reference guide for customizing company branding - Microsoft Entra | Microsoft Learn
+# CSS reference guide for customizing company branding - Microsoft Entra
 
 Configuring your company branding for the user sign-in process provides a seamless experience in your applications that use Microsoft Entra ID as the identity and access management service. Use this CSS reference guide if you're using the [CSS template](https://download.microsoft.com/download/7/2/7/727f287a-125d-4368-a673-a785907ac5ab/custom-styles-template-013023.css) as part of the [customize company branding](reference-company-branding-css-template) process.
 

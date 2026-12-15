@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: Platform Credential for macOS authentication method in Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+description: Learn about using Platform Credential for macOS authentication in Microsoft Entra ID to help improve and secure sign-in events
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-platform-credential-for-macos
+platformId: dd1fcf4b-7f71-e01d-445e-caf0280c1faf
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tilarso
+ms.author: tilarso
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: Justinha
-ms.author: justinha
 ms.service: entra-id
 ms.subservice: authentication
-manager: dougeby
-description: Learn about using Platform Credential for macOS authentication in Microsoft Entra ID to help improve and secure sign-in events
+manager: tilarso
 ms.topic: concept-article
-ms.date: 2025-10-25T00:00:00.0000000Z
+ms.date: 2025-10-25T00:00:00Z
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 2e7e470d-ead7-35f5-a5c1-09a2678f8203
 document_version_independent_id: 2e7e470d-ead7-35f5-a5c1-09a2678f8203
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/authentication/concept-authentication-platform-credential-for-macos.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/authentication/concept-authentication-platform-credential-for-macos
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/authentication/concept-authentication-platform-credential-for-macos.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: dd1fcf4b-7f71-e01d-445e-caf0280c1faf
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/authentication/concept-authentication-platform-credential-for-macos.md
 ---
 
-# Platform Credential for macOS authentication method in Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+# Platform Credential for macOS authentication method in Microsoft Entra ID - Microsoft Entra ID
 
 Platform Credential for macOS is a new capability on macOS that is enabled using the Microsoft Enterprise single sign-on Extension (SSOe). It provisions a secure enclave backed hardware-bound cryptographic key that is used for SSO across apps that use Microsoft Entra ID for authentication. The user’s local account password is not affected and is required to log on to the Mac.
 

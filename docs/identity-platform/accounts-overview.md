@@ -1,46 +1,36 @@
 ---
-layout: Conceptual
 title: Microsoft identity platform accounts & tenant profiles on Android - Microsoft identity platform | Microsoft Learn
+description: An overview of the Microsoft identity platform accounts for Android
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/accounts-overview
+platformId: cce9ef2d-6323-b0a2-1f0d-147392586581
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: An overview of the Microsoft identity platform accounts for Android
-manager: pmwongera
-ms.date: 2025-05-14T00:00:00.0000000Z
-ms.reviewer: 
+manager: adamstoffel
+ms.date: 2025-05-14T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: d04afcc4-5062-47da-b4e4-373187050967
 document_version_independent_id: 00f74595-e525-8725-dfee-afe2246f87e8
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/accounts-overview.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/accounts-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/accounts-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5f286262-a4cb-47f4-92d3-dc24f172492b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1e31b9be-b6e9-4221-a20b-d1460dbd5dfa
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90571f66-8410-4272-8117-79ce87fc2dcc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8d63a4c4-4889-43b4-a98e-8e50dbfdb083
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: cce9ef2d-6323-b0a2-1f0d-147392586581
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/accounts-overview.md
 ---
 
-# Microsoft identity platform accounts & tenant profiles on Android - Microsoft identity platform | Microsoft Learn
+# Microsoft identity platform accounts & tenant profiles on Android - Microsoft identity platform
 
 This article provides an overview of what an `account` is in the Microsoft identity platform.
 

@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: Migrate your Node.js application from ADAL to MSAL - Microsoft identity platform | Microsoft Learn
+description: How to update your existing Node.js application to use the Microsoft Authentication Library (MSAL) for authentication and authorization instead of the Active Directory Authentication Library (ADAL).
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/msal-node-migration
+platformId: ccc7a79e-41e0-aea8-bee8-2231c5392465
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: How to update your existing Node.js application to use the Microsoft Authentication Library (MSAL) for authentication and authorization instead of the Active Directory Authentication Library (ADAL).
-manager: pmwongera
-ms.date: 2021-04-26T00:00:00.0000000Z
+manager: adamstoffel
+ms.date: 2021-04-26T00:00:00Z
 ms.topic: how-to
 ms.custom: sfi-ropc-nochange
-locale: en-us
 document_id: 85ddb2f7-4a84-5174-a8fd-d5fd73ddaef6
 document_version_independent_id: 285b621a-9a32-744d-b3ae-a93bd6c07aec
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/msal-node-migration.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/msal-node-migration
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/msal-node-migration.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5f286262-a4cb-47f4-92d3-dc24f172492b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1e31b9be-b6e9-4221-a20b-d1460dbd5dfa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90571f66-8410-4272-8117-79ce87fc2dcc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8d63a4c4-4889-43b4-a98e-8e50dbfdb083
-platformId: ccc7a79e-41e0-aea8-bee8-2231c5392465
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/msal-node-migration.md
 ---
 
-# Migrate your Node.js application from ADAL to MSAL - Microsoft identity platform | Microsoft Learn
+# Migrate your Node.js application from ADAL to MSAL - Microsoft identity platform
 
 [Microsoft Authentication Library for Node](https://github.com/AzureAD/microsoft-authentication-library-for-js/tree/dev/lib/msal-node) (MSAL Node) is now the recommended SDK for enabling authentication and authorization for your applications registered on the Microsoft identity platform. This article covers the important steps you need to go through in order to migrate your apps from Active Directory Authentication Library for Node (ADAL Node) to MSAL Node.
 

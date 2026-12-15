@@ -1,44 +1,38 @@
 ---
-layout: Conceptual
 title: Using multi-stage access reviews to meet your attestation and certification needs - Microsoft Entra - Microsoft Entra ID Governance | Microsoft Learn
+description: Learn how to use multi-stage access reviews to design more efficient reviews with Microsoft Entra.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/using-multi-stage-reviews
+platformId: 2226f862-d972-74bf-368d-9c2820fba033
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: florianf
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: Learn how to use multi-stage access reviews to design more efficient reviews with Microsoft Entra.
-editor: florianf
+manager: alfilipi
 ms.subservice: access-reviews
 ms.topic: how-to
-ms.date: 2024-07-15T00:00:00.0000000Z
+ms.date: 2024-07-15T00:00:00Z
 ms.reviewer: florianf
-locale: en-us
 document_id: b4d8f5be-be12-ce32-f879-fbd0b04eaabb
 document_version_independent_id: b8fba9c1-0eca-f071-d3ec-b55e9c8fef9f
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/using-multi-stage-reviews.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/using-multi-stage-reviews
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/using-multi-stage-reviews.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 2226f862-d972-74bf-368d-9c2820fba033
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/using-multi-stage-reviews.md
 ---
 
-# Using multi-stage access reviews to meet your attestation and certification needs - Microsoft Entra - Microsoft Entra ID Governance | Microsoft Learn
+# Using multi-stage access reviews to meet your attestation and certification needs - Microsoft Entra - Microsoft Entra ID Governance
 
 Microsoft Entra access reviews support up to three review stages, in which multiple types of reviewers engage in determining who still needs access to company resources. These reviews could be for membership in groups or teams, access to applications, assignments to privileged roles, or access package assignments. When review administrators configure the review for automatic application of decisions, at the end of the review period, access is revoked for denied users.
 

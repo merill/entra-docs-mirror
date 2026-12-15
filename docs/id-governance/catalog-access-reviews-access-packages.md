@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Include access packages in catalog access reviews (preview) - Microsoft Entra ID Governance | Microsoft Learn
+description: Learn how to include access packages in Microsoft Entra catalog access reviews, assign reviewers, and understand the effect of denying an access package.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/catalog-access-reviews-access-packages
+platformId: 19e259f3-c2b9-c68b-e486-cbaab9c2a976
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: AlexFilipin
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: Learn how to include access packages in Microsoft Entra catalog access reviews, assign reviewers, and understand the effect of denying an access package.
+manager: alfilipi
 ms.subservice: access-reviews
 ms.topic: how-to
-ms.date: 2026-10-29T00:00:00.0000000Z
+ms.date: 2026-10-29T00:00:00Z
 ms.custom: msecd-doc-authoring-1026
 ai-usage: ai-generated
-locale: en-us
 document_id: a6c22c35-a1a9-b3ee-6166-c85dfa91b127
 document_version_independent_id: a6c22c35-a1a9-b3ee-6166-c85dfa91b127
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/catalog-access-reviews-access-packages.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/catalog-access-reviews-access-packages
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/catalog-access-reviews-access-packages.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 19e259f3-c2b9-c68b-e486-cbaab9c2a976
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/catalog-access-reviews-access-packages.md
 ---
 
-# Include access packages in catalog access reviews (preview) - Microsoft Entra ID Governance | Microsoft Learn
+# Include access packages in catalog access reviews (preview) - Microsoft Entra ID Governance
 
 Microsoft Entra ID Governance now supports including access packages in catalog access reviews (preview). When a user has access to Microsoft Entra applications or Microsoft Entra groups through an access package, reviewers see the access package instead of separate entries for each resource it contains.
 

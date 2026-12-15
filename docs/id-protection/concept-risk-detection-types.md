@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Risk detection types and levels - Microsoft Entra ID Protection | Microsoft Learn
+description: Learn about risk detections and risk levels, including the difference between real-time and offline detections.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-protection/concept-risk-detection-types
+platformId: 06716933-9c4a-f96d-cc9b-537731cef888
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tilarso
+ms.author: tilarso
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: shlipsey3
-ms.author: sarahlipsey
 ms.service: entra-id-protection
-manager: dougeby
-description: Learn about risk detections and risk levels, including the difference between real-time and offline detections.
+manager: tilarso
 ms.topic: concept-article
-ms.date: 2026-06-10T00:00:00.0000000Z
+ms.date: 2026-06-10T00:00:00Z
 ms.reviewer: etbasser, owinfrey
-locale: en-us
 document_id: 28cc99ea-1999-d372-dd3b-b317dec8944f
 document_version_independent_id: 28cc99ea-1999-d372-dd3b-b317dec8944f
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-protection/concept-risk-detection-types.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-protection/concept-risk-detection-types
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-protection/concept-risk-detection-types.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/079cf7bf-da09-4bd3-ab74-bd5a5da031d1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d6f38669-3d05-40f2-afd8-e49f7dd20884
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b606cead-f1a2-4925-9a71-5fbd7a0d9b81
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/55265cca-de9b-48dc-a77a-9047cc39a575
-platformId: 06716933-9c4a-f96d-cc9b-537731cef888
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-protection/concept-risk-detection-types.md
 ---
 
-# Risk detection types and levels - Microsoft Entra ID Protection | Microsoft Learn
+# Risk detection types and levels - Microsoft Entra ID Protection
 
 Microsoft Entra ID Protection provides organizations with information about suspicious activity in their tenant and allows you to respond quickly to prevent further risk occurring. Risk detections are a powerful resource that can include any suspicious or anomalous activity related to user accounts and service principals in the directory. ID Protection risk detections can be linked to an individual user or sign-in event and contribute to the overall user risk score found in the [Risky users report](concept-risk-reports).
 

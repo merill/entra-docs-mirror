@@ -1,42 +1,35 @@
 ---
-layout: Landing
 title: Microsoft Entra Conditional Access documentation - Microsoft Entra ID | Microsoft Learn
+description: Learn how to configure and test Microsoft Entra Conditional Access
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/conditional-access/
-summary: Learn how to configure and test Microsoft Entra Conditional Access
+platformId: 26644407-afa5-276f-a499-a344ccad6e07
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: landing
+summary: Learn how to configure and test Microsoft Entra Conditional Access
+schema: Landing
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: kenwith
 ms.service: entra-id
 ms.subservice: conditional-access
-manager: dougeby
-description: Learn how to configure and test Microsoft Entra Conditional Access
+manager: adamstoffel
 ms.topic: landing-page
-ms.date: 2025-07-03T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-07-03T00:00:00Z
 document_id: ad8f0b77-7d5f-a7a3-5bc9-7478b933cd4a
 document_version_independent_id: c7c6f261-b9b2-2b59-8ac7-3223c12edb56
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/conditional-access/index.yml
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: landing
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/conditional-access/index
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/conditional-access/index.yml
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 26644407-afa5-276f-a499-a344ccad6e07
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/conditional-access/index.yml
 ---
 
 # Microsoft Entra Conditional Access documentation

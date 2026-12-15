@@ -1,49 +1,39 @@
 ---
-layout: Conceptual
 title: Complete an access review of groups & applications - Microsoft Entra ID Governance | Microsoft Learn
+description: Learn how to complete an access review of group members or application access in Microsoft Entra access reviews.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/complete-access-review
+platformId: 89aa2adc-c0c6-7ed3-1427-fdf5ad9662b5
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: markwahl-msft
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: Learn how to complete an access review of group members or application access in Microsoft Entra access reviews.
-editor: markwahl-msft
+manager: alfilipi
 ms.subservice: access-reviews
 ms.topic: how-to
-ms.date: 2026-03-12T00:00:00.0000000Z
+ms.date: 2026-03-12T00:00:00Z
 ms.reviewer: mwahl
 ms.custom: sfi-ga-nochange, sfi-image-nochange
-locale: en-us
 document_id: 92b6e44f-9a0e-1930-b007-4d9e26537aa7
 document_version_independent_id: f4bb0402-3ac9-7109-cd84-8f575f14acdc
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/complete-access-review.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/complete-access-review
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/complete-access-review.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac4b7417-d4c2-43d4-94bf-f22fa1416b34
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68876bab-7da4-4e70-b295-395b3a255a1f
-platformId: 89aa2adc-c0c6-7ed3-1427-fdf5ad9662b5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/complete-access-review.md
 ---
 
-# Complete an access review of groups & applications - Microsoft Entra ID Governance | Microsoft Learn
+# Complete an access review of groups & applications - Microsoft Entra ID Governance
 
 As an administrator, you [create an access review of groups or applications](create-access-review) and reviewers [perform the access review](perform-access-review). This article describes how to see the results of the access review and apply them.
 

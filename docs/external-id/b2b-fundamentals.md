@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Microsoft Entra B2B best practices and recommendations - Microsoft Entra External ID | Microsoft Learn
+description: Learn best practices and recommendations for business-to-business (B2B) guest user access in Microsoft Entra ID.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/external-id/b2b-fundamentals
+platformId: 2e8b6387-7bfe-4e27-b795-a9ae80707eef
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://aka.ms/microsoftentraexternalid
-author: csmulligan
-ms.author: cmulligan
 ms.service: entra-external-id
 ms.subservice: external
-manager: dougeby
-description: Learn best practices and recommendations for business-to-business (B2B) guest user access in Microsoft Entra ID.
+manager: adamstoffel
 ms.topic: concept-article
-ms.date: 2025-05-07T00:00:00.0000000Z
+ms.date: 2025-05-07T00:00:00Z
 ms.custom: it-pro
 ms.collection: M365-identity-device-management
-locale: en-us
 document_id: 4a40d1d9-4f4f-4389-27f6-298eccc3c69b
 document_version_independent_id: e7fb480b-de99-e06f-5e22-58dd9b78785b
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/external-id/b2b-fundamentals.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: external-id/b2b-fundamentals
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/external-id/b2b-fundamentals.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c77bc83e-f0b0-4b63-836e-6630e606bf7c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b98eda1f-6af8-444f-bbfb-7f2366948cbc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 2e8b6387-7bfe-4e27-b795-a9ae80707eef
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/external-id/b2b-fundamentals.md
 ---
 
-# Microsoft Entra B2B best practices and recommendations - Microsoft Entra External ID | Microsoft Learn
+# Microsoft Entra B2B best practices and recommendations - Microsoft Entra External ID
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to workforce tenants.](media/common/applies-to-yes.png) Workforce tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

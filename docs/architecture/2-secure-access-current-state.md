@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Discover the current state of external collaboration in your organization - Microsoft Entra | Microsoft Learn
+description: Discover the current state of an organization's collaboration with audit logs, reporting, allowlist, blocklist, and more.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/architecture/2-secure-access-current-state
+platformId: ffc9e65b-b0d2-74cc-1966-c2996b29046f
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: janicericketts
-ms.author: jricketts
 ms.service: entra
-manager: martinco
-description: Discover the current state of an organization's collaboration with audit logs, reporting, allowlist, blocklist, and more.
+manager: adamstoffel
 ms.reviewer: gasinh
 ms.topic: how-to
-ms.date: 2023-02-23T00:00:00.0000000Z
+ms.date: 2023-02-23T00:00:00Z
 ms.subservice: architecture
-locale: en-us
 document_id: 1d4bcc71-9d63-caf6-8c8e-542062669f0e
 document_version_independent_id: d010c541-87c5-2643-790d-dc89985a29af
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/architecture/2-secure-access-current-state.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: architecture/2-secure-access-current-state
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/architecture/2-secure-access-current-state.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: ffc9e65b-b0d2-74cc-1966-c2996b29046f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/architecture/2-secure-access-current-state.md
 ---
 
-# Discover the current state of external collaboration in your organization - Microsoft Entra | Microsoft Learn
+# Discover the current state of external collaboration in your organization - Microsoft Entra
 
 Before you learn about the current state of your external collaboration, determine a security posture. Consider centralized vs. delegated control, also governance, regulatory, and compliance targets.
 

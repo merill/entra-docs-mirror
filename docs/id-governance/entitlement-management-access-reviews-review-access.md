@@ -1,42 +1,37 @@
 ---
-layout: Conceptual
 title: Review access of an access package in entitlement management - Microsoft Entra ID Governance | Microsoft Learn
+description: Learn how to complete an access review of entitlement management access packages in access reviews.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-access-reviews-review-access
+platformId: 48296e14-7de7-8ada-5b05-158dc9755418
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: AlexFilipin
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: Learn how to complete an access review of entitlement management access packages in access reviews.
+manager: alfilipi
 ms.subservice: entitlement-management
 ms.topic: how-to
-ms.date: 2026-03-12T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-03-12T00:00:00Z
 document_id: 7d804752-4802-b615-c269-fab8231d1970
 document_version_independent_id: a18f2b1c-1632-4644-047d-506e2339537b
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/entitlement-management-access-reviews-review-access.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/entitlement-management-access-reviews-review-access
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/entitlement-management-access-reviews-review-access.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 48296e14-7de7-8ada-5b05-158dc9755418
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/entitlement-management-access-reviews-review-access.md
 ---
 
-# Review access of an access package in entitlement management - Microsoft Entra ID Governance | Microsoft Learn
+# Review access of an access package in entitlement management - Microsoft Entra ID Governance
 
 Entitlement management simplifies how enterprises manage access to groups, applications, and SharePoint sites. This article describes how designated reviewers can review user assignments to access packages.
 

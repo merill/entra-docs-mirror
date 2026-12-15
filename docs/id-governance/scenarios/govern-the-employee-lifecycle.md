@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Govern the employee lifecycle with Microsoft Entra ID Governance | Microsoft Learn
+description: Describes overview of identity lifecycle management and what is meant by governing the employee lifecycle.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/scenarios/govern-the-employee-lifecycle
+platformId: 593722e0-bb39-bd6e-f86e-336051ece1d5
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: AlexFilipin
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: Describes overview of identity lifecycle management and what is meant by governing the employee lifecycle.
+manager: alfilipi
 ms.subservice: entitlement-management
 ms.topic: overview
-ms.date: 2026-11-03T00:00:00.0000000Z
+ms.date: 2026-11-03T00:00:00Z
 ms.custom: msecd-doc-authoring-1026
-locale: en-us
 document_id: 00d9b2c3-356d-0d2d-fa18-fbee2c309b87
 document_version_independent_id: 00d9b2c3-356d-0d2d-fa18-fbee2c309b87
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/scenarios/govern-the-employee-lifecycle.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/scenarios/govern-the-employee-lifecycle
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/scenarios/govern-the-employee-lifecycle.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 593722e0-bb39-bd6e-f86e-336051ece1d5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/scenarios/govern-the-employee-lifecycle.md
 ---
 
-# Govern the employee lifecycle with Microsoft Entra ID Governance | Microsoft Learn
+# Govern the employee lifecycle with Microsoft Entra ID Governance
 
 Identity Governance helps organizations achieve a balance between *productivity* - How quickly can a person have access to the resources they need, such as when they join my organization? And *security* - How should their access change over time, such as due to changes to that person's employment status?
 

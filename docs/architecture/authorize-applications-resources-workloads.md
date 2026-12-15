@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: Authorize applications, resources, and workloads with Microsoft Entra ID - Microsoft Entra | Microsoft Learn
+description: Use Microsoft Entra ID to authorize individuals, APIs, applications, resources, services, and workloads.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/architecture/authorize-applications-resources-workloads
+platformId: b87b111d-2862-40bf-324d-c7a8aa87ec8c
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: janicericketts
-ms.author: jricketts
 ms.service: entra
-manager: martinco
-description: Use Microsoft Entra ID to authorize individuals, APIs, applications, resources, services, and workloads.
+manager: adamstoffel
 customer-intent: I'm an independent software developer, and I want to learn about authorization when a person is interacting and directing an application, when Application Programming Interfaces (API) act for a user, and when applications or services work independently.
 ms.topic: concept-article
-ms.date: 2024-03-14T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-03-14T00:00:00Z
 document_id: f9d33351-6820-36d4-ce3b-896d0ed9be53
 document_version_independent_id: f9d33351-6820-36d4-ce3b-896d0ed9be53
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/architecture/authorize-applications-resources-workloads.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: architecture/authorize-applications-resources-workloads
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/architecture/authorize-applications-resources-workloads.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-platformId: b87b111d-2862-40bf-324d-c7a8aa87ec8c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/architecture/authorize-applications-resources-workloads.md
 ---
 
-# Authorize applications, resources, and workloads with Microsoft Entra ID - Microsoft Entra | Microsoft Learn
+# Authorize applications, resources, and workloads with Microsoft Entra ID - Microsoft Entra
 
 In this article, we discuss authorization when an individual human interacts with and directs an application, when Application Programming Interfaces (API) act for a user. We also cover when applications or services work independently. It's the fourth in a series of articles on how independent software developers (ISVs) can build and optimize their applications for Microsoft Entra ID. In this series, you can learn more about these topics:
 

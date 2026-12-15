@@ -1,45 +1,36 @@
 ---
-layout: Conceptual
 title: 'Tutorial: Build and secure an ASP.NET Core web API with the Microsoft identity platform - Microsoft identity platform | Microsoft Learn'
+description: Protect the endpoint of an API, then run it to ensure it's listening for HTTP requests.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/tutorial-web-api-dotnet-core-build-app
+platformId: 553cc53c-3f3e-1eb1-0118-5ddaf469a34f
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Protect the endpoint of an API, then run it to ensure it's listening for HTTP requests.
-manager: dougeby
-ms.date: 2025-03-18T00:00:00.0000000Z
+manager: adamstoffel
+ms.date: 2025-03-18T00:00:00Z
 ms.topic: tutorial
-locale: en-us
 document_id: d7b194ea-aeb3-8584-fb93-a7057858443a
 document_version_independent_id: d7b194ea-aeb3-8584-fb93-a7057858443a
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/tutorial-web-api-dotnet-core-build-app.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/tutorial-web-api-dotnet-core-build-app
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/tutorial-web-api-dotnet-core-build-app.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d452572f-6212-498f-9050-ca4a9e50a425
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7696cda6-0510-47f6-8302-71bb5d2e28cf
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a12e40b7-59a2-4437-96e2-166ce622b864
-- https://authoring-docs-microsoft.poolparty.biz/devrel/69c76c32-967e-4c65-b89a-74cc527db725
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 553cc53c-3f3e-1eb1-0118-5ddaf469a34f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/tutorial-web-api-dotnet-core-build-app.md
 ---
 
-# Tutorial: Build and secure an ASP.NET Core web API with the Microsoft identity platform - Microsoft identity platform | Microsoft Learn
+# Tutorial: Build and secure an ASP.NET Core web API with the Microsoft identity platform - Microsoft identity platform
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to workforce tenants.](../external-id/media/common/applies-to-yes.png) Workforce tenants ![Green circle with a white check mark symbol that indicates the following content applies to external tenants.](../external-id/media/common/applies-to-yes.png) External tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

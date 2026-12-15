@@ -1,47 +1,37 @@
 ---
-layout: Conceptual
 title: Public and confidential client apps (MSAL) - Microsoft identity platform | Microsoft Learn
+description: Learn about public client and confidential client applications in the Microsoft Authentication Library (MSAL).
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/msal-client-applications
+platformId: 5ba839a6-a5fc-a072-cb0c-f1499804d361
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Learn about public client and confidential client applications in the Microsoft Authentication Library (MSAL).
-manager: pmwongera
-ms.date: 2025-05-14T00:00:00.0000000Z
-ms.reviewer: 
+manager: adamstoffel
+ms.date: 2025-05-14T00:00:00Z
 ms.topic: concept-article
 ms.custom: sfi-ga-nochange, sfi-ropc-nochange
-locale: en-us
 document_id: de0ae0a9-5e18-8cec-e49e-54c94085de1a
 document_version_independent_id: 89461ffd-fb2d-16f3-d3de-ea8b98a07058
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/msal-client-applications.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/msal-client-applications
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/msal-client-applications.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5f286262-a4cb-47f4-92d3-dc24f172492b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1e31b9be-b6e9-4221-a20b-d1460dbd5dfa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90571f66-8410-4272-8117-79ce87fc2dcc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8d63a4c4-4889-43b4-a98e-8e50dbfdb083
-platformId: 5ba839a6-a5fc-a072-cb0c-f1499804d361
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/msal-client-applications.md
 ---
 
-# Public and confidential client apps (MSAL) - Microsoft identity platform | Microsoft Learn
+# Public and confidential client apps (MSAL) - Microsoft identity platform
 
 The Microsoft Authentication Library (MSAL) defines two types of clients; public clients and confidential clients. A client is a software entity that has a unique identifier assigned by an identity provider. The client types are distinguished by their ability to authenticate securely with the authorization server and to hold sensitive, identity proving information so that it can't be accessed or known to a user within the scope of its access.
 

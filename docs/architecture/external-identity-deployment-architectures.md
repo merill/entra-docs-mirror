@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Microsoft Entra External ID deployment architectures with Microsoft Entra - Microsoft Entra | Microsoft Learn
+description: Learn to securely deploy and operate Microsoft Entra External ID architectures with Microsoft Entra.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/architecture/external-identity-deployment-architectures
+platformId: 7a4d750e-9744-def7-56c0-cc0c8486fd55
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: janicericketts
-ms.author: jricketts
 ms.service: entra
-manager: martinco
-description: Learn to securely deploy and operate Microsoft Entra External ID architectures with Microsoft Entra.
+manager: adamstoffel
 ms.reviewer: gasinh
 ms.topic: concept-article
-ms.date: 2024-10-24T00:00:00.0000000Z
+ms.date: 2024-10-24T00:00:00Z
 ms.subservice: architecture
-locale: en-us
 document_id: 40bf2fbc-136e-b935-e016-082b9355ff9e
 document_version_independent_id: 40bf2fbc-136e-b935-e016-082b9355ff9e
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/architecture/external-identity-deployment-architectures.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: architecture/external-identity-deployment-architectures
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/architecture/external-identity-deployment-architectures.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c77bc83e-f0b0-4b63-836e-6630e606bf7c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/54918a83-0404-4863-9c91-715186c1f582
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b98eda1f-6af8-444f-bbfb-7f2366948cbc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b26f5f7a-0913-4a95-8337-ed7543902f2d
-platformId: 7a4d750e-9744-def7-56c0-cc0c8486fd55
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/architecture/external-identity-deployment-architectures.md
 ---
 
-# Microsoft Entra External ID deployment architectures with Microsoft Entra - Microsoft Entra | Microsoft Learn
+# Microsoft Entra External ID deployment architectures with Microsoft Entra - Microsoft Entra
 
 Enterprises can use Microsoft Entra to enable multiple use cases for workforces, partners, and consumers, potentially in combination. In this article, we recommend best practices based on patterns to securely deploy and use Microsoft Entra ID and the following external identity deployment architectures with Microsoft Entra. We include information about each architecture and links to resources.
 

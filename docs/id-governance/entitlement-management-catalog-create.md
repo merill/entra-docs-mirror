@@ -1,49 +1,39 @@
 ---
-layout: Conceptual
 title: Create and manage a catalog of resources in entitlement management - Microsoft Entra ID Governance | Microsoft Learn
+description: Learn how to create a new container of resources and access packages in entitlement management.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-catalog-create
+platformId: f5d6cb23-fef6-9505-f522-e8abb6cac60a
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: HANKI
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: Learn how to create a new container of resources and access packages in entitlement management.
-editor: HANKI
+manager: alfilipi
 ms.subservice: entitlement-management
 ms.topic: how-to
-ms.date: 2024-07-15T00:00:00.0000000Z
+ms.date: 2024-07-15T00:00:00Z
 ms.reviewer: hanki
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 55d650b9-5110-e264-3126-9f9948a358fb
 document_version_independent_id: e284037b-42b7-3b59-6efb-63b7b0155868
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/entitlement-management-catalog-create.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/entitlement-management-catalog-create
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/entitlement-management-catalog-create.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: f5d6cb23-fef6-9505-f522-e8abb6cac60a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/entitlement-management-catalog-create.md
 ---
 
-# Create and manage a catalog of resources in entitlement management - Microsoft Entra ID Governance | Microsoft Learn
+# Create and manage a catalog of resources in entitlement management - Microsoft Entra ID Governance
 
 This article shows you how to create and manage a catalog of resources and access packages in entitlement management. Catalogs are also used in [access reviews (preview)](catalog-access-reviews).
 

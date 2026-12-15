@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Prerequisites for integrating with Active Directory - Microsoft Entra ID | Microsoft Learn
+description: This article describes the prerequisites required to integrate with Active Directory.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/hybrid/prerequisites
+platformId: fed30ed3-0f0c-f1ba-83bf-3e476bc5d0b8
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: darshanmaiya
+ms.author: damaiya
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: omondiatieno
-ms.author: jomondi
 ms.service: entra-id
-manager: pmwongera
-description: This article describes the prerequisites required to integrate with Active Directory.
+manager: damaiya
 ms.topic: concept-article
 ms.tgt_pltfrm: na
-ms.date: 2025-09-29T00:00:00.0000000Z
+ms.date: 2025-09-29T00:00:00Z
 ms.subservice: hybrid
-locale: en-us
 document_id: 1b00cc74-b597-6e6e-743a-41258116e933
 document_version_independent_id: c45d73b7-82ec-a96b-9399-9e99decce825
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/hybrid/prerequisites.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/hybrid/prerequisites
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/hybrid/prerequisites.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-platformId: fed30ed3-0f0c-f1ba-83bf-3e476bc5d0b8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/hybrid/prerequisites.md
 ---
 
-# Prerequisites for integrating with Active Directory - Microsoft Entra ID | Microsoft Learn
+# Prerequisites for integrating with Active Directory - Microsoft Entra ID
 
 The following document provides the prerequisites for integrating with Active Directory.
 

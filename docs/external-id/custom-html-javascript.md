@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
-title: Microsoft Entra External ID Custom HTML | Microsoft Learn
+title: Microsoft Entra External ID Custom HTML - Microsoft Entra External ID | Microsoft Learn
+description: Create branded page layouts and step-aware guidance with custom HTML and custom JavaScript around Microsoft-rendered sign-in controls.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/external-id/custom-html-javascript
+platformId: 620fe953-d719-8f2e-a651-055c646b0ae9
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://aka.ms/microsoftentraexternalid
-author: csmulligan
-ms.author: cmulligan
 ms.service: entra-external-id
 ms.subservice: external
-manager: dougeby
-description: Create branded page layouts and step-aware guidance with custom HTML and custom JavaScript around Microsoft-rendered sign-in controls.
+manager: adamstoffel
 ms.topic: concept-article
-ms.date: 2026-11-16T00:00:00.0000000Z
+ms.date: 2026-11-16T00:00:00Z
 ms.custom: msecd-doc-authoring-1026
 ai-usage: ai-generated
-locale: en-us
 document_id: 17ef029a-331b-32f2-1b9b-158bb5268372
 document_version_independent_id: 17ef029a-331b-32f2-1b9b-158bb5268372
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/external-id/custom-html-javascript.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: external-id/custom-html-javascript
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/external-id/custom-html-javascript.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c77bc83e-f0b0-4b63-836e-6630e606bf7c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b98eda1f-6af8-444f-bbfb-7f2366948cbc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: 620fe953-d719-8f2e-a651-055c646b0ae9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/external-id/custom-html-javascript.md
 ---
 
-# Microsoft Entra External ID Custom HTML | Microsoft Learn
+# Microsoft Entra External ID Custom HTML - Microsoft Entra External ID
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to external tenants.](media/common/applies-to-yes.png) External tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

@@ -1,41 +1,36 @@
 ---
-layout: Conceptual
 title: Learn about Universal Continuous Evaluation - Global Secure Access | Microsoft Learn
+description: Learn about Universal Continuous Evaluation concepts
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/concept-universal-continuous-access-evaluation
+platformId: bc589093-a82e-1524-051d-320ae289676a
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: alexpav
 ms.service: global-secure-access
-manager: dougeby
-description: Learn about Universal Continuous Evaluation concepts
+manager: alexpav
 ms.topic: concept-article
-ms.date: 2026-09-16T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-09-16T00:00:00Z
 document_id: fcab670b-1edf-52f4-b0e1-787d98779e3d
 document_version_independent_id: fcab670b-1edf-52f4-b0e1-787d98779e3d
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/concept-universal-continuous-access-evaluation.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/concept-universal-continuous-access-evaluation
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/concept-universal-continuous-access-evaluation.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: bc589093-a82e-1524-051d-320ae289676a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/concept-universal-continuous-access-evaluation.md
 ---
 
-# Learn about Universal Continuous Evaluation - Global Secure Access | Microsoft Learn
+# Learn about Universal Continuous Evaluation - Global Secure Access
 
 Universal Continuous Access Evaluation (CAE) is a platform feature of Global Secure Access that works together with Microsoft Entra ID to ensure that access to the Global Secure Access edge is validated every time a connection to a new application resource is established. Universal CAE protects the Global Secure Access access tokens from theft and replay. Universal CAE revokes and revalidates network access in near real-time whenever Entra ID detects changes to the identity. Traditional Entra ID CAE requires each workload to adopt special libraries and is limited to first-party applications only. Universal CAE extends benefits of CAE to any application accessed with Global Secure Access, without requiring the application to be CAE aware.
 

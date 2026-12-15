@@ -1,69 +1,41 @@
 ---
-layout: FAQ
 title: Frequently asked questions about account recovery in Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+description: Find answers about Microsoft Entra ID account recovery, identity verification profiles, registration options, licensing, and troubleshooting.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/authentication/self-service-account-recovery
-summary: >
-  <p>The following are frequently asked questions about account recovery in Microsoft Entra ID. For questions not answered here, ask the community on the <a href="/answers/topics/azure-active-directory.html">Microsoft Q&amp;A question page for Microsoft Entra ID</a>.</p>
-
-  <p>This FAQ covers:</p>
-
-  <ul>
-
-  <li><a href="#how-account-recovery-works">How account recovery works</a></li>
-
-  <li><a href="#identity-verification-profiles">Identity verification profiles</a></li>
-
-  <li><a href="#account-validation-and-custom-authentication-extensions">Account validation and custom authentication extensions</a></li>
-
-  <li><a href="#identity-verification-provider--idv--selection-and-usage">Identity verification provider (IDV) selection and usage</a></li>
-
-  <li><a href="#troubleshooting">Troubleshooting</a></li>
-
-  <li><a href="#shared-profiles-and-registration-options">Shared profiles and registration options</a></li>
-
-  </ul>
+platformId: 201c67ba-3b1a-d856-09c6-c29fbb1e4919
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: faq
+summary: "<p>The following are frequently asked questions about account recovery in Microsoft Entra ID. For questions not answered here, ask the community on the <a href=\"/answers/topics/azure-active-directory.html\">Microsoft Q&amp;A question page for Microsoft Entra ID</a>.</p>\n<p>This FAQ covers:</p>\n<ul>\n<li><a href=\"#how-account-recovery-works\">How account recovery works</a></li>\n<li><a href=\"#identity-verification-profiles\">Identity verification profiles</a></li>\n<li><a href=\"#account-validation-and-custom-authentication-extensions\">Account validation and custom authentication extensions</a></li>\n<li><a href=\"#identity-verification-provider--idv--selection-and-usage\">Identity verification provider (IDV) selection and usage</a></li>\n<li><a href=\"#troubleshooting\">Troubleshooting</a></li>\n<li><a href=\"#shared-profiles-and-registration-options\">Shared profiles and registration options</a></li>\n</ul>"
+schema: FAQ
+author: tilarso
+ms.author: tilarso
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: tilarso
-ms.author: tilarso
 ms.service: entra-id
 ms.subservice: authentication
-manager: dougeby
-description: Find answers about Microsoft Entra ID account recovery, identity verification profiles, registration options, licensing, and troubleshooting.
+manager: tilarso
 ms.reviewer: tilarso
 ms.topic: faq
 ms.custom: msecd-doc-authoring-108, msecd-doc-authoring-1026
-ms.date: 2026-11-13T00:00:00.0000000Z
+ms.date: 2026-11-13T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 151ff69c-d586-0a5e-ad16-7faabd5effb5
 document_version_independent_id: 151ff69c-d586-0a5e-ad16-7faabd5effb5
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/authentication/self-service-account-recovery.yml
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: faq
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/authentication/self-service-account-recovery
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/authentication/self-service-account-recovery.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 201c67ba-3b1a-d856-09c6-c29fbb1e4919
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/authentication/self-service-account-recovery.yml
 ---
 
-# Frequently asked questions about account recovery in Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+# Frequently asked questions about account recovery in Microsoft Entra ID - Microsoft Entra ID
 
 The following are frequently asked questions about account recovery in Microsoft Entra ID. For questions not answered here, ask the community on the [Microsoft Q&A question page for Microsoft Entra ID](/en-us/answers/topics/azure-active-directory.html).
 

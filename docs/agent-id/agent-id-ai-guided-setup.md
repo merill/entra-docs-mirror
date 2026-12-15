@@ -1,48 +1,38 @@
 ---
-layout: Conceptual
 title: AI-guided setup for Microsoft Entra Agent ID | Microsoft Learn
+description: Use an AI coding assistant to provision a fleet blueprint and agent identities, review permissions, verify objects, and plan separate runtime integration.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/agent-id/agent-id-ai-guided-setup
+platformId: 289975b9-8eb5-43f2-ff29-537451d9b22a
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: Dickson-Mwendia
-ms.author: dmwendia
 ms.service: entra-id
 ms.subservice: agent-id
-manager: pmwongera
-description: Use an AI coding assistant to provision a fleet blueprint and agent identities, review permissions, verify objects, and plan separate runtime integration.
+manager: rogulati
 ms.topic: how-to
-ms.date: 2026-11-05T00:00:00.0000000Z
-ms.reviewer: arluca
+ms.date: 2026-11-05T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 03d7ddee-d578-3fe6-8502-aa70d76523fa
 document_version_independent_id: 03d7ddee-d578-3fe6-8502-aa70d76523fa
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/agent-id/agent-id-ai-guided-setup.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: agent-id/agent-id-ai-guided-setup
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/agent-id/agent-id-ai-guided-setup.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/341fdab2-4964-4759-8241-f5820b012a47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cc1f92bb-c0d6-4d40-99ce-dabea3161a84
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 289975b9-8eb5-43f2-ff29-537451d9b22a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/agent-id/agent-id-ai-guided-setup.md
 ---
 
-# AI-guided setup for Microsoft Entra Agent ID | Microsoft Learn
+# AI-guided setup for Microsoft Entra Agent ID
 
 This workflow helps you provision a fleet of separately managed agents: it creates a multi-instance blueprint, configures its credentials and scopes, creates a blueprint principal, and provisions child identities. If you're building a cloud or local agent rather than a hosting platform, start with [Choose an integration path](choose-agent-integration-path). The skill described here isn't the single-instance or local public-client setup procedure.
 

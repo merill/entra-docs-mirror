@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: Microsoft Entra Cloud Sync expressions and function reference - Microsoft Entra ID | Microsoft Learn
+description: reference
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/reference-expressions
+platformId: af6d4ea8-d468-24bf-4dd5-fd4f07d9a6b3
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: darshanmaiya
+ms.author: damaiya
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: omondiatieno
-ms.author: jomondi
 ms.service: entra-id
-manager: pmwongera
-description: reference
+manager: damaiya
 ms.topic: reference
-ms.date: 2025-04-09T00:00:00.0000000Z
+ms.date: 2025-04-09T00:00:00Z
 ms.subservice: hybrid-cloud-sync
-locale: en-us
 document_id: 5f05da83-99d9-383b-ec89-628129f07c15
 document_version_independent_id: 65032d08-30a5-a682-5085-02aa5cdfd61c
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/hybrid/cloud-sync/reference-expressions.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/hybrid/cloud-sync/reference-expressions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/hybrid/cloud-sync/reference-expressions.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8b896464-3b7d-4e1f-84b0-9bb45aeb5f64
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1d2d671-9549-46e8-918c-24349120dbf5
-platformId: af6d4ea8-d468-24bf-4dd5-fd4f07d9a6b3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/hybrid/cloud-sync/reference-expressions.md
 ---
 
-# Microsoft Entra Cloud Sync expressions and function reference - Microsoft Entra ID | Microsoft Learn
+# Microsoft Entra Cloud Sync expressions and function reference - Microsoft Entra ID
 
 When you configure cloud sync, one of the types of attribute mappings that you can specify is an expression mapping.
 

@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: Configure MVISION Cloud Microsoft Entra SSO Configuration for Single sign-on with Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+description: Learn how to configure single sign-on between Microsoft Entra ID and MVISION Cloud Microsoft Entra SSO Configuration.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/saas-apps/skyhighnetworks-tutorial
+platformId: 4b414b85-b309-62c5-4095-49bf20b34fc8
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: jeevansd
-ms.author: jeedes
 ms.reviewer: jomondi
 ms.service: entra-id
 ms.subservice: saas-apps
-manager: pmwongera
-description: Learn how to configure single sign-on between Microsoft Entra ID and MVISION Cloud Microsoft Entra SSO Configuration.
+manager: arvinh
 ms.topic: how-to
-ms.date: 2025-05-20T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-05-20T00:00:00Z
 document_id: 9ec9f889-8da0-c318-866f-7a0c29914806
 document_version_independent_id: a2f6aba3-ffba-2ca1-90d6-83a6409ae241
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/saas-apps/skyhighnetworks-tutorial.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/saas-apps/skyhighnetworks-tutorial
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/saas-apps/skyhighnetworks-tutorial.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 4b414b85-b309-62c5-4095-49bf20b34fc8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/saas-apps/skyhighnetworks-tutorial.md
 ---
 
-# Configure MVISION Cloud Microsoft Entra SSO Configuration for Single sign-on with Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+# Configure MVISION Cloud Microsoft Entra SSO Configuration for Single sign-on with Microsoft Entra ID - Microsoft Entra ID
 
 In this article, you learn how to integrate MVISION Cloud Microsoft Entra SSO Configuration with Microsoft Entra ID. When you integrate MVISION Cloud Microsoft Entra SSO Configuration with Microsoft Entra ID, you can:
 

@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: Require remediation for risky users - Microsoft Entra ID | Microsoft Learn
+description: Create Conditional Access policies using Microsoft Entra ID Protection user risk.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/conditional-access/policy-risk-based-user
+platformId: 68648119-6e5f-ca99-f032-e367310f39be
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tilarso
+ms.author: tilarso
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: tilarso
-ms.author: tilarso
 ms.service: entra-id
 ms.subservice: conditional-access
-manager: dougeby
-description: Create Conditional Access policies using Microsoft Entra ID Protection user risk.
+manager: adamstoffel
 ms.topic: how-to
-ms.date: 2026-10-06T00:00:00.0000000Z
+ms.date: 2026-10-06T00:00:00Z
 ms.custom: msecd-doc-authoring-108
 ai-usage: ai-assisted
 ms.reviewer: lhuangnorth, cokoopma
-locale: en-us
 document_id: a0863ea0-5143-2cef-84d9-d5920fb72656
 document_version_independent_id: bc430f9a-7872-19df-2b6f-bfd236c2a7da
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/conditional-access/policy-risk-based-user.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/conditional-access/policy-risk-based-user
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/conditional-access/policy-risk-based-user.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 68648119-6e5f-ca99-f032-e367310f39be
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/conditional-access/policy-risk-based-user.md
 ---
 
-# Require remediation for risky users - Microsoft Entra ID | Microsoft Learn
+# Require remediation for risky users - Microsoft Entra ID
 
 ## Overview
 

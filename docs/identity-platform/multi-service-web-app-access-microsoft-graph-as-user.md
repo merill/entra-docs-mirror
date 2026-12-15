@@ -1,46 +1,36 @@
 ---
-layout: Conceptual
 title: Tutorial - Web app accesses Microsoft Graph as the user - Microsoft identity platform | Microsoft Learn
+description: In this tutorial, you learn how to access data in Microsoft Graph from a web app for a signed-in user.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/multi-service-web-app-access-microsoft-graph-as-user
+platformId: d9af557c-a01c-fc62-caaf-c699c2f48cec
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: In this tutorial, you learn how to access data in Microsoft Graph from a web app for a signed-in user.
-manager: pmwongera
-ms.custom: 
-ms.date: 2023-09-15T00:00:00.0000000Z
-ms.reviewer: stsoneff
-ms.subservice: 
+manager: adamstoffel
+ms.date: 2023-09-15T00:00:00Z
 ms.topic: tutorial
-locale: en-us
 document_id: 294f631c-4b37-e60a-a753-282ebaba61f1
 document_version_independent_id: fcc44013-0cb3-636e-26a7-0753fea30af3
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/multi-service-web-app-access-microsoft-graph-as-user.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/multi-service-web-app-access-microsoft-graph-as-user
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/multi-service-web-app-access-microsoft-graph-as-user.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7ebba99b-05c3-4387-8883-f7bbf6632cb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/006ab567-b18c-4cf1-9a25-c24daa46ede1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-platformId: d9af557c-a01c-fc62-caaf-c699c2f48cec
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/multi-service-web-app-access-microsoft-graph-as-user.md
 ---
 
-# Tutorial - Web app accesses Microsoft Graph as the user - Microsoft identity platform | Microsoft Learn
+# Tutorial - Web app accesses Microsoft Graph as the user - Microsoft identity platform
 
 Learn how to access Microsoft Graph from a web app running on Azure App Service.
 

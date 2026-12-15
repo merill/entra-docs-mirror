@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Configure TLS inspection with a Microsoft-managed certificate - Global Secure Access | Microsoft Learn
+description: Learn how to create, deploy, and use a Microsoft-managed certificate for Transport Layer Security inspection.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-transport-layer-security-settings-managed-certificate
+platformId: 42898dd5-e5ea-4d21-ce1c-5ee64bfbba8b
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: jayrusso
 ms.service: global-secure-access
-manager: dougeby
-description: Learn how to create, deploy, and use a Microsoft-managed certificate for Transport Layer Security inspection.
+manager: alexpav
 ms.topic: how-to
 ms.reviewer: teresayao
-ms.date: 2026-08-28T00:00:00.0000000Z
+ms.date: 2026-08-28T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: b1106940-eddd-c7c0-c09e-5fe14e0496c2
 document_version_independent_id: b1106940-eddd-c7c0-c09e-5fe14e0496c2
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/how-to-transport-layer-security-settings-managed-certificate.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/how-to-transport-layer-security-settings-managed-certificate
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/how-to-transport-layer-security-settings-managed-certificate.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/05a837ba-792f-460a-9e68-3842c0ffd1c0
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6640a16a-1cc5-458f-8945-86702f70af60
-platformId: 42898dd5-e5ea-4d21-ce1c-5ee64bfbba8b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/how-to-transport-layer-security-settings-managed-certificate.md
 ---
 
-# Configure TLS inspection with a Microsoft-managed certificate - Global Secure Access | Microsoft Learn
+# Configure TLS inspection with a Microsoft-managed certificate - Global Secure Access
 
 Transport Layer Security (TLS) inspection in Microsoft Entra Internet Access requires a certificate authority (CA) that client devices trust. With a Microsoft-managed certificate, Microsoft generates and operates a tenant-specific root CA for your organization. You don't need to provide your own public key infrastructure (PKI) or CA for TLS inspection.
 

@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: Create an access package in entitlement management - Microsoft Entra ID Governance | Microsoft Learn
+description: Learn how to create an access package of resources that you want to share in Microsoft Entra entitlement management.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-access-package-create
+platformId: 4418da3b-0479-5a67-7637-7b0c77aa6d8b
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: AlexFilipin
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: Learn how to create an access package of resources that you want to share in Microsoft Entra entitlement management.
+manager: alfilipi
 ms.subservice: entitlement-management
 ms.topic: how-to
 ms.custom: msecd-doc-authoring-1032
-ms.date: 2024-08-25T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-08-25T00:00:00Z
 document_id: 066dbfa5-08ba-8b7a-845b-854c873362b6
 document_version_independent_id: 97d7f2b3-904a-574f-3732-9f6851291890
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/entitlement-management-access-package-create.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/entitlement-management-access-package-create
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/entitlement-management-access-package-create.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 4418da3b-0479-5a67-7637-7b0c77aa6d8b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/entitlement-management-access-package-create.md
 ---
 
-# Create an access package in entitlement management - Microsoft Entra ID Governance | Microsoft Learn
+# Create an access package in entitlement management - Microsoft Entra ID Governance
 
 An access package enables you to do a one-time setup of resources and policies that automatically administers access for the life of the access package. This article describes how to create an access package.
 

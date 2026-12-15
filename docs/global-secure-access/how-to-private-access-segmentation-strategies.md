@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Private Access segmentation strategies for Global Secure Access - Global Secure Access | Microsoft Learn
+description: Learn best practices for transitioning from VPN replacement with Quick Access to per-application segmentation using Microsoft Entra Private Access.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-private-access-segmentation-strategies
+platformId: f2387ee2-0be6-a4b5-5496-ff507026d42e
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: jayrusso
 ms.service: global-secure-access
-manager: dougeby
-description: Learn best practices for transitioning from VPN replacement with Quick Access to per-application segmentation using Microsoft Entra Private Access.
+manager: alexpav
 ms.topic: how-to
-ms.date: 2026-03-17T00:00:00.0000000Z
+ms.date: 2026-03-17T00:00:00Z
 ms.reviewer: katabish
 ai-usage: ai-assisted
-locale: en-us
 document_id: f62feb47-ab7a-a766-d585-a72f9c4d7137
 document_version_independent_id: f62feb47-ab7a-a766-d585-a72f9c4d7137
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/how-to-private-access-segmentation-strategies.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/how-to-private-access-segmentation-strategies
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/how-to-private-access-segmentation-strategies.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d5321f31-a36c-484d-a808-69f9088f4f84
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6032d191-3b2e-4df1-9108-c955546973aa
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: f2387ee2-0be6-a4b5-5496-ff507026d42e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/how-to-private-access-segmentation-strategies.md
 ---
 
-# Private Access segmentation strategies for Global Secure Access - Global Secure Access | Microsoft Learn
+# Private Access segmentation strategies for Global Secure Access - Global Secure Access
 
 Microsoft Entra Private Access provides a path from traditional VPN solutions to granular, per-application access. Many organizations begin by replacing their VPN with [Quick Access](how-to-configure-quick-access), which provides broad connectivity to corporate resources. The next step is to segment that broad access into individual applications so that each user only reaches the resources they need.
 

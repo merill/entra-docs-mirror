@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Configure Bring Your Own UX authentication - Microsoft Entra External ID | Microsoft Learn
+description: Configure the authentication website, Microsoft Graph beta settings, and browser handoff for Bring Your Own UX in Microsoft Entra External ID.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/external-id/customers/how-to-configure-bring-your-own-ux
+platformId: 209571b1-13d4-283b-1184-629206b7543d
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://aka.ms/microsoftentraexternalid
-author: adamstoffel
-ms.author: adamstoffel
 ms.service: entra-external-id
 ms.subservice: external
-manager: dougeby
-description: Configure the authentication website, Microsoft Graph beta settings, and browser handoff for Bring Your Own UX in Microsoft Entra External ID.
+manager: adamstoffel
 ms.topic: how-to
-ms.date: 2026-11-13T00:00:00.0000000Z
+ms.date: 2026-11-13T00:00:00Z
 ms.custom: msecd-doc-authoring-1030
 ai-usage: ai-generated
-locale: en-us
 document_id: 565c2899-f9a5-4a09-190b-b3c80fc69a10
 document_version_independent_id: 565c2899-f9a5-4a09-190b-b3c80fc69a10
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/external-id/customers/how-to-configure-bring-your-own-ux.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: external-id/customers/how-to-configure-bring-your-own-ux
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/external-id/customers/how-to-configure-bring-your-own-ux.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c77bc83e-f0b0-4b63-836e-6630e606bf7c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b98eda1f-6af8-444f-bbfb-7f2366948cbc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 209571b1-13d4-283b-1184-629206b7543d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/external-id/customers/how-to-configure-bring-your-own-ux.md
 ---
 
-# Configure Bring Your Own UX authentication - Microsoft Entra External ID | Microsoft Learn
+# Configure Bring Your Own UX authentication - Microsoft Entra External ID
 
 Configure Bring Your Own UX (BYO UX) in Microsoft Entra External ID so your authentication website can receive the browser handoff, handle authentication, and return control to the service. This guide covers website hosting, Microsoft Graph beta configuration, and browser completion.
 

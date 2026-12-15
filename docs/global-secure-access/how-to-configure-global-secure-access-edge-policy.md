@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Configure Global Secure Access Policy in Microsoft Edge (Preview) - Global Secure Access | Microsoft Learn
+description: Configure the Global Secure Access policy in Microsoft Edge secure enterprise browser settings and assign it to employee work profiles on Windows and macOS.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-configure-global-secure-access-edge-policy
+platformId: faded6d1-7d35-aa81-a239-7677390551d1
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: alexpav
 ms.service: global-secure-access
-manager: dougeby
-description: Configure the Global Secure Access policy in Microsoft Edge secure enterprise browser settings and assign it to employee work profiles on Windows and macOS.
+manager: alexpav
 ms.topic: how-to
-ms.date: 2026-11-13T00:00:00.0000000Z
+ms.date: 2026-11-13T00:00:00Z
 ms.custom: msecd-doc-authoring-1026
 ai-usage: ai-generated
-locale: en-us
 document_id: 465449ec-bbbe-8728-d7cb-ba925c554474
 document_version_independent_id: 465449ec-bbbe-8728-d7cb-ba925c554474
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/how-to-configure-global-secure-access-edge-policy.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/how-to-configure-global-secure-access-edge-policy
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/how-to-configure-global-secure-access-edge-policy.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5287f575-02f0-405f-92b7-800456526b0c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/06e86142-34c2-4b94-ab9c-9477c21f7152
-platformId: faded6d1-7d35-aa81-a239-7677390551d1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/how-to-configure-global-secure-access-edge-policy.md
 ---
 
-# Configure Global Secure Access Policy in Microsoft Edge (Preview) - Global Secure Access | Microsoft Learn
+# Configure Global Secure Access Policy in Microsoft Edge (Preview) - Global Secure Access
 
 Configure a Microsoft Edge policy in Edge Management Experience (EMX) to enable secure enterprise browser for your employees. Create and assign a cloud policy to enable secure network access for Edge on Windows and macOS. Before you begin, configure Global Secure Access for browser access and confirm your Edge Administrator role assignment. For the full requirements, see Prerequisites.
 

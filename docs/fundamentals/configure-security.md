@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: Configure Microsoft Entra for increased security - Microsoft Entra | Microsoft Learn
+description: Learn how to improve your security posture with Microsoft Entra.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/fundamentals/configure-security
+platformId: 2d74e211-479d-2cd8-a114-95e79fe9d199
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: Priyankatyagi1705
+ms.author: ptyagi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: kenwith
 ms.service: entra
 ms.subservice: fundamentals
-manager: dougeby
-description: Learn how to improve your security posture with Microsoft Entra.
+manager: ptyagi
 ms.topic: reference
-ms.date: 2026-04-30T00:00:00.0000000Z
+ms.date: 2026-04-30T00:00:00Z
 ms.reviewer: ramical
-locale: en-us
 document_id: 8763efcd-d2ef-6547-e33d-c250d97020f6
 document_version_independent_id: d8969bd7-a35d-e21d-ec43-ba6028ccbc5f
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/fundamentals/configure-security.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: fundamentals/configure-security
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/fundamentals/configure-security.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 2d74e211-479d-2cd8-a114-95e79fe9d199
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/fundamentals/configure-security.md
 ---
 
-# Configure Microsoft Entra for increased security - Microsoft Entra | Microsoft Learn
+# Configure Microsoft Entra for increased security - Microsoft Entra
 
 In Microsoft Entra, we group our security recommendations into multiple themes based on the Secure Future Initiative (SFI). This structure allows organizations to logically break up projects into related consumable chunks.
 

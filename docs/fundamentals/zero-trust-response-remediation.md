@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: Security guidance - Microsoft Entra | Microsoft Learn
+description: Improve your security posture with the Microsoft Entra Zero Trust assessment to accelerate response and remediation.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/fundamentals/zero-trust-response-remediation
+platformId: 83220eb3-d2a5-9335-bf70-f043c5ffe721
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: Priyankatyagi1705
+ms.author: ptyagi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: kenwith
 ms.service: entra
 ms.subservice: fundamentals
-manager: pmwongera
-description: Improve your security posture with the Microsoft Entra Zero Trust assessment to accelerate response and remediation.
+manager: ptyagi
 ms.topic: concept-article
-ms.date: 2025-09-12T00:00:00.0000000Z
+ms.date: 2025-09-12T00:00:00Z
 ms.reviewer: ramical
-locale: en-us
 document_id: 58e13b1e-cf6e-033c-00a9-873f87a90a28
 document_version_independent_id: 58e13b1e-cf6e-033c-00a9-873f87a90a28
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/fundamentals/zero-trust-response-remediation.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: fundamentals/zero-trust-response-remediation
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/fundamentals/zero-trust-response-remediation.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 83220eb3-d2a5-9335-bf70-f043c5ffe721
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/fundamentals/zero-trust-response-remediation.md
 ---
 
-# Security guidance - Microsoft Entra | Microsoft Learn
+# Security guidance - Microsoft Entra
 
 The ability to rapidly detect, respond to, and remediate security threats is critical in today's evolving threat landscape. As one of the pillars of the [Secure Future Initiative](https://www.microsoft.com/trust-center/security/secure-future-initiative?msockid=2bad2df65a416adb0e5838355b3e6b95#SFI-pillars), accelerating response and remediation encourages organizations to minimize the time between threat detection and containment.
 

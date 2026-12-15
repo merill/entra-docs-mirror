@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Configure Active Directory SSO for DoubleYou for Single sign-on with Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+description: Learn how to configure single sign-on between Microsoft Entra ID and Active Directory SSO for DoubleYou.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/saas-apps/entra-sso-for-doubleyou-tutorial
+platformId: a5fbe20b-f287-8afd-863a-d28e55e2ca84
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: jeevansd
-ms.author: jeedes
 ms.reviewer: jomondi
 ms.service: entra-id
 ms.subservice: saas-apps
-manager: pmwongera
-description: Learn how to configure single sign-on between Microsoft Entra ID and Active Directory SSO for DoubleYou.
+manager: arvinh
 ms.topic: how-to
-ms.date: 2025-03-25T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-03-25T00:00:00Z
 document_id: 3052c4d3-308e-a8ae-35f2-56b275511f74
 document_version_independent_id: 3052c4d3-308e-a8ae-35f2-56b275511f74
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/saas-apps/entra-sso-for-doubleyou-tutorial.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/saas-apps/entra-sso-for-doubleyou-tutorial
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/saas-apps/entra-sso-for-doubleyou-tutorial.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: a5fbe20b-f287-8afd-863a-d28e55e2ca84
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/saas-apps/entra-sso-for-doubleyou-tutorial.md
 ---
 
-# Configure Active Directory SSO for DoubleYou for Single sign-on with Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+# Configure Active Directory SSO for DoubleYou for Single sign-on with Microsoft Entra ID - Microsoft Entra ID
 
 In this article, you learn how to integrate Active Directory SSO for DoubleYou with Microsoft Entra ID. When you integrate Active Directory SSO for DoubleYou with Microsoft Entra ID, you can:
 

@@ -1,47 +1,36 @@
 ---
-layout: Conceptual
 title: Set up QR Code and PIN Authentication in Android App - Microsoft identity platform | Microsoft Learn
+description: Learn how to configure your Android app to use QR code and PIN authentication using the Microsoft Authentication Library for Android.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/android-qr-code-pin-authentication
+platformId: 84b89776-09e6-d2fd-b10f-41f0f3edc10c
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Learn how to configure your Android app to use QR code and PIN authentication using the Microsoft Authentication Library for Android.
-manager: pmwongera
-ms.subservice: 
+manager: adamstoffel
 ms.topic: concept-article
-ms.date: 2025-02-05T00:00:00.0000000Z
-ms.reviewer: akgoel
-locale: en-us
+ms.date: 2025-02-05T00:00:00Z
 document_id: e33439d8-1f27-a0b9-4a33-69d311aad29d
 document_version_independent_id: e33439d8-1f27-a0b9-4a33-69d311aad29d
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/android-qr-code-pin-authentication.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/android-qr-code-pin-authentication
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/android-qr-code-pin-authentication.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5f286262-a4cb-47f4-92d3-dc24f172492b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1e31b9be-b6e9-4221-a20b-d1460dbd5dfa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5686b492-7c45-4088-8291-ecc0458747d3
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90571f66-8410-4272-8117-79ce87fc2dcc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8d63a4c4-4889-43b4-a98e-8e50dbfdb083
-- https://authoring-docs-microsoft.poolparty.biz/devrel/838f4f15-80c1-4d49-b873-501fe4ed2d28
-platformId: 84b89776-09e6-d2fd-b10f-41f0f3edc10c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/android-qr-code-pin-authentication.md
 ---
 
-# Set up QR Code and PIN Authentication in Android App - Microsoft identity platform | Microsoft Learn
+# Set up QR Code and PIN Authentication in Android App - Microsoft identity platform
 
 QR code authentication method enables frontline workers to sign in quickly and easily in apps on shared device. Users are able to use unique QR code provided by their admins and enter their PIN to sign in, eliminating the need to enter usernames and passwords.
 

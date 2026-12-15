@@ -1,46 +1,36 @@
 ---
-layout: Conceptual
 title: Microsoft identity platform delegated access scenario - Microsoft identity platform | Microsoft Learn
+description: Learn about when and how to use delegated access in the Microsoft identity platform endpoint.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/delegated-access-primer
+platformId: 7f978148-d5ef-235c-a51c-9e8ca6d28f8d
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Learn about when and how to use delegated access in the Microsoft identity platform endpoint.
-manager: pmwongera
-ms.date: 2024-11-07T00:00:00.0000000Z
-ms.reviewer: jawoods, ludwignick, phsignor
+manager: adamstoffel
+ms.date: 2024-11-07T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: ce66a4f1-dc30-1431-0575-98cbd001a061
 document_version_independent_id: 4de810d0-15f7-5c8b-78a3-4fae18ea2c05
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/delegated-access-primer.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/delegated-access-primer
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/delegated-access-primer.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7428317a-e6c2-4461-ad3e-8a8ad3608734
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e4f59707-f107-48f2-8d75-0afd91868cd7
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 7f978148-d5ef-235c-a51c-9e8ca6d28f8d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/delegated-access-primer.md
 ---
 
-# Microsoft identity platform delegated access scenario - Microsoft identity platform | Microsoft Learn
+# Microsoft identity platform delegated access scenario - Microsoft identity platform
 
 When a user signs into an app and uses it to access some other resource, like Microsoft Graph, the app will first need to ask for permission to access this resource on the user’s behalf. This common scenario is called delegated access.
 

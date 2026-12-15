@@ -1,47 +1,37 @@
 ---
-layout: Conceptual
 title: Troubleshoot a custom authentication extension - Microsoft identity platform | Microsoft Learn
+description: Troubleshoot and monitor your custom claims provider API.  Learn how to use logging and Microsoft Entra sign-in logs to find errors and issues in your custom claims provider API.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/custom-extension-troubleshoot
+platformId: 587c67f9-f6c4-bb7c-e78e-671604e7cc59
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Troubleshoot and monitor your custom claims provider API.  Learn how to use logging and Microsoft Entra sign-in logs to find errors and issues in your custom claims provider API.
-manager: pmwongera
-ms.date: 2024-04-10T00:00:00.0000000Z
-ms.reviewer: jasuri
+manager: adamstoffel
+ms.date: 2024-04-10T00:00:00Z
 ms.topic: troubleshooting
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: f6a670e5-1252-3477-ce16-88a1d61f58c1
 document_version_independent_id: 42839df9-ee2f-b06d-6792-6fd4385387b9
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/custom-extension-troubleshoot.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/custom-extension-troubleshoot
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/custom-extension-troubleshoot.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 587c67f9-f6c4-bb7c-e78e-671604e7cc59
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/custom-extension-troubleshoot.md
 ---
 
-# Troubleshoot a custom authentication extension - Microsoft identity platform | Microsoft Learn
+# Troubleshoot a custom authentication extension - Microsoft identity platform
 
 Authentication events and [custom claims providers](custom-claims-provider-overview) allow you to customize the Microsoft Entra authentication experience by integrating with external systems. For example, you can create a custom claims provider API and configure an [OpenID Connect app](custom-extension-tokenissuancestart-configuration) to receive tokens with claims from an external store.
 

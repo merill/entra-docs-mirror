@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Configure Workday writeback in Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+description: Learn how to configure attribute writeback from Microsoft Entra ID to Workday
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/saas-apps/workday-writeback-tutorial
+platformId: 05ef2ebc-2d52-b16b-30e5-233dd10115be
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: jeevansd
-ms.author: jeedes
 ms.reviewer: jomondi
 ms.service: entra-id
 ms.subservice: saas-apps
-manager: pmwongera
-description: Learn how to configure attribute writeback from Microsoft Entra ID to Workday
+manager: arvinh
 ms.topic: how-to
-ms.date: 2024-05-06T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-05-06T00:00:00Z
 document_id: be669f51-5f2a-3e2b-ebd7-b5268e473044
 document_version_independent_id: ec36c599-5a24-3317-bcd0-3c6f21902fd3
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/saas-apps/workday-writeback-tutorial.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/saas-apps/workday-writeback-tutorial
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/saas-apps/workday-writeback-tutorial.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8b896464-3b7d-4e1f-84b0-9bb45aeb5f64
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1d2d671-9549-46e8-918c-24349120dbf5
-platformId: 05ef2ebc-2d52-b16b-30e5-233dd10115be
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/saas-apps/workday-writeback-tutorial.md
 ---
 
-# Configure Workday writeback in Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+# Configure Workday writeback in Microsoft Entra ID - Microsoft Entra ID
 
 The objective of this article is to show the steps you need to perform to writeback attributes from Microsoft Entra ID to Workday. The Workday writeback provisioning app supports assigning values to the following Workday attributes:
 

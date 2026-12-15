@@ -1,39 +1,37 @@
 ---
-layout: Conceptual
 title: How to integrate with the Microsoft identity platform - Microsoft identity platform | Microsoft Learn
+description: Learn the benefits of integrating your application with the Microsoft identity platform, and get resources for features like simplified sign-in, identity management, multifactor authentication, and access control.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/how-to-integrate
+platformId: 411ca1ec-3c1c-4f7a-d6f3-29eebaa7f769
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Learn the benefits of integrating your application with the Microsoft identity platform, and get resources for features like simplified sign-in, identity management, multifactor authentication, and access control.
+manager: adamstoffel
 ROBOTS: NOINDEX
-manager: pmwongera
-ms.date: 2024-11-06T00:00:00.0000000Z
-ms.reviewer: jmprieur
+ms.date: 2024-11-06T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: d88d9a08-48b2-6cd6-51ec-46190ab2b6dd
 document_version_independent_id: 461f8df8-e23a-11bf-84c7-5dfb3adada9c
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/how-to-integrate.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/how-to-integrate
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/how-to-integrate.md
-platformId: 411ca1ec-3c1c-4f7a-d6f3-29eebaa7f769
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/how-to-integrate.md
 ---
 
-# How to integrate with the Microsoft identity platform - Microsoft identity platform | Microsoft Learn
+# How to integrate with the Microsoft identity platform - Microsoft identity platform
 
 Note
 

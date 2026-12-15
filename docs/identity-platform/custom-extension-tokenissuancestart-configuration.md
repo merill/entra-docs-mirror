@@ -1,45 +1,37 @@
 ---
-layout: Conceptual
 title: Configure a custom claims provider for the OnTokenIssuanceStart event - Microsoft identity platform | Microsoft Learn
+description: Learn how to configure a custom claims provider for a token issuance start event in Microsoft Entra ID. You can add custom claims to a token before it's issued.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/custom-extension-tokenissuancestart-configuration
+platformId: afe732aa-3950-68b8-e2f2-c12243c312e0
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Learn how to configure a custom claims provider for a token issuance start event in Microsoft Entra ID. You can add custom claims to a token before it's issued.
-manager: pmwongera
-ms.date: 2025-05-04T00:00:00.0000000Z
-ms.reviewer: stsoneff
+manager: adamstoffel
+ms.date: 2025-05-04T00:00:00Z
 ms.topic: how-to
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 40fcb5f9-70d5-51ce-2112-f5de2d9fada1
 document_version_independent_id: 40fcb5f9-70d5-51ce-2112-f5de2d9fada1
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/custom-extension-tokenissuancestart-configuration.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/custom-extension-tokenissuancestart-configuration
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/custom-extension-tokenissuancestart-configuration.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: afe732aa-3950-68b8-e2f2-c12243c312e0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/custom-extension-tokenissuancestart-configuration.md
 ---
 
-# Configure a custom claims provider for the OnTokenIssuanceStart event - Microsoft identity platform | Microsoft Learn
+# Configure a custom claims provider for the OnTokenIssuanceStart event - Microsoft identity platform
 
 This article describes how to configure a custom claims provider for a [token issuance start event](custom-claims-provider-overview#token-issuance-start-event-listener). Using an existing Azure Functions REST API, you'll register a custom authentication extension and add attributes that you expect it to parse from your REST API. To test the custom authentication extension, you'll register a sample OpenID Connect application to get a token and view the claims.
 
@@ -244,7 +236,10 @@ A claims mapping policy is used to select which attributes returned from the cus
 The following JSON snippet demonstrates how to configure these properties.
 
 ```json
-{"id": "22222222-0000-0000-0000-000000000000","acceptMappedClaims": true,"requestedAccessTokenVersion": 2,  
+{
+	"id": "22222222-0000-0000-0000-000000000000",
+	"acceptMappedClaims": true,
+	"requestedAccessTokenVersion": 2,  
     ...
 }
 ```

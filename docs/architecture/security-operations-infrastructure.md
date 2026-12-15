@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Microsoft Entra security operations for infrastructure - Microsoft Entra | Microsoft Learn
+description: Learn how to monitor and alert on infrastructure components to identify security threats.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/architecture/security-operations-infrastructure
+platformId: 57aa76a2-8de9-9be9-649b-db48cf7deb9b
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: janicericketts
-ms.author: jricketts
 ms.service: entra
-manager: martinco
-description: Learn how to monitor and alert on infrastructure components to identify security threats.
+manager: adamstoffel
 ms.topic: concept-article
-ms.date: 2022-09-06T00:00:00.0000000Z
+ms.date: 2022-09-06T00:00:00Z
 ms.subservice: architecture
-locale: en-us
 document_id: e07cccf2-b5e0-10dd-83e4-3918a846a7eb
 document_version_independent_id: 0deb223c-f67a-50c8-64cd-72ea803c5671
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/architecture/security-operations-infrastructure.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: architecture/security-operations-infrastructure
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/architecture/security-operations-infrastructure.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 57aa76a2-8de9-9be9-649b-db48cf7deb9b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/architecture/security-operations-infrastructure.md
 ---
 
-# Microsoft Entra security operations for infrastructure - Microsoft Entra | Microsoft Learn
+# Microsoft Entra security operations for infrastructure - Microsoft Entra
 
 Infrastructure has many components where vulnerabilities can occur if not properly configured. As part of your monitoring and alerting strategy for infrastructure, monitor and alert events in the following areas:
 

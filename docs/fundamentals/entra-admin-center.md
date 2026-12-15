@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Microsoft Entra admin center - Microsoft Entra | Microsoft Learn
+description: Overview of the Microsoft Entra admin center interface for configuring and managing Microsoft Entra products.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/fundamentals/entra-admin-center
+platformId: 59842cf7-bf4d-062f-4298-24120cb62137
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: Priyankatyagi1705
+ms.author: ptyagi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: kenwith
 ms.service: entra
 ms.subservice: fundamentals
-manager: dougeby
-description: Overview of the Microsoft Entra admin center interface for configuring and managing Microsoft Entra products.
+manager: ptyagi
 ms.topic: overview
-ms.date: 2026-06-18T00:00:00.0000000Z
+ms.date: 2026-06-18T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 5393c8f5-159e-3b8e-1da4-a09cbc0f30ef
 document_version_independent_id: 5393c8f5-159e-3b8e-1da4-a09cbc0f30ef
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/fundamentals/entra-admin-center.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: fundamentals/entra-admin-center
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/fundamentals/entra-admin-center.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 59842cf7-bf4d-062f-4298-24120cb62137
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/fundamentals/entra-admin-center.md
 ---
 
-# Microsoft Entra admin center - Microsoft Entra | Microsoft Learn
+# Microsoft Entra admin center - Microsoft Entra
 
 ## Overview
 

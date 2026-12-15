@@ -1,39 +1,35 @@
 ---
-layout: Conceptual
 title: 'Quickstart: Sign in users and call Microsoft Graph in a Universal Windows Platform app - Microsoft identity platform | Microsoft Learn'
+description: In this quickstart, learn how a Universal Windows Platform (UWP) application can get an access token and call an API protected by Microsoft identity platform.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/desktop-quickstart-portal-uwp
+platformId: f53e0963-afaa-8de0-a54b-4b80f8128048
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: In this quickstart, learn how a Universal Windows Platform (UWP) application can get an access token and call an API protected by Microsoft identity platform.
+manager: adamstoffel
 ROBOTS: NOINDEX
-manager: dougeby
-ms.custom: 
-ms.date: 2022-08-18T00:00:00.0000000Z
+ms.date: 2022-08-18T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: aa106f25-fded-b970-a91a-f355b25a5516
 document_version_independent_id: 215d39b7-44f0-ca99-34de-c491cfc69de0
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/desktop-quickstart-portal-uwp.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/desktop-quickstart-portal-uwp
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/desktop-quickstart-portal-uwp.md
-platformId: f53e0963-afaa-8de0-a54b-4b80f8128048
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/desktop-quickstart-portal-uwp.md
 ---
-
-# Quickstart: Sign in users and call Microsoft Graph in a Universal Windows Platform app - Microsoft identity platform | Microsoft Learn
 
 Welcome! This probably isn't the page you were expecting. While we work on a fix, this link should take you to the right article:
 

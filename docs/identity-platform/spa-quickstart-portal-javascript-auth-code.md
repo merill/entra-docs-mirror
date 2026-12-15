@@ -1,39 +1,35 @@
 ---
-layout: Conceptual
 title: 'Quickstart: Sign in users in JavaScript single-page apps (SPA) with auth code - Microsoft identity platform | Microsoft Learn'
+description: In this quickstart, learn how a JavaScript single-page application (SPA) can sign in users of personal accounts, work accounts, and school accounts by using the authorization code flow.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/spa-quickstart-portal-javascript-auth-code
+platformId: 7332f13e-0d8e-14c5-a179-199bc9f618aa
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: In this quickstart, learn how a JavaScript single-page application (SPA) can sign in users of personal accounts, work accounts, and school accounts by using the authorization code flow.
+manager: adamstoffel
 ROBOTS: NOINDEX
-manager: dougeby
-ms.custom: 
-ms.date: 2022-08-16T00:00:00.0000000Z
+ms.date: 2022-08-16T00:00:00Z
 ms.topic: quickstart
-locale: en-us
 document_id: 9dcd699c-5b5a-6006-e6e2-199cd6e90b35
 document_version_independent_id: 1a77e28f-0296-9b3d-fc92-3d19c0b594ef
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/spa-quickstart-portal-javascript-auth-code.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/spa-quickstart-portal-javascript-auth-code
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/spa-quickstart-portal-javascript-auth-code.md
-platformId: 7332f13e-0d8e-14c5-a179-199bc9f618aa
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/spa-quickstart-portal-javascript-auth-code.md
 ---
-
-# Quickstart: Sign in users in JavaScript single-page apps (SPA) with auth code - Microsoft identity platform | Microsoft Learn
 
 Welcome! This probably isn't the page you were expecting. While we work on a fix, this link should take you to the right article:
 

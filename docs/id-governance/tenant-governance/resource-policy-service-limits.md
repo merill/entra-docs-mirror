@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Microsoft Entra resource policy service limits (preview) - Microsoft Entra ID Governance | Microsoft Learn
+description: Review limits for resource policy definitions, assignments, Rego built-ins, request evaluation, additional reads, version history, and API requests.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/tenant-governance/resource-policy-service-limits
+platformId: 2091aca4-4b95-bfb7-49ed-c3c648f75640
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: AlexFilipin
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: Review limits for resource policy definitions, assignments, Rego built-ins, request evaluation, additional reads, version history, and API requests.
+manager: alfilipi
 ms.topic: reference
-ms.date: 2026-11-11T00:00:00.0000000Z
+ms.date: 2026-11-11T00:00:00Z
 ai-usage: ai-generated
-locale: en-us
 document_id: c3a7bcc3-1448-5c29-1e06-e061f24eae16
 document_version_independent_id: c3a7bcc3-1448-5c29-1e06-e061f24eae16
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/tenant-governance/resource-policy-service-limits.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/tenant-governance/resource-policy-service-limits
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/tenant-governance/resource-policy-service-limits.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac4b7417-d4c2-43d4-94bf-f22fa1416b34
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68876bab-7da4-4e70-b295-395b3a255a1f
-platformId: 2091aca4-4b95-bfb7-49ed-c3c648f75640
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/tenant-governance/resource-policy-service-limits.md
 ---
 
-# Microsoft Entra resource policy service limits (preview) - Microsoft Entra ID Governance | Microsoft Learn
+# Microsoft Entra resource policy service limits (preview) - Microsoft Entra ID Governance
 
 Resource policy limits apply to policy objects, policy content, request evaluation, and API request rates. Keep your policies and additional Microsoft Graph reads within the limits below.
 

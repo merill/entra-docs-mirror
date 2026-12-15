@@ -1,18 +1,20 @@
 ---
-layout: Conceptual
 title: Backup Authentication System for Microsoft Entra ID - Microsoft Entra | Microsoft Learn
+description: Explore the resilience features of Microsoft Entra ID's backup authentication system, designed to maintain authentication availability for users and services.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/architecture/backup-authentication-system
+platformId: bab3313f-228a-9c8f-d9e4-de9b21f729ba
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: janicericketts
-ms.author: jricketts
 ms.service: entra
-manager: dougeby
-description: Explore the resilience features of Microsoft Entra ID's backup authentication system, designed to maintain authentication availability for users and services.
+manager: adamstoffel
 ms.topic: concept-article
-ms.date: 2025-07-22T00:00:00.0000000Z
+ms.date: 2025-07-22T00:00:00Z
 ms.reviewer: ludwignick
 ms.custom:
 - ai-gen-docs-bap
@@ -20,31 +22,22 @@ ms.custom:
 - ai-seo-date:07/22/2025
 - ai-gen-description
 ms.subservice: architecture
-locale: en-us
 document_id: 8862ddb2-197d-bd85-f3aa-7e98514e8ff6
 document_version_independent_id: 58353073-c5bd-7e7d-6fbe-20119b300699
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/architecture/backup-authentication-system.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: architecture/backup-authentication-system
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/architecture/backup-authentication-system.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aebdc4a3-c54b-4eea-94e3-663d5e166f57
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1baec8e6-ab38-4b56-bb59-f6282d94f311
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: bab3313f-228a-9c8f-d9e4-de9b21f729ba
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/architecture/backup-authentication-system.md
 ---
 
-# Backup Authentication System for Microsoft Entra ID - Microsoft Entra | Microsoft Learn
+# Backup Authentication System for Microsoft Entra ID - Microsoft Entra
 
 Organizations around the world depend on the high availability of Microsoft Entra authentication for users and services 24 hours a day, seven days a week. We promise a 99.99% service level availability for authentication, and we continuously seek to improve it by enhancing the resilience of our authentication service. To further improve resilience during outages, we implemented a backup system in 2021.
 
@@ -111,7 +104,7 @@ To enhance its resilience posture, the backup authentication system can't perfor
 
 ## Workload identity resilience in the backup authentication system
 
-In addition to user authentication, the backup authentication system provides resilience for [managed identities](../identity/managed-identities-azure-resources/overview) and other key Azure infrastructure by offering a regionally isolated authentication service that is redundantly layered with the primary authentication service. This system enables the infrastructure authentication within an Azure region to be resilient to issues that might occur in another region or within the larger Microsoft Entra service. This system complements Azure's cross-region architecture. Building your own applications using MI and following Azure's best practices for resilience and availability ensures your applications are highly resilient. In addition to MI, this regionally resilient backup system protects key Azure infrastructure and services that keep the cloud functional.
+In addition to user authentication, the backup authentication system provides resilience for [managed identities](../identity/managed-identities-azure-resources/overview) and other key Azure infrastructure by offering a regionally isolated authentication service that is redundantly layered with the primary authentication service. This system enables the infrastructure authentication within an Azure region to be resilient to issues that might occur in another region or within the larger Microsoft Entra service. This system complements Azure's cross-region architecture. Building your own applications using MI and following Azure's [best practices for resilience and availability](/en-us/azure/well-architected/reliability/principles) ensures your applications are highly resilient. In addition to MI, this regionally resilient backup system protects key Azure infrastructure and services that keep the cloud functional.
 
 ### Summary of infrastructure authentication support
 

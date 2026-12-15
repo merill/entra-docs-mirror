@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: Enhance Remote Network Resilience with Global Secure Access - Global Secure Access | Microsoft Learn
+description: This article provides techniques to improve remote network resilience with Global Secure Access.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/remote-network-resilience
+platformId: c5ea9623-391b-a19d-9a9f-6d750e5343c1
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: jayrusso
 ms.service: global-secure-access
-manager: dougeby
-description: This article provides techniques to improve remote network resilience with Global Secure Access.
+manager: alexpav
 ms.topic: best-practice
-ms.date: 2025-09-02T00:00:00.0000000Z
+ms.date: 2025-09-02T00:00:00Z
 ms.reviewer: abhijeetsinha
 ai-usage: ai-assisted
-locale: en-us
 document_id: e0056d85-f30b-9d3c-4d0e-382169a46c52
 document_version_independent_id: e0056d85-f30b-9d3c-4d0e-382169a46c52
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/remote-network-resilience.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/remote-network-resilience
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/remote-network-resilience.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: c5ea9623-391b-a19d-9a9f-6d750e5343c1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/remote-network-resilience.md
 ---
 
-# Enhance Remote Network Resilience with Global Secure Access - Global Secure Access | Microsoft Learn
+# Enhance Remote Network Resilience with Global Secure Access - Global Secure Access
 
 This article provides actionable recommendations to enhance the resilience of remote networks. To ensure optimal deployment and performance of Global Secure Access remote network connectivity, follow these best practices:
 

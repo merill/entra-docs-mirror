@@ -1,45 +1,36 @@
 ---
-layout: Conceptual
 title: Understanding the app manifest (Azure AD Graph format) - Microsoft identity platform | Microsoft Learn
+description: Describes the Microsoft Entra app manifest, which represents an application's identity configuration in a Microsoft Entra tenant.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/reference-app-manifest
+platformId: b1b7402c-2b16-b95d-b37f-ffdb2220c0c9
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Describes the Microsoft Entra app manifest, which represents an application's identity configuration in a Microsoft Entra tenant.
-manager: pmwongera
-ms.custom: 
-ms.date: 2025-04-15T00:00:00.0000000Z
-ms.reviewer: sureshja
+manager: adamstoffel
+ms.date: 2025-04-15T00:00:00Z
 ms.topic: reference
-locale: en-us
 document_id: 3f7ced07-0b71-715f-749b-180567591c72
 document_version_independent_id: 8c533d7b-a058-3f1a-c296-9c0305f85f13
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/reference-app-manifest.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/reference-app-manifest
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/reference-app-manifest.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: b1b7402c-2b16-b95d-b37f-ffdb2220c0c9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/reference-app-manifest.md
 ---
 
-# Understanding the app manifest (Azure AD Graph format) - Microsoft identity platform | Microsoft Learn
+# Understanding the app manifest (Azure AD Graph format) - Microsoft identity platform
 
 The application manifest contains a definition of all the attributes of an application object in the Microsoft identity platform. It also serves as a mechanism for updating the application object. For more info on the Application entity and its schema, see the [Graph API Application entity documentation](/en-us/graph/api/resources/application).
 

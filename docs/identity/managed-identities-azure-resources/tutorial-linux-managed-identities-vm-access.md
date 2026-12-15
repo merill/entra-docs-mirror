@@ -1,50 +1,41 @@
 ---
-layout: Conceptual
 title: Tutorial - Use a Linux VM/VMSS to access Azure resources - Managed identities for Azure resources | Microsoft Learn
+description: A tutorial that shows you how to use a Linux VM/VMSS to access Azure resources.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/managed-identities-azure-resources/tutorial-linux-managed-identities-vm-access
+platformId: 739a579a-b117-0590-1f98-4d151f7b8b39
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: linkhp
+ms.author: lipar
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: kengaderdus
-ms.author: kengaderdus
 ms.service: entra-id
 ms.subservice: managed-identities
-manager: dougeby
-description: A tutorial that shows you how to use a Linux VM/VMSS to access Azure resources.
+manager: lipar
 ms.topic: tutorial
 ms.tgt_pltfrm: na
-ms.date: 2024-06-10T00:00:00.0000000Z
+ms.date: 2024-06-10T00:00:00Z
 ms.custom: devx-track-arm-template, devx-track-azurecli, linux-related-content
 zone_pivot_groups: identity-linux-vm-access
-locale: en-us
 document_id: 5dd20c93-fedd-80b2-3b59-c2b546d291b4
 document_version_independent_id: 5dd20c93-fedd-80b2-3b59-c2b546d291b4
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/managed-identities-azure-resources/tutorial-linux-managed-identities-vm-access.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 interactive_type: azurecli
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/managed-identities-azure-resources/tutorial-linux-managed-identities-vm-access
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/managed-identities-azure-resources/tutorial-linux-managed-identities-vm-access.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3876df09-7a38-488f-a709-a37472f2b598
-- https://authoring-docs-microsoft.poolparty.biz/devrel/4e834929-0ce1-4c1d-9c81-fcb14721edfb
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9903f988-6d7c-450a-a74a-984d8652a27f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/75670257-a3f0-4627-9981-8046f99219e6
-platformId: 739a579a-b117-0590-1f98-4d151f7b8b39
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/managed-identities-azure-resources/tutorial-linux-managed-identities-vm-access.md
 ---
 
-# Tutorial - Use a Linux VM/VMSS to access Azure resources - Managed identities for Azure resources | Microsoft Learn
+# Tutorial - Use a Linux VM/VMSS to access Azure resources - Managed identities for Azure resources
 
 ## Prerequisites
 
@@ -747,7 +738,7 @@ All Azure SDKs support the Azure.Identity library that makes it easy to acquire 
 ```bash
 curl 'http://169.254.169.254/metadata/identity/oauth2/token?api-version=2018-02-01&resource=https%3A%2F%2Fvault.azure.net' -H Metadata:true
   ```
-The response includes the access token you need to access Resource Manager. 
+The response includes the access token you need to access Resource Manager. 
   
 Response:
   
@@ -758,19 +749,19 @@ Response:
 "expires_on":"1504130527",
 "not_before":"1504126627",
 "resource":"https://vault.azure.net",
-"token_type":"Bearer"} 
+"token_type":"Bearer"} 
 ```
 
 You can use this access token to authenticate to Azure Key Vault. The next CURL request shows how to read a secret from Key Vault using CURL and the Key Vault REST API. You need the URL of your Key Vault, which is in the **Essentials** section of the **Overview** page of the Key Vault. You also need the access token you obtained on the previous call. 
 
 ```bash
-curl 'https://<YOUR-KEY-VAULT-URL>/secrets/<secret-name>?api-version=2016-10-01' -H "Authorization: Bearer <ACCESS TOKEN>" 
+curl 'https://<YOUR-KEY-VAULT-URL>/secrets/<secret-name>?api-version=2016-10-01' -H "Authorization: Bearer <ACCESS TOKEN>" 
 ```
 
 The response looks like this: 
 
 ```bash
-{"value":"p@ssw0rd!","id":"https://mytestkeyvault.vault.azure.net/secrets/MyTestSecret/7c2204c6093c4d859bc5b9eff8f29050","attributes":{"enabled":true,"created":1505088747,"updated":1505088747,"recoveryLevel":"Purgeable"}} 
+{"value":"p@ssw0rd!","id":"https://mytestkeyvault.vault.azure.net/secrets/MyTestSecret/7c2204c6093c4d859bc5b9eff8f29050","attributes":{"enabled":true,"created":1505088747,"updated":1505088747,"recoveryLevel":"Purgeable"}} 
 ```
 
 Once you retrieved the secret from the Key Vault, you can use it to authenticate to a service that requires a name and password.
@@ -847,7 +838,7 @@ Note
 The URL is case-sensitive, so ensure if you are using the exact case as you used earlier when you named the resource group, and the uppercase “G” in `resourceGroup`.
 
 ```bash
-curl https://management.azure.com/subscriptions/<SUBSCRIPTION-ID>/resourceGroups/<RESOURCE-GROUP>?api-version=2016-09-01 -H "Authorization: Bearer <ACCESS-TOKEN>" 
+curl https://management.azure.com/subscriptions/<SUBSCRIPTION-ID>/resourceGroups/<RESOURCE-GROUP>?api-version=2016-09-01 -H "Authorization: Bearer <ACCESS-TOKEN>" 
 ```
 
 The response back with the specific resource group information: 
@@ -861,7 +852,7 @@ The response back with the specific resource group information:
 {
   "provisioningState":"Succeeded"
   }
-} 
+} 
 ```
 
 ::: zone-end

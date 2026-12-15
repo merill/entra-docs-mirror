@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: Trigger Logic Apps with custom extensions in entitlement management - Microsoft Entra ID Governance | Microsoft Learn
+description: Learn how to configure and use custom logic app workflows in entitlement management.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-logic-apps-integration
+platformId: f05a8667-3bad-fcd2-7961-18e493f8ba92
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: AlexFilipin
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: Learn how to configure and use custom logic app workflows in entitlement management.
+manager: alfilipi
 ms.subservice: entitlement-management
 ms.topic: how-to
-ms.date: 2024-07-15T00:00:00.0000000Z
+ms.date: 2024-07-15T00:00:00Z
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 4246e2af-2b2b-c031-fbc8-17a663523595
 document_version_independent_id: 86629335-e059-750b-4375-aa19b216ff78
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/entitlement-management-logic-apps-integration.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/entitlement-management-logic-apps-integration
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/entitlement-management-logic-apps-integration.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e60d1924-c4ad-4104-bd1b-973758bbac7a
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/91d5f984-ee3d-43c4-9daf-bb09a6bc4e1a
-platformId: f05a8667-3bad-fcd2-7961-18e493f8ba92
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/entitlement-management-logic-apps-integration.md
 ---
 
-# Trigger Logic Apps with custom extensions in entitlement management - Microsoft Entra ID Governance | Microsoft Learn
+# Trigger Logic Apps with custom extensions in entitlement management - Microsoft Entra ID Governance
 
 [Azure Logic Apps](/en-us/azure/logic-apps/logic-apps-overview) can be used to automate custom workflows and connect apps and services in one place. Users can integrate Logic Apps with entitlement management to broaden their governance workflows beyond the core entitlement management use cases.
 

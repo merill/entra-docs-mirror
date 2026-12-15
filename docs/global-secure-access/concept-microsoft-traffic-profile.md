@@ -1,45 +1,36 @@
 ---
-layout: Conceptual
 title: Learn about the Microsoft Traffic Profile - Global Secure Access | Microsoft Learn
+description: Learn about the capabilities and traffic handling in the Microsoft traffic profile
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/concept-microsoft-traffic-profile
+platformId: a54e44d8-5e11-e116-ce8e-020b202f8600
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: alexpav
 ms.service: global-secure-access
-manager: dougeby
-description: Learn about the capabilities and traffic handling in the Microsoft traffic profile
+manager: alexpav
 ms.topic: concept-article
-ms.date: 2024-10-11T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-10-11T00:00:00Z
 document_id: da0e950b-5e2b-9bc3-5eee-7894d4f34ae6
 document_version_independent_id: da0e950b-5e2b-9bc3-5eee-7894d4f34ae6
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/concept-microsoft-traffic-profile.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/concept-microsoft-traffic-profile
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/concept-microsoft-traffic-profile.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-platformId: a54e44d8-5e11-e116-ce8e-020b202f8600
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/concept-microsoft-traffic-profile.md
 ---
 
-# Learn about the Microsoft Traffic Profile - Global Secure Access | Microsoft Learn
+# Learn about the Microsoft Traffic Profile - Global Secure Access
 
 Microsoft traffic profile ensures the best performance characteristics for supported services and simplifies the configuration of rules governing traffic acquisition. Preconfigured fully qualified domain names (FQDNs) and IP ranges that are necessary for Microsoft services to function enable you define traffic acquisition behavior based on the Microsoft services that your organization is using.
 

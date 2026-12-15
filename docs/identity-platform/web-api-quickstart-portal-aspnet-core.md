@@ -1,39 +1,35 @@
 ---
-layout: Conceptual
 title: 'Quickstart: Protect an ASP.NET Core web API with the Microsoft identity platform - Microsoft identity platform | Microsoft Learn'
+description: In this quickstart, you download and modify a code sample that demonstrates how to protect an ASP.NET Core web API by using the Microsoft identity platform for authorization.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/web-api-quickstart-portal-aspnet-core
+platformId: 262ba215-90e8-54fb-31c9-a425189af289
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: In this quickstart, you download and modify a code sample that demonstrates how to protect an ASP.NET Core web API by using the Microsoft identity platform for authorization.
+manager: adamstoffel
 ROBOTS: NOINDEX
-manager: dougeby
-ms.custom: 
-ms.date: 2022-08-16T00:00:00.0000000Z
+ms.date: 2022-08-16T00:00:00Z
 ms.topic: quickstart
-locale: en-us
 document_id: 882ee932-56af-18be-7808-5140e7c6a349
 document_version_independent_id: 8cca1d31-51fa-26f6-8767-67263d880e55
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/web-api-quickstart-portal-aspnet-core.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/web-api-quickstart-portal-aspnet-core
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/web-api-quickstart-portal-aspnet-core.md
-platformId: 262ba215-90e8-54fb-31c9-a425189af289
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/web-api-quickstart-portal-aspnet-core.md
 ---
-
-# Quickstart: Protect an ASP.NET Core web API with the Microsoft identity platform - Microsoft identity platform | Microsoft Learn
 
 Welcome! This probably isn't the page you were expecting. While we work on a fix, this link should take you to the right article:
 

@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Migrate native authentication with the AI agent toolkit - Microsoft Entra External ID | Microsoft Learn
+description: Use the eeid-native-auth-migrate-v2 skill to plan, approve, apply, and validate a native authentication V1-to-V2 migration in your app.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/external-id/customers/how-to-ai-agent-toolkit-migrate-native-auth-v2
+platformId: ee2be035-bc6f-7896-c8f2-de0ba80ef51a
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://aka.ms/microsoftentraexternalid
-author: csmulligan
-ms.author: cmulligan
 ms.service: entra-external-id
 ms.subservice: external
-manager: dougeby
-description: Use the eeid-native-auth-migrate-v2 skill to plan, approve, apply, and validate a native authentication V1-to-V2 migration in your app.
+manager: adamstoffel
 ms.topic: how-to
-ms.date: 2026-11-11T00:00:00.0000000Z
+ms.date: 2026-11-11T00:00:00Z
 ai-usage: ai-generated
 ms.custom: msecd-doc-authoring-1030
-locale: en-us
 document_id: 72b982ef-7cc3-2100-e81b-7159f3f1568f
 document_version_independent_id: 72b982ef-7cc3-2100-e81b-7159f3f1568f
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/external-id/customers/how-to-ai-agent-toolkit-migrate-native-auth-v2.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: external-id/customers/how-to-ai-agent-toolkit-migrate-native-auth-v2
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/external-id/customers/how-to-ai-agent-toolkit-migrate-native-auth-v2.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5f286262-a4cb-47f4-92d3-dc24f172492b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1e31b9be-b6e9-4221-a20b-d1460dbd5dfa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90571f66-8410-4272-8117-79ce87fc2dcc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8d63a4c4-4889-43b4-a98e-8e50dbfdb083
-platformId: ee2be035-bc6f-7896-c8f2-de0ba80ef51a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/external-id/customers/how-to-ai-agent-toolkit-migrate-native-auth-v2.md
 ---
 
-# Migrate native authentication with the AI agent toolkit - Microsoft Entra External ID | Microsoft Learn
+# Migrate native authentication with the AI agent toolkit - Microsoft Entra External ID
 
 Use the `eeid-native-auth-migrate-v2` skill to migrate an existing app's native authentication from V1 to V2. The skill inventories your code, creates a reviewable plan, applies approved changes, reviews those changes for security, and reports validation results.
 

@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Microsoft Entra ID Governance deployment guide to govern privileged identities and access - Microsoft Entra | Microsoft Learn
+description: Learn how to govern privileged identities and their access in Microsoft Entra ID Governance.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/architecture/governance-deployment-privileged-identities
+platformId: fce1028d-29da-15af-01ce-3c450676bac4
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: janicericketts
-ms.author: jricketts
 ms.service: entra-id-governance
-manager: martinco
-description: Learn how to govern privileged identities and their access in Microsoft Entra ID Governance.
+manager: adamstoffel
 ms.topic: concept-article
-ms.date: 2025-03-25T00:00:00.0000000Z
+ms.date: 2025-03-25T00:00:00Z
 ms.reviewer: gasinh
-locale: en-us
 document_id: 03e33b29-8c8e-bedf-b99a-65fb81cc1293
 document_version_independent_id: 03e33b29-8c8e-bedf-b99a-65fb81cc1293
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/architecture/governance-deployment-privileged-identities.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: architecture/governance-deployment-privileged-identities
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/architecture/governance-deployment-privileged-identities.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: fce1028d-29da-15af-01ce-3c450676bac4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/architecture/governance-deployment-privileged-identities.md
 ---
 
-# Microsoft Entra ID Governance deployment guide to govern privileged identities and access - Microsoft Entra | Microsoft Learn
+# Microsoft Entra ID Governance deployment guide to govern privileged identities and access - Microsoft Entra
 
 Deployment scenarios are guidance on how to combine and test Microsoft Security products and services. You can discover how capabilities work together to improve productivity, strengthen security, and more easily meet compliance and regulatory requirements.
 

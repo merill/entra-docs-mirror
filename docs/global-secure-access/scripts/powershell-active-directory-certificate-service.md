@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: PowerShell Sample - Create a TLS Certificate Using Active Directory Certificate Services | Microsoft Learn
+description: Use this PowerShell script to create a TLS certificate using Active Directory Certificate Services (ADCS) in a test environment.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/scripts/powershell-active-directory-certificate-service
+platformId: 6d0dc6e1-8481-e083-6830-b73af9ace800
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: jayrusso
 ms.service: global-secure-access
-manager: dougeby
-description: Use this PowerShell script to create a TLS certificate using Active Directory Certificate Services (ADCS) in a test environment.
+manager: alexpav
 ms.topic: sample
-ms.date: 2025-09-09T00:00:00.0000000Z
+ms.date: 2025-09-09T00:00:00Z
 ms.reviewer: teresayao
-locale: en-us
 document_id: 96fbee5e-86cd-dbc5-257b-17c3f0082264
 document_version_independent_id: 96fbee5e-86cd-dbc5-257b-17c3f0082264
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/scripts/powershell-active-directory-certificate-service.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/scripts/powershell-active-directory-certificate-service
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/scripts/powershell-active-directory-certificate-service.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: 6d0dc6e1-8481-e083-6830-b73af9ace800
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/scripts/powershell-active-directory-certificate-service.md
 ---
 
-# PowerShell Sample - Create a TLS Certificate Using Active Directory Certificate Services | Microsoft Learn
+# PowerShell Sample - Create a TLS Certificate Using Active Directory Certificate Services
 
 This script automates generating and signing Transport Layer Security (TLS) certificates using Active Directory Certificate Services (ADCS). It creates a certificate signing request (CSR) using the TLS inspection graph API. The script then submits the certificate to ADCS for signing, retrieves the signed certificate, and uploads the certificate and chain to TLS inspection settings.
 
@@ -80,7 +73,8 @@ try {
     $response = Get-MgBetaNetworkAccessTlExternalCertificateAuthorityCertificate
     if ($response.Count -gt 0) 
     {
-     Write-Host "A certificate for TLS inspection already exists." exit 1
+     Write-Host "A certificate for TLS inspection already exists."
+	 exit 1
     } 
 }
 catch {
@@ -89,7 +83,11 @@ catch {
 
 # Create the certificate signing request (CSR)
 
-$paramscsr = @{"@odata.type" = "#microsoft.graph.networkaccess.externalCertificateAuthorityCertificate"name = $namecommonName =  $commonNameorganizationName = $organizationName
+$paramscsr = @{
+	"@odata.type" = "#microsoft.graph.networkaccess.externalCertificateAuthorityCertificate"
+	name = $name
+	commonName =  $commonName
+	organizationName = $organizationName
 }
 $createResponse = $null
 try {

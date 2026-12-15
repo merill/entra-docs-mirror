@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Microsoft Entra provisioning to SQL applications - Microsoft Entra ID | Microsoft Learn
+description: This tutorial describes how to provision users from Microsoft Entra ID into a SQL database.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/app-provisioning/tutorial-ecma-sql-connector
+platformId: a255c758-3518-f29c-fb0d-edfd3d48ddf0
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: jenniferf-skc
-ms.author: jfields
 ms.service: entra-id
 ms.subservice: app-provisioning
-manager: dougeby
-description: This tutorial describes how to provision users from Microsoft Entra ID into a SQL database.
+manager: arvinh
 ms.topic: tutorial
-ms.date: 2025-04-09T00:00:00.0000000Z
+ms.date: 2025-04-09T00:00:00Z
 ms.reviewer: arvinh
 ms.collection: M365-identity-device-management
-locale: en-us
 document_id: 2849e862-8193-569c-eb0a-2b584a8563dc
 document_version_independent_id: c6fc5458-d965-f12c-fb10-3005c31fd514
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/app-provisioning/tutorial-ecma-sql-connector.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/app-provisioning/tutorial-ecma-sql-connector
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/app-provisioning/tutorial-ecma-sql-connector.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cbe4ca68-43ac-4375-aba5-5945a6394c20
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ced846cc-6a3c-4c8f-9dfb-3de0e90e2742
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: a255c758-3518-f29c-fb0d-edfd3d48ddf0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/app-provisioning/tutorial-ecma-sql-connector.md
 ---
 
-# Microsoft Entra provisioning to SQL applications - Microsoft Entra ID | Microsoft Learn
+# Microsoft Entra provisioning to SQL applications - Microsoft Entra ID
 
 This document describes the steps you need to perform to automatically provision and deprovision users from Microsoft Entra ID into an SQL database.
 
@@ -523,7 +514,14 @@ GO
 SET QUOTED_IDENTIFIER ON
 GO
 
-CREATE TABLE [dbo].[Employees]([ContosoLogin] [nvarchar](128) NULL,[FirstName] [nvarchar](50) NOT NULL,[LastName] [nvarchar](50) NOT NULL,[Email] [nvarchar](128) NULL,[InternalGUID] [uniqueidentifier] NULL,[AzureID] [uniqueidentifier] NULL,[textID] [nvarchar](128) NULL
+CREATE TABLE [dbo].[Employees](
+	[ContosoLogin] [nvarchar](128) NULL,
+	[FirstName] [nvarchar](50) NOT NULL,
+	[LastName] [nvarchar](50) NOT NULL,
+	[Email] [nvarchar](128) NULL,
+	[InternalGUID] [uniqueidentifier] NULL,
+	[AzureID] [uniqueidentifier] NULL,
+	[textID] [nvarchar](128) NULL
 ) ON [PRIMARY]
 GO
 

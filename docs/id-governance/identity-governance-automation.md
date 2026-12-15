@@ -1,44 +1,36 @@
 ---
-layout: Conceptual
 title: Automate Microsoft Entra ID Governance tasks with Azure Automation - Microsoft Entra ID Governance | Microsoft Learn
+description: Learn how to write PowerShell scripts in Azure Automation to interact with Microsoft Entra entitlement management and other features.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/identity-governance-automation
+platformId: 39b6ba32-90b5-2654-93ef-8ca7638347a0
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: AlexFilipin
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: Learn how to write PowerShell scripts in Azure Automation to interact with Microsoft Entra entitlement management and other features.
+manager: alfilipi
 ms.topic: how-to
-ms.date: 2024-11-25T00:00:00.0000000Z
-ms.custom: 
-locale: en-us
+ms.date: 2024-11-25T00:00:00Z
 document_id: 0be270ea-172a-caf1-83d3-2f8eb3942133
 document_version_independent_id: b7945de6-eb45-57a0-2663-5c28c0a7ada7
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/identity-governance-automation.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/identity-governance-automation
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/identity-governance-automation.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43093068-2dda-408b-b3fe-dfd705c84f78
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e453d60d-ba7e-43bc-8028-ec38e6b62512
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 39b6ba32-90b5-2654-93ef-8ca7638347a0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/identity-governance-automation.md
 ---
 
-# Automate Microsoft Entra ID Governance tasks with Azure Automation - Microsoft Entra ID Governance | Microsoft Learn
+# Automate Microsoft Entra ID Governance tasks with Azure Automation - Microsoft Entra ID Governance
 
 [Azure Automation](/en-us/azure/automation/overview) is an Azure cloud service that allows you to automate common or repetitive systems management and processes. Microsoft Graph is the Microsoft unified API endpoint for Microsoft Entra features that manage users, groups, access packages, access reviews, and other resources in the directory.
 

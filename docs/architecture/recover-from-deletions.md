@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Recover from deletions in Microsoft Entra ID - Microsoft Entra | Microsoft Learn
+description: Understand the difference between soft and hard deletions and how to recover or recreate objects in Microsoft Entra ID.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/architecture/recover-from-deletions
+platformId: 5b817b2d-91e6-e67d-d7a8-9a480c088c7a
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: janicericketts
-ms.author: jricketts
 ms.service: entra
-manager: martinco
-description: Understand the difference between soft and hard deletions and how to recover or recreate objects in Microsoft Entra ID.
+manager: adamstoffel
 ms.topic: concept-article
-ms.date: 2026-05-06T00:00:00.0000000Z
+ms.date: 2026-05-06T00:00:00Z
 ms.custom: sfi-image-nochange
 ms.subservice: architecture
-locale: en-us
 document_id: 6cefa1d8-ad74-1b7b-d6ac-2694cd5ab485
 document_version_independent_id: 580d6911-b868-3763-b6de-ca392c5efa17
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/architecture/recover-from-deletions.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: architecture/recover-from-deletions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/architecture/recover-from-deletions.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: 5b817b2d-91e6-e67d-d7a8-9a480c088c7a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/architecture/recover-from-deletions.md
 ---
 
-# Recover from deletions in Microsoft Entra ID - Microsoft Entra | Microsoft Learn
+# Recover from deletions in Microsoft Entra ID - Microsoft Entra
 
 Managing deletions in Microsoft Entra ID is a critical aspect of maintaining the integrity and availability of your organization's identity infrastructure. This article provides a comprehensive guide to understand the differences between soft and hard deletions, monitor for deletions, and recover or recreate objects in your Microsoft Entra tenant. Whether you're dealing with accidental deletions or preparing recovery strategies, this guide equips you with the knowledge and tools to minimize disruption and ensure continuity. For foundational insights, start with [Recoverability best practices](recoverability-overview).
 

@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Licensing for Microsoft Entra Tenant Governance - Microsoft Entra ID Governance | Microsoft Learn
+description: Learn which Microsoft Entra Tenant Governance features are available with each license tier, including P1, P2, and ID Governance
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/tenant-governance/licensing
+platformId: 85f1fc46-81bd-bbfc-0b13-a92a022acada
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tafra00
+ms.author: tazkiaafra
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: tafra00
-ms.author: tazkiaafra
 ms.service: entra-id-governance
-manager: dougeby
-description: Learn which Microsoft Entra Tenant Governance features are available with each license tier, including P1, P2, and ID Governance
+manager: alfilipi
 ms.topic: concept-article
-ms.date: 2026-11-11T00:00:00.0000000Z
+ms.date: 2026-11-11T00:00:00Z
 ms.custom: msecd-doc-authoring-1018
 ai-usage: ai-assisted
-locale: en-us
 document_id: 657ce2f0-1c72-5402-6395-2d63827ad0ef
 document_version_independent_id: 657ce2f0-1c72-5402-6395-2d63827ad0ef
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/tenant-governance/licensing.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/tenant-governance/licensing
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/tenant-governance/licensing.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac4b7417-d4c2-43d4-94bf-f22fa1416b34
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68876bab-7da4-4e70-b295-395b3a255a1f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: 85f1fc46-81bd-bbfc-0b13-a92a022acada
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/tenant-governance/licensing.md
 ---
 
-# Licensing for Microsoft Entra Tenant Governance - Microsoft Entra ID Governance | Microsoft Learn
+# Licensing for Microsoft Entra Tenant Governance - Microsoft Entra ID Governance
 
 Microsoft Entra Tenant Governance licensing applies to administrators who use Tenant Governance capabilities. This article is for IT decision makers, IT administrators, and partners. Use it to evaluate licensing for discovering, creating, managing, or governing tenants across an organization or customer environments.
 

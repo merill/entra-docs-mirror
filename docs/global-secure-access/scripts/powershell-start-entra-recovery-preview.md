@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: PowerShell sample - Preview a Microsoft Entra recovery for Global Secure Access objects | Microsoft Learn
+description: Create a non-destructive Microsoft Entra recovery preview job scoped to directory objects that affect Global Secure Access.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/scripts/powershell-start-entra-recovery-preview
+platformId: bffd3061-61dd-c2f2-81fa-ec57537097c1
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: jayrusso
 ms.service: global-secure-access
-manager: dougeby
-description: Create a non-destructive Microsoft Entra recovery preview job scoped to directory objects that affect Global Secure Access.
+manager: alexpav
 ms.topic: sample
-ms.date: 2026-06-17T00:00:00.0000000Z
+ms.date: 2026-06-17T00:00:00Z
 ms.reviewer: tdetzner
 ai-usage: ai-assisted
-locale: en-us
 document_id: fc5fdb4e-0d8c-6a63-3183-34593c1f2c2f
 document_version_independent_id: fc5fdb4e-0d8c-6a63-3183-34593c1f2c2f
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/scripts/powershell-start-entra-recovery-preview.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/scripts/powershell-start-entra-recovery-preview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/scripts/powershell-start-entra-recovery-preview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: bffd3061-61dd-c2f2-81fa-ec57537097c1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/scripts/powershell-start-entra-recovery-preview.md
 ---
 
-# PowerShell sample - Preview a Microsoft Entra recovery for Global Secure Access objects | Microsoft Learn
+# PowerShell sample - Preview a Microsoft Entra recovery for Global Secure Access objects
 
 This script creates a non-destructive Microsoft Entra recovery preview job against a selected snapshot. Use the preview output to review what a recovery would change before you start a recovery job.
 

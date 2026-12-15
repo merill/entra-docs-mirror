@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Secure hybrid access with F5 deployment guide - Microsoft Entra ID | Microsoft Learn
+description: Tutorial to deploy F5 BIG-IP Virtual Edition (VE) VM in Azure IaaS for Secure hybrid access
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/f5-bigip-deployment-guide
+platformId: d2f3bb10-5c2a-ba87-0331-a09d7bbe9c0c
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: aricrowe57
+ms.author: arcrowe
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: omondiatieno
-ms.author: jomondi
 ms.service: entra-id
 ms.subservice: enterprise-apps
-manager: martinco
-description: Tutorial to deploy F5 BIG-IP Virtual Edition (VE) VM in Azure IaaS for Secure hybrid access
+manager: arcrowe
 ms.topic: how-to
-ms.date: 2024-11-07T00:00:00.0000000Z
+ms.date: 2024-11-07T00:00:00Z
 ms.reviewer: gasinh, miccohen
 ms.collection: M365-identity-device-management
 ms.custom: not-enterprise-apps, sfi-ropc-nochange, sfi-image-nochange
-locale: en-us
 document_id: 683927dd-21b4-cad1-a0d3-4eefe425f069
 document_version_independent_id: 85fbe5a5-375b-b5bf-bad0-678addc7c7fe
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/enterprise-apps/f5-bigip-deployment-guide.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/enterprise-apps/f5-bigip-deployment-guide
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/enterprise-apps/f5-bigip-deployment-guide.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: d2f3bb10-5c2a-ba87-0331-a09d7bbe9c0c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/enterprise-apps/f5-bigip-deployment-guide.md
 ---
 
-# Secure hybrid access with F5 deployment guide - Microsoft Entra ID | Microsoft Learn
+# Secure hybrid access with F5 deployment guide - Microsoft Entra ID
 
 In this tutorial, learn to deploy BIG-IP Virtual Edition (VE) in Azure infrastructure as a service (IaaS). At the end of the tutorial you'll have:
 

@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: Set up AD FS federation - Microsoft Entra External ID | Microsoft Learn
+description: Learn how to set up SAML/WS-Fed IdP federation with AD FS for B2B collaboration in Microsoft Entra External ID. Configure AD FS as a SAML 2.0 or WS-Fed IdP and manage attributes and claims.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/external-id/direct-federation-adfs
+platformId: a9245306-a156-dee9-77dd-a0ee9110612c
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://aka.ms/microsoftentraexternalid
-author: csmulligan
-ms.author: cmulligan
 ms.service: entra-external-id
 ms.subservice: external
-manager: dougeby
-description: Learn how to set up SAML/WS-Fed IdP federation with AD FS for B2B collaboration in Microsoft Entra External ID. Configure AD FS as a SAML 2.0 or WS-Fed IdP and manage attributes and claims.
+manager: adamstoffel
 ms.topic: how-to
-ms.date: 2026-04-17T00:00:00.0000000Z
+ms.date: 2026-04-17T00:00:00Z
 ms.custom: it-pro
 ms.collection: M365-identity-device-management
 ai-usage: ai-assisted
-locale: en-us
 document_id: 73f77b32-b5d1-9c2e-dfd4-7ad191dbd871
 document_version_independent_id: ad120312-98ef-4db4-ffca-ca11f29e5c5e
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/external-id/direct-federation-adfs.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: external-id/direct-federation-adfs
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/external-id/direct-federation-adfs.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: a9245306-a156-dee9-77dd-a0ee9110612c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/external-id/direct-federation-adfs.md
 ---
 
-# Set up AD FS federation - Microsoft Entra External ID | Microsoft Learn
+# Set up AD FS federation - Microsoft Entra External ID
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to workforce tenants.](media/common/applies-to-yes.png) Workforce tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

@@ -1,45 +1,37 @@
 ---
-layout: Conceptual
 title: Migrate to the Microsoft Authentication Library (MSAL) - Microsoft identity platform | Microsoft Learn
+description: Learn about the differences between the Microsoft Authentication Library (MSAL) and Azure AD Authentication Library (ADAL) and how to migrate to MSAL.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/msal-migration
+platformId: 96a3c656-3c64-0f2a-951d-d30b9b3c49d2
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Learn about the differences between the Microsoft Authentication Library (MSAL) and Azure AD Authentication Library (ADAL) and how to migrate to MSAL.
-manager: dougeby
+manager: adamstoffel
 ms.custom: has-adal-ref
-ms.date: 2025-02-27T00:00:00.0000000Z
-ms.reviewer: jmprieur
+ms.date: 2025-02-27T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: d686df6b-2d78-779b-d09c-d6c3e41e4adf
 document_version_independent_id: 832e4900-0aeb-c414-be10-b93ee5c1a79d
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/msal-migration.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/msal-migration
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/msal-migration.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5f286262-a4cb-47f4-92d3-dc24f172492b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1e31b9be-b6e9-4221-a20b-d1460dbd5dfa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90571f66-8410-4272-8117-79ce87fc2dcc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8d63a4c4-4889-43b4-a98e-8e50dbfdb083
-platformId: 96a3c656-3c64-0f2a-951d-d30b9b3c49d2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/msal-migration.md
 ---
 
-# Migrate to the Microsoft Authentication Library (MSAL) - Microsoft identity platform | Microsoft Learn
+# Migrate to the Microsoft Authentication Library (MSAL) - Microsoft identity platform
 
 If any of your applications use the Azure Active Directory Authentication Library (ADAL) for authentication and authorization capabilities, it's time to migrate them to the [Microsoft Authentication Library (MSAL)](/en-us/entra/msal).
 

@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Recommendation to renew expiring application credentials - Microsoft Entra ID | Microsoft Learn
+description: Learn how the Microsoft Entra recommendation to renew expiring application credentials works and why it's important.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/monitoring-health/recommendation-renew-expiring-application-credential
+platformId: 4074ac66-59c3-43d7-dd30-fb2c6e964e19
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: dkershaw10
+ms.author: dkershaw
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: jenniferf-skc
-ms.author: jfields
 ms.service: entra-id
 ms.subservice: monitoring-health
-manager: dougeby
-description: Learn how the Microsoft Entra recommendation to renew expiring application credentials works and why it's important.
+manager: dkershaw
 ms.topic: how-to
-ms.date: 2025-04-09T00:00:00.0000000Z
+ms.date: 2025-04-09T00:00:00Z
 ms.reviewer: saumadan
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 08f516f2-8b4d-7043-387a-96c746f47598
 document_version_independent_id: 6a932262-af92-8ac4-6b84-5adc0bf7e894
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/monitoring-health/recommendation-renew-expiring-application-credential.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/monitoring-health/recommendation-renew-expiring-application-credential
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/monitoring-health/recommendation-renew-expiring-application-credential.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 4074ac66-59c3-43d7-dd30-fb2c6e964e19
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/monitoring-health/recommendation-renew-expiring-application-credential.md
 ---
 
-# Recommendation to renew expiring application credentials - Microsoft Entra ID | Microsoft Learn
+# Recommendation to renew expiring application credentials - Microsoft Entra ID
 
 [Microsoft Entra recommendations](overview-recommendations) is a feature that provides you with personalized insights and actionable guidance to align your tenant with recommended best practices.
 

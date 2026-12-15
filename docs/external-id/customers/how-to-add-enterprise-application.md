@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Add an enterprise application - Microsoft Entra External ID | Microsoft Learn
+description: Learn how to add enterprise applications to your Microsoft Entra external tenant using the admin center. Discover gallery apps, configuration steps, and deployment tips.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/external-id/customers/how-to-add-enterprise-application
+platformId: 96c3a348-5dc3-e57c-79ec-b7d4a665798d
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://aka.ms/microsoftentraexternalid
-author: csmulligan
-ms.author: cmulligan
 ms.service: entra-external-id
 ms.subservice: external
-manager: dougeby
-description: Learn how to add enterprise applications to your Microsoft Entra external tenant using the admin center. Discover gallery apps, configuration steps, and deployment tips.
+manager: adamstoffel
 ms.topic: how-to
-ms.date: 2025-07-17T00:00:00.0000000Z
+ms.date: 2025-07-17T00:00:00Z
 ms.custom: it-pro
-locale: en-us
 document_id: e7d79c0b-8c7b-e2b5-f24a-d95a42513f4d
 document_version_independent_id: e7d79c0b-8c7b-e2b5-f24a-d95a42513f4d
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/external-id/customers/how-to-add-enterprise-application.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: external-id/customers/how-to-add-enterprise-application
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/external-id/customers/how-to-add-enterprise-application.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c77bc83e-f0b0-4b63-836e-6630e606bf7c
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b98eda1f-6af8-444f-bbfb-7f2366948cbc
-platformId: 96c3a348-5dc3-e57c-79ec-b7d4a665798d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/external-id/customers/how-to-add-enterprise-application.md
 ---
 
-# Add an enterprise application - Microsoft Entra External ID | Microsoft Learn
+# Add an enterprise application - Microsoft Entra External ID
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to external tenants.](../media/common/applies-to-yes.png) External tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

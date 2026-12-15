@@ -1,48 +1,41 @@
 ---
-layout: Conceptual
 title: Microsoft Entra Connect Health agents for AD FS - Microsoft Entra ID | Microsoft Learn
+description: This is the Microsoft Entra Connect Health page how to monitor your on-premises AD FS infrastructure.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-health-adfs
+platformId: 3a0b39bb-6816-94f3-b58a-eeb911dababc
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: boscoMW
-ms.author: bmutunga
 ms.service: entra-id
-manager: pmwongera
-description: This is the Microsoft Entra Connect Health page how to monitor your on-premises AD FS infrastructure.
+manager: arvinh
 ms.reviewer: zhiweiwangmsft
 ms.assetid: dc0e53d8-403e-462a-9543-164eaa7dd8b3
 ms.subservice: hybrid-connect
 ms.tgt_pltfrm: na
 ms.topic: how-to
-ms.date: 2026-09-10T00:00:00.0000000Z
+ms.date: 2026-09-10T00:00:00Z
 ms.custom: H1Hack27Feb2017, sfi-ga-nochange, msecd-doc-authoring-1012
-locale: en-us
 document_id: 31520a81-5c77-d462-8fe3-b9cec077cb5f
 document_version_independent_id: dcc5ca46-07c5-412b-9d35-0ef5be89a8d0
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/hybrid/connect/how-to-connect-health-adfs.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/hybrid/connect/how-to-connect-health-adfs
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/hybrid/connect/how-to-connect-health-adfs.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: 3a0b39bb-6816-94f3-b58a-eeb911dababc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/hybrid/connect/how-to-connect-health-adfs.md
 ---
 
-# Microsoft Entra Connect Health agents for AD FS - Microsoft Entra ID | Microsoft Learn
+# Microsoft Entra Connect Health agents for AD FS - Microsoft Entra ID
 
 In this article, you learn how to install and configure the Microsoft Entra Connect Health agents. The following documentation is specific to installation and monitoring your AD FS infrastructure with Microsoft Entra Connect Health. For information on monitoring Microsoft Entra Connect (Sync) with Microsoft Entra Connect Health, see [Using Microsoft Entra Connect Health for Sync](how-to-connect-health-sync). Additionally, for information on monitoring Active Directory Domain Services with Microsoft Entra Connect Health, see [Using Microsoft Entra Connect Health with AD DS](how-to-connect-health-adds).
 

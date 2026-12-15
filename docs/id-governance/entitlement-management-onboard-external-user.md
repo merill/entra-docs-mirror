@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Tutorial - Onboard external users to Microsoft Entra ID through an approval process - Microsoft Entra ID Governance | Microsoft Learn
+description: Step-by-step tutorial for how to create an access package for external users requiring approvals in entitlement management.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-onboard-external-user
+platformId: d47cbbb1-a2fb-eff1-f018-a88bf2c21238
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: Sammak
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: Sammak
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: Step-by-step tutorial for how to create an access package for external users requiring approvals in entitlement management.
+manager: alfilipi
 ms.subservice: entitlement-management
 ms.topic: tutorial
-ms.date: 2024-07-15T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-07-15T00:00:00Z
 document_id: 008598cc-9c34-0281-bcfa-a7e5d9555978
 document_version_independent_id: 5089bbfa-0699-b3a9-7df0-177595dc1f5a
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/entitlement-management-onboard-external-user.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/entitlement-management-onboard-external-user
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/entitlement-management-onboard-external-user.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac4b7417-d4c2-43d4-94bf-f22fa1416b34
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b8932893-874f-48e4-b2d5-5521fe75a61e
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68876bab-7da4-4e70-b295-395b3a255a1f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e757ef92-a039-44aa-8ed6-705843b26fea
-platformId: d47cbbb1-a2fb-eff1-f018-a88bf2c21238
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/entitlement-management-onboard-external-user.md
 ---
 
-# Tutorial - Onboard external users to Microsoft Entra ID through an approval process - Microsoft Entra ID Governance | Microsoft Learn
+# Tutorial - Onboard external users to Microsoft Entra ID through an approval process - Microsoft Entra ID Governance
 
 You can use entitlement management as a way of onboarding external users. This feature allows external users to request access to a set of resources and where you can set up approvals before they gain access to your directory. For external users onboarded through entitlement, you can manage their lifecycle through access packages. When their last access package expires, they are removed from your directory.
 

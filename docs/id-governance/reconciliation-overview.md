@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Reconciliation overview - Microsoft Entra ID Governance | Microsoft Learn
+description: Learn how reconciliation in Microsoft Entra ID Governance provides visibility, enforcement, and remediation for access drift.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/reconciliation-overview
+platformId: 6af536be-6394-49ad-227c-9d20e0d5b774
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvinH
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: ArvinH
-ms.author: arvinh
 ms.service: entra-id-governance
-manager: dougeby
-description: Learn how reconciliation in Microsoft Entra ID Governance provides visibility, enforcement, and remediation for access drift.
+manager: alfilipi
 ms.subservice: entitlement-management
 ms.topic: concept-article
 ai-usage: ai-generated
 ms.custom: msecd-doc-authoring-1026
-ms.date: 2026-08-31T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-08-31T00:00:00Z
 document_id: 37b4538f-53ad-daa1-2723-3365871d43ae
 document_version_independent_id: 37b4538f-53ad-daa1-2723-3365871d43ae
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/reconciliation-overview.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/reconciliation-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/reconciliation-overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac4b7417-d4c2-43d4-94bf-f22fa1416b34
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68876bab-7da4-4e70-b295-395b3a255a1f
-platformId: 6af536be-6394-49ad-227c-9d20e0d5b774
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/reconciliation-overview.md
 ---
 
-# Reconciliation overview - Microsoft Entra ID Governance | Microsoft Learn
+# Reconciliation overview - Microsoft Entra ID Governance
 
 Reconciliation is an identity governance capability that helps ensure access to applications, groups, and directories stays aligned with your governance policies.
 

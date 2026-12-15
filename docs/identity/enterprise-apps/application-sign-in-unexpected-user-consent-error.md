@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Unexpected Error When Performing Consent to an Application - Microsoft Entra ID | Microsoft Learn
+description: This article discusses errors that can occur during the process of consenting to an application and what you can do about them.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/application-sign-in-unexpected-user-consent-error
+platformId: 4db0eb1a-48b4-aab5-ea36-d7e67f9975bb
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: aricrowe57
+ms.author: arcrowe
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: omondiatieno
-ms.author: jomondi
 ms.service: entra-id
 ms.subservice: enterprise-apps
-manager: dougeby
-description: This article discusses errors that can occur during the process of consenting to an application and what you can do about them.
+manager: arcrowe
 ms.topic: troubleshooting
-ms.date: 2025-02-27T00:00:00.0000000Z
+ms.date: 2025-02-27T00:00:00Z
 ms.reviewer: phsignor
 ms.collection: M365-identity-device-management
 ms.custom: enterprise-apps
-locale: en-us
 document_id: 798bc53c-2589-c67c-a304-d820dae21476
 document_version_independent_id: 5183fd8e-fd87-dd63-4686-79879186ba86
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/enterprise-apps/application-sign-in-unexpected-user-consent-error.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/enterprise-apps/application-sign-in-unexpected-user-consent-error
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/enterprise-apps/application-sign-in-unexpected-user-consent-error.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 4db0eb1a-48b4-aab5-ea36-d7e67f9975bb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/enterprise-apps/application-sign-in-unexpected-user-consent-error.md
 ---
 
-# Unexpected Error When Performing Consent to an Application - Microsoft Entra ID | Microsoft Learn
+# Unexpected Error When Performing Consent to an Application - Microsoft Entra ID
 
 This article discusses errors that can occur during the process of consenting to an application. If you're troubleshooting unexpected consent prompts that don't contain any error messages, see [Authentication scenarios for Microsoft Entra ID](../../identity-platform/authentication-vs-authorization).
 

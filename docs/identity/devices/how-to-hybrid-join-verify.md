@@ -1,47 +1,42 @@
 ---
-layout: HowTo
 title: Verify Microsoft Entra hybrid join state - Microsoft Entra ID | Microsoft Learn
+description: Verify configurations for Microsoft Entra hybrid joined devices
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/devices/how-to-hybrid-join-verify
+platformId: 533679e3-7a67-3c6a-4444-05812d7e0692
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: HowTo
+schema: HowTo
+author: mipetriu
+ms.author: mipetriu
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id
 ms.subservice: devices
-manager: dougeby
-description: Verify configurations for Microsoft Entra hybrid joined devices
+manager: mipetriu
 ms.reviewer: sandeo
-ms.date: 2024-11-25T00:00:00.0000000Z
+ms.date: 2024-11-25T00:00:00Z
 ms.topic: how-to
 ms.custom:
 - has-azure-ad-ps-ref
 - azure-ad-ref-level-one-done
 - ge-structured-content-pilot
-locale: en-us
 document_id: 0e628715-1bb4-d2b9-3759-6666a3554503
 document_version_independent_id: 8dd9934c-d595-b6fc-c217-3d0b58f12a51
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/devices/how-to-hybrid-join-verify.yml
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: HowTo
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/devices/how-to-hybrid-join-verify
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/devices/how-to-hybrid-join-verify.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 533679e3-7a67-3c6a-4444-05812d7e0692
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/devices/how-to-hybrid-join-verify.yml
 ---
 
-# Verify Microsoft Entra hybrid join state - Microsoft Entra ID | Microsoft Learn
+# Verify Microsoft Entra hybrid join state - Microsoft Entra ID
 
 This article describes three ways to locate and verify the Microsoft Entra hybrid joined device state.
 

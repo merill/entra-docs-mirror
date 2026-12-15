@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Troubleshoot problems installing the Microsoft Entra private network connector - Global Secure Access | Microsoft Learn
+description: Troubleshoot problems installing the Microsoft Entra private network connector.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/troubleshoot-connectors
+platformId: e3ad80d1-8f9d-d168-bcc7-c2c453f5a133
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: jayrusso
 ms.service: global-secure-access
-manager: dougeby
-description: Troubleshoot problems installing the Microsoft Entra private network connector.
+manager: alexpav
 ms.topic: troubleshooting
-ms.date: 2026-03-13T00:00:00.0000000Z
+ms.date: 2026-03-13T00:00:00Z
 ms.reviewer: dhruvinshah
 ai-usage: ai-assisted
-locale: en-us
 document_id: 48a18366-8df5-5501-b918-d2404d80ec60
 document_version_independent_id: 48a18366-8df5-5501-b918-d2404d80ec60
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/troubleshoot-connectors.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/troubleshoot-connectors
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/troubleshoot-connectors.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: e3ad80d1-8f9d-d168-bcc7-c2c453f5a133
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/troubleshoot-connectors.md
 ---
 
-# Troubleshoot problems installing the Microsoft Entra private network connector - Global Secure Access | Microsoft Learn
+# Troubleshoot problems installing the Microsoft Entra private network connector - Global Secure Access
 
 ## Overview
 

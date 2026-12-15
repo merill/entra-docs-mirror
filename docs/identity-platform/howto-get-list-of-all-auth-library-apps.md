@@ -1,47 +1,37 @@
 ---
-layout: Conceptual
 title: 'How to: Get a complete list of all apps using Active Directory Authentication Library (ADAL) in your tenant - Microsoft identity platform | Microsoft Learn'
+description: In this how-to guide, you get a complete list of all apps that are using ADAL in your tenant.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/howto-get-list-of-all-auth-library-apps
+platformId: 54a6bac2-11d9-5312-f315-679e9f201197
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: In this how-to guide, you get a complete list of all apps that are using ADAL in your tenant.
-manager: pmwongera
-ms.date: 2024-05-01T00:00:00.0000000Z
-ms.reviewer: 
+manager: adamstoffel
+ms.date: 2024-05-01T00:00:00Z
 ms.topic: how-to
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 78002fb8-97c4-a4d0-a753-c5beda889457
 document_version_independent_id: 5bad7377-c352-10f6-7748-a6eed9ee6a37
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/howto-get-list-of-all-auth-library-apps.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/howto-get-list-of-all-auth-library-apps
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/howto-get-list-of-all-auth-library-apps.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5f286262-a4cb-47f4-92d3-dc24f172492b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1e31b9be-b6e9-4221-a20b-d1460dbd5dfa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90571f66-8410-4272-8117-79ce87fc2dcc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8d63a4c4-4889-43b4-a98e-8e50dbfdb083
-platformId: 54a6bac2-11d9-5312-f315-679e9f201197
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/howto-get-list-of-all-auth-library-apps.md
 ---
 
-# How to: Get a complete list of all apps using Active Directory Authentication Library (ADAL) in your tenant - Microsoft identity platform | Microsoft Learn
+# How to: Get a complete list of all apps using Active Directory Authentication Library (ADAL) in your tenant - Microsoft identity platform
 
 This article provides guidance on how to use Azure Monitor workbooks to obtain a list of all apps that use ADAL in your tenant.
 

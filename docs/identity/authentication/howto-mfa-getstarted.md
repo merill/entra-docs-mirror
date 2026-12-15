@@ -1,54 +1,47 @@
 ---
-layout: Conceptual
 title: Deployment considerations for Microsoft Entra multifactor authentication - Microsoft Entra ID | Microsoft Learn
+description: Learn about deployment considerations and strategy for successful implementation of Microsoft Entra multifactor authentication
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/authentication/howto-mfa-getstarted
+platformId: 6491a4e7-9bd6-8d4e-f0d4-e32a6346f665
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tilarso
+ms.author: tilarso
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: Justinha
-ms.author: justinha
 ms.service: entra-id
 ms.subservice: authentication
-manager: dougeby
-description: Learn about deployment considerations and strategy for successful implementation of Microsoft Entra multifactor authentication
+manager: tilarso
 ms.custom: no-azure-ad-ps-ref
 ms.topic: how-to
-ms.date: 2025-11-02T00:00:00.0000000Z
+ms.date: 2025-11-02T00:00:00Z
 ms.reviewer: jpettere
-locale: en-us
 document_id: 329ec11e-2b1a-c837-14fa-ce37843cc0af
 document_version_independent_id: f3502c0a-f6fe-b004-39fe-c82c5a85f3b3
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/authentication/howto-mfa-getstarted.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/authentication/howto-mfa-getstarted
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/authentication/howto-mfa-getstarted.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5686b492-7c45-4088-8291-ecc0458747d3
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/838f4f15-80c1-4d49-b873-501fe4ed2d28
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
 2PlusCloud:
 - Azure
 - M365
 - Power
-__autotagging_hash:
-- 0C87747657918E322CC7C54D1064F65E658A9A4647BF45025E2B7D4F85EAB0CE
-platformId: 6491a4e7-9bd6-8d4e-f0d4-e32a6346f665
+- Azure
+- M365
+- Power
+__autotagging_hash: 0C87747657918E322CC7C54D1064F65E658A9A4647BF45025E2B7D4F85EAB0CE
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/authentication/howto-mfa-getstarted.md
 ---
 
-# Deployment considerations for Microsoft Entra multifactor authentication - Microsoft Entra ID | Microsoft Learn
+# Deployment considerations for Microsoft Entra multifactor authentication - Microsoft Entra ID
 
 Microsoft Entra multifactor authentication helps safeguard access to data and applications, providing another layer of security by using a second form of authentication. Organizations can enable multifactor authentication with [Conditional Access](../conditional-access/overview) to make the solution fit their specific needs.
 

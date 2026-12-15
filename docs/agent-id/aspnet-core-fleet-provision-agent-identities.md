@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Provision agent identities for a fleet with ASP.NET Core - Microsoft Entra Agent ID | Microsoft Learn
+description: Create an agent identity and an optional agent's user account when an agent is deployed to a shared ASP.NET Core runtime, and delete them when it's retired.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/agent-id/aspnet-core-fleet-provision-agent-identities
+platformId: 94520905-4d98-1721-bf3f-2b33a7e2e6d2
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: Dickson-Mwendia
-ms.author: dmwendia
 ms.service: entra-id
 ms.subservice: agent-id
-manager: pmwongera
-description: Create an agent identity and an optional agent's user account when an agent is deployed to a shared ASP.NET Core runtime, and delete them when it's retired.
+manager: rogulati
 ms.topic: how-to
-ms.date: 2026-11-05T00:00:00.0000000Z
+ms.date: 2026-11-05T00:00:00Z
 ms.reviewer: dastrock
 ai-usage: ai-assisted
-locale: en-us
 document_id: a5b2f2f5-ec96-e492-38a2-6364ad792403
 document_version_independent_id: a5b2f2f5-ec96-e492-38a2-6364ad792403
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/agent-id/aspnet-core-fleet-provision-agent-identities.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: agent-id/aspnet-core-fleet-provision-agent-identities
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/agent-id/aspnet-core-fleet-provision-agent-identities.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d452572f-6212-498f-9050-ca4a9e50a425
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a12e40b7-59a2-4437-96e2-166ce622b864
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 94520905-4d98-1721-bf3f-2b33a7e2e6d2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/agent-id/aspnet-core-fleet-provision-agent-identities.md
 ---
 
-# Provision agent identities for a fleet with ASP.NET Core - Microsoft Entra Agent ID | Microsoft Learn
+# Provision agent identities for a fleet with ASP.NET Core - Microsoft Entra Agent ID
 
 When an agent is deployed to the fleet, the provisioning service authenticates as the agent identity blueprint and calls Microsoft Graph. It creates an agent identity and, if the agent needs one, an agent's user account. It records both in the agent directory so the runtime can select them on later token requests. When the agent is retired, the service deletes both identities.
 

@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Workday Expression Mapping Functions for Microsoft Entra ID Provisioning - Microsoft Entra ID | Microsoft Learn
+description: A comprehensive guide to commonly used expression mapping functions when configuring Workday to on-premises Active Directory/Microsoft Entra ID user provisioning. These functions help transform and map data from Workday to create appropriate user attributes in Microsoft Entra ID.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/app-provisioning/workday-expression-mapping-functions-guide
+platformId: 204beb5f-9f68-7c3d-5f21-36a8aa51d842
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: jenniferf-skc
-ms.author: jfields
 ms.service: entra-id
 ms.subservice: app-provisioning
-manager: dougeby
-description: A comprehensive guide to commonly used expression mapping functions when configuring Workday to on-premises Active Directory/Microsoft Entra ID user provisioning. These functions help transform and map data from Workday to create appropriate user attributes in Microsoft Entra ID.
+manager: arvinh
 ms.topic: reference
-ms.date: 2025-08-12T00:00:00.0000000Z
+ms.date: 2025-08-12T00:00:00Z
 ms.reviewer: chmutali
 ai-usage: ai-assisted
-locale: en-us
 document_id: bbd93903-a41a-fa95-d615-0e5ceb3370bd
 document_version_independent_id: bbd93903-a41a-fa95-d615-0e5ceb3370bd
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/app-provisioning/workday-expression-mapping-functions-guide.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/app-provisioning/workday-expression-mapping-functions-guide
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/app-provisioning/workday-expression-mapping-functions-guide.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8b896464-3b7d-4e1f-84b0-9bb45aeb5f64
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1d2d671-9549-46e8-918c-24349120dbf5
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-platformId: 204beb5f-9f68-7c3d-5f21-36a8aa51d842
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/app-provisioning/workday-expression-mapping-functions-guide.md
 ---
 
-# Workday Expression Mapping Functions for Microsoft Entra ID Provisioning - Microsoft Entra ID | Microsoft Learn
+# Workday Expression Mapping Functions for Microsoft Entra ID Provisioning - Microsoft Entra ID
 
 This article provides a comprehensive guide to commonly used expression mapping functions when configuring Workday to on-premises Active Directory / Microsoft Entra ID user provisioning. These functions help transform and map data from Workday to create appropriate user attributes in Microsoft Entra ID.
 

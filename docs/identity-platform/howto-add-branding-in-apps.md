@@ -1,47 +1,36 @@
 ---
-layout: Conceptual
 title: Sign in with Microsoft branding guidelines - Microsoft identity platform | Microsoft Learn
+description: Learn about application branding guidelines for Microsoft identity platform.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/howto-add-branding-in-apps
+platformId: bfc2215a-8e19-40e9-4f59-076efa2d7250
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Learn about application branding guidelines for Microsoft identity platform.
-manager: pmwongera
-ms.custom: 
-ms.date: 2023-12-15T00:00:00.0000000Z
-ms.reviewer: 
+manager: adamstoffel
+ms.date: 2023-12-15T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 403adab3-b02a-8098-b459-90dccfbd878b
 document_version_independent_id: cc4a3f4c-1ffc-c7de-9443-d022ad01e8b3
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/howto-add-branding-in-apps.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/howto-add-branding-in-apps
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/howto-add-branding-in-apps.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: bfc2215a-8e19-40e9-4f59-076efa2d7250
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/howto-add-branding-in-apps.md
 ---
 
-# Sign in with Microsoft branding guidelines - Microsoft identity platform | Microsoft Learn
+# Sign in with Microsoft branding guidelines - Microsoft identity platform
 
 When developing applications with the Microsoft identity platform, you need to direct your customers when they want to use their work or school account (managed in Microsoft Entra ID), or their personal account for sign-up and sign-in to your application.
 

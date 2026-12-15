@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Token Protection deployment guide - Web apps (Preview) - Microsoft Entra ID | Microsoft Learn
+description: Deploy Token Protection with Microsoft Entra Conditional Access for web apps that access Azure Resource Manager
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/conditional-access/deployment-guide-token-protection-web-apps
+platformId: 190b4ace-97c1-7bcf-2bbd-aef181a72b85
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: anfield27
+ms.author: sgrandhi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: anfield27
-ms.author: sgrandhi
 ms.service: entra-id
 ms.subservice: conditional-access
-manager: dougeby
-description: Deploy Token Protection with Microsoft Entra Conditional Access for web apps that access Azure Resource Manager
+manager: adamstoffel
 ms.topic: how-to
-ms.date: 2026-08-06T00:00:00.0000000Z
+ms.date: 2026-08-06T00:00:00Z
 ms.reviewer: sgrandhi
 ai-usage: ai-assisted
-locale: en-us
 document_id: 6a672d5b-f6cd-2bcc-1ca6-408b99220300
 document_version_independent_id: 6a672d5b-f6cd-2bcc-1ca6-408b99220300
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/conditional-access/deployment-guide-token-protection-web-apps.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/conditional-access/deployment-guide-token-protection-web-apps
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/conditional-access/deployment-guide-token-protection-web-apps.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/4e834929-0ce1-4c1d-9c81-fcb14721edfb
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/75670257-a3f0-4627-9981-8046f99219e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 190b4ace-97c1-7bcf-2bbd-aef181a72b85
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/conditional-access/deployment-guide-token-protection-web-apps.md
 ---
 
-# Token Protection deployment guide - Web apps (Preview) - Microsoft Entra ID | Microsoft Learn
+# Token Protection deployment guide - Web apps (Preview) - Microsoft Entra ID
 
 This guide covers the steps required to deploy and enforce Token Protection for sign-in session tokens used by web (browser-based) applications that access Azure Resource Manager (ARM).
 

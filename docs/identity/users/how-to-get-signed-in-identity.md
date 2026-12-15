@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Get signed in identity - Microsoft Entra ID | Microsoft Learn
+description: Get the unique identifier for the currently signed in account for Azure CLI so that you can use this identity with role-based access control in Azure to connect to various Azure services.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/users/how-to-get-signed-in-identity
+platformId: 08cebfd7-63d1-2555-3902-a7f1694afad8
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: myra-ramdenbourg
+ms.author: mramdenbourg
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: kenwith
-ms.author: kenwith
 ms.service: entra-id
 ms.subservice: users
-manager: dougeby
-description: Get the unique identifier for the currently signed in account for Azure CLI so that you can use this identity with role-based access control in Azure to connect to various Azure services.
+manager: mramdenbourg
 ms.topic: how-to
-ms.date: 2025-04-11T00:00:00.0000000Z
+ms.date: 2025-04-11T00:00:00Z
 zone_pivot_groups: interface-portal-cli-powershell
-locale: en-us
 document_id: 6b7a21d6-6753-e321-1c85-bb772237dba8
 document_version_independent_id: 6b7a21d6-6753-e321-1c85-bb772237dba8
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/users/how-to-get-signed-in-identity.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 interactive_type: azurecli,azurepowershell
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/users/how-to-get-signed-in-identity
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/users/how-to-get-signed-in-identity.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/089c8ba6-d135-43ff-bfaf-b8197fb72fb9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cdc80360-921e-4b45-947f-2719acf06f23
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/32516e21-6665-416f-be21-413febe47d91
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/539badf0-028a-4e3e-bda6-770b2552b4d8
-platformId: 08cebfd7-63d1-2555-3902-a7f1694afad8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/users/how-to-get-signed-in-identity.md
 ---
 
-# Get signed in identity - Microsoft Entra ID | Microsoft Learn
+# Get signed in identity - Microsoft Entra ID
 
 ## Overview
 

@@ -1,45 +1,36 @@
 ---
-layout: Conceptual
 title: Recover user authentication methods using Microsoft Entra Backup and Recovery - Microsoft Entra | Microsoft Learn
+description: Learn how to recover user authentication methods after accidental or malicious changes using Microsoft Entra Backup and Recovery
 canonicalUrl: https://learn.microsoft.com/en-us/entra/backup/recover-user-secrets
+platformId: bdbd1250-3815-a550-11b9-016f921875d7
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tafra00
+ms.author: tazkiaafra
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: kenwith
 ms.service: entra-id
-manager: dougeby
-description: Learn how to recover user authentication methods after accidental or malicious changes using Microsoft Entra Backup and Recovery
-ms.date: 2026-03-09T00:00:00.0000000Z
+manager: tazkiaafra
+ms.date: 2026-03-09T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 73a68806-681d-853a-eac6-eb1227f17c6e
 document_version_independent_id: 73a68806-681d-853a-eac6-eb1227f17c6e
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/backup/recover-user-secrets.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: backup/recover-user-secrets
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/backup/recover-user-secrets.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aebdc4a3-c54b-4eea-94e3-663d5e166f57
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1baec8e6-ab38-4b56-bb59-f6282d94f311
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: bdbd1250-3815-a550-11b9-016f921875d7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/backup/recover-user-secrets.md
 ---
 
-# Recover user authentication methods using Microsoft Entra Backup and Recovery - Microsoft Entra | Microsoft Learn
+# Recover user authentication methods using Microsoft Entra Backup and Recovery - Microsoft Entra
 
 Learn how to recover user authentication methods ("user secrets") in Microsoft Entra ID when they were accidentally or maliciously edited or deleted.
 

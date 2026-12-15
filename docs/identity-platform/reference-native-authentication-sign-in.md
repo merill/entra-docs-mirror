@@ -1,47 +1,39 @@
 ---
-layout: Conceptual
 title: Native authentication sign-in API reference - Microsoft identity platform | Microsoft Learn
+description: Discover sign-in methods, verify passwords and email passcodes, and handle policy-driven challenges with the Native Authentication API.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/reference-native-authentication-sign-in
+platformId: f0bfa3a4-fdfd-d7c9-62bc-433328a327fd
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: adamstoffel
-ms.author: adamstoffel
 ms.service: identity-platform
-description: Discover sign-in methods, verify passwords and email passcodes, and handle policy-driven challenges with the Native Authentication API.
+manager: adamstoffel
 ms.subservice: external
 ms.topic: reference
 ms.custom: msecd-doc-authoring-1030
-ms.date: 2026-11-13T00:00:00.0000000Z
+ms.date: 2026-11-13T00:00:00Z
 ai-usage: ai-generated
-locale: en-us
 document_id: 55221d5f-2822-02d4-7eb8-66269f1fe751
 document_version_independent_id: 55221d5f-2822-02d4-7eb8-66269f1fe751
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/reference-native-authentication-sign-in.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/reference-native-authentication-sign-in
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/reference-native-authentication-sign-in.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: f0bfa3a4-fdfd-d7c9-62bc-433328a327fd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/reference-native-authentication-sign-in.md
 ---
 
-# Native authentication sign-in API reference - Microsoft identity platform | Microsoft Learn
+# Native authentication sign-in API reference - Microsoft identity platform
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to external tenants.](../external-id/media/common/applies-to-yes.png) External tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

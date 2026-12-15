@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: What is Microsoft Entra Connect and Connect Health. - Microsoft Entra ID | Microsoft Learn
+description: Learn about the tools used to synchronize and monitor your on-premises environment with Microsoft Entra ID.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/whatis-azure-ad-connect
+platformId: 75f6d7f4-9c1e-ea7c-a48a-55d49e41b78a
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: boscoMW
-ms.author: bmutunga
 ms.service: entra-id
-manager: pmwongera
-description: Learn about the tools used to synchronize and monitor your on-premises environment with Microsoft Entra ID.
+manager: arvinh
 ms.topic: overview
-ms.date: 2026-09-10T00:00:00.0000000Z
+ms.date: 2026-09-10T00:00:00Z
 ms.subservice: hybrid-connect
-locale: en-us
 document_id: 86ed5438-9076-fa6f-d42a-e9bef29beb6e
 document_version_independent_id: f6490079-8f4a-f621-623b-d500b52abef8
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/hybrid/connect/whatis-azure-ad-connect.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/hybrid/connect/whatis-azure-ad-connect
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/hybrid/connect/whatis-azure-ad-connect.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: 75f6d7f4-9c1e-ea7c-a48a-55d49e41b78a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/hybrid/connect/whatis-azure-ad-connect.md
 ---
 
-# What is Microsoft Entra Connect and Connect Health. - Microsoft Entra ID | Microsoft Learn
+# What is Microsoft Entra Connect and Connect Health. - Microsoft Entra ID
 
 Microsoft Entra Connect is an on-premises Microsoft application designed to meet and accomplish your hybrid identity goals. If you're evaluating how to best meet your goals, you should also consider the cloud-managed solution [Microsoft Entra Cloud Sync](/en-us/azure/active-directory/cloud-sync/what-is-cloud-sync).
 

@@ -1,45 +1,37 @@
 ---
-layout: Conceptual
 title: Microsoft identity platform and OAuth 2.0 authorization code flow - Microsoft identity platform | Microsoft Learn
+description: Protocol reference for the Microsoft identity platform's implementation of the OAuth 2.0 authorization code grant
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/v2-oauth2-auth-code-flow
+platformId: 819b40e6-d1e9-ee3f-a033-eab9b7d15e32
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Protocol reference for the Microsoft identity platform's implementation of the OAuth 2.0 authorization code grant
-manager: dougeby
-ms.date: 2026-01-09T00:00:00.0000000Z
-ms.reviewer: jmprieur, ludwignick
+manager: adamstoffel
+ms.date: 2026-01-09T00:00:00Z
 ms.topic: reference
 ms.custom: sfi-ga-nochange, sfi-ropc-nochange
-locale: en-us
 document_id: 13b44819-ed7b-84bc-f5d2-2b937029f7df
 document_version_independent_id: db9f8408-c234-90d0-4817-3516e5fc3ba0
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/v2-oauth2-auth-code-flow.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/v2-oauth2-auth-code-flow
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/v2-oauth2-auth-code-flow.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 819b40e6-d1e9-ee3f-a033-eab9b7d15e32
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/v2-oauth2-auth-code-flow.md
 ---
 
-# Microsoft identity platform and OAuth 2.0 authorization code flow - Microsoft identity platform | Microsoft Learn
+# Microsoft identity platform and OAuth 2.0 authorization code flow - Microsoft identity platform
 
 The OAuth 2.0 authorization code grant type, or *auth code flow*, enables a client application to obtain authorized access to protected resources like web APIs. The auth code flow requires a user-agent that supports redirection from the authorization server (the Microsoft identity platform) back to your application. For example, a web browser, desktop, or mobile application operated by a user to sign in to your app and access their data.
 

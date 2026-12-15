@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: Inheritable permissions for Microsoft Entra Agent ID | Microsoft Learn
+description: Understand the difference between required resource access declarations and inheritable permissions for agent identity blueprints in Microsoft Entra Agent ID.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/agent-id/concept-inheritable-permissions
+platformId: 5bd8d231-7936-e212-9f84-e46e902d2fd2
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: Dickson-Mwendia
-ms.author: dmwendia
 ms.service: entra-id
 ms.subservice: agent-id
-manager: pmwongera
-description: Understand the difference between required resource access declarations and inheritable permissions for agent identity blueprints in Microsoft Entra Agent ID.
+manager: rogulati
 ms.reviewer: sarahlipsey
 ms.topic: concept-article
 ms.custom: msecd-doc-authoring-1012
-ms.date: 2026-04-30T00:00:00.0000000Z
+ms.date: 2026-04-30T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 04f525c5-efd6-314f-bd58-c3b1ad4703de
 document_version_independent_id: 04f525c5-efd6-314f-bd58-c3b1ad4703de
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/agent-id/concept-inheritable-permissions.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: agent-id/concept-inheritable-permissions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/agent-id/concept-inheritable-permissions.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 5bd8d231-7936-e212-9f84-e46e902d2fd2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/agent-id/concept-inheritable-permissions.md
 ---
 
-# Inheritable permissions for Microsoft Entra Agent ID | Microsoft Learn
+# Inheritable permissions for Microsoft Entra Agent ID
 
 When you build an agent identity blueprint, there are two key permission-related configurations: *required resource access* and *inheritable permissions*. These configurations work together to define what an agent needs, what administrators review during consent, and how permissions flow to agent identities.
 

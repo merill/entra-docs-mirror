@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: How to synchronize attributes for Lifecycle workflows - Microsoft Entra ID Governance | Microsoft Learn
+description: Describes overview of Lifecycle workflow attributes.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/how-to-lifecycle-workflow-sync-attributes
+platformId: 7a06a4c6-638f-ad78-a0fc-72b2dbfeda19
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: AlexFilipin
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: Describes overview of Lifecycle workflow attributes.
+manager: alfilipi
 ms.subservice: lifecycle-workflows
 ms.topic: troubleshooting
-ms.date: 2026-03-12T00:00:00.0000000Z
+ms.date: 2026-03-12T00:00:00Z
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 53987154-8f6c-1ddd-ec02-2b811ae74818
 document_version_independent_id: eaf44627-eddc-5aeb-7189-661d5dcb90fe
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/how-to-lifecycle-workflow-sync-attributes.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/how-to-lifecycle-workflow-sync-attributes
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/how-to-lifecycle-workflow-sync-attributes.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-platformId: 7a06a4c6-638f-ad78-a0fc-72b2dbfeda19
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/how-to-lifecycle-workflow-sync-attributes.md
 ---
 
-# How to synchronize attributes for Lifecycle workflows - Microsoft Entra ID Governance | Microsoft Learn
+# How to synchronize attributes for Lifecycle workflows - Microsoft Entra ID Governance
 
 Workflows contain specific tasks, which can run automatically against users based on the specified execution conditions. Automatic workflow scheduling is supported based on the employeeHireDate and employeeLeaveDateTime user attributes in Microsoft Entra ID.
 

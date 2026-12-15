@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Microsoft Entra general operations guide reference - Microsoft Entra | Microsoft Learn
+description: This operations reference guide describes the checks and actions you should take to secure general operations
 canonicalUrl: https://learn.microsoft.com/en-us/entra/architecture/ops-guide-ops
+platformId: 9332c254-696d-67d3-1935-622295491748
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: janicericketts
-ms.author: jricketts
 ms.service: entra
-manager: martinco
-description: This operations reference guide describes the checks and actions you should take to secure general operations
+manager: adamstoffel
 ms.topic: best-practice
-ms.date: 2022-08-17T00:00:00.0000000Z
+ms.date: 2022-08-17T00:00:00Z
 ms.reviewer: martinco
 ms.custom: sfi-ga-nochange, sfi-image-nochange
 ms.subservice: architecture
-locale: en-us
 document_id: 6b19c1be-f7c3-2464-b1da-5d3f4ce2d6db
 document_version_independent_id: 867283af-65b7-c769-9ac6-cf0ce9e3c47b
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/architecture/ops-guide-ops.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: architecture/ops-guide-ops
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/architecture/ops-guide-ops.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: 9332c254-696d-67d3-1935-622295491748
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/architecture/ops-guide-ops.md
 ---
 
-# Microsoft Entra general operations guide reference - Microsoft Entra | Microsoft Learn
+# Microsoft Entra general operations guide reference - Microsoft Entra
 
 This section of the [Microsoft Entra operations reference guide](ops-guide-intro) describes the checks and actions you should take to optimize the general operations of Microsoft Entra ID.
 

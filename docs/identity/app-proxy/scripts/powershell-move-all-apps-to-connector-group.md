@@ -1,47 +1,39 @@
 ---
-layout: Conceptual
 title: PowerShell sample - Move Microsoft Entra application proxy apps to another group - Microsoft Entra ID | Microsoft Learn
+description: Microsoft Entra application proxy PowerShell example used to move all applications currently assigned to a connector group to a different connector group.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/app-proxy/scripts/powershell-move-all-apps-to-connector-group
+platformId: 6f46c342-b208-3b07-c6a3-378e3137b221
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: KaTabish
+ms.author: katabish
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: kenwith
-ms.author: kenwith
 ms.service: entra-id
 ms.subservice: app-proxy
-manager: dougeby
-description: Microsoft Entra application proxy PowerShell example used to move all applications currently assigned to a connector group to a different connector group.
-ms.custom: 
+manager: katabish
 ms.topic: sample
-ms.date: 2026-03-11T00:00:00.0000000Z
+ms.date: 2026-03-11T00:00:00Z
 ms.reviewer: ashishj
 ai-usage: ai-assisted
-locale: en-us
 document_id: 2337982f-b184-2c55-5b77-e73afb3d1cee
 document_version_independent_id: eb3f79aa-b23d-7319-965f-6b47ce16ffbc
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/app-proxy/scripts/powershell-move-all-apps-to-connector-group.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/app-proxy/scripts/powershell-move-all-apps-to-connector-group
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/app-proxy/scripts/powershell-move-all-apps-to-connector-group.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: 6f46c342-b208-3b07-c6a3-378e3137b221
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/app-proxy/scripts/powershell-move-all-apps-to-connector-group.md
 ---
 
-# PowerShell sample - Move Microsoft Entra application proxy apps to another group - Microsoft Entra ID | Microsoft Learn
+# PowerShell sample - Move Microsoft Entra application proxy apps to another group - Microsoft Entra ID
 
 ## Overview
 

@@ -1,48 +1,38 @@
 ---
-layout: Conceptual
 title: Road to the cloud - Introduction to moving identity and access management from AD to Microsoft Entra ID - Microsoft Entra | Microsoft Learn
+description: Learn how to plan a migration of IAM from Active Directory to Microsoft Entra ID.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/architecture/road-to-the-cloud-introduction
+platformId: 91afe1e3-9b7b-f221-ca4b-75a41b323d67
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: janicericketts
-ms.author: jricketts
 ms.service: entra
-manager: martinco
-description: Learn how to plan a migration of IAM from Active Directory to Microsoft Entra ID.
-documentationCenter: ''
+manager: adamstoffel
 ms.topic: how-to
-ms.date: 2023-07-27T00:00:00.0000000Z
+ms.date: 2023-07-27T00:00:00Z
 ms.custom: references_regions
 ms.subservice: architecture
-locale: en-us
 document_id: e2b57dfb-d61f-2666-e9c6-a53a94f7de19
 document_version_independent_id: b2778047-b4fd-afd7-302e-ed8d03fc7057
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/architecture/road-to-the-cloud-introduction.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: architecture/road-to-the-cloud-introduction
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/architecture/road-to-the-cloud-introduction.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 91afe1e3-9b7b-f221-ca4b-75a41b323d67
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/architecture/road-to-the-cloud-introduction.md
 ---
 
-# Road to the cloud - Introduction to moving identity and access management from AD to Microsoft Entra ID - Microsoft Entra | Microsoft Learn
+# Road to the cloud - Introduction to moving identity and access management from AD to Microsoft Entra ID - Microsoft Entra
 
 Organizations are increasingly modernizing identity, access, and device management by reducing their dependence on on-premises Active Directory and adopting cloud-native capabilities in Microsoft Entra ID. Whether the goal is complete Active Directory retirement or a smaller, more secure on-premises footprint, this guidance helps you plan and execute that transformation.
 

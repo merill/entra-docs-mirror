@@ -1,19 +1,21 @@
 ---
-layout: Conceptual
 title: How to Configure Grant Controls in Microsoft Entra - Microsoft Entra ID | Microsoft Learn
+description: Learn how to configure grant controls in Microsoft Entra Conditional Access policies to secure access to your organization's resources effectively.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/conditional-access/concept-conditional-access-grant
+platformId: e67093ae-a1d2-8771-25bf-9f0ce84c350b
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tilarso
+ms.author: tilarso
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: tilarso
-ms.author: tilarso
 ms.service: entra-id
 ms.subservice: conditional-access
-manager: dougeby
-description: Learn how to configure grant controls in Microsoft Entra Conditional Access policies to secure access to your organization's resources effectively.
+manager: adamstoffel
 ms.topic: concept-article
-ms.date: 2026-10-06T00:00:00.0000000Z
+ms.date: 2026-10-06T00:00:00Z
 ai-usage: ai-assisted
 ms.reviewer: lhuangnorth, jogro
 ms.custom:
@@ -23,31 +25,22 @@ ms.custom:
 - ai-seo-date:08/28/2025
 - ai-gen-description
 - msecd-doc-authoring-108
-locale: en-us
 document_id: bd934939-4dbb-3a92-f996-56b9557f49ac
 document_version_independent_id: 3cda6b81-26e8-c9ac-e768-d912636a461b
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/conditional-access/concept-conditional-access-grant.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/conditional-access/concept-conditional-access-grant
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/conditional-access/concept-conditional-access-grant.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: e67093ae-a1d2-8771-25bf-9f0ce84c350b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/conditional-access/concept-conditional-access-grant.md
 ---
 
-# How to Configure Grant Controls in Microsoft Entra - Microsoft Entra ID | Microsoft Learn
+# How to Configure Grant Controls in Microsoft Entra - Microsoft Entra ID
 
 ## Overview
 

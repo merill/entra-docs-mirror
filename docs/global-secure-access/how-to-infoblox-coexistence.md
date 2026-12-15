@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Configure Microsoft Entra Global Secure Access with Infoblox - Global Secure Access | Microsoft Learn
+description: Learn how to configure Microsoft Entra Private Access and Infoblox Threat Defense together for private application access and DNS security.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-infoblox-coexistence
+platformId: dc9c3692-256b-cd46-31ce-325ac6607dc1
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: lirazbarak
+ms.author: lirazb
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: lirazbarak
-ms.author: lirazb
 ms.service: global-secure-access
-manager: dougeby
-description: Learn how to configure Microsoft Entra Private Access and Infoblox Threat Defense together for private application access and DNS security.
+manager: alexpav
 ms.topic: how-to
 ms.custom: msecd-doc-authoring-1030
-ms.date: 2026-10-21T00:00:00.0000000Z
+ms.date: 2026-10-21T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: a6a10e43-25b9-c853-4195-dbddbbf1ac68
 document_version_independent_id: a6a10e43-25b9-c853-4195-dbddbbf1ac68
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/how-to-infoblox-coexistence.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/how-to-infoblox-coexistence
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/how-to-infoblox-coexistence.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d5321f31-a36c-484d-a808-69f9088f4f84
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6032d191-3b2e-4df1-9108-c955546973aa
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: dc9c3692-256b-cd46-31ce-325ac6607dc1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/how-to-infoblox-coexistence.md
 ---
 
-# Configure Microsoft Entra Global Secure Access with Infoblox - Global Secure Access | Microsoft Learn
+# Configure Microsoft Entra Global Secure Access with Infoblox - Global Secure Access
 
 This article describes how to configure Microsoft Entra Global Secure Access with Infoblox Threat Defense so private application traffic and DNS security work together.
 

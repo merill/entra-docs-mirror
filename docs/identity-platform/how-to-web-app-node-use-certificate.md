@@ -1,46 +1,36 @@
 ---
-layout: Conceptual
 title: Use client certificate for authentication in your Node.js web app - Microsoft identity platform | Microsoft Learn
+description: Learn how to use client certificate instead of secrets for authentication in your Node.js web app
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/how-to-web-app-node-use-certificate
+platformId: 4a8552da-0059-8aec-0835-ced4898ef0e1
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Learn how to use client certificate instead of secrets for authentication in your Node.js web app
-manager: dougeby
+manager: adamstoffel
 ms.topic: how-to
-ms.date: 2025-03-16T00:00:00.0000000Z
-ms.custom: 
-locale: en-us
+ms.date: 2025-03-16T00:00:00Z
 document_id: 4d695c13-63d6-ec51-8297-2c069889731b
 document_version_independent_id: 4d695c13-63d6-ec51-8297-2c069889731b
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/how-to-web-app-node-use-certificate.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/how-to-web-app-node-use-certificate
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/how-to-web-app-node-use-certificate.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f488294d-f483-456e-94e3-755f933b811b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7ebba99b-05c3-4387-8883-f7bbf6632cb8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/02662057-0b9b-40f4-a3c7-537125b6d283
-- https://authoring-docs-microsoft.poolparty.biz/devrel/006ab567-b18c-4cf1-9a25-c24daa46ede1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 4a8552da-0059-8aec-0835-ced4898ef0e1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/how-to-web-app-node-use-certificate.md
 ---
 
-# Use client certificate for authentication in your Node.js web app - Microsoft identity platform | Microsoft Learn
+# Use client certificate for authentication in your Node.js web app - Microsoft identity platform
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to external tenants.](../external-id/media/common/applies-to-yes.png) External tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: Plan your Microsoft Entra hybrid join deployment - Microsoft Entra ID | Microsoft Learn
+description: Explains the steps that are required to implement Microsoft Entra hybrid joined devices in your environment.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/devices/hybrid-join-plan
+platformId: f7aa776a-8286-67a4-c911-a5b6274ee4e1
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: mipetriu
+ms.author: mipetriu
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id
 ms.subservice: devices
-manager: dougeby
-description: Explains the steps that are required to implement Microsoft Entra hybrid joined devices in your environment.
+manager: mipetriu
 ms.topic: concept-article
-ms.date: 2025-06-27T00:00:00.0000000Z
+ms.date: 2025-06-27T00:00:00Z
 ms.reviewer: sandeo
-locale: en-us
 document_id: 72cdc251-618a-e84e-f40d-960b0ac69f99
 document_version_independent_id: 8cbaba3c-e883-2c71-28fb-f88db3fcaf7d
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/devices/hybrid-join-plan.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/devices/hybrid-join-plan
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/devices/hybrid-join-plan.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: f7aa776a-8286-67a4-c911-a5b6274ee4e1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/devices/hybrid-join-plan.md
 ---
 
-# Plan your Microsoft Entra hybrid join deployment - Microsoft Entra ID | Microsoft Learn
+# Plan your Microsoft Entra hybrid join deployment - Microsoft Entra ID
 
 If you have an on-premises Active Directory Domain Services (AD DS) environment and you want to join your AD DS domain-joined computers to Microsoft Entra ID, you can accomplish this task by doing Microsoft Entra hybrid join.
 

@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Build resilience in customer identity and access management with Azure AD B2C - Microsoft Entra | Microsoft Learn
+description: Learn methods to build resilience in customer identity and access management (CIAM) using Azure AD B2C.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/architecture/resilience-b2c
+platformId: 44e3408f-bf4a-f899-34cb-0b772b6fa7be
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: janicericketts
-ms.author: jricketts
 ms.service: entra
-manager: martinco
-description: Learn methods to build resilience in customer identity and access management (CIAM) using Azure AD B2C.
+manager: adamstoffel
 ms.topic: how-to
 ms.reviewer: gasinh
-ms.date: 2025-05-20T00:00:00.0000000Z
+ms.date: 2025-05-20T00:00:00Z
 ms.subservice: architecture
-locale: en-us
 document_id: 2df4438d-1eba-51ec-30ed-8464acfe6971
 document_version_independent_id: 8867a5a7-f78b-8eb7-f7e9-a4c4fb0709c7
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/architecture/resilience-b2c.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: architecture/resilience-b2c
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/architecture/resilience-b2c.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 44e3408f-bf4a-f899-34cb-0b772b6fa7be
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/architecture/resilience-b2c.md
 ---
 
-# Build resilience in customer identity and access management with Azure AD B2C - Microsoft Entra | Microsoft Learn
+# Build resilience in customer identity and access management with Azure AD B2C - Microsoft Entra
 
 Important
 

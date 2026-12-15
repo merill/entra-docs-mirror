@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Common hybrid scenarios with Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+description: Compare Microsoft Entra Cloud Sync, Connect Sync, MIM, and ECMA Host support for hybrid identity scenarios, including device synchronization and hybrid join.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/hybrid/common-scenarios
+platformId: 01da382d-781f-56ac-4257-9bf1eb2b5518
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: darshanmaiya
+ms.author: damaiya
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: omondiatieno
-ms.author: jomondi
 ms.service: entra-id
-manager: pmwongera
-description: Compare Microsoft Entra Cloud Sync, Connect Sync, MIM, and ECMA Host support for hybrid identity scenarios, including device synchronization and hybrid join.
+manager: damaiya
 ms.topic: concept-article
 ms.tgt_pltfrm: na
-ms.date: 2026-10-06T00:00:00.0000000Z
+ms.date: 2026-10-06T00:00:00Z
 ms.custom: msecd-doc-authoring-1023
 ai-usage: ai-assisted
-locale: en-us
 document_id: 046da8df-6e74-696f-4b4a-ce920e1e30e1
 document_version_independent_id: 0a20365b-4e77-d9f2-98f0-ba1a914c49c4
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/hybrid/common-scenarios.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/hybrid/common-scenarios
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/hybrid/common-scenarios.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fecfc034-c4c2-43e6-be47-948bd4addcea
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/16cf36da-59bd-4744-91e9-295292c63e5e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 01da382d-781f-56ac-4257-9bf1eb2b5518
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/hybrid/common-scenarios.md
 ---
 
-# Common hybrid scenarios with Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn
+# Common hybrid scenarios with Microsoft Entra ID - Microsoft Entra ID
 
 Compare Microsoft Entra Cloud Sync, Connect Sync, Microsoft Identity Manager (MIM), and the ECMA Host connector to find a tool that supports your hybrid identity and provisioning scenarios.
 

@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Microsoft Entra tenants for business partner access guidance - Microsoft Entra | Microsoft Learn
+description: Learn about Microsoft Entra tenant architecture for business partner access so that you can identify your needs and compare architectural options.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/architecture/tenant-estate-business-partner
+platformId: 11afdb85-0b24-0127-7053-b7377f16349e
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: bathawes
+ms.author: beathawe
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: bathawes
-ms.author: beathawe
 ms.service: entra
-manager: martinco
-description: Learn about Microsoft Entra tenant architecture for business partner access so that you can identify your needs and compare architectural options.
+manager: adamstoffel
 ms.reviewer: ramical
 ms.subservice: architecture
 ms.topic: concept-article
-ms.date: 2026-06-22T00:00:00.0000000Z
+ms.date: 2026-06-22T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 6852e32a-b7f7-35f7-fb6b-e24ae6ea0faf
 document_version_independent_id: 6852e32a-b7f7-35f7-fb6b-e24ae6ea0faf
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/architecture/tenant-estate-business-partner.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: architecture/tenant-estate-business-partner
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/architecture/tenant-estate-business-partner.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 11afdb85-0b24-0127-7053-b7377f16349e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/architecture/tenant-estate-business-partner.md
 ---
 
-# Microsoft Entra tenants for business partner access guidance - Microsoft Entra | Microsoft Learn
+# Microsoft Entra tenants for business partner access guidance - Microsoft Entra
 
 Designing your Microsoft Entra **tenant estate** — the set of tenants your organization operates — means balancing security, compliance, administrative complexity, and user experience. While a single production tenant is ideal for simplicity and user experience, your specific business and technical requirements might necessitate multiple production tenants.
 

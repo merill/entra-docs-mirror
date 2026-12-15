@@ -1,50 +1,40 @@
 ---
-layout: FAQ
 title: Microsoft Entra CBA FAQ - Microsoft Entra ID | Microsoft Learn
+description: Frequently asked questions and answers for Microsoft Entra certificate-based authentication (CBA).
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/authentication/certificate-based-authentication-faq
-summary: >
-  <p>This article addresses frequently asked questions about how Microsoft Entra certificate-based authentication (CBA) works.
-
-  Check back for updated content.</p>
+platformId: 4154ee21-1258-d4e9-78cc-c5b86d0ce97d
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: faq
+summary: "<p>This article addresses frequently asked questions about how Microsoft Entra certificate-based authentication (CBA) works.\nCheck back for updated content.</p>"
+schema: FAQ
+author: tilarso
+ms.author: tilarso
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: Justinha
-ms.author: justinha
 ms.service: entra-id
 ms.subservice: authentication
-manager: dougeby
-description: Frequently asked questions and answers for Microsoft Entra certificate-based authentication (CBA).
+manager: tilarso
 ms.custom: no-azure-ad-ps-ref - sfi-image-nochange
 ms.topic: faq
-ms.date: 2025-03-04T00:00:00.0000000Z
+ms.date: 2025-03-04T00:00:00Z
 ms.reviewer: vimrang
-locale: en-us
 document_id: 4f1688ea-d81d-e3e3-d218-aaf929898feb
 document_version_independent_id: e061ad3d-0957-1773-a397-e5fa505a8144
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/authentication/certificate-based-authentication-faq.yml
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: faq
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/authentication/certificate-based-authentication-faq
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/authentication/certificate-based-authentication-faq.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 4154ee21-1258-d4e9-78cc-c5b86d0ce97d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/authentication/certificate-based-authentication-faq.yml
 ---
 
-# Microsoft Entra CBA FAQ - Microsoft Entra ID | Microsoft Learn
+# Microsoft Entra CBA FAQ - Microsoft Entra ID
 
 This article addresses frequently asked questions about how Microsoft Entra certificate-based authentication (CBA) works. Check back for updated content.
 

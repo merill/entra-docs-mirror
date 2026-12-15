@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Recover application secrets using Microsoft Entra Backup and Recovery - Microsoft Entra | Microsoft Learn
+description: Learn how to recover application secrets and credentials after accidental or malicious changes using Microsoft Entra Backup and Recovery
 canonicalUrl: https://learn.microsoft.com/en-us/entra/backup/recover-applications
+platformId: 44a4757f-5653-3e5d-c7b0-c5ccbc63d970
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tafra00
+ms.author: tazkiaafra
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: kenwith
 ms.service: entra-id
-manager: dougeby
-description: Learn how to recover application secrets and credentials after accidental or malicious changes using Microsoft Entra Backup and Recovery
-ms.date: 2026-03-09T00:00:00.0000000Z
+manager: tazkiaafra
+ms.date: 2026-03-09T00:00:00Z
 ms.topic: how-to
 ai-usage: ai-assisted
-locale: en-us
 document_id: 6b08d5fb-f0d7-9a23-469c-301075e36381
 document_version_independent_id: 6b08d5fb-f0d7-9a23-469c-301075e36381
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/backup/recover-applications.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: backup/recover-applications
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/backup/recover-applications.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aebdc4a3-c54b-4eea-94e3-663d5e166f57
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f488294d-f483-456e-94e3-755f933b811b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1baec8e6-ab38-4b56-bb59-f6282d94f311
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/02662057-0b9b-40f4-a3c7-537125b6d283
-platformId: 44a4757f-5653-3e5d-c7b0-c5ccbc63d970
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/backup/recover-applications.md
 ---
 
-# Recover application secrets using Microsoft Entra Backup and Recovery - Microsoft Entra | Microsoft Learn
+# Recover application secrets using Microsoft Entra Backup and Recovery - Microsoft Entra
 
 This article describes how to restore application secrets after accidental or malicious changes, using Microsoft Entra Backup and Recovery.
 

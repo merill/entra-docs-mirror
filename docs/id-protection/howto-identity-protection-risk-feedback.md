@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: Provide risk feedback in Microsoft Entra ID Protection - Microsoft Entra ID Protection | Microsoft Learn
+description: How and why should you provide feedback on ID Protection risk detections.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-protection/howto-identity-protection-risk-feedback
+platformId: 66c06e4f-f676-0015-41d4-83b3981c3d51
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tilarso
+ms.author: tilarso
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: shlipsey3
-ms.author: sarahlipsey
 ms.service: entra-id-protection
-manager: dougeby
-description: How and why should you provide feedback on ID Protection risk detections.
+manager: tilarso
 ms.topic: how-to
-ms.date: 2025-05-27T00:00:00.0000000Z
+ms.date: 2025-05-27T00:00:00Z
 ms.reviewer: cokoopma
-locale: en-us
 document_id: b9652e4f-49ee-9aec-291e-52f74962767d
 document_version_independent_id: 505f2728-2c65-57f0-d644-c627b51de8ad
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-protection/howto-identity-protection-risk-feedback.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-protection/howto-identity-protection-risk-feedback
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-protection/howto-identity-protection-risk-feedback.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/079cf7bf-da09-4bd3-ab74-bd5a5da031d1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b606cead-f1a2-4925-9a71-5fbd7a0d9b81
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 66c06e4f-f676-0015-41d4-83b3981c3d51
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-protection/howto-identity-protection-risk-feedback.md
 ---
 
-# Provide risk feedback in Microsoft Entra ID Protection - Microsoft Entra ID Protection | Microsoft Learn
+# Provide risk feedback in Microsoft Entra ID Protection - Microsoft Entra ID Protection
 
 Microsoft Entra ID Protection allows you to give feedback on its risk assessment.
 

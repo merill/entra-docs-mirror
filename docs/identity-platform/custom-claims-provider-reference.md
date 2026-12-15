@@ -1,47 +1,36 @@
 ---
-layout: Conceptual
 title: OnTokenIssuanceStart event reference - Microsoft identity platform | Microsoft Learn
+description: REST API schema and claims mapping policy reference for the OnTokenIssuanceStart event.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/custom-claims-provider-reference
+platformId: 05cb7535-66ed-9559-9b7c-b9d3639f4e31
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: REST API schema and claims mapping policy reference for the OnTokenIssuanceStart event.
-manager: pmwongera
-ms.custom: 
-ms.date: 2025-05-25T00:00:00.0000000Z
-ms.reviewer: jasuri
+manager: adamstoffel
+ms.date: 2025-05-25T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: fe819e4f-33cb-8ab0-a5f1-f197e9fbe499
 document_version_independent_id: f1818b00-ab24-133a-2ca0-6a268c842614
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/custom-claims-provider-reference.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/custom-claims-provider-reference
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/custom-claims-provider-reference.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 05cb7535-66ed-9559-9b7c-b9d3639f4e31
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/custom-claims-provider-reference.md
 ---
 
-# OnTokenIssuanceStart event reference - Microsoft identity platform | Microsoft Learn
+# OnTokenIssuanceStart event reference - Microsoft identity platform
 
 In this how-to guide, you can learn about the REST API schema and claims mapping policy structure for custom claim provider events.
 

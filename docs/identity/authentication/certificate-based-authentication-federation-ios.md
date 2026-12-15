@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Certificate-based authentication with federation on iOS - Microsoft Entra ID | Microsoft Learn
+description: Learn about the supported scenarios and the requirements for configuring certificate-based authentication for Microsoft Entra ID in solutions with iOS devices
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/authentication/certificate-based-authentication-federation-ios
+platformId: e7efa4a7-e2b0-d929-5747-974f527fa9b9
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tilarso
+ms.author: tilarso
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: Justinha
-ms.author: justinha
 ms.service: entra-id
 ms.subservice: authentication
-manager: dougeby
-description: Learn about the supported scenarios and the requirements for configuring certificate-based authentication for Microsoft Entra ID in solutions with iOS devices
+manager: tilarso
 ms.custom: has-azure-ad-ps-ref, azure-ad-ref-level-one-done, sfi-ropc-nochange
 ms.topic: how-to
-ms.date: 2025-03-04T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-03-04T00:00:00Z
 document_id: bc28fed5-f6ab-481c-26cc-cde205b96e82
 document_version_independent_id: dd651a08-3713-db8f-c535-6bfc9efd6e81
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/authentication/certificate-based-authentication-federation-ios.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/authentication/certificate-based-authentication-federation-ios
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/authentication/certificate-based-authentication-federation-ios.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3e34b70d-bca0-4369-a01b-71d1edfd427b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ca32b3f-fa14-46df-b09a-9c4a591d6396
-platformId: e7efa4a7-e2b0-d929-5747-974f527fa9b9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/authentication/certificate-based-authentication-federation-ios.md
 ---
 
-# Certificate-based authentication with federation on iOS - Microsoft Entra ID | Microsoft Learn
+# Certificate-based authentication with federation on iOS - Microsoft Entra ID
 
 To improve security, iOS devices can use certificate-based authentication (CBA) to authenticate to Microsoft Entra ID using a client certificate on their device when connecting to the following applications or services:
 

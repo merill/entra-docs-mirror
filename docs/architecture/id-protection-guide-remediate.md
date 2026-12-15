@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: Microsoft Entra ID Protection to Self-Remediate User Risk - Microsoft Entra | Microsoft Learn
+description: Learn how IT administrators use Microsoft Entra ID Protection to identify and remediate identity risks for users that access enterprise-managed resources.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/architecture/id-protection-guide-remediate
+platformId: c618e0c5-a1ba-40b8-37f6-2ae50acb160b
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: janicericketts
-ms.author: jricketts
 ms.service: entra-id-protection
-manager: martinco
-description: Learn how IT administrators use Microsoft Entra ID Protection to identify and remediate identity risks for users that access enterprise-managed resources.
+manager: adamstoffel
 ms.reviewer: gasinh
 ms.topic: concept-article
-ms.date: 2025-10-31T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-10-31T00:00:00Z
 document_id: 19430a8c-6c90-fc26-cb92-8132f5322d40
 document_version_independent_id: 19430a8c-6c90-fc26-cb92-8132f5322d40
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/architecture/id-protection-guide-remediate.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: architecture/id-protection-guide-remediate
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/architecture/id-protection-guide-remediate.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/079cf7bf-da09-4bd3-ab74-bd5a5da031d1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b606cead-f1a2-4925-9a71-5fbd7a0d9b81
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: c618e0c5-a1ba-40b8-37f6-2ae50acb160b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/architecture/id-protection-guide-remediate.md
 ---
 
-# Microsoft Entra ID Protection to Self-Remediate User Risk - Microsoft Entra | Microsoft Learn
+# Microsoft Entra ID Protection to Self-Remediate User Risk - Microsoft Entra
 
 The proof-of-concept (PoC) guidance in this series of articles helps you to learn, deploy, and test Microsoft Entra ID Protection to detect, investigate, and remediate identity-based risks.
 

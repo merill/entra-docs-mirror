@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Microsoft Entra activity log integration options - Microsoft Entra ID | Microsoft Learn
+description: Introduction to the options and considerations for integrating Microsoft Entra activity logs with storage and analysis tools.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/monitoring-health/concept-log-monitoring-integration-options-considerations
+platformId: b35dce64-b829-b723-ba59-48811e22d1d4
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: dkershaw10
+ms.author: dkershaw
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: jenniferf-skc
-ms.author: jfields
 ms.service: entra-id
 ms.subservice: monitoring-health
-manager: dougeby
-description: Introduction to the options and considerations for integrating Microsoft Entra activity logs with storage and analysis tools.
+manager: dkershaw
 ms.topic: concept-article
-ms.date: 2025-05-27T00:00:00.0000000Z
+ms.date: 2025-05-27T00:00:00Z
 ms.reviewer: egreenberg14
-locale: en-us
 document_id: 39bd6875-8c82-02ff-5b74-86bc9ce5b902
 document_version_independent_id: d9d36752-ac83-89b1-e22d-32ba6a41d7e5
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/monitoring-health/concept-log-monitoring-integration-options-considerations.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/monitoring-health/concept-log-monitoring-integration-options-considerations
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/monitoring-health/concept-log-monitoring-integration-options-considerations.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: b35dce64-b829-b723-ba59-48811e22d1d4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/monitoring-health/concept-log-monitoring-integration-options-considerations.md
 ---
 
-# Microsoft Entra activity log integration options - Microsoft Entra ID | Microsoft Learn
+# Microsoft Entra activity log integration options - Microsoft Entra ID
 
 Using **Diagnostic settings** in Microsoft Entra ID, you can route activity logs to several endpoints for long term data retention and insights. You can archive logs for storage, route to Security Information and Event Management (SIEM) tools, and integrate logs with Azure Monitor logs.
 

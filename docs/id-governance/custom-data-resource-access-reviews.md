@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Include custom data provided resource in the catalog for catalog user Access Reviews - Microsoft Entra ID Governance | Microsoft Learn
+description: Learn how to include custom data provided resource in Microsoft Entra catalogs to create user Access Reviews for disconnected applications.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/custom-data-resource-access-reviews
+platformId: 62ce6ac4-c606-d5a8-72af-2eac307df7f7
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: AlexFilipin
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
+manager: alfilipi
 ms.reviewer: jgangadhar
-description: Learn how to include custom data provided resource in Microsoft Entra catalogs to create user Access Reviews for disconnected applications.
 ms.subservice: access-reviews
 ms.topic: how-to
-ms.date: 2026-03-12T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-12-11T00:00:00Z
+ms.custom: msecd-doc-authoring-1026
+ai-usage: ai-assisted
 document_id: 48fc8acd-7bf6-9507-5131-a9fb182f4636
 document_version_independent_id: 48fc8acd-7bf6-9507-5131-a9fb182f4636
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/custom-data-resource-access-reviews.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/custom-data-resource-access-reviews
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/custom-data-resource-access-reviews.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e60d1924-c4ad-4104-bd1b-973758bbac7a
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac4b7417-d4c2-43d4-94bf-f22fa1416b34
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/91d5f984-ee3d-43c4-9daf-bb09a6bc4e1a
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68876bab-7da4-4e70-b295-395b3a255a1f
-platformId: 62ce6ac4-c606-d5a8-72af-2eac307df7f7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/custom-data-resource-access-reviews.md
 ---
 
-# Include custom data provided resource in the catalog for catalog user Access Reviews - Microsoft Entra ID Governance | Microsoft Learn
+# Include custom data provided resource in the catalog for catalog user Access Reviews - Microsoft Entra ID Governance
 
 Organizations often have applications that aren’t yet integrated with Microsoft Entra but still need to be governed. Using custom data provided resources, you can include these disconnected applications in Microsoft Entra ID access reviews by uploading their access data directly into a catalog.
 
@@ -104,7 +97,14 @@ With a catalog created, you can add custom data provided resources to it by doin
 3. On the Access reviews template screen, select **Review users access across multiple resource types within a catalog**, and select **catalog review template**. ![Screenshot of the access review templates page.](media/catalog-access-reviews/access-review-templates.png)
 4. Enter [basic information](create-access-review) about the workflow and select **Next**.
 5. On the **resources** tab, select the catalog where you added the resources and select **Next**.
-6. On the **Reviewers and schedule** tab, select reviewers you want to conduct access reviews. Currently only single stage reviews where the managers of the users who the access reviews are for can be set as reviewers.
+6. On the **Reviewers and schedule** tab, select reviewers. You can configure two-stage reviews. For each stage, select **Managers of users**, **Resource owner(s)**, or **Users review their own access**. Resource owners depend on the resource type:
+
+    - For applications, the application owners review access.
+    - For groups, the group owners review access.
+    - For access packages, the access package assignment managers review access.
+    - For custom disconnected resources, the resource owners specified in the CSV template's `EntitlementOwners_Users` and `EntitlementOwners_Groups` columns review access.
+
+    If the primary reviewer can't be resolved, you can select any user or group as a fallback reviewer.
 7. Select **Create**.
 
 You can also create an access review programmatically using Microsoft Graph. For more information, see [Create a single stage access review on a catalog](/en-us/graph/api/accessreviewset-post-definitions?view=graph-rest-beta&amp;tabs=http&amp;preserve-view=true#example-6-create-a-single-stage-access-review-on-a-catalog).

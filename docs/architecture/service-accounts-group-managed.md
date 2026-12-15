@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Secure group managed service accounts - Microsoft Entra | Microsoft Learn
+description: A guide to securing group managed service accounts (gMSAs)
 canonicalUrl: https://learn.microsoft.com/en-us/entra/architecture/service-accounts-group-managed
+platformId: 036779f7-e1a3-7a00-e83f-5e14e547b840
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: janicericketts
-ms.author: jricketts
 ms.service: entra
-manager: martinco
-description: A guide to securing group managed service accounts (gMSAs)
+manager: adamstoffel
 ms.topic: how-to
-ms.date: 2023-02-09T00:00:00.0000000Z
+ms.date: 2023-02-09T00:00:00Z
 ms.subservice: architecture
-locale: en-us
 document_id: 4b50bdb8-c331-4ce5-e391-e726f49a11d2
 document_version_independent_id: f9b1d5db-9e91-ec5a-490c-d8ddbb71eb23
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/architecture/service-accounts-group-managed.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: architecture/service-accounts-group-managed
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/architecture/service-accounts-group-managed.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-platformId: 036779f7-e1a3-7a00-e83f-5e14e547b840
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/architecture/service-accounts-group-managed.md
 ---
 
-# Secure group managed service accounts - Microsoft Entra | Microsoft Learn
+# Secure group managed service accounts - Microsoft Entra
 
 Group managed service accounts (gMSAs) are domain accounts to help secure services. gMSAs can run on one server, or in a server farm, such as systems behind a network load balancing or Internet Information Services (IIS) server. After you configure your services to use a gMSA principal, account password management is handled by the Windows operating system (OS).
 

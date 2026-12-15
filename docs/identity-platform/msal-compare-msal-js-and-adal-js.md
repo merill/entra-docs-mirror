@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Migrate your JavaScript application from ADAL.js to MSAL.js - Microsoft identity platform | Microsoft Learn
+description: How to update your existing JavaScript application to use the Microsoft Authentication Library (MSAL) for authentication and authorization instead of the Active Directory Authentication Library (ADAL).
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/msal-compare-msal-js-and-adal-js
+platformId: cda4f892-136c-3190-a14d-fc08eb69f315
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: How to update your existing JavaScript application to use the Microsoft Authentication Library (MSAL) for authentication and authorization instead of the Active Directory Authentication Library (ADAL).
-manager: pmwongera
-ms.date: 2021-07-06T00:00:00.0000000Z
+manager: adamstoffel
+ms.date: 2021-07-06T00:00:00Z
 ms.topic: how-to
 ms.custom: has-adal-ref, sfi-ropc-nochange
-locale: en-us
 document_id: 5ea18eae-23e6-ce30-4287-75a374c51315
 document_version_independent_id: c9ee7f09-73dd-ffee-4b4f-cb3b22d1b959
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/msal-compare-msal-js-and-adal-js.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/msal-compare-msal-js-and-adal-js
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/msal-compare-msal-js-and-adal-js.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5f286262-a4cb-47f4-92d3-dc24f172492b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1e31b9be-b6e9-4221-a20b-d1460dbd5dfa
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90571f66-8410-4272-8117-79ce87fc2dcc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8d63a4c4-4889-43b4-a98e-8e50dbfdb083
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: cda4f892-136c-3190-a14d-fc08eb69f315
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/msal-compare-msal-js-and-adal-js.md
 ---
 
-# Migrate your JavaScript application from ADAL.js to MSAL.js - Microsoft identity platform | Microsoft Learn
+# Migrate your JavaScript application from ADAL.js to MSAL.js - Microsoft identity platform
 
 [Microsoft Authentication Library for JavaScript](https://github.com/AzureAD/microsoft-authentication-library-for-js) (MSAL.js, also known as `msal-browser`) 2.x is the authentication library we recommend using with JavaScript applications on the Microsoft identity platform. This article highlights the changes you need to make to migrate an app that uses the ADAL.js to use MSAL.js 2.x
 

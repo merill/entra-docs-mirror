@@ -1,45 +1,37 @@
 ---
-layout: Conceptual
 title: Convert single-tenant app to multitenant on Microsoft Entra ID - Microsoft identity platform | Microsoft Learn
+description: Shows how to convert an existing single-tenant app to a multitenant app that can sign in a user from any Microsoft Entra tenant.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/howto-convert-app-to-be-multi-tenant
+platformId: 12b2c7fd-ffd3-e8a8-822b-0a6f3361e92d
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Shows how to convert an existing single-tenant app to a multitenant app that can sign in a user from any Microsoft Entra tenant.
-manager: pmwongera
-ms.date: 2024-11-13T00:00:00.0000000Z
-ms.reviewer: jmprieur, sureshja
+manager: adamstoffel
+ms.date: 2024-11-13T00:00:00Z
 ms.topic: how-to
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 326f7173-a654-fda7-2438-6905da3fdbef
 document_version_independent_id: 7dbc5a10-9d61-26e1-f532-973b4bdfae9a
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/howto-convert-app-to-be-multi-tenant.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/howto-convert-app-to-be-multi-tenant
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/howto-convert-app-to-be-multi-tenant.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 12b2c7fd-ffd3-e8a8-822b-0a6f3361e92d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/howto-convert-app-to-be-multi-tenant.md
 ---
 
-# Convert single-tenant app to multitenant on Microsoft Entra ID - Microsoft identity platform | Microsoft Learn
+# Convert single-tenant app to multitenant on Microsoft Entra ID - Microsoft identity platform
 
 If you offer a Software as a Service (SaaS) application to many organizations, you can configure your application to accept sign-ins from any Microsoft Entra tenant by converting it to multitenant. Users in any Microsoft Entra tenant will be able to sign in to your application after consenting to use their account with your application.
 

@@ -1,42 +1,37 @@
 ---
-layout: Conceptual
 title: What is the Microsoft Entra Connect Administration Agent - Microsoft Entra Connect - Microsoft Entra ID | Microsoft Learn
+description: Describes the tools that are used to synchronize and monitor your on-premises environment with Microsoft Entra ID.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/whatis-aadc-admin-agent
+platformId: a555a5ef-be63-d76f-5330-8427c58e3408
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: boscoMW
-ms.author: bmutunga
 ms.service: entra-id
-manager: pmwongera
-description: Describes the tools that are used to synchronize and monitor your on-premises environment with Microsoft Entra ID.
+manager: arvinh
 ms.topic: overview
-ms.date: 2025-04-09T00:00:00.0000000Z
+ms.date: 2025-04-09T00:00:00Z
 ms.subservice: hybrid-connect
-locale: en-us
 document_id: a2820699-005d-daa9-e4c1-447d349724ff
 document_version_independent_id: 7305384a-340c-0a95-d9fa-242dafbff605
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/hybrid/connect/whatis-aadc-admin-agent.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/hybrid/connect/whatis-aadc-admin-agent
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/hybrid/connect/whatis-aadc-admin-agent.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: a555a5ef-be63-d76f-5330-8427c58e3408
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/hybrid/connect/whatis-aadc-admin-agent.md
 ---
 
-# What is the Microsoft Entra Connect Administration Agent - Microsoft Entra Connect - Microsoft Entra ID | Microsoft Learn
+# What is the Microsoft Entra Connect Administration Agent - Microsoft Entra Connect - Microsoft Entra ID
 
 The Microsoft Entra Connect Administration Agent is a component of Microsoft Entra Connect that can be installed on a Microsoft Entra Connect server. The agent is used to collect specific data from your hybrid Active Directory environment. The collected data helps a Microsoft support engineer troubleshoot issues when you open a support case.
 

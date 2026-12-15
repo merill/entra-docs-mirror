@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: LinkedIn data sharing and consent - Microsoft Entra ID | Microsoft Learn
+description: Explains how LinkedIn integration shares data via Microsoft apps in Microsoft Entra ID
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/users/linkedin-user-consent
+platformId: 600a652c-6e24-c8b3-52cc-daf3ecc1947e
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: myra-ramdenbourg
+ms.author: mramdenbourg
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: kenwith
-ms.author: kenwith
 ms.service: entra-id
 ms.subservice: users
-manager: dougeby
-description: Explains how LinkedIn integration shares data via Microsoft apps in Microsoft Entra ID
+manager: mramdenbourg
 ms.topic: how-to
-ms.date: 2024-12-19T00:00:00.0000000Z
+ms.date: 2024-12-19T00:00:00Z
 ms.reviewer: beengen
 ms.custom: it-pro
-locale: en-us
 document_id: bf26cd9c-86e3-b7cf-0b54-abc397a1971b
 document_version_independent_id: 82750e67-f9b0-77f3-c353-fbb323e09558
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/users/linkedin-user-consent.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/users/linkedin-user-consent
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/users/linkedin-user-consent.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/aec7dc3e-0dad-4b82-accf-63218d8767d5
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f260444a-7ec6-4768-8e41-ad2438092724
-platformId: 600a652c-6e24-c8b3-52cc-daf3ecc1947e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/users/linkedin-user-consent.md
 ---
 
-# LinkedIn data sharing and consent - Microsoft Entra ID | Microsoft Learn
+# LinkedIn data sharing and consent - Microsoft Entra ID
 
 ## Overview
 

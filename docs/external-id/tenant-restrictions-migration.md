@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: Plan a Tenant Restrictions v1 Migration to Tenant Restrictions v2 - Microsoft Entra External ID | Microsoft Learn
+description: Learn about tenant-level restrictions and controls for users, groups, and applications, along with policy management in a cloud-based portal.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/external-id/tenant-restrictions-migration
+platformId: d237bbfb-d802-79b1-b239-50609062bd19
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://aka.ms/microsoftentraexternalid
-author: csmulligan
-ms.author: cmulligan
 ms.service: entra-external-id
 ms.subservice: external
-manager: dougeby
-description: Learn about tenant-level restrictions and controls for users, groups, and applications, along with policy management in a cloud-based portal.
+manager: adamstoffel
 ms.topic: how-to
-ms.date: 2024-02-12T00:00:00.0000000Z
+ms.date: 2024-02-12T00:00:00Z
 ms.reviewer: gasinh
 ms.collection: M365-identity-device-management
 ms.custom: enterprise-apps-article, sfi-image-nochange
-locale: en-us
 document_id: 0d2546b5-693a-d6d7-1f5e-8781542558e2
 document_version_independent_id: 0d2546b5-693a-d6d7-1f5e-8781542558e2
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/external-id/tenant-restrictions-migration.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: external-id/tenant-restrictions-migration
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/external-id/tenant-restrictions-migration.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c77bc83e-f0b0-4b63-836e-6630e606bf7c
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b98eda1f-6af8-444f-bbfb-7f2366948cbc
-platformId: d237bbfb-d802-79b1-b239-50609062bd19
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/external-id/tenant-restrictions-migration.md
 ---
 
-# Plan a Tenant Restrictions v1 Migration to Tenant Restrictions v2 - Microsoft Entra External ID | Microsoft Learn
+# Plan a Tenant Restrictions v1 Migration to Tenant Restrictions v2 - Microsoft Entra External ID
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to workforce tenants.](media/common/applies-to-yes.png) Workforce tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

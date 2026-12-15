@@ -1,46 +1,38 @@
 ---
-layout: Conceptual
 title: Manage guest access with access reviews - Microsoft Entra ID Governance | Microsoft Learn
+description: Manage guest users as members of a group or assigned to an application with Microsoft Entra access reviews.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/manage-guest-access-with-access-reviews
+platformId: 2a0878dc-c45c-b11f-c0fb-a714e850b452
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: markwahl-msft
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: Manage guest users as members of a group or assigned to an application with Microsoft Entra access reviews.
-editor: markwahl-msft
+manager: alfilipi
 ms.subservice: access-reviews
 ms.topic: how-to
-ms.date: 2026-03-12T00:00:00.0000000Z
+ms.date: 2026-03-12T00:00:00Z
 ms.reviewer: mwahl
-locale: en-us
 document_id: 94205933-3124-b7ee-c1f1-cd9cc44e439d
 document_version_independent_id: c7c22007-3d50-f273-53a1-0cafd6da0737
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/manage-guest-access-with-access-reviews.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/manage-guest-access-with-access-reviews
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/manage-guest-access-with-access-reviews.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 2a0878dc-c45c-b11f-c0fb-a714e850b452
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/manage-guest-access-with-access-reviews.md
 ---
 
-# Manage guest access with access reviews - Microsoft Entra ID Governance | Microsoft Learn
+# Manage guest access with access reviews - Microsoft Entra ID Governance
 
 With access reviews, you can easily enable collaboration across organizational boundaries by using the [Microsoft Entra B2B feature](../external-id/what-is-b2b). Guest users from other tenants can be [invited by administrators](../external-id/add-users-administrator) or by [other users](../external-id/what-is-b2b). This capability also applies to social identities such as Microsoft accounts.
 

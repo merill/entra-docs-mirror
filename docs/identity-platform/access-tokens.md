@@ -1,46 +1,36 @@
 ---
-layout: Conceptual
 title: Access tokens in the Microsoft identity platform - Microsoft identity platform | Microsoft Learn
+description: Learn about access tokens used in the Microsoft identity platform.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/access-tokens
+platformId: d3fabe2a-9ed4-4322-f7ad-d361292df139
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Learn about access tokens used in the Microsoft identity platform.
-manager: pmwongera
-ms.custom: 
-ms.date: 2025-05-14T00:00:00.0000000Z
+manager: adamstoffel
+ms.date: 2025-05-14T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: 2471c08b-befe-8e1a-df08-f13e116c231e
 document_version_independent_id: 0d827d33-2906-6352-9398-13863def9354
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/access-tokens.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/access-tokens
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/access-tokens.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7ebba99b-05c3-4387-8883-f7bbf6632cb8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/006ab567-b18c-4cf1-9a25-c24daa46ede1
-platformId: d3fabe2a-9ed4-4322-f7ad-d361292df139
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/access-tokens.md
 ---
 
-# Access tokens in the Microsoft identity platform - Microsoft identity platform | Microsoft Learn
+# Access tokens in the Microsoft identity platform - Microsoft identity platform
 
 Access tokens are a type of security token designed for authorization, granting access to specific resources on behalf of an authenticated user. Information in access tokens determines whether a user has the right to access a particular resource, similar to keys unlocking specific doors in a building. These individual pieces of information that make up tokens are called claims. Therefore, they are sensitive credentials and pose a security risk if not handled correctly. Access tokens differ from [ID tokens](id-tokens) which serve as proof of authentication.
 

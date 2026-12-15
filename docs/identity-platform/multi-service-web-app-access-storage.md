@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Tutorial - Access Storage from a Web App with managed identities - Microsoft identity platform | Microsoft Learn
+description: Learn how to access Azure Storage from a web app in Azure App Service using managed identities. Simplify security and avoid managing secrets.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/multi-service-web-app-access-storage
+platformId: 927bbf85-66a7-2a7e-cf1f-48d595d357ce
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Learn how to access Azure Storage from a web app in Azure App Service using managed identities. Simplify security and avoid managing secrets.
-manager: pmwongera
-ms.date: 2025-05-12T00:00:00.0000000Z
-ms.reviewer: stsoneff
-ms.subservice: 
+manager: adamstoffel
+ms.date: 2025-05-12T00:00:00Z
 ms.topic: tutorial
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: a2d17069-8159-0f48-7bcf-978b64d8774c
 document_version_independent_id: 8790696a-8329-a68c-1581-c71b9719b93e
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/multi-service-web-app-access-storage.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 interactive_type: azurecli
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/multi-service-web-app-access-storage
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/multi-service-web-app-access-storage.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7ebba99b-05c3-4387-8883-f7bbf6632cb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/006ab567-b18c-4cf1-9a25-c24daa46ede1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: 927bbf85-66a7-2a7e-cf1f-48d595d357ce
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/multi-service-web-app-access-storage.md
 ---
 
-# Tutorial - Access Storage from a Web App with managed identities - Microsoft identity platform | Microsoft Learn
+# Tutorial - Access Storage from a Web App with managed identities - Microsoft identity platform
 
 Learn how to access Azure Storage from a web app (not a signed-in user) running on Azure App Service by using managed identities. Simplify security and avoid managing secrets.
 

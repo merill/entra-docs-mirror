@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: Microsoft Security Copilot in Microsoft Entra proof-of-concept guide - Microsoft Entra | Microsoft Learn
+description: Learn to harness AI-powered insights and automation and demonstrate the value of Security Copilot in Entra in your environment.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/architecture/security-copilot-entra-proof-of-concept
+platformId: 97dd3776-6f18-3ed2-de33-f661a7c99315
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: janicericketts
-ms.author: jricketts
 ms.service: entra
-manager: martinco
-description: Learn to harness AI-powered insights and automation and demonstrate the value of Security Copilot in Entra in your environment.
+manager: adamstoffel
 ms.topic: best-practice
 ms.reviewer: gasinh
-ms.date: 2026-03-19T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-03-19T00:00:00Z
 document_id: 4f95da06-438b-673a-5282-61169aaf076b
 document_version_independent_id: 4f95da06-438b-673a-5282-61169aaf076b
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/architecture/security-copilot-entra-proof-of-concept.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: architecture/security-copilot-entra-proof-of-concept
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/architecture/security-copilot-entra-proof-of-concept.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-platformId: 97dd3776-6f18-3ed2-de33-f661a7c99315
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/architecture/security-copilot-entra-proof-of-concept.md
 ---
 
-# Microsoft Security Copilot in Microsoft Entra proof-of-concept guide - Microsoft Entra | Microsoft Learn
+# Microsoft Security Copilot in Microsoft Entra proof-of-concept guide - Microsoft Entra
 
 Use the Microsoft Security Copilot in Microsoft Entra (Security Copilot in Entra) proof-of-concept (PoC) guide to harness artificial intelligence (AI)-powered insights and automation. Demonstrate the value of Security Copilot in Entra in your environment through predefined scenarios. The guide illustrates a structured approach to accelerate testing and value realization.
 

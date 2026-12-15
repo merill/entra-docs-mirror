@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Export a Microsoft Identity Manager connector for use with the Microsoft Entra ECMA Connector Host - Microsoft Entra ID | Microsoft Learn
+description: Describes how to create and export a connector from MIM Sync to be used with the Microsoft Entra ECMA Connector Host.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/app-provisioning/on-premises-migrate-microsoft-identity-manager
+platformId: e824c2f5-ae8e-4f26-2ffd-4dc23f17f4b9
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: jenniferf-skc
-ms.author: jfields
 ms.service: entra-id
 ms.subservice: app-provisioning
-manager: dougeby
-description: Describes how to create and export a connector from MIM Sync to be used with the Microsoft Entra ECMA Connector Host.
+manager: arvinh
 ms.topic: how-to
-ms.date: 2025-04-09T00:00:00.0000000Z
+ms.date: 2025-04-09T00:00:00Z
 ms.collection: M365-identity-device-management
-locale: en-us
 document_id: 64379e35-1257-d93f-d9e3-41dcecc7aa8e
 document_version_independent_id: dcdcba30-88ea-613d-2894-22292d06c51f
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/app-provisioning/on-premises-migrate-microsoft-identity-manager.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/app-provisioning/on-premises-migrate-microsoft-identity-manager
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/app-provisioning/on-premises-migrate-microsoft-identity-manager.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fecfc034-c4c2-43e6-be47-948bd4addcea
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/16cf36da-59bd-4744-91e9-295292c63e5e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: e824c2f5-ae8e-4f26-2ffd-4dc23f17f4b9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/app-provisioning/on-premises-migrate-microsoft-identity-manager.md
 ---
 
-# Export a Microsoft Identity Manager connector for use with the Microsoft Entra ECMA Connector Host - Microsoft Entra ID | Microsoft Learn
+# Export a Microsoft Identity Manager connector for use with the Microsoft Entra ECMA Connector Host - Microsoft Entra ID
 
 You can import into the Microsoft Entra ECMA Connector Host a configuration for a specific connector from a Microsoft Identity Manager Synchronization Service (MIM Sync) installation.
 

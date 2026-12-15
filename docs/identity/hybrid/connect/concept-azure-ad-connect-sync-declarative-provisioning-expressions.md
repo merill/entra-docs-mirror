@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: 'Microsoft Entra Connect: Declarative Provisioning Expressions - Microsoft Entra ID | Microsoft Learn'
+description: Explains the declarative provisioning expressions.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/concept-azure-ad-connect-sync-declarative-provisioning-expressions
+platformId: 36191fe7-7a0a-2ae2-e6d3-9db35ff6295f
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: boscoMW
-ms.author: bmutunga
 ms.service: entra-id
-manager: pmwongera
-description: Explains the declarative provisioning expressions.
+manager: arvinh
 ms.assetid: e3ea53c8-3801-4acf-a297-0fb9bb1bf11d
 ms.tgt_pltfrm: na
 ms.topic: concept-article
-ms.date: 2025-04-09T00:00:00.0000000Z
+ms.date: 2025-04-09T00:00:00Z
 ms.subservice: hybrid-connect
-locale: en-us
 document_id: d3b41058-8eb8-9a6f-ea35-2ac6c82eaa85
 document_version_independent_id: 07adf124-3399-76a3-3f26-3a8a5e09393a
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/hybrid/connect/concept-azure-ad-connect-sync-declarative-provisioning-expressions.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/hybrid/connect/concept-azure-ad-connect-sync-declarative-provisioning-expressions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/hybrid/connect/concept-azure-ad-connect-sync-declarative-provisioning-expressions.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c6f99e62-1cf6-4b71-af9b-649b05f80cce
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8b896464-3b7d-4e1f-84b0-9bb45aeb5f64
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3f56b378-07a9-4fa1-afe8-9889fdc77628
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1d2d671-9549-46e8-918c-24349120dbf5
-platformId: 36191fe7-7a0a-2ae2-e6d3-9db35ff6295f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/hybrid/connect/concept-azure-ad-connect-sync-declarative-provisioning-expressions.md
 ---
 
-# Microsoft Entra Connect: Declarative Provisioning Expressions - Microsoft Entra ID | Microsoft Learn
+# Microsoft Entra Connect: Declarative Provisioning Expressions - Microsoft Entra ID
 
 Microsoft Entra Connect Sync builds on declarative provisioning first introduced in Forefront Identity Manager 2010. It allows you to implement your complete identity integration business logic without the need to write compiled code.
 

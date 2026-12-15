@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: 'Microsoft Entra Connect Sync: Understanding the architecture - Azure - Microsoft Entra ID | Microsoft Learn'
+description: This topic describes the architecture of Microsoft Entra Connect Sync and explains the terms used.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/concept-azure-ad-connect-sync-architecture
+platformId: 3bf9ecaa-416e-a407-bf7a-48ed972aca09
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: boscoMW
-ms.author: bmutunga
 ms.service: entra-id
-manager: pmwongera
-description: This topic describes the architecture of Microsoft Entra Connect Sync and explains the terms used.
+manager: arvinh
 ms.assetid: 465bcbe9-3bdd-4769-a8ca-f8905abf426d
 ms.tgt_pltfrm: na
 ms.topic: concept-article
-ms.date: 2025-04-09T00:00:00.0000000Z
+ms.date: 2025-04-09T00:00:00Z
 ms.subservice: hybrid-connect
-locale: en-us
 document_id: 8e98ce5a-c3e7-16d2-2b1f-c887b3187093
 document_version_independent_id: 1be9afc9-9ab6-7194-9bde-5828fb1425ac
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/hybrid/connect/concept-azure-ad-connect-sync-architecture.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/hybrid/connect/concept-azure-ad-connect-sync-architecture
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/hybrid/connect/concept-azure-ad-connect-sync-architecture.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: 3bf9ecaa-416e-a407-bf7a-48ed972aca09
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/hybrid/connect/concept-azure-ad-connect-sync-architecture.md
 ---
 
-# Microsoft Entra Connect Sync: Understanding the architecture - Azure - Microsoft Entra ID | Microsoft Learn
+# Microsoft Entra Connect Sync: Understanding the architecture - Azure - Microsoft Entra ID
 
 This article covers the basic architecture for Microsoft Entra Connect Sync. If you're familiar with earlier identity synchronization technologies, the content of this article might be familiar to you as well. If you're new to synchronization, then this article is for you. It's not a requirement to know the details of this article to be successful in making customizations to Microsoft Entra Connect Sync (called sync engine in this article).
 

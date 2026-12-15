@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Activate app roles in PIM (preview) - Microsoft Entra ID Governance | Microsoft Learn
+description: Learn how to activate and deactivate app roles, view request status, and cancel pending requests in Microsoft Entra Privileged Identity Management.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/app-roles-activate
+platformId: 24da1e26-dea7-2d2c-546b-eead44a2edbd
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tamimsangrar
+ms.author: tamimsangrar
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: kenwith
 ms.service: entra-id-governance
 ms.subservice: privileged-identity-management
-manager: dougeby
-description: Learn how to activate and deactivate app roles, view request status, and cancel pending requests in Microsoft Entra Privileged Identity Management.
+manager: tamimsangrar
 ms.topic: how-to
-ms.date: 2026-10-29T00:00:00.0000000Z
+ms.date: 2026-10-29T00:00:00Z
 ms.custom: pim, msecd-doc-authoring-1031
 ai-usage: ai-generated
-locale: en-us
 document_id: 0f9110f0-bcba-113e-12f4-353dea850228
 document_version_independent_id: 0f9110f0-bcba-113e-12f4-353dea850228
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/privileged-identity-management/app-roles-activate.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/privileged-identity-management/app-roles-activate
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/privileged-identity-management/app-roles-activate.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac4b7417-d4c2-43d4-94bf-f22fa1416b34
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68876bab-7da4-4e70-b295-395b3a255a1f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 24da1e26-dea7-2d2c-546b-eead44a2edbd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/privileged-identity-management/app-roles-activate.md
 ---
 
-# Activate app roles in PIM (preview) - Microsoft Entra ID Governance | Microsoft Learn
+# Activate app roles in PIM (preview) - Microsoft Entra ID Governance
 
 Microsoft Entra Privileged Identity Management (PIM) for app roles is in preview. Follow the steps in this article to activate an eligible app role, view or cancel a pending request, and deactivate a role when you finish your work.
 

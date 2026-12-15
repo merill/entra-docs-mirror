@@ -1,18 +1,22 @@
 ---
-layout: HowTo
 title: Add B2B Guest Sign-in - Microsoft Entra External ID | Microsoft Learn
+description: Create sign-up and sign-in user flows for apps you build. Users with external identities can sign up, submit user attributes, and create a B2B collaboration guest account.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/external-id/self-service-sign-up-user-flow
+platformId: fbc28449-d839-f520-003d-0d2aa1aaf75e
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: HowTo
+prerequisites: "[object Object]"
+schema: HowTo
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: csmulligan
-ms.author: cmulligan
 ms.service: entra-external-id
 ms.subservice: external
-manager: dougeby
-description: Create sign-up and sign-in user flows for apps you build. Users with external identities can sign up, submit user attributes, and create a B2B collaboration guest account.
-ms.date: 2026-03-27T00:00:00.0000000Z
+manager: adamstoffel
+ms.date: 2026-03-27T00:00:00Z
 ai-usage: ai-assisted
 ms.topic: how-to
 ms.collection: M365-identity-device-management
@@ -21,29 +25,21 @@ ms.custom:
 - ge-structured-content-pilot
 - seo-july-2024
 - sfi-image-nochange
-locale: en-us
 document_id: 2c05d9cd-275d-4585-f25f-fa5b88f1ec10
 document_version_independent_id: a3d263e6-20a6-9cea-f60c-a9f772a7f444
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/external-id/self-service-sign-up-user-flow.yml
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: HowTo
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: external-id/self-service-sign-up-user-flow
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/external-id/self-service-sign-up-user-flow.yml
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: fbc28449-d839-f520-003d-0d2aa1aaf75e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/external-id/self-service-sign-up-user-flow.yml
 ---
 
-# Add B2B Guest Sign-in - Microsoft Entra External ID | Microsoft Learn
+# Add B2B Guest Sign-in - Microsoft Entra External ID
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to workforce tenants.](media/common/applies-to-yes.png) Workforce tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

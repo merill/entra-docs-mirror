@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Enable External ID High Scale Compatibility (HSC) mode - Microsoft Entra External ID | Microsoft Learn
+description: Enable HSC mode on your Azure AD B2C tenant to adopt Microsoft Entra External ID endpoints while keeping existing users and credentials in place.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/external-id/customers/enable-external-id-high-scale-compatibility-mode
+platformId: cae49f94-dda9-6c93-17c0-c372ed8e307f
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://aka.ms/microsoftentraexternalid
-author: csmulligan
-ms.author: cmulligan
 ms.service: entra-external-id
 ms.subservice: external
-manager: dougeby
-description: Enable HSC mode on your Azure AD B2C tenant to adopt Microsoft Entra External ID endpoints while keeping existing users and credentials in place.
+manager: adamstoffel
 ms.topic: how-to
-ms.date: 2026-03-13T00:00:00.0000000Z
+ms.date: 2026-03-13T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 3b46ea7e-f0b4-536e-acac-e062a56e5bd1
 document_version_independent_id: 3b46ea7e-f0b4-536e-acac-e062a56e5bd1
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/external-id/customers/enable-external-id-high-scale-compatibility-mode.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: external-id/customers/enable-external-id-high-scale-compatibility-mode
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/external-id/customers/enable-external-id-high-scale-compatibility-mode.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c77bc83e-f0b0-4b63-836e-6630e606bf7c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b98eda1f-6af8-444f-bbfb-7f2366948cbc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: cae49f94-dda9-6c93-17c0-c372ed8e307f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/external-id/customers/enable-external-id-high-scale-compatibility-mode.md
 ---
 
-# Enable External ID High Scale Compatibility (HSC) mode - Microsoft Entra External ID | Microsoft Learn
+# Enable External ID High Scale Compatibility (HSC) mode - Microsoft Entra External ID
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to external tenants.](../media/common/applies-to-yes.png) External tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

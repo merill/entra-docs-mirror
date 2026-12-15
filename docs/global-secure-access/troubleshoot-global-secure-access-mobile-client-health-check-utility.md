@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Troubleshoot the Global Secure Access mobile client with Health check utility - Global Secure Access | Microsoft Learn
+description: Learn if a device can communicate with the Global Secure Access service and tunnel traffic, by using the health check utility.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/troubleshoot-global-secure-access-mobile-client-health-check-utility
+platformId: 23caf826-94e7-7e12-b8fa-e7dd06364b19
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: jayrusso
 ms.service: global-secure-access
-manager: dougeby
-description: Learn if a device can communicate with the Global Secure Access service and tunnel traffic, by using the health check utility.
+manager: alexpav
 ms.topic: troubleshooting
 ms.reviewer: gauthamca, matursca, jricketts
-ms.date: 2026-03-20T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-03-20T00:00:00Z
 document_id: 9260ef36-4187-e2ea-3ac7-c0d11bd03088
 document_version_independent_id: 9260ef36-4187-e2ea-3ac7-c0d11bd03088
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/troubleshoot-global-secure-access-mobile-client-health-check-utility.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/troubleshoot-global-secure-access-mobile-client-health-check-utility
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/troubleshoot-global-secure-access-mobile-client-health-check-utility.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 23caf826-94e7-7e12-b8fa-e7dd06364b19
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/troubleshoot-global-secure-access-mobile-client-health-check-utility.md
 ---
 
-# Troubleshoot the Global Secure Access mobile client with Health check utility - Global Secure Access | Microsoft Learn
+# Troubleshoot the Global Secure Access mobile client with Health check utility - Global Secure Access
 
 This article's troubleshooting guidance is for the [Global Secure Access](/en-us/entra/global-secure-access/overview-what-is-global-secure-access) mobile client, using the health check utility in [Microsoft Defender](/en-us/office365/servicedescriptions/microsoft-365-service-descriptions/microsoft-365-tenantlevel-services-licensing-guidance/microsoft-defender-service-description).
 

@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: 'Tutorial: Multifactor authentication for B2B - Microsoft Entra External ID | Microsoft Learn'
+description: In this tutorial, learn how to require multifactor authentication when you use Microsoft Entra B2B to collaborate with external users and partner organizations.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/external-id/b2b-tutorial-require-mfa
+platformId: d213cfc8-13fc-ec9d-4d3d-73e06abd7a28
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://aka.ms/microsoftentraexternalid
-author: csmulligan
-ms.author: cmulligan
 ms.service: entra-external-id
 ms.subservice: external
-manager: dougeby
-description: In this tutorial, learn how to require multifactor authentication when you use Microsoft Entra B2B to collaborate with external users and partner organizations.
+manager: adamstoffel
 ms.topic: tutorial
-ms.date: 2026-04-24T00:00:00.0000000Z
+ms.date: 2026-04-24T00:00:00Z
 ms.collection: M365-identity-device-management
 ai-usage: ai-assisted
 ms.custom: it-pro, sfi-image-nochange
-locale: en-us
 document_id: 38883fa1-020d-1721-56fd-d92a99a2cef9
 document_version_independent_id: ea2e2ce3-3316-d0bd-16b6-aa036a6af806
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/external-id/b2b-tutorial-require-mfa.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: external-id/b2b-tutorial-require-mfa
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/external-id/b2b-tutorial-require-mfa.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: d213cfc8-13fc-ec9d-4d3d-73e06abd7a28
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/external-id/b2b-tutorial-require-mfa.md
 ---
 
-# Tutorial: Multifactor authentication for B2B - Microsoft Entra External ID | Microsoft Learn
+# Tutorial: Multifactor authentication for B2B - Microsoft Entra External ID
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to workforce tenants.](media/common/applies-to-yes.png) Workforce tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Add company branding to your organization's sign-in page - Microsoft Entra | Microsoft Learn
+description: Instructions about how to add your organization's custom branding to the Microsoft Entra sign-in experience.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/fundamentals/how-to-customize-branding
+platformId: b00caaf5-5e0e-1599-a278-d6234c94ecf3
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: Priyankatyagi1705
+ms.author: ptyagi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: kenwith
 ms.service: entra
 ms.subservice: fundamentals
-manager: pmwongera
-description: Instructions about how to add your organization's custom branding to the Microsoft Entra sign-in experience.
+manager: ptyagi
 ms.topic: how-to
-ms.date: 2026-08-18T00:00:00.0000000Z
+ms.date: 2026-08-18T00:00:00Z
 ms.reviewer: mkokkalera
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1015
 ai-usage: ai-assisted
-locale: en-us
 document_id: 72f2e675-436d-dcd4-fa27-49408b201158
 document_version_independent_id: 4d821732-fc10-f4a6-3c7d-77bce75299d7
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/fundamentals/how-to-customize-branding.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: fundamentals/how-to-customize-branding
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/fundamentals/how-to-customize-branding.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: b00caaf5-5e0e-1599-a278-d6234c94ecf3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/fundamentals/how-to-customize-branding.md
 ---
 
-# Add company branding to your organization's sign-in page - Microsoft Entra | Microsoft Learn
+# Add company branding to your organization's sign-in page - Microsoft Entra
 
 When users authenticate into your corporate intranet or web-based applications, Microsoft Entra ID provides the identity and access management (IAM) service. You can add company branding that applies to all these experiences to create a consistent sign-in experience for your users.
 

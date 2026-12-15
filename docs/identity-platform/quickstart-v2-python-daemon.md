@@ -1,40 +1,37 @@
 ---
-layout: Conceptual
 title: 'Quickstart: Call Microsoft Graph from a Python daemon - Microsoft identity platform | Microsoft Learn'
+description: In this quickstart, you learn how a Python process can get an access token and call an API protected by Microsoft identity platform, using the app's own identity
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/quickstart-v2-python-daemon
+platformId: d93b21be-bd2a-1327-e695-920669a2c368
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: In this quickstart, you learn how a Python process can get an access token and call an API protected by Microsoft identity platform, using the app's own identity
+manager: adamstoffel
 ROBOTS: NOINDEX
-manager: pmwongera
-ms.custom: 
-ms.date: 2022-01-10T00:00:00.0000000Z
-ms.reviewer: jmprieur
+ms.date: 2022-01-10T00:00:00Z
 ms.topic: quickstart
-locale: en-us
 document_id: 537577a4-dbbe-a9e0-37e9-765adb7955d9
 document_version_independent_id: 5d2e95b2-21e2-8aaa-8f77-6280772644c0
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/quickstart-v2-python-daemon.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/quickstart-v2-python-daemon
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/quickstart-v2-python-daemon.md
-platformId: d93b21be-bd2a-1327-e695-920669a2c368
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/quickstart-v2-python-daemon.md
 ---
 
-# Quickstart: Call Microsoft Graph from a Python daemon - Microsoft identity platform | Microsoft Learn
+# Quickstart: Call Microsoft Graph from a Python daemon - Microsoft identity platform
 
 Welcome! This probably isn't the page you were expecting. While we work on a fix, this link should take you to the right article:
 

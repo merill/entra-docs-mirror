@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Understand agent SSO, provisioning, and authorization - Microsoft Entra Agent ID | Microsoft Learn
+description: Understand how agent SSO, provisioning, and ID-JAG support identity and access to third-party applications.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/agent-id/understand-agent-sso-provisioning-authorization
+platformId: a81c6c1b-e9cd-1114-946e-2eae0c9c4e88
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: Dickson-Mwendia
-ms.author: dmwendia
 ms.service: entra-id
 ms.subservice: agent-id
-manager: pmwongera
-description: Understand how agent SSO, provisioning, and ID-JAG support identity and access to third-party applications.
-ms.date: 2026-11-13T00:00:00.0000000Z
+manager: rogulati
+ms.date: 2026-11-13T00:00:00Z
 ms.topic: concept-article
 ai-usage: ai-assisted
-locale: en-us
 document_id: 0c4c58e3-2cac-260c-841d-89c813845482
 document_version_independent_id: 0c4c58e3-2cac-260c-841d-89c813845482
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/agent-id/understand-agent-sso-provisioning-authorization.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: agent-id/understand-agent-sso-provisioning-authorization
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/agent-id/understand-agent-sso-provisioning-authorization.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: a81c6c1b-e9cd-1114-946e-2eae0c9c4e88
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/agent-id/understand-agent-sso-provisioning-authorization.md
 ---
 
-# Understand agent SSO, provisioning, and authorization - Microsoft Entra Agent ID | Microsoft Learn
+# Understand agent SSO, provisioning, and authorization - Microsoft Entra Agent ID
 
 AI agents increasingly need to access third-party applications and services. Applications use different approaches to authenticate agents, represent agent identities, provision permissions, and authorize access.
 

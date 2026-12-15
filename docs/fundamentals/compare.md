@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Compare Active Directory to Microsoft Entra ID - Microsoft Entra | Microsoft Learn
+description: This document compares Active Directory Domain Services (AD DS) to Microsoft Entra ID. It outlines key concepts in both identity solutions and explains how it's different or similar.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/fundamentals/compare
+platformId: 9565249e-3ee2-ca54-9927-ee9e06757e61
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: Priyankatyagi1705
+ms.author: ptyagi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: kenwith
 ms.service: entra
 ms.subservice: fundamentals
-manager: dougeby
-description: This document compares Active Directory Domain Services (AD DS) to Microsoft Entra ID. It outlines key concepts in both identity solutions and explains how it's different or similar.
+manager: ptyagi
 tags: azuread
 ms.topic: concept-article
-ms.date: 2022-08-17T00:00:00.0000000Z
+ms.date: 2022-08-17T00:00:00Z
 ms.reviewer: martinco
-locale: en-us
 document_id: cecf7a5d-141d-77a6-8cfe-9ff5d6482670
 document_version_independent_id: 4cd77fd0-3467-b3a0-2962-a1289655858e
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/fundamentals/compare.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: fundamentals/compare
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/fundamentals/compare.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-platformId: 9565249e-3ee2-ca54-9927-ee9e06757e61
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/fundamentals/compare.md
 ---
 
-# Compare Active Directory to Microsoft Entra ID - Microsoft Entra | Microsoft Learn
+# Compare Active Directory to Microsoft Entra ID - Microsoft Entra
 
 Microsoft Entra ID is the next evolution of identity and access management solutions for the cloud. Microsoft introduced Active Directory Domain Services in Windows 2000 to give organizations the ability to manage multiple on-premises infrastructure components and systems using a single identity per user.
 

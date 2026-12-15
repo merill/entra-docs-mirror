@@ -1,50 +1,42 @@
 ---
-layout: FAQ
 title: Microsoft Entra Connect - Microsoft Entra ID | Microsoft Learn
+description: Answers to frequently asked questions about Microsoft Entra pass-through authentication
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-pta-faq
-summary: >
-  <p>This article addresses frequently asked questions about Microsoft Entra pass-through authentication. Keep checking back for updated content.</p>
+platformId: 7920d0db-b180-2abd-6303-bfcdc94d098c
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: faq
+summary: <p>This article addresses frequently asked questions about Microsoft Entra pass-through authentication. Keep checking back for updated content.</p>
+schema: FAQ
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: boscoMW
-ms.author: bmutunga
 ms.service: entra-id
-manager: mwongerapk
-description: Answers to frequently asked questions about Microsoft Entra pass-through authentication
+manager: arvinh
 keywords: Azure AD Connect Pass-through Authentication, install Active Directory, required components for Azure AD, SSO, Single Sign-on
 ms.assetid: 9f994aca-6088-40f5-b2cc-c753a4f41da7
 ms.tgt_pltfrm: na
 ms.custom: has-azure-ad-ps-ref, azure-ad-ref-level-one-done
 ms.topic: faq
-ms.date: 2024-12-20T00:00:00.0000000Z
+ms.date: 2024-12-20T00:00:00Z
 ms.subservice: hybrid-connect
-locale: en-us
 document_id: 34bafc7a-baee-8bcf-d9f8-c6e36db7fed5
 document_version_independent_id: 1256ab65-a94b-5262-8c66-5a2db3eb5bfd
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/hybrid/connect/how-to-connect-pta-faq.yml
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: faq
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/hybrid/connect/how-to-connect-pta-faq
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/hybrid/connect/how-to-connect-pta-faq.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 7920d0db-b180-2abd-6303-bfcdc94d098c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/hybrid/connect/how-to-connect-pta-faq.yml
 ---
 
-# Microsoft Entra Connect - Microsoft Entra ID | Microsoft Learn
+# Microsoft Entra Connect - Microsoft Entra ID
 
 This article addresses frequently asked questions about Microsoft Entra pass-through authentication. Keep checking back for updated content.
 

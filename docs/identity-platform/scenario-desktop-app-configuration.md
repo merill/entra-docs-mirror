@@ -1,48 +1,38 @@
 ---
-layout: Conceptual
 title: Configure desktop apps that call web APIs - Microsoft identity platform | Microsoft Learn
+description: Learn how to configure the code of a desktop app that calls web APIs
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/scenario-desktop-app-configuration
+platformId: f3884286-6420-140f-ccab-a920ca9588d0
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Learn how to configure the code of a desktop app that calls web APIs
-manager: pmwongera
-ms.date: 2024-04-09T00:00:00.0000000Z
-ms.reviewer: jmprieur
+manager: adamstoffel
+ms.date: 2024-04-09T00:00:00Z
 ms.subservice: workforce
 ms.topic: how-to
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: d7608fb0-1466-594c-dfe8-be9e4a9c3fdf
 document_version_independent_id: afe5a75f-decf-fd40-9d05-f5bb9c1c7bdf
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/scenario-desktop-app-configuration.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/scenario-desktop-app-configuration
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/scenario-desktop-app-configuration.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5f286262-a4cb-47f4-92d3-dc24f172492b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1e31b9be-b6e9-4221-a20b-d1460dbd5dfa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90571f66-8410-4272-8117-79ce87fc2dcc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8d63a4c4-4889-43b4-a98e-8e50dbfdb083
-platformId: f3884286-6420-140f-ccab-a920ca9588d0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/scenario-desktop-app-configuration.md
 ---
 
-# Configure desktop apps that call web APIs - Microsoft identity platform | Microsoft Learn
+# Configure desktop apps that call web APIs - Microsoft identity platform
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to workforce tenants.](../external-id/media/common/applies-to-yes.png) Workforce tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

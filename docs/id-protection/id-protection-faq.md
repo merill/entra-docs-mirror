@@ -1,50 +1,38 @@
 ---
-layout: FAQ
 title: Microsoft Entra ID Protection FAQ - Microsoft Entra ID Protection | Microsoft Learn
+description: Frequently asked questions around Microsoft Entra ID Protection.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-protection/id-protection-faq
-summary: >
-  <p>This article includes answers to frequently asked questions about Microsoft Entra ID Protection. FAQ sections include: detections, leaked credentials, remediation, licensing, and B2B users.</p>
-
-  <p>For more information, see <a href="overview-identity-protection">Microsoft Entra ID Protection overview</a>.</p>
+platformId: 58e1346c-b25c-8f45-a7a9-32adde117d30
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: faq
+summary: "<p>This article includes answers to frequently asked questions about Microsoft Entra ID Protection. FAQ sections include: detections, leaked credentials, remediation, licensing, and B2B users.</p>\n<p>For more information, see <a href=\"overview-identity-protection\">Microsoft Entra ID Protection overview</a>.</p>"
+schema: FAQ
+author: tilarso
+ms.author: tilarso
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: shlipsey3
-ms.author: sarahlipsey
 ms.service: entra-id-protection
-manager: dougeby
-description: Frequently asked questions around Microsoft Entra ID Protection.
+manager: tilarso
 ms.topic: faq
-ms.date: 2026-03-17T00:00:00.0000000Z
+ms.date: 2026-03-17T00:00:00Z
 ms.reviewer: etbasser
-locale: en-us
 document_id: 716c83af-0d73-2711-3ee7-ccdc9391e8d9
 document_version_independent_id: 716c83af-0d73-2711-3ee7-ccdc9391e8d9
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-protection/id-protection-faq.yml
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: faq
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-protection/id-protection-faq
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-protection/id-protection-faq.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/079cf7bf-da09-4bd3-ab74-bd5a5da031d1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b606cead-f1a2-4925-9a71-5fbd7a0d9b81
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 58e1346c-b25c-8f45-a7a9-32adde117d30
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-protection/id-protection-faq.yml
 ---
 
-# Microsoft Entra ID Protection FAQ - Microsoft Entra ID Protection | Microsoft Learn
+# Microsoft Entra ID Protection FAQ - Microsoft Entra ID Protection
 
 This article includes answers to frequently asked questions about Microsoft Entra ID Protection. FAQ sections include: detections, leaked credentials, remediation, licensing, and B2B users.
 

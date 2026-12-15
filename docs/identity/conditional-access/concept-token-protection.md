@@ -1,19 +1,21 @@
 ---
-layout: Conceptual
 title: How Token Protection Enhances Conditional Access Policies - Microsoft Entra ID | Microsoft Learn
+description: Protect your resources with token protection in Conditional Access policies. Understand requirements, limitations, and deployment best practices.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/conditional-access/concept-token-protection
+platformId: 4ae14c29-9de0-88eb-b2fc-f1e043d7d774
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: kenwith
-ms.author: kenwith
 ms.service: entra-id
 ms.subservice: conditional-access
-manager: dougeby
-description: Protect your resources with token protection in Conditional Access policies. Understand requirements, limitations, and deployment best practices.
+manager: adamstoffel
 ms.topic: concept-article
-ms.date: 2026-08-14T00:00:00.0000000Z
+ms.date: 2026-08-14T00:00:00Z
 ms.reviewer: sgrandhi
 ms.custom:
 - sfi-image-nochange
@@ -21,33 +23,22 @@ ms.custom:
 - ai-gen-title
 - ai-seo-date:08/20/2025
 - ai-gen-description
-locale: en-us
 document_id: 9ec45091-ab65-7d9d-8915-26f5e56aa274
 document_version_independent_id: 13a637da-8ded-72a0-464c-61efdef2a199
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/conditional-access/concept-token-protection.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/conditional-access/concept-token-protection
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/conditional-access/concept-token-protection.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 4ae14c29-9de0-88eb-b2fc-f1e043d7d774
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/conditional-access/concept-token-protection.md
 ---
 
-# How Token Protection Enhances Conditional Access Policies - Microsoft Entra ID | Microsoft Learn
+# How Token Protection Enhances Conditional Access Policies - Microsoft Entra ID
 
 ## Overview
 

@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: 'Troubleshoot the Global Secure Access Client: Disabled by Your Organization - Global Secure Access | Microsoft Learn'
+description: This document provides troubleshooting guidance for the Global Secure Access client when it shows the "disabled by your organization" error message.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/troubleshoot-global-secure-access-client-disabled
+platformId: ef819867-98d3-71c4-4cd7-06aa05e795f5
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: jayrusso
 ms.service: global-secure-access
-manager: dougeby
-description: This document provides troubleshooting guidance for the Global Secure Access client when it shows the "disabled by your organization" error message.
+manager: alexpav
 ms.topic: troubleshooting
-ms.date: 2026-03-23T00:00:00.0000000Z
+ms.date: 2026-03-23T00:00:00Z
 ms.reviewer: lirazbarak
-locale: en-us
 document_id: a98fffa7-f06b-a90c-585c-d3a8be870834
 document_version_independent_id: a98fffa7-f06b-a90c-585c-d3a8be870834
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/troubleshoot-global-secure-access-client-disabled.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/troubleshoot-global-secure-access-client-disabled
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/troubleshoot-global-secure-access-client-disabled.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: ef819867-98d3-71c4-4cd7-06aa05e795f5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/troubleshoot-global-secure-access-client-disabled.md
 ---
 
-# Troubleshoot the Global Secure Access Client: Disabled by Your Organization - Global Secure Access | Microsoft Learn
+# Troubleshoot the Global Secure Access Client: Disabled by Your Organization - Global Secure Access
 
 This document provides troubleshooting guidance for the Global Secure Access client. It explores how to resolve the **Global Secure Access client - disabled by your organization** error message.
 

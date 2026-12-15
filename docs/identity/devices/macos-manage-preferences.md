@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: Manage preferences for Microsoft Single Sign-on for macOS - Microsoft Entra ID | Microsoft Learn
+description: This article helps users understand what preferences are within the Microsoft Single Sign-On for macOS app, and what each setting does
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/devices/macos-manage-preferences
+platformId: 2fbb8573-aacd-5103-d066-949720ccc322
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ploegert
+ms.author: jploegert
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: ploegert
-ms.author: jploegert
 ms.service: entra-id
 ms.subservice: devices
-manager: asteen
-description: This article helps users understand what preferences are within the Microsoft Single Sign-On for macOS app, and what each setting does
+manager: mipetriu
 ms.topic: ui-reference
-ms.date: 2026-06-30T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-06-30T00:00:00Z
 document_id: fe06a9eb-4d2f-a8b3-6d33-b83e531d5465
 document_version_independent_id: fe06a9eb-4d2f-a8b3-6d33-b83e531d5465
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/devices/macos-manage-preferences.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/devices/macos-manage-preferences
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/devices/macos-manage-preferences.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 2fbb8573-aacd-5103-d066-949720ccc322
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/devices/macos-manage-preferences.md
 ---
 
-# Manage preferences for Microsoft Single Sign-on for macOS - Microsoft Entra ID | Microsoft Learn
+# Manage preferences for Microsoft Single Sign-on for macOS - Microsoft Entra ID
 
 Select your preferences for single sign-on and in-app data collection in Microsoft Single Sign-on for macOS. To access your preferences:
 

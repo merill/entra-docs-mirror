@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: Refresh tokens in the Microsoft identity platform - Microsoft identity platform | Microsoft Learn
+description: Learn about refresh tokens that are used in the Microsoft identity platform.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/refresh-tokens
+platformId: d65b6a33-1d77-6a58-6ea3-d01f326588c7
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Learn about refresh tokens that are used in the Microsoft identity platform.
-manager: pmwongera
-ms.date: 2025-11-05T00:00:00.0000000Z
-ms.reviewer: ludwignick
+manager: adamstoffel
+ms.date: 2026-12-10T00:00:00Z
 ms.topic: concept-article
-locale: en-us
+ai-usage: ai-assisted
 document_id: 4b38c5bb-b6fd-ed73-e415-837a69a0a8e1
 document_version_independent_id: 30bf75b4-a333-2def-a672-b45c83f06348
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/refresh-tokens.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/refresh-tokens
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/refresh-tokens.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: d65b6a33-1d77-6a58-6ea3-d01f326588c7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/refresh-tokens.md
 ---
 
-# Refresh tokens in the Microsoft identity platform - Microsoft identity platform | Microsoft Learn
+# Refresh tokens in the Microsoft identity platform - Microsoft identity platform
 
 A refresh token is used to obtain new access and refresh token pairs when the current access token expires. When a client acquires an access token to access a protected resource, the client also receives a refresh token.
 
@@ -46,17 +39,27 @@ Refresh tokens are also used to acquire extra access tokens for other resources.
 
 ## Token lifetime
 
-Refresh tokens have a longer lifetime than access tokens. The default lifetime for the refresh tokens are as follows:
-
-- **24 hours** for single-page applications.
-- **24 hours** for apps that use email one-time passcode authentication flow.
-- **90 days for** all other scenarios.
+Refresh token lifetime isn't configurable. Microsoft Entra ID determines the lifetime based on the client application type, authentication flow, and whether Microsoft Entra ID can verify upstream credential revocation. The following table lists the lifetimes for each scenario.
 
 Refresh tokens replace themselves with a fresh token upon every use. The Microsoft identity platform doesn't revoke old refresh tokens when used to fetch new access tokens. Securely delete the old refresh token after acquiring a new one. Refresh tokens need to be stored safely like access tokens or application credentials.
 
 Note
 
 Refresh tokens sent to a redirect URI registered as `spa` expire after 24 hours. Additional refresh tokens acquired using the initial refresh token carry over that expiration time, so apps must be prepared to rerun the authorization code flow using an interactive authentication to get a new refresh token every 24 hours. Users don't have to enter their credentials and usually don't even see any related user experience, just a reload of your application. The browser must visit the sign-in page in a top-level frame to show the login session. This is due to [privacy features in browsers that block third party cookies](reference-third-party-cookies-spas).
+
+### Public vs. confidential clients and federated users
+
+The distinction between [public and confidential clients](msal-client-applications#public-client-and-confidential-client-authorization) is their ability to protect application credentials and authenticate securely with the authorization server. Confidential clients run on servers and can protect credentials used to prove their identity. Public clients run on user devices or in browsers and can't safely keep application secrets. A redirect URI's scheme or platform doesn't define whether a client is public or confidential.
+
+| User and federation type | Confidential client | Public client (non-SPA) | Single-page application (SPA) |
+| --- | --- | --- | --- |
+| **Member users** (excluding email OTP) | 90 days | 90 days | 24 hours |
+| **Microsoft Entra-to-Microsoft Entra B2B guests** | 90 days | 90 days (Microsoft Entra ID can verify home-tenant revocation) | 24 hours |
+| **Direct SAML federation** | 90 days | **12 hours** (SAML doesn't provide an upstream refresh token for credential revalidation) | 24 hours |
+| **Direct OIDC or social federation** (for example, Google or Apple) | 90 days | **90 days** if the upstream IdP returns a refresh token; **12 hours** if no upstream refresh token is returned (for example, when an IdP issues a refresh token only on initial consent) | 24 hours |
+| **Email one-time passcode authentication** | 24 hours | 24 hours | 24 hours |
+
+The **12-hour** limit protects public-client sessions when an upstream federated account is compromised or revoked and Microsoft Entra ID has no upstream refresh token to revalidate the user's status. If your application requires longer session continuity, use a confidential backend web application rather than persisting long-lived refresh tokens on client devices.
 
 ## Token expiration
 
@@ -72,11 +75,13 @@ The server can revoke refresh tokens because of a change in credentials, user ac
 | Password changed by user | Revoked | Revoked | Stays alive | Stays alive | Stays alive |
 | User does SSPR | Revoked | Revoked | Stays alive | Stays alive | Stays alive |
 | Admin resets password (Azure portal) | Revoked | Revoked | Stays alive | Stays alive | Stays alive |
-| Admin resets password (Microsoft Entra admin center) | Revoked | Revoked | Stays alive | Revoked | Revoked |
+| Admin resets password (Microsoft Entra admin center) | Revoked | Revoked | Stays alive | Revoked | Stays alive |
 | Admin resets password (M365 admin center) | Revoked | Revoked | Stays alive | Revoked | Revoked |
 | User revokes their refresh tokens | Revoked | Revoked | Revoked | Revoked | Revoked |
 | Admin revokes all refresh tokens for a user | Revoked | Revoked | Revoked | Revoked | Revoked |
 | Single sign-out | Revoked | Stays alive | Revoked | Stays alive | Stays alive |
+
+To revoke a user's refresh tokens after an admin password reset, an administrator can select **Revoke sessions** on the user's **Overview** page in the Microsoft Entra admin center. This action revokes all refresh tokens, including tokens issued through non-password authentication. For more information, see [Revoke user access](../identity/users/users-revoke-access).
 
 Note
 

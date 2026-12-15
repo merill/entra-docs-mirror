@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: How number matching works in MFA push notifications for Authenticator - Microsoft Entra ID | Microsoft Learn
+description: Learn how to use number matching in multifactor authentication notifications for Microsoft Authenticator.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-mfa-number-match
+platformId: ff237b2e-0fdc-b858-edad-93da8621bce5
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tilarso
+ms.author: tilarso
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: Justinha
-ms.author: justinha
 ms.service: entra-id
 ms.subservice: authentication
-manager: dougeby
-description: Learn how to use number matching in multifactor authentication notifications for Microsoft Authenticator.
+manager: tilarso
 ms.topic: concept-article
-ms.date: 2025-11-06T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-11-06T00:00:00Z
 document_id: 5d46abb2-6ad9-e86e-8808-b69ca11922d8
 document_version_independent_id: c4ccd9d6-13c7-6150-6a44-241bdf9b0982
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/authentication/how-to-mfa-number-match.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/authentication/how-to-mfa-number-match
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/authentication/how-to-mfa-number-match.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5686b492-7c45-4088-8291-ecc0458747d3
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/838f4f15-80c1-4d49-b873-501fe4ed2d28
-platformId: ff237b2e-0fdc-b858-edad-93da8621bce5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/authentication/how-to-mfa-number-match.md
 ---
 
-# How number matching works in MFA push notifications for Authenticator - Microsoft Entra ID | Microsoft Learn
+# How number matching works in MFA push notifications for Authenticator - Microsoft Entra ID
 
 This article explains how number matching in Authenticator push notifications improves user sign-in security. Number matching is a key security upgrade to traditional second-factor notifications in Authenticator.
 

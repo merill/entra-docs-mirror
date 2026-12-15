@@ -1,50 +1,41 @@
 ---
-layout: Conceptual
 title: Provision a user or group on demand using the Microsoft Entra provisioning service - Microsoft Entra ID | Microsoft Learn
+description: Learn how to provision users on demand in Microsoft Entra ID.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/app-provisioning/provision-on-demand
+platformId: c8b2c483-936c-a29d-90e7-5bdc533887a0
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ArvindHarinder1
+ms.author: arvinh
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: jenniferf-skc
-ms.author: jfields
 ms.service: entra-id
 ms.subservice: app-provisioning
-manager: dougeby
-description: Learn how to provision users on demand in Microsoft Entra ID.
+manager: arvinh
 ms.topic: how-to
-ms.date: 2025-03-04T00:00:00.0000000Z
+ms.date: 2025-03-04T00:00:00Z
 ms.reviewer: arvinh
 zone_pivot_groups: app-provisioning-cross-tenant-synchronization
 ai-usage: ai-assisted
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: c9db97ae-1ca2-e216-617a-52fdab9d007e
 document_version_independent_id: c17d58bd-c122-2d60-e8e1-239b5dbb1af8
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/app-provisioning/provision-on-demand.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/app-provisioning/provision-on-demand
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/app-provisioning/provision-on-demand.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-platformId: c8b2c483-936c-a29d-90e7-5bdc533887a0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/app-provisioning/provision-on-demand.md
 ---
 
-# Provision a user or group on demand using the Microsoft Entra provisioning service - Microsoft Entra ID | Microsoft Learn
+# Provision a user or group on demand using the Microsoft Entra provisioning service - Microsoft Entra ID
 
 Use on-demand provisioning to provision a user or group in seconds. Among other things, you can use this capability to:
 

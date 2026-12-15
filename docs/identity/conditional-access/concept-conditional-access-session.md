@@ -1,48 +1,45 @@
 ---
-layout: Conceptual
 title: 'Conditional Access: Manage Session Controls Effectively - Microsoft Entra ID | Microsoft Learn'
+description: Learn how session controls in Microsoft Entra Conditional Access policies enable secure, limited experiences for cloud apps based on device compliance.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/conditional-access/concept-conditional-access-session
+platformId: ec6f92db-29d2-e9b3-0e8a-c13b009591e7
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: kenwith
-ms.author: kenwith
 ms.service: entra-id
 ms.subservice: conditional-access
-manager: dougeby
-description: Learn how session controls in Microsoft Entra Conditional Access policies enable secure, limited experiences for cloud apps based on device compliance.
+manager: adamstoffel
 ms.topic: concept-article
-ms.date: 2026-11-04T00:00:00.0000000Z
-ms.reviewer: joflore
+ms.date: 2026-11-04T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 609a0eda-f113-8b77-67ee-c5e8bd94cbac
 document_version_independent_id: 7468d74e-9a7e-2a11-ba35-da46103a1b80
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/conditional-access/concept-conditional-access-session.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/conditional-access/concept-conditional-access-session
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/conditional-access/concept-conditional-access-session.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
 2PlusCloud:
 - Azure
 - M365
 - Power
-platformId: ec6f92db-29d2-e9b3-0e8a-c13b009591e7
+- Azure
+- M365
+- Power
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/conditional-access/concept-conditional-access-session.md
 ---
 
-# Conditional Access: Manage Session Controls Effectively - Microsoft Entra ID | Microsoft Learn
+# Conditional Access: Manage Session Controls Effectively - Microsoft Entra ID
 
 ## Overview
 

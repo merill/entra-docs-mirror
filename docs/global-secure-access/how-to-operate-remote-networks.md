@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Operate Microsoft Entra Global Secure Access remote networks - Global Secure Access | Microsoft Learn
+description: Post-deployment operations guide for Global Secure Access remote networks (GRE/IPsec branch site connectivity), covering tunnel monitoring, alerting, capacity management, and automation.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-operate-remote-networks
+platformId: fa633bd8-352c-82e8-7911-ecd3f64465e3
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: jayrusso
 ms.service: global-secure-access
-manager: dougeby
-description: Post-deployment operations guide for Global Secure Access remote networks (GRE/IPsec branch site connectivity), covering tunnel monitoring, alerting, capacity management, and automation.
+manager: alexpav
 ms.topic: how-to
-ms.date: 2026-05-04T00:00:00.0000000Z
+ms.date: 2026-05-04T00:00:00Z
 ms.reviewer: luflores
 ai-usage: ai-assisted
-locale: en-us
 document_id: 5507e0f3-e4a0-27e8-c4fe-6fd1f92d4511
 document_version_independent_id: 5507e0f3-e4a0-27e8-c4fe-6fd1f92d4511
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/how-to-operate-remote-networks.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/how-to-operate-remote-networks
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/how-to-operate-remote-networks.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: fa633bd8-352c-82e8-7911-ecd3f64465e3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/how-to-operate-remote-networks.md
 ---
 
-# Operate Microsoft Entra Global Secure Access remote networks - Global Secure Access | Microsoft Learn
+# Operate Microsoft Entra Global Secure Access remote networks - Global Secure Access
 
 This guide covers day-to-day operations for Global Secure Access remote networks after deployment. Remote networks provide branch site connectivity to Global Secure Access via Generic Routing Encapsulation (GRE) or IPsec tunnels, enabling site-level traffic forwarding without requiring a per-device client agent.
 

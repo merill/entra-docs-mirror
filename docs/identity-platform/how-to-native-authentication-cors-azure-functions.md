@@ -1,44 +1,38 @@
 ---
-layout: Conceptual
 title: Configure an Azure Functions CORS proxy - Microsoft identity platform | Microsoft Learn
+description: Adapt and deploy the Azure Functions CORS proxy sample for Embedded native authentication with a tenant-verified custom-domain authority.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/how-to-native-authentication-cors-azure-functions
+platformId: fcba8838-7560-7623-f915-3aa006f45cb2
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Adapt and deploy the Azure Functions CORS proxy sample for Embedded native authentication with a tenant-verified custom-domain authority.
+manager: adamstoffel
 ms.topic: how-to
 ms.custom: msecd-doc-authoring-1030
-ms.date: 2026-11-13T00:00:00.0000000Z
+ms.date: 2026-11-13T00:00:00Z
 ai-usage: ai-generated
-locale: en-us
 document_id: 792871e9-702c-5ef1-3fc2-370708f00a75
 document_version_independent_id: 792871e9-702c-5ef1-3fc2-370708f00a75
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/how-to-native-authentication-cors-azure-functions.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/how-to-native-authentication-cors-azure-functions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/how-to-native-authentication-cors-azure-functions.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: fcba8838-7560-7623-f915-3aa006f45cb2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/how-to-native-authentication-cors-azure-functions.md
 ---
 
-# Configure an Azure Functions CORS proxy - Microsoft identity platform | Microsoft Learn
+# Configure an Azure Functions CORS proxy - Microsoft identity platform
 
 Use an Azure Functions HTTP trigger for Cross-Origin Resource Sharing (CORS) between your custom browser client and the Native Authentication API. Start with a configured app and tenant-verified custom domain. This guide adapts the sample's handler and configuration, then deploys its Flex Consumption infrastructure.
 

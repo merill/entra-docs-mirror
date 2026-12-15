@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Microsoft Entra authentication management operations reference guide - Microsoft Entra | Microsoft Learn
+description: This operations reference guide describes the checks and actions you should take to secure authentication management
 canonicalUrl: https://learn.microsoft.com/en-us/entra/architecture/ops-guide-auth
+platformId: f07bf1da-471b-3f02-af5a-a1094235cc37
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: janicericketts
-ms.author: jricketts
 ms.service: entra
-manager: martinco
-description: This operations reference guide describes the checks and actions you should take to secure authentication management
+manager: adamstoffel
 ms.topic: best-practice
-ms.date: 2024-08-25T00:00:00.0000000Z
+ms.date: 2024-08-25T00:00:00Z
 ms.reviewer: martinco
 ms.custom: sfi-image-nochange
 ms.subservice: architecture
-locale: en-us
 document_id: f4f60c55-ad22-977b-7c86-661ebd28abcf
 document_version_independent_id: 229b4dc6-6571-9ea5-bd89-636d15f9c941
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/architecture/ops-guide-auth.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: architecture/ops-guide-auth
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/architecture/ops-guide-auth.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: f07bf1da-471b-3f02-af5a-a1094235cc37
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/architecture/ops-guide-auth.md
 ---
 
-# Microsoft Entra authentication management operations reference guide - Microsoft Entra | Microsoft Learn
+# Microsoft Entra authentication management operations reference guide - Microsoft Entra
 
 This section of the [Microsoft Entra operations reference guide](ops-guide-intro) describes the checks and actions you should take to secure and manage credentials, define authentication (AuthN) experience, delegate assignment, measure usage, and define access policies based on enterprise security posture.
 

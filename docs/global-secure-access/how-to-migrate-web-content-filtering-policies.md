@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: Migrate web content filtering policies from V1 to V2 - Global Secure Access | Microsoft Learn
+description: Use the guided experience in Global Secure Access to migrate web content filtering (V1) policies to the web filtering (V2) object model without interrupting enforcement.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-migrate-web-content-filtering-policies
+platformId: 918ed852-8ac4-fd77-19c4-08172bc3bab9
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: idMdev
+ms.author: alexpav
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: HULKsmashGithub
-ms.author: jayrusso
 ms.service: global-secure-access
-manager: dougeby
-description: Use the guided experience in Global Secure Access to migrate web content filtering (V1) policies to the web filtering (V2) object model without interrupting enforcement.
+manager: alexpav
 ms.topic: how-to
-ms.date: 2026-08-14T00:00:00.0000000Z
+ms.date: 2026-08-14T00:00:00Z
 ms.subservice: entra-internet-access
 ai-usage: ai-assisted
-locale: en-us
 document_id: 5e1e3c64-1bb7-781f-be43-e214be4daa84
 document_version_independent_id: 5e1e3c64-1bb7-781f-be43-e214be4daa84
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/global-secure-access/how-to-migrate-web-content-filtering-policies.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: global-secure-access/how-to-migrate-web-content-filtering-policies
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/global-secure-access/how-to-migrate-web-content-filtering-policies.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-platformId: 918ed852-8ac4-fd77-19c4-08172bc3bab9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/how-to-migrate-web-content-filtering-policies.md
 ---
 
-# Migrate web content filtering policies from V1 to V2 - Global Secure Access | Microsoft Learn
+# Migrate web content filtering policies from V1 to V2 - Global Secure Access
 
 Global Secure Access provides a guided experience to migrate your existing web content filtering (V1) policies to the web filtering (V2) object model. Migration aggregates the V1 policies linked to a security profile into rules under a single, enabled V2 web filtering policy. It preserves each policy's destinations, action, and priority while maintaining continuous enforcement, so you don't have to recreate policies by hand. Because V1 and V2 evaluate policies differently, the combined outcome across profiles might change after migration.
 

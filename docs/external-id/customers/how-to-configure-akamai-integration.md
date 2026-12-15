@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Configure Akamai WAF with Microsoft Entra External ID - Microsoft Entra External ID | Microsoft Learn
+description: Learn how to configure Akamai Web Application Firewall (WAF) to protect against attacks for Microsoft Entra External ID tenants.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/external-id/customers/how-to-configure-akamai-integration
+platformId: 83b4845b-cd03-69fc-b1bc-d8e0435acc4b
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://aka.ms/microsoftentraexternalid
-author: csmulligan
-ms.author: cmulligan
 ms.service: entra-external-id
 ms.subservice: external
-manager: dougeby
-description: Learn how to configure Akamai Web Application Firewall (WAF) to protect against attacks for Microsoft Entra External ID tenants.
+manager: adamstoffel
 ms.topic: how-to
-ms.date: 2026-01-29T00:00:00.0000000Z
+ms.date: 2026-01-29T00:00:00Z
 ms.custom: it-pro
-locale: en-us
 document_id: 2ee96ebb-4b21-183f-d208-b454e417c9f6
 document_version_independent_id: 2ee96ebb-4b21-183f-d208-b454e417c9f6
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/external-id/customers/how-to-configure-akamai-integration.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: external-id/customers/how-to-configure-akamai-integration
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/external-id/customers/how-to-configure-akamai-integration.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e8fdebed-2921-4997-a75a-fa863723a535
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c77bc83e-f0b0-4b63-836e-6630e606bf7c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf1e63a8-325f-42be-b60c-d84a95a42b1f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b98eda1f-6af8-444f-bbfb-7f2366948cbc
-platformId: 83b4845b-cd03-69fc-b1bc-d8e0435acc4b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/external-id/customers/how-to-configure-akamai-integration.md
 ---
 
-# Configure Akamai WAF with Microsoft Entra External ID - Microsoft Entra External ID | Microsoft Learn
+# Configure Akamai WAF with Microsoft Entra External ID - Microsoft Entra External ID
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to external tenants.](../media/common/applies-to-yes.png) External tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 

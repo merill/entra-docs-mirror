@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: What are risk detections? - Microsoft Entra ID Protection | Microsoft Learn
+description: Explore the full list of risk detections and their corresponding risk event types, along with a description of each risk event type.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-protection/concept-identity-protection-risks
+platformId: 5bbe0a7a-2e8e-3e95-cef4-728b61e769c7
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tilarso
+ms.author: tilarso
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: shlipsey3
-ms.author: sarahlipsey
 ms.service: entra-id-protection
-manager: dougeby
-description: Explore the full list of risk detections and their corresponding risk event types, along with a description of each risk event type.
+manager: tilarso
 ms.topic: reference
-ms.date: 2026-10-21T00:00:00.0000000Z
+ms.date: 2026-12-08T00:00:00Z
 ms.reviewer: lvandenende
 ai-usage: ai-assisted
-ms.custom: msecd-doc-authoring-1030
-locale: en-us
+ms.custom: msecd-doc-authoring-1033
 document_id: 81a1385f-b90a-e7b4-8cbd-f25aeb8b3c49
 document_version_independent_id: d468eb75-88a9-b1aa-7fb3-19ebb4faa179
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-protection/concept-identity-protection-risks.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-protection/concept-identity-protection-risks
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-protection/concept-identity-protection-risks.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: 5bbe0a7a-2e8e-3e95-cef4-728b61e769c7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-protection/concept-identity-protection-risks.md
 ---
 
-# What are risk detections? - Microsoft Entra ID Protection | Microsoft Learn
+# What are risk detections? - Microsoft Entra ID Protection
 
 Microsoft Entra ID Protection can provide a broad range of risk detections that can be used to identify suspicious activity in your organization. The tables included in this article summarize the list of sign-in and user risk detections, including the license requirements or if the detection happens in real-time or offline. Further details about each risk detection can be found following the tables.
 
@@ -95,6 +88,7 @@ Select a risk detection from the list to view the description of the risk detect
 | Microsoft Entra threat intelligence (user) | Real-time or Offline | Nonpremium | investigationsThreatIntelligence |
 | Possible attempt to access Primary Refresh Token (PRT) | Offline | Premium | attemptedPrtAccess |
 | Suspicious API Traffic | Offline | Premium | suspiciousAPITraffic |
+| Suspicious authentication identifier reuse | Offline | Nonpremium | suspiciousAuthenticationIdentifierReuse |
 | Suspicious credential addition | Real-time | Premium | suspiciousCredentialAddition |
 | Suspicious sending patterns | Offline | Premium | suspiciousSendingPatterns |
 | User reported suspicious activity | Offline | Premium | userReportedSuspiciousActivity |
@@ -331,6 +325,13 @@ This risk detection is reported when abnormal GraphAPI traffic or directory enum
 
 - Calculated offline
 - License requirement: Microsoft Entra ID P2
+
+### Suspicious authentication identifier reuse
+
+This risk detection identifies sign-ins associated with authentication identifiers, such as a correlation ID, browser ID, or nonce, that show unusual reuse across multiple users or tenants. These identifiers aren't normally shared, so reuse might indicate that an attacker is using the same identifier across multiple accounts and that the user's account is compromised.
+
+- Calculated offline.
+- License requirement: Microsoft Entra ID Free or Microsoft Entra ID P1.
 
 ### Suspicious credential addition
 

@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Automated ServiceNow Ticket Creation with Microsoft Entra Entitlement Management Integration - Microsoft Entra ID Governance | Microsoft Learn
+description: This tutorial walks you through Ticketed provisioning via ServiceNow integration with entitlement management using custom extensions and Logic Apps.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-ticketed-provisioning
+platformId: 5ca5d0ec-7921-4c50-ae9f-dd608d6ffc4c
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: AlexFilipin
+ms.author: alfilipi
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: OWinfreyATL
-ms.author: owinfrey
 ms.service: entra-id-governance
-manager: dougeby
-description: This tutorial walks you through Ticketed provisioning via ServiceNow integration with entitlement management using custom extensions and Logic Apps.
+manager: alfilipi
 ms.subservice: entitlement-management
 ms.topic: tutorial
-ms.date: 2026-02-02T00:00:00.0000000Z
+ms.date: 2026-02-02T00:00:00Z
 ms.custom: template-tutorial, sfi-image-nochange
-locale: en-us
 document_id: f8107b1e-a5af-a03b-7aef-def51d9977df
 document_version_independent_id: 9cf860b4-4a6e-3c2f-9b63-3962f4c040f6
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/entitlement-management-ticketed-provisioning.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: id-governance/entitlement-management-ticketed-provisioning
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/id-governance/entitlement-management-ticketed-provisioning.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e60d1924-c4ad-4104-bd1b-973758bbac7a
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/91d5f984-ee3d-43c4-9daf-bb09a6bc4e1a
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 5ca5d0ec-7921-4c50-ae9f-dd608d6ffc4c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/entitlement-management-ticketed-provisioning.md
 ---
 
-# Automated ServiceNow Ticket Creation with Microsoft Entra Entitlement Management Integration - Microsoft Entra ID Governance | Microsoft Learn
+# Automated ServiceNow Ticket Creation with Microsoft Entra Entitlement Management Integration - Microsoft Entra ID Governance
 
 Scenario: In this scenario you learn how to use custom extensibility, and a Logic App, to automatically generate ServiceNow tickets for manual provisioning of users who have received assignments and need access to apps.
 

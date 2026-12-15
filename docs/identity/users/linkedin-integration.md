@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Admin consent for LinkedIn account connections - Microsoft Entra ID | Microsoft Learn
+description: Explains how to enable or disable LinkedIn integration account connections in Microsoft apps in Microsoft Entra ID
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity/users/linkedin-integration
+platformId: 162322b3-6c6d-97fd-4dd9-635b247f1f83
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: myra-ramdenbourg
+ms.author: mramdenbourg
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
-author: kenwith
-ms.author: kenwith
 ms.service: entra-id
 ms.subservice: users
-manager: dougeby
-description: Explains how to enable or disable LinkedIn integration account connections in Microsoft apps in Microsoft Entra ID
+manager: mramdenbourg
 ms.topic: how-to
-ms.date: 2024-12-13T00:00:00.0000000Z
+ms.date: 2024-12-13T00:00:00Z
 ms.reviewer: beengen
 ms.custom: it-pro, has-azure-ad-ps-ref, azure-ad-ref-level-one-done, sfi-ga-nochange
 ms.collection: M365-identity-device-management
-locale: en-us
 document_id: 22b21ab5-ea75-2f79-f497-4dfd2235fa52
 document_version_independent_id: a05c8fd9-f1fb-f860-678e-61445886daf8
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/users/linkedin-integration.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity/users/linkedin-integration
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity/users/linkedin-integration.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/aec7dc3e-0dad-4b82-accf-63218d8767d5
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f260444a-7ec6-4768-8e41-ad2438092724
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 162322b3-6c6d-97fd-4dd9-635b247f1f83
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity/users/linkedin-integration.md
 ---
 
-# Admin consent for LinkedIn account connections - Microsoft Entra ID | Microsoft Learn
+# Admin consent for LinkedIn account connections - Microsoft Entra ID
 
 ## Overview
 

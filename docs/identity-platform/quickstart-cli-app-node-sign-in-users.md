@@ -1,46 +1,36 @@
 ---
-layout: Conceptual
 title: Quickstart - Sign in users in a sample Node.js CLI app - Microsoft identity platform | Microsoft Learn
+description: Learn how to authenticate users in a sample Node.js Command Line Interface (CLI) application in your external tenant
 canonicalUrl: https://learn.microsoft.com/en-us/entra/identity-platform/quickstart-cli-app-node-sign-in-users
+platformId: 4cfb78a2-65ff-e780-0f20-23fc389d5503
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: adamstoffel
+ms.author: adamstoffel
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
-author: cilwerner
-ms.author: cwerner
 ms.service: identity-platform
-description: Learn how to authenticate users in a sample Node.js Command Line Interface (CLI) application in your external tenant
-manager: dougeby
+manager: adamstoffel
 ms.topic: quickstart
-ms.date: 2024-11-20T00:00:00.0000000Z
-ms.custom: 
-locale: en-us
+ms.date: 2024-11-20T00:00:00Z
 document_id: 15aec209-d83f-4144-ff94-2bb659b84a62
 document_version_independent_id: 15aec209-d83f-4144-ff94-2bb659b84a62
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity-platform/quickstart-cli-app-node-sign-in-users.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-platform/quickstart-cli-app-node-sign-in-users
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/identity-platform/quickstart-cli-app-node-sign-in-users.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 4cfb78a2-65ff-e780-0f20-23fc389d5503
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/identity-platform/quickstart-cli-app-node-sign-in-users.md
 ---
 
-# Quickstart - Sign in users in a sample Node.js CLI app - Microsoft identity platform | Microsoft Learn
+# Quickstart - Sign in users in a sample Node.js CLI app - Microsoft identity platform
 
 **Applies to**: ![Green circle with a white check mark symbol that indicates the following content applies to external tenants.](../external-id/media/common/applies-to-yes.png) External tenants ([learn more](/en-us/entra/external-id/tenant-configurations))
 
