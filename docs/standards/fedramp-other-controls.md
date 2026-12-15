@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Configure additional controls to meet FedRAMP High Impact level - Microsoft Entra | Microsoft Learn
+description: Detailed guidance on how to configure additional controls to meet FedRAMP High Impact levels.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/standards/fedramp-other-controls
+platformId: 63381a2b-dd53-dbb2-2022-775ada7483f9
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: janicericketts
+ms.author: jricketts
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-manager: martinco
-description: Detailed guidance on how to configure additional controls to meet FedRAMP High Impact levels.
+manager: rogulati
 ms.service: entra
 ms.subservice: standards
 ms.topic: how-to
-author: janicericketts
-ms.author: jricketts
 ms.reviewer: martinco, gasinh
-ms.date: 2023-05-23T00:00:00.0000000Z
+ms.date: 2023-05-23T00:00:00Z
 ms.custom: it-pro
-locale: en-us
 document_id: 9ba23972-cd4e-1968-a673-65f27493c313
 document_version_independent_id: 53ec869a-314c-9031-5166-f4af2c21bba7
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/standards/fedramp-other-controls.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: standards/fedramp-other-controls
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/standards/fedramp-other-controls.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/54918a83-0404-4863-9c91-715186c1f582
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b26f5f7a-0913-4a95-8337-ed7543902f2d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: 63381a2b-dd53-dbb2-2022-775ada7483f9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/standards/fedramp-other-controls.md
 ---
 
-# Configure additional controls to meet FedRAMP High Impact level - Microsoft Entra | Microsoft Learn
+# Configure additional controls to meet FedRAMP High Impact level - Microsoft Entra
 
 The following list of controls (and control enhancements) might require configuration in your Microsoft Entra tenant.
 

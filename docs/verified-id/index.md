@@ -1,41 +1,35 @@
 ---
-layout: Hub
 title: Microsoft Entra Verified ID documentation - Microsoft Entra Verified ID | Microsoft Learn
+description: Learn how to set up Microsoft Entra Verified ID, build issuer and verifier solutions, integrate partner services, and use verifiable credentials.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/verified-id/
-summary: >
-  Explore guidance for IT admins, developers, partners, and end users who set up, build with, integrate, or use Microsoft Entra Verified ID.
+platformId: b4a67a59-f998-012e-aec8-5d59fd1a2794
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: hub
+summary: Explore guidance for IT admins, developers, partners, and end users who set up, build with, integrate, or use Microsoft Entra Verified ID.
+schema: Hub
+author: CelesteDG
+ms.author: celested
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: CelesteDG
-ms.author: celested
 ms.service: entra-verified-id
-manager: dougeby
-description: Learn how to set up Microsoft Entra Verified ID, build issuer and verifier solutions, integrate partner services, and use verifiable credentials.
+manager: rogulati
 ms.topic: hub-page
-ms.date: 2026-08-28T00:00:00.0000000Z
+ms.date: 2026-08-28T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1023
-locale: en-us
 document_id: e66790e0-40f1-eb1b-bcc6-f22e2fa1a8bd
 document_version_independent_id: 3964765b-5a8b-0e49-1e8f-a2830cffada2
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/verified-id/index.yml
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: hub
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: verified-id/index
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/verified-id/index.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/19011fa1-e010-495a-a1ea-74b88af5b9b1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3dc5b4eb-8015-403d-9d1b-ae51b20067fe
-platformId: b4a67a59-f998-012e-aec8-5d59fd1a2794
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/verified-id/index.yml
 ---
 
 # Microsoft Entra Verified ID documentation

@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Create Trust Between User-Assigned Managed Identity and External Identity Provider - Microsoft Entra Workload ID | Microsoft Learn
+description: Set up trust between a user-assigned managed identity and an external identity provider to access Microsoft Entra resources without secrets or certificates.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/workload-id/workload-identity-federation-create-trust-user-assigned-managed-identity
+platformId: 03af7ba5-00fa-df2d-5c1a-66f5afb93561
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: aricrowe57
+ms.author: arcrowe
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kengaderdus
-ms.author: kengaderdus
 ms.service: entra-workload-id
-manager: dougeby
-description: Set up trust between a user-assigned managed identity and an external identity provider to access Microsoft Entra resources without secrets or certificates.
+manager: arcrowe
 ms.topic: how-to
-ms.date: 2025-05-12T00:00:00.0000000Z
+ms.date: 2025-05-12T00:00:00Z
 ms.reviewer: hosamsh
 zone_pivot_groups: identity-wif-mi-methods
 ms.custom: aaddev, devx-track-azurecli, devx-track-azurepowershell, sfi-image-nochange
-locale: en-us
 document_id: c4cebede-5817-4911-564b-32448b9da31e
 document_version_independent_id: f65657b6-8647-f3a0-b8a0-59b49baad865
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/workload-id/workload-identity-federation-create-trust-user-assigned-managed-identity.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 interactive_type: azurecli
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: workload-id/workload-identity-federation-create-trust-user-assigned-managed-identity
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/workload-id/workload-identity-federation-create-trust-user-assigned-managed-identity.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9bdc1705-9b40-49d6-8377-caa0b71fda66
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c77bc83e-f0b0-4b63-836e-6630e606bf7c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/686ed158-d915-41e9-9760-efa46ba88f6d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b98eda1f-6af8-444f-bbfb-7f2366948cbc
-platformId: 03af7ba5-00fa-df2d-5c1a-66f5afb93561
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/workload-id/workload-identity-federation-create-trust-user-assigned-managed-identity.md
 ---
 
-# Create Trust Between User-Assigned Managed Identity and External Identity Provider - Microsoft Entra Workload ID | Microsoft Learn
+# Create Trust Between User-Assigned Managed Identity and External Identity Provider - Microsoft Entra Workload ID
 
 This article describes how to manage a federated identity credential on a user-assigned managed identity in Microsoft Entra ID. The federated identity credential creates a trust relationship between a user-assigned managed identity and an external identity provider (IdP). Configuring a federated identity credential on a system-assigned managed identity isn't supported.
 

@@ -1,47 +1,37 @@
 ---
-layout: Conceptual
 title: Plan your Microsoft Entra Verified ID verification solution - Microsoft Entra Verified ID | Microsoft Learn
+description: Learn foundational information to plan and design your verification solution.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/verified-id/plan-verification-solution
+platformId: 93e03c83-6766-4ce7-7536-0bf9fc790df2
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: kenwith
 ms.service: entra-verified-id
-manager: dougeby
-description: Learn foundational information to plan and design your verification solution.
-documentationCenter: ''
+manager: rogulati
 ms.topic: how-to
-ms.date: 2024-12-16T00:00:00.0000000Z
+ms.date: 2024-12-16T00:00:00Z
 ms.custom: references_regions
-locale: en-us
 document_id: b234d226-74c3-ba99-a5ff-e67b802647de
 document_version_independent_id: e8bfa153-efbe-4f7d-c410-32593ed65e05
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/verified-id/plan-verification-solution.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: verified-id/plan-verification-solution
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/verified-id/plan-verification-solution.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/19011fa1-e010-495a-a1ea-74b88af5b9b1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f488294d-f483-456e-94e3-755f933b811b
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3dc5b4eb-8015-403d-9d1b-ae51b20067fe
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/02662057-0b9b-40f4-a3c7-537125b6d283
-platformId: 93e03c83-6766-4ce7-7536-0bf9fc790df2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/verified-id/plan-verification-solution.md
 ---
 
-# Plan your Microsoft Entra Verified ID verification solution - Microsoft Entra Verified ID | Microsoft Learn
+# Plan your Microsoft Entra Verified ID verification solution - Microsoft Entra Verified ID
 
 ## Overview
 

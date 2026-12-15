@@ -1,42 +1,37 @@
 ---
-layout: Landing
 title: Implement identity standards with Microsoft Entra ID - Microsoft Entra | Microsoft Learn
+description: Azure and Microsoft Entra ID offer compliance certifications. Learn to configure your environment to meet governmental and industry standards.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/standards/
-summary: Azure and Microsoft Entra ID offer compliance certifications. Learn to configure your environment to meet governmental and industry standards.
+platformId: 8517d580-f1ad-2eee-c571-8204efb0485a
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: landing
+summary: Azure and Microsoft Entra ID offer compliance certifications. Learn to configure your environment to meet governmental and industry standards.
+schema: Landing
+author: janicericketts
+ms.author: jricketts
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-manager: martinco
-description: Azure and Microsoft Entra ID offer compliance certifications. Learn to configure your environment to meet governmental and industry standards.
-author: janicericketts
-ms.author: jricketts
+manager: rogulati
 ms.reviewer: jricketts
-ms.date: 2023-06-28T00:00:00.0000000Z
+ms.date: 2023-06-28T00:00:00Z
 ms.service: entra
 ms.subservice: standards
 ms.topic: landing-page
 ms.custom: kr2b-contr-experiment
-locale: en-us
 document_id: 2dcc4258-636c-9055-3c1b-cb0bcdbc742c
 document_version_independent_id: de55c1be-a845-6317-a95a-66ad8964eadd
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/standards/index.yml
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: landing
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: standards/index
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/standards/index.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 8517d580-f1ad-2eee-c571-8204efb0485a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/standards/index.yml
 ---
 
 # Implement identity standards with Microsoft Entra ID

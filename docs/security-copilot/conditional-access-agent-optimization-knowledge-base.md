@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Conditional Access Optimization Agent knowledge base | Microsoft Learn
+description: Learn how Knowledge Bases help the Conditional Access Optimization Agent create tailored policy recommendations based on your organization's unique standards.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/security-copilot/conditional-access-agent-optimization-knowledge-base
+platformId: a8d5900d-adfe-30a8-669b-cf46a51e6755
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: MarileeTurscak-MSFT
+ms.author: matursca
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: cilwerner
-ms.author: cwerner
-manager: pmwongera
-description: Learn how Knowledge Bases help the Conditional Access Optimization Agent create tailored policy recommendations based on your organization's unique standards.
+manager: matursca
 reviewer: jodahl
-ms.date: 2026-06-10T00:00:00.0000000Z
+ms.date: 2026-06-10T00:00:00Z
 ms.topic: how-to
 ms.service: entra-id
 ms.subservice: conditional-access
-locale: en-us
 document_id: f10b7e06-dfd1-4fe9-1ec4-376ed329d9b3
 document_version_independent_id: f10b7e06-dfd1-4fe9-1ec4-376ed329d9b3
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/security-copilot/conditional-access-agent-optimization-knowledge-base.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security-copilot/conditional-access-agent-optimization-knowledge-base
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/security-copilot/conditional-access-agent-optimization-knowledge-base.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: a8d5900d-adfe-30a8-669b-cf46a51e6755
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/security-copilot/conditional-access-agent-optimization-knowledge-base.md
 ---
 
-# Conditional Access Optimization Agent knowledge base | Microsoft Learn
+# Conditional Access Optimization Agent knowledge base
 
 Organizations that use Conditional Access policies to protect access to resources should establish standards and patterns to stay organized. For example, having a consistent naming convention can keep you organized and prevent policy overlap or gaps. The Conditional Access Optimization Agent can use a document from your organization that maps out these standards so that agent reasons with context using the patterns that you design.
 

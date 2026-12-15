@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Workload Identity Federation - Microsoft Entra Workload ID | Microsoft Learn
+description: Learn how workload identify federation enables secure access to Microsoft Entra protected resources from external software workloads without managing secrets.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/workload-id/workload-identity-federation
+platformId: 11bc7bfa-32c8-ba0d-b7b6-adcfbc6fe9ea
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: aricrowe57
+ms.author: arcrowe
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kengaderdus
-ms.author: kengaderdus
 ms.service: entra-workload-id
-manager: dougeby
-description: Learn how workload identify federation enables secure access to Microsoft Entra protected resources from external software workloads without managing secrets.
+manager: arcrowe
 ms.topic: concept-article
-ms.date: 2025-04-09T00:00:00.0000000Z
+ms.date: 2025-04-09T00:00:00Z
 ms.reviewer: hosamsh
 ms.custom: aaddev
-locale: en-us
 document_id: cf644d11-51ae-8ef0-34c8-d471a47d5cf1
 document_version_independent_id: d5e3190b-f287-6542-fd2b-f8fe9066c23e
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/workload-id/workload-identity-federation.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: workload-id/workload-identity-federation
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/workload-id/workload-identity-federation.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 11bc7bfa-32c8-ba0d-b7b6-adcfbc6fe9ea
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/workload-id/workload-identity-federation.md
 ---
 
-# Workload Identity Federation - Microsoft Entra Workload ID | Microsoft Learn
+# Workload Identity Federation - Microsoft Entra Workload ID
 
 Learn how workload identity federation enables secure access to Microsoft Entra protected resources without managing secrets. This article provides an overview of its benefits and supported scenarios.
 

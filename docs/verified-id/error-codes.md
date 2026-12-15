@@ -1,42 +1,36 @@
 ---
-layout: Conceptual
 title: API Error codes reference - Microsoft Entra Verified ID | Microsoft Learn
+description: Reference of error codes for Microsoft Entra Verified ID APIs
 canonicalUrl: https://learn.microsoft.com/en-us/entra/verified-id/error-codes
+platformId: 5196d700-037c-99d8-a1c8-c1339a44bfb9
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: kenwith
 ms.service: entra-verified-id
-manager: dougeby
-description: Reference of error codes for Microsoft Entra Verified ID APIs
-documentationCenter: ''
+manager: rogulati
 ms.topic: reference
-ms.date: 2025-01-30T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-01-30T00:00:00Z
 document_id: 6304857d-dccd-e8b2-6c72-6a1cd9183f41
 document_version_independent_id: 428959ee-3755-46e5-c4a9-7bb326bc08b4
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/verified-id/error-codes.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: verified-id/error-codes
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/verified-id/error-codes.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/19011fa1-e010-495a-a1ea-74b88af5b9b1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3dc5b4eb-8015-403d-9d1b-ae51b20067fe
-platformId: 5196d700-037c-99d8-a1c8-c1339a44bfb9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/verified-id/error-codes.md
 ---
 
-# API Error codes reference - Microsoft Entra Verified ID | Microsoft Learn
+# API Error codes reference - Microsoft Entra Verified ID
 
 ## Overview
 

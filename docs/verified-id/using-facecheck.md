@@ -1,42 +1,37 @@
 ---
-layout: Conceptual
 title: Tutorial - Use Face Check with Microsoft Entra Verified ID - Microsoft Entra Verified ID | Microsoft Learn
+description: Learn how to set up and use Face Check with Microsoft Entra Verified ID for high-assurance facial matching verifications that protect user privacy at enterprise scale.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/verified-id/using-facecheck
+platformId: e70227f0-1b41-aed8-c406-ee83ad23cf10
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: kenwith
 ms.service: entra-verified-id
-manager: dougeby
-description: Learn how to set up and use Face Check with Microsoft Entra Verified ID for high-assurance facial matching verifications that protect user privacy at enterprise scale.
+manager: rogulati
 ms.topic: tutorial
-ms.date: 2026-05-07T00:00:00.0000000Z
+ms.date: 2026-05-07T00:00:00Z
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1012
-locale: en-us
 document_id: 9351748b-2246-0b56-f0d9-0fb28129887b
 document_version_independent_id: 9351748b-2246-0b56-f0d9-0fb28129887b
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/verified-id/using-facecheck.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: verified-id/using-facecheck
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/verified-id/using-facecheck.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2624a017-7337-44fa-9494-a407bb0e59fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a438284e-c3c3-4c36-ab0b-aa7c244b912c
-platformId: e70227f0-1b41-aed8-c406-ee83ad23cf10
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/verified-id/using-facecheck.md
 ---
 
-# Tutorial - Use Face Check with Microsoft Entra Verified ID - Microsoft Entra Verified ID | Microsoft Learn
+# Tutorial - Use Face Check with Microsoft Entra Verified ID - Microsoft Entra Verified ID
 
 ## Overview
 

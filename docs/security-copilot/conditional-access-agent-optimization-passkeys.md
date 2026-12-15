@@ -1,50 +1,41 @@
 ---
-layout: Conceptual
 title: Deploy passkeys with the Microsoft Entra Conditional Access Optimization Agent | Microsoft Learn
+description: Learn how to use the Conditional Access Optimization Agent to safely deploy a passkey program to roll out phishing-resistant authentication methods.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/security-copilot/conditional-access-agent-optimization-passkeys
+platformId: ae777906-6c4f-81c2-2d51-79de5ca2a6ac
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: MarileeTurscak-MSFT
+ms.author: matursca
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: cilwerner
-ms.author: cwerner
-manager: pmwongera
-description: Learn how to use the Conditional Access Optimization Agent to safely deploy a passkey program to roll out phishing-resistant authentication methods.
+manager: matursca
 ms.reviewer: jodahl
-ms.date: 2026-05-22T00:00:00.0000000Z
+ms.date: 2026-05-22T00:00:00Z
 ms.update-cycle: 180-days
 ms.service: entra-id
 ms.subservice: conditional-access
 ms.topic: how-to
 ms.custom: security-copilot
 ms.collection: msec-ai-copilot
-locale: en-us
 document_id: f5a479eb-c4bc-a578-32ba-a39fd2d466be
 document_version_independent_id: f5a479eb-c4bc-a578-32ba-a39fd2d466be
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/security-copilot/conditional-access-agent-optimization-passkeys.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security-copilot/conditional-access-agent-optimization-passkeys
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/security-copilot/conditional-access-agent-optimization-passkeys.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-platformId: ae777906-6c4f-81c2-2d51-79de5ca2a6ac
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/security-copilot/conditional-access-agent-optimization-passkeys.md
 ---
 
-# Deploy passkeys with the Microsoft Entra Conditional Access Optimization Agent | Microsoft Learn
+# Deploy passkeys with the Microsoft Entra Conditional Access Optimization Agent
 
 The Conditional Access Optimization Agent helps organizations plan and deploy campaigns that guide users toward stronger authentication methods. The agent supports deploying passkey adoption campaigns to help organizations roll out phishing-resistant authentication in a structured, intelligent, and automated way.
 

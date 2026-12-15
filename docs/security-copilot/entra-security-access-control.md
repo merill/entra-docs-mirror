@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Security and access control with Microsoft Security Copilot | Microsoft Learn
+description: Use Microsoft Security Copilot in the Microsoft Entra admin center to manage roles, authentication methods, conditional access policies, and assess application risks.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/security-copilot/entra-security-access-control
+platformId: b1d2fd00-3008-176e-70e9-41c8f80ec8da
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: MarileeTurscak-MSFT
+ms.author: matursca
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: cilwerner
-ms.author: cwerner
-manager: pmwongera
-description: Use Microsoft Security Copilot in the Microsoft Entra admin center to manage roles, authentication methods, conditional access policies, and assess application risks.
+manager: matursca
 ms.reviewer: ptyagi
-ms.date: 2025-09-23T00:00:00.0000000Z
+ms.date: 2025-09-23T00:00:00Z
 ms.update-cycle: 180-days
 ms.topic: how-to
 ms.service: entra
 ms.custom: security-copilot
 ms.collection: msec-ai-copilot
-locale: en-us
 document_id: 8c990f2e-4937-00fd-71f2-f8628ba4fdf8
 document_version_independent_id: 8c990f2e-4937-00fd-71f2-f8628ba4fdf8
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/security-copilot/entra-security-access-control.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security-copilot/entra-security-access-control
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/security-copilot/entra-security-access-control.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/03921bea-3752-4ddc-98c2-5aa70db91565
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/09911d3e-3eb9-4c8d-ab86-ce80d8d36bbd
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-platformId: b1d2fd00-3008-176e-70e9-41c8f80ec8da
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/security-copilot/entra-security-access-control.md
 ---
 
-# Security and access control with Microsoft Security Copilot | Microsoft Learn
+# Security and access control with Microsoft Security Copilot
 
 Microsoft Security Copilot empowers administrators to implement and manage comprehensive security controls in Microsoft Entra using natural language queries. This capability helps you control access to resources, configure authentication methods, manage privileged roles, and assess application risks to strengthen your organization's security posture.
 

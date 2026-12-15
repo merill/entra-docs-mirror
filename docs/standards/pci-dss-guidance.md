@@ -1,47 +1,39 @@
 ---
-layout: Conceptual
 title: Microsoft Entra PCI-DSS guidance - Microsoft Entra | Microsoft Learn
+description: Guidance on meeting payment card industry (PCI) compliance with Microsoft Entra ID
 canonicalUrl: https://learn.microsoft.com/en-us/entra/standards/pci-dss-guidance
+platformId: 3c8a6f11-fb23-0b9f-7171-ada62539b7ed
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: janicericketts
+ms.author: jricketts
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-manager: martinco
-description: Guidance on meeting payment card industry (PCI) compliance with Microsoft Entra ID
+manager: rogulati
 ms.service: entra
 ms.subservice: standards
 ms.topic: how-to
-author: janicericketts
-ms.author: jricketts
 ms.reviewer: martinco, jricketts
-ms.date: 2023-04-18T00:00:00.0000000Z
+ms.date: 2023-04-18T00:00:00Z
 ms.custom: it-pro
-ms.collection: 
-locale: en-us
 document_id: 39495796-e400-bfd0-4289-507f42f672d0
 document_version_independent_id: 390b3633-4e7c-f97d-782a-09a77b4db324
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/standards/pci-dss-guidance.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: standards/pci-dss-guidance
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/standards/pci-dss-guidance.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 3c8a6f11-fb23-0b9f-7171-ada62539b7ed
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/standards/pci-dss-guidance.md
 ---
 
-# Microsoft Entra PCI-DSS guidance - Microsoft Entra | Microsoft Learn
+# Microsoft Entra PCI-DSS guidance - Microsoft Entra
 
 The Payment Card Industry Security Standards Council (PCI SSC) is responsible for developing and promoting data security standards and resources, including the Payment Card Industry Data Security Standard (PCI-DSS), to ensure the security of payment transactions. To achieve PCI compliance, organizations using Microsoft Entra ID can refer to guidance in this document. However, it's the responsibility of the organizations to ensure their PCI compliance. Their IT teams, SecOps teams, and Solutions Architects are responsible for creating and maintaining secure systems, products, and networks that handle, process, and store payment card information.
 

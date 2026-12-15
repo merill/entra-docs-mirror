@@ -1,45 +1,37 @@
 ---
-layout: Conceptual
 title: Admin API for managing Microsoft Entra Verified ID - Microsoft Entra Verified ID | Microsoft Learn
+description: Learn how to manage your verifiable credential deployment using Admin API.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/verified-id/admin-api
+platformId: ef52c908-7f27-d9e2-e462-f7e65a73cdf5
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: kenwith
 ms.service: entra-verified-id
-manager: dougeby
-description: Learn how to manage your verifiable credential deployment using Admin API.
-documentationCenter: ''
+manager: rogulati
 ms.topic: reference
-ms.date: 2025-01-30T00:00:00.0000000Z
+ms.date: 2025-01-30T00:00:00Z
 ms.custom: sfi-ga-nochange
-locale: en-us
 document_id: 3c965519-3e41-a8fc-1be5-f7e4bdd89c0b
 document_version_independent_id: 55abf759-0324-2f21-83e4-f2dbaaf9a624
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/verified-id/admin-api.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: verified-id/admin-api
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/verified-id/admin-api.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f488294d-f483-456e-94e3-755f933b811b
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/19011fa1-e010-495a-a1ea-74b88af5b9b1
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/02662057-0b9b-40f4-a3c7-537125b6d283
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3dc5b4eb-8015-403d-9d1b-ae51b20067fe
-platformId: ef52c908-7f27-d9e2-e462-f7e65a73cdf5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/verified-id/admin-api.md
 ---
 
-# Admin API for managing Microsoft Entra Verified ID - Microsoft Entra Verified ID | Microsoft Learn
+# Admin API for managing Microsoft Entra Verified ID - Microsoft Entra Verified ID
 
 ## Overview
 
@@ -753,7 +745,8 @@ The **Create** signing key creates a new private key in the already existing Key
 #### Request body
 
 ```JSON
-{"signingKeyCurve": "P-256"
+{
+	"signingKeyCurve": "P-256"
 }
 ```
 
@@ -763,7 +756,10 @@ The **Create** signing key creates a new private key in the already existing Key
 HTTP/1.1 200 OK
 Content-type: application/json
 
-{"id": "00aa00aa-bb11-cc22-dd33-44ee44ee44ee","keyUrl": "https://vcwingtipskv.vault.azure.net/keys/vcSigningKey-00aa00aa-bb11-cc22-dd33-44ee44ee44ee/5255b9f2d9b94dc19a369ff0d36e3407","curve": "P-256"
+{
+	"id": "00aa00aa-bb11-cc22-dd33-44ee44ee44ee",
+	"keyUrl": "https://vcwingtipskv.vault.azure.net/keys/vcSigningKey-00aa00aa-bb11-cc22-dd33-44ee44ee44ee/5255b9f2d9b94dc19a369ff0d36e3407",
+	"curve": "P-256"
 }
 ```
 

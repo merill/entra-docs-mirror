@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Investigate risky users with Copilot | Microsoft Learn
+description: Use Copilot in Microsoft Entra to quickly respond to identity threats by summarizing the risk level for a user and receiving insights relevant to the incident.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/security-copilot/entra-risky-user-summarization
+platformId: 1ed6a876-f728-0df2-90ab-5f06cbba58b8
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: MarileeTurscak-MSFT
+ms.author: matursca
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: cilwerner
-ms.author: cwerner
-manager: pmwongera
-description: Use Copilot in Microsoft Entra to quickly respond to identity threats by summarizing the risk level for a user and receiving insights relevant to the incident.
+manager: matursca
 ms.reviewer: ptyagi
-ms.date: 2025-09-23T00:00:00.0000000Z
+ms.date: 2025-09-23T00:00:00Z
 ms.update-cycle: 180-days
 ms.topic: how-to
 ms.service: entra
 ms.custom: security-copilot
 ms.collection: msec-ai-copilot
-locale: en-us
 document_id: b98a2c08-7785-bd0b-5614-efdf0e31b71f
 document_version_independent_id: b98a2c08-7785-bd0b-5614-efdf0e31b71f
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/security-copilot/entra-risky-user-summarization.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security-copilot/entra-risky-user-summarization
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/security-copilot/entra-risky-user-summarization.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 1ed6a876-f728-0df2-90ab-5f06cbba58b8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/security-copilot/entra-risky-user-summarization.md
 ---
 
-# Investigate risky users with Copilot | Microsoft Learn
+# Investigate risky users with Copilot
 
 Microsoft Entra ID Protection applies the capabilities of [Copilot in Microsoft Entra](/en-us/security-copilot/microsoft-security-copilot) to summarize a user's risk level, provide insights relevant to the incident at hand, and provide recommendations for rapid mitigation. Identity risk investigation is a crucial step to defend an organization. Copilot in Microsoft Entra helps reduce the time to resolution by providing IT admins and security operations center (SOC) analysts the right context to investigate and remediate identity risk and identity-based incidents. Risky user summarization provides admins and responders quick access to the most critical information in context to aid their investigation.
 

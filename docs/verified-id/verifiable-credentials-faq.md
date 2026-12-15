@@ -1,42 +1,37 @@
 ---
-layout: Conceptual
 title: Frequently asked questions - Microsoft Entra Verified ID | Microsoft Learn
+description: Find answers to common questions about Verifiable Credentials.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/verified-id/verifiable-credentials-faq
+platformId: 9b5a52ca-e12f-0e28-87dc-7117924b0733
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: kenwith
 ms.service: entra-verified-id
-manager: dougeby
-description: Find answers to common questions about Verifiable Credentials.
+manager: rogulati
 ms.topic: faq
-ms.date: 2025-04-30T00:00:00.0000000Z
+ms.date: 2025-04-30T00:00:00Z
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 8439886f-5459-ec15-c482-d90bb59ae85e
 document_version_independent_id: 23bf7980-1ba8-06e9-da12-088c527a016f
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/verified-id/verifiable-credentials-faq.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: verified-id/verifiable-credentials-faq
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/verified-id/verifiable-credentials-faq.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/19011fa1-e010-495a-a1ea-74b88af5b9b1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3dc5b4eb-8015-403d-9d1b-ae51b20067fe
-platformId: 9b5a52ca-e12f-0e28-87dc-7117924b0733
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/verified-id/verifiable-credentials-faq.md
 ---
 
-# Frequently asked questions - Microsoft Entra Verified ID | Microsoft Learn
+# Frequently asked questions - Microsoft Entra Verified ID
 
 ## Overview
 

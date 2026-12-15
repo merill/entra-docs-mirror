@@ -1,49 +1,39 @@
 ---
-layout: Conceptual
 title: Microsoft Entra ID and PCI-DSS Requirement 2 - Microsoft Entra | Microsoft Learn
+description: Learn PCI-DSS defined approach requirements for applying secure configurations to all system components
 canonicalUrl: https://learn.microsoft.com/en-us/entra/standards/pci-requirement-2
+platformId: 84da2dd8-5c97-334f-0323-225dec4d4aff
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: janicericketts
+ms.author: jricketts
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-manager: martinco
-description: Learn PCI-DSS defined approach requirements for applying secure configurations to all system components
+manager: rogulati
 ms.service: entra
 ms.subservice: standards
 ms.topic: how-to
-author: janicericketts
-ms.author: jricketts
 ms.reviewer: martinco, jricketts
-ms.date: 2023-04-18T00:00:00.0000000Z
+ms.date: 2023-04-18T00:00:00Z
 ms.custom: it-pro
-ms.collection: 
-locale: en-us
 document_id: 42fa8815-353c-2574-a4a6-be0c4710a3d6
 document_version_independent_id: 45b1a30d-18b1-b444-b038-69b28db1e4e5
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/standards/pci-requirement-2.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: standards/pci-requirement-2
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/standards/pci-requirement-2.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 84da2dd8-5c97-334f-0323-225dec4d4aff
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/standards/pci-requirement-2.md
 ---
 
-# Microsoft Entra ID and PCI-DSS Requirement 2 - Microsoft Entra | Microsoft Learn
+# Microsoft Entra ID and PCI-DSS Requirement 2 - Microsoft Entra
 
 **Requirement 2: Apply Secure Configurations to All System Components** **Defined approach requirements**
 

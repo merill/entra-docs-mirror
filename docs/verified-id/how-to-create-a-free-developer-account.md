@@ -1,46 +1,38 @@
 ---
-layout: Conceptual
 title: Create a Microsoft Entra developer tenant - Microsoft Entra Verified ID | Microsoft Learn
+description: Learn how to create a developer tenant for testing Microsoft Entra Verified ID.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/verified-id/how-to-create-a-free-developer-account
+platformId: 3c65eca4-2096-6103-b728-efdcacb78109
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: kenwith
 ms.service: entra-verified-id
-manager: dougeby
-description: Learn how to create a developer tenant for testing Microsoft Entra Verified ID.
+manager: rogulati
 ms.topic: how-to
-ms.date: 2026-03-09T00:00:00.0000000Z
+ms.date: 2026-12-05T00:00:00Z
+ms.custom: msecd-doc-authoring-1026
 ai-usage: ai-assisted
-locale: en-us
 document_id: 58a9537e-1377-6b90-667e-becc6d1399a0
 document_version_independent_id: 96e4ee73-6da2-e2bd-2a8c-a33a01e6fbe1
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/verified-id/how-to-create-a-free-developer-account.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: verified-id/how-to-create-a-free-developer-account
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/verified-id/how-to-create-a-free-developer-account.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 3c65eca4-2096-6103-b728-efdcacb78109
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/verified-id/how-to-create-a-free-developer-account.md
 ---
 
-# Create a Microsoft Entra developer tenant - Microsoft Entra Verified ID | Microsoft Learn
+# Create a Microsoft Entra developer tenant - Microsoft Entra Verified ID
 
 ## Overview
 
@@ -70,4 +62,4 @@ If you have a qualifying subscription or program membership and decide to sign u
 5. Select **Set up subscription**. Specify the region where you want to create your new tenant, create a username and domain, and enter a password. This step creates a new tenant and the first administrator of the tenant.
 6. Enter the security information needed to protect the administrator account of your new tenant. This step sets up multifactor authentication for the account.
 
-At this point, you've created a tenant with 25 E5 user licenses. The E5 licenses include Microsoft Entra ID P2 licenses. Optionally, you can add sample data packs with users, groups, mail, and SharePoint to help you test in your development environment. For the verifiable credential issuing service, these data packs aren't required.
+Optionally, you can add sample data packs with users, groups, mail, and SharePoint to help you test in your development environment. For the verifiable credential issuing service, these data packs aren't required.

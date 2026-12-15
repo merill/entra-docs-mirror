@@ -1,46 +1,36 @@
 ---
-layout: Conceptual
 title: Call the Request Service REST API - Microsoft Entra Verified ID | Microsoft Learn
+description: Learn how to issue and verify credentials by using the Request Service REST API.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/verified-id/get-started-request-api
+platformId: f16f9ff4-d302-eaf7-eb7a-9982d4cd4d49
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: kenwith
 ms.service: entra-verified-id
-manager: dougeby
-description: Learn how to issue and verify credentials by using the Request Service REST API.
-documentationCenter: ''
+manager: rogulati
 ms.topic: how-to
-ms.date: 2024-12-13T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-12-13T00:00:00Z
 document_id: 67398d1a-9d25-987a-0870-d31f5f930983
 document_version_independent_id: 9f4205e6-3b78-a6f3-b3c8-bdeb6b4386ea
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/verified-id/get-started-request-api.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: verified-id/get-started-request-api
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/verified-id/get-started-request-api.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/19011fa1-e010-495a-a1ea-74b88af5b9b1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5f286262-a4cb-47f4-92d3-dc24f172492b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1e31b9be-b6e9-4221-a20b-d1460dbd5dfa
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3dc5b4eb-8015-403d-9d1b-ae51b20067fe
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90571f66-8410-4272-8117-79ce87fc2dcc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8d63a4c4-4889-43b4-a98e-8e50dbfdb083
-platformId: f16f9ff4-d302-eaf7-eb7a-9982d4cd4d49
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/verified-id/get-started-request-api.md
 ---
 
-# Call the Request Service REST API - Microsoft Entra Verified ID | Microsoft Learn
+# Call the Request Service REST API - Microsoft Entra Verified ID
 
 ## Overview
 

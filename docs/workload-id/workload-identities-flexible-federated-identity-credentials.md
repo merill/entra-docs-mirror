@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Flexible federated identity credentials (preview) - Microsoft Entra Workload ID | Microsoft Learn
+description: Learn how Microsoft Entra Workload ID flexible federated identity credentials work with applications and user-assigned managed identities.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/workload-id/workload-identities-flexible-federated-identity-credentials
+platformId: 4d277e7e-0073-0efc-d775-11067759f081
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: aricrowe57
+ms.author: arcrowe
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kengaderdus
-ms.author: kengaderdus
 ms.service: entra-workload-id
-manager: dougeby
-description: Learn how Microsoft Entra Workload ID flexible federated identity credentials work with applications and user-assigned managed identities.
+manager: arcrowe
 ms.topic: concept-article
-ms.date: 2026-09-18T00:00:00.0000000Z
+ms.date: 2026-09-18T00:00:00Z
 ms.custom: msecd-doc-authoring-1018
 ms.reviewer: ludwignick
 ai-usage: ai-assisted
-locale: en-us
 document_id: f64b8446-7e1f-1fe9-2cca-c4323bc83eae
 document_version_independent_id: f64b8446-7e1f-1fe9-2cca-c4323bc83eae
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/workload-id/workload-identities-flexible-federated-identity-credentials.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: workload-id/workload-identities-flexible-federated-identity-credentials
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/workload-id/workload-identities-flexible-federated-identity-credentials.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9bdc1705-9b40-49d6-8377-caa0b71fda66
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8b896464-3b7d-4e1f-84b0-9bb45aeb5f64
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/686ed158-d915-41e9-9760-efa46ba88f6d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1d2d671-9549-46e8-918c-24349120dbf5
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 4d277e7e-0073-0efc-d775-11067759f081
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/workload-id/workload-identities-flexible-federated-identity-credentials.md
 ---
 
-# Flexible federated identity credentials (preview) - Microsoft Entra Workload ID | Microsoft Learn
+# Flexible federated identity credentials (preview) - Microsoft Entra Workload ID
 
 Flexible federated identity credentials are an advanced feature of Microsoft Entra Workload ID that enhances the existing federated identity credential model. This article explains how these credentials work, their benefits, and current limitations.
 

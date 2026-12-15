@@ -1,48 +1,43 @@
 ---
-layout: Conceptual
 title: Rotate signing keys - Microsoft Entra Verified ID | Microsoft Learn
+description: Learn how to rotate Microsoft Entra Verified ID signing keys.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/verified-id/how-to-rotate-keys
+platformId: 33297c76-c3dd-9ab8-1bf4-02260e551f32
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: kenwith
 ms.service: entra-verified-id
-manager: dougeby
-description: Learn how to rotate Microsoft Entra Verified ID signing keys.
-documentationCenter: ''
+manager: rogulati
 ms.topic: how-to
-ms.date: 2025-01-31T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-01-31T00:00:00Z
 document_id: 1848268a-21db-9ade-495e-9b7601096230
 document_version_independent_id: 1848268a-21db-9ade-495e-9b7601096230
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/verified-id/how-to-rotate-keys.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: verified-id/how-to-rotate-keys
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/verified-id/how-to-rotate-keys.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f488294d-f483-456e-94e3-755f933b811b
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/19011fa1-e010-495a-a1ea-74b88af5b9b1
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/02662057-0b9b-40f4-a3c7-537125b6d283
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3dc5b4eb-8015-403d-9d1b-ae51b20067fe
 2PlusCloud:
 - Azure
 - M365
 - Power
-platformId: 33297c76-c3dd-9ab8-1bf4-02260e551f32
+- Azure
+- M365
+- Power
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/verified-id/how-to-rotate-keys.md
 ---
 
-# Rotate signing keys - Microsoft Entra Verified ID | Microsoft Learn
+# Rotate signing keys - Microsoft Entra Verified ID
 
 ## Overview
 

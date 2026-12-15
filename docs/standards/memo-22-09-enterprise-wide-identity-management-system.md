@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Memo 22-09 enterprise-wide identity management system - Microsoft Entra | Microsoft Learn
+description: Guidance on meeting enterprise-wide identity management system requirements outlined in OMB memorandum 22-09.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/standards/memo-22-09-enterprise-wide-identity-management-system
+platformId: c6c98e02-dd66-716f-0dcd-fa8d15fa2fdd
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: janicericketts
+ms.author: jricketts
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-manager: martinco
-description: Guidance on meeting enterprise-wide identity management system requirements outlined in OMB memorandum 22-09.
+manager: rogulati
 ms.service: entra
 ms.subservice: standards
 ms.topic: how-to
-author: janicericketts
-ms.author: jricketts
 ms.reviewer: martinco, gasinh
-ms.date: 2025-02-10T00:00:00.0000000Z
+ms.date: 2025-02-10T00:00:00Z
 ms.custom: it-pro
-locale: en-us
 document_id: 6d058ec9-c10b-bca8-b056-bddce4e03353
 document_version_independent_id: 67cddbd7-931b-0532-75bb-a496e4099037
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/standards/memo-22-09-enterprise-wide-identity-management-system.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: standards/memo-22-09-enterprise-wide-identity-management-system
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/standards/memo-22-09-enterprise-wide-identity-management-system.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: c6c98e02-dd66-716f-0dcd-fa8d15fa2fdd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/standards/memo-22-09-enterprise-wide-identity-management-system.md
 ---
 
-# Memo 22-09 enterprise-wide identity management system - Microsoft Entra | Microsoft Learn
+# Memo 22-09 enterprise-wide identity management system - Microsoft Entra
 
 [M-22-09 Memorandum for Heads of Executive Departments and Agencies](https://bidenwhitehouse.archives.gov/wp-content/uploads/2022/01/M-22-09.pdf) requires agencies to develop a consolidation plan for their identity platforms. The goal is to have as few agency-managed identity systems as possible within 60 days of the publication date (March 28, 2022). There are several advantages to consolidating identity platform:
 

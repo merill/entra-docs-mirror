@@ -1,42 +1,36 @@
 ---
-layout: Conceptual
 title: Use the Microsoft Entra Verified ID Network - Microsoft Entra Verified ID | Microsoft Learn
+description: In this article, you learn how to use the Microsoft Entra Verified ID Network to verify credentials.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/verified-id/how-use-vcnetwork
+platformId: 6be761d4-3b92-361d-f92f-463925370f2b
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: kenwith
 ms.service: entra-verified-id
-manager: dougeby
-description: In this article, you learn how to use the Microsoft Entra Verified ID Network to verify credentials.
-documentationCenter: ''
+manager: rogulati
 ms.topic: how-to
-ms.date: 2025-04-30T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-04-30T00:00:00Z
 document_id: 09cc8810-1988-d2d9-1216-902e78da73ca
 document_version_independent_id: 42df28c1-64de-65c2-39af-83b05889f0b6
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/verified-id/how-use-vcnetwork.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: verified-id/how-use-vcnetwork
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/verified-id/how-use-vcnetwork.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/19011fa1-e010-495a-a1ea-74b88af5b9b1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3dc5b4eb-8015-403d-9d1b-ae51b20067fe
-platformId: 6be761d4-3b92-361d-f92f-463925370f2b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/verified-id/how-use-vcnetwork.md
 ---
 
-# Use the Microsoft Entra Verified ID Network - Microsoft Entra Verified ID | Microsoft Learn
+# Use the Microsoft Entra Verified ID Network - Microsoft Entra Verified ID
 
 ## Overview
 

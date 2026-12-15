@@ -1,42 +1,37 @@
 ---
-layout: Conceptual
 title: Tutorial - Set up and use Microsoft Authenticator with VerifiedID - Microsoft Entra Verified ID | Microsoft Learn
+description: In this tutorial, you learn how to install and use Microsoft Authenticator for VerifiedID.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/verified-id/using-authenticator
+platformId: 1e427e60-7d85-c6e6-95a2-8275d8d3ccdd
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: kenwith
 ms.service: entra-verified-id
-manager: dougeby
-description: In this tutorial, you learn how to install and use Microsoft Authenticator for VerifiedID.
+manager: rogulati
 ms.topic: tutorial
-ms.date: 2025-01-06T00:00:00.0000000Z
+ms.date: 2025-01-06T00:00:00Z
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: bbfffc0b-2f2c-f5c4-1c36-112cb5b3a4c5
 document_version_independent_id: 14d69e57-dcf5-5815-adb0-2dcd4e8fee40
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/verified-id/using-authenticator.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: verified-id/using-authenticator
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/verified-id/using-authenticator.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5686b492-7c45-4088-8291-ecc0458747d3
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/838f4f15-80c1-4d49-b873-501fe4ed2d28
-platformId: 1e427e60-7d85-c6e6-95a2-8275d8d3ccdd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/verified-id/using-authenticator.md
 ---
 
-# Tutorial - Set up and use Microsoft Authenticator with VerifiedID - Microsoft Entra Verified ID | Microsoft Learn
+# Tutorial - Set up and use Microsoft Authenticator with VerifiedID - Microsoft Entra Verified ID
 
 ## Overview
 

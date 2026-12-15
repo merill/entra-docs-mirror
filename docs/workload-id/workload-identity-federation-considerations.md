@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Workload identity federation for app considerations - Microsoft Entra Workload ID | Microsoft Learn
+description: Important considerations and restrictions for creating a federated identity credential on an app.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/workload-id/workload-identity-federation-considerations
+platformId: 9c276c74-4974-d843-ee98-de37f08fcd93
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: aricrowe57
+ms.author: arcrowe
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kengaderdus
-ms.author: kengaderdus
 ms.service: entra-workload-id
-manager: dougeby
-description: Important considerations and restrictions for creating a federated identity credential on an app.
+manager: arcrowe
 ms.topic: concept-article
-ms.date: 2024-02-28T00:00:00.0000000Z
+ms.date: 2024-02-28T00:00:00Z
 ms.reviewer: shkhalid
 ms.custom: aaddev, references_regions
-locale: en-us
 document_id: 65d09367-0e52-f540-637a-13eb1c094173
 document_version_independent_id: ce84db4f-e1a1-799d-b34a-4f750ec34c14
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/workload-id/workload-identity-federation-considerations.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: workload-id/workload-identity-federation-considerations
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/workload-id/workload-identity-federation-considerations.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f233afb4-f511-4877-ab18-c53e36c47c54
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/aa758f63-7086-440d-afba-dcb5819f0b6f
-platformId: 9c276c74-4974-d843-ee98-de37f08fcd93
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/workload-id/workload-identity-federation-considerations.md
 ---
 
-# Workload identity federation for app considerations - Microsoft Entra Workload ID | Microsoft Learn
+# Workload identity federation for app considerations - Microsoft Entra Workload ID
 
 This article describes important considerations, restrictions, and limitations for federated identity credentials on Microsoft Entra apps and user-assigned managed identities.
 

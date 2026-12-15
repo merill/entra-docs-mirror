@@ -1,43 +1,37 @@
 ---
-layout: Conceptual
 title: Opt out of Microsoft Entra Verified ID - Microsoft Entra Verified ID | Microsoft Learn
+description: Learn how to opt out of Microsoft Entra Verified ID.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/verified-id/how-to-opt-out
+platformId: d3f06062-e0c5-5710-1734-46a71edbb966
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: kenwith
 ms.service: entra-verified-id
-manager: dougeby
-description: Learn how to opt out of Microsoft Entra Verified ID.
-documentationCenter: ''
+manager: rogulati
 ms.topic: how-to
-ms.date: 2025-01-21T00:00:00.0000000Z
+ms.date: 2025-01-21T00:00:00Z
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 444fa927-9a8d-25a3-398f-e7c0cc085d0b
 document_version_independent_id: e9d28836-b1d8-0b09-5fdb-95902981b1fc
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/verified-id/how-to-opt-out.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: verified-id/how-to-opt-out
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/verified-id/how-to-opt-out.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/19011fa1-e010-495a-a1ea-74b88af5b9b1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3dc5b4eb-8015-403d-9d1b-ae51b20067fe
-platformId: d3f06062-e0c5-5710-1734-46a71edbb966
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/verified-id/how-to-opt-out.md
 ---
 
-# Opt out of Microsoft Entra Verified ID - Microsoft Entra Verified ID | Microsoft Learn
+# Opt out of Microsoft Entra Verified ID - Microsoft Entra Verified ID
 
 ## Overview
 

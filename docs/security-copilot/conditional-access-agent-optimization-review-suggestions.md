@@ -1,50 +1,41 @@
 ---
-layout: Conceptual
 title: Review suggestions from the Conditional Access Optimization Agent | Microsoft Learn
+description: Learn how to review and apply suggestions provided by the Security Copilot for Microsoft Entra optimization agent.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/security-copilot/conditional-access-agent-optimization-review-suggestions
+platformId: 12e8ff73-5cf0-0651-d550-f2b4337f093d
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: MarileeTurscak-MSFT
+ms.author: matursca
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: cilwerner
-ms.author: cwerner
-manager: pmwongera
-description: Learn how to review and apply suggestions provided by the Security Copilot for Microsoft Entra optimization agent.
+manager: matursca
 ms.reviewer: jodah
-ms.date: 2026-06-30T00:00:00.0000000Z
+ms.date: 2026-06-30T00:00:00Z
 ms.update-cycle: 180-days
 ms.service: entra-id
 ms.subservice: conditional-access
 ms.topic: how-to
 ms.custom: security-copilot
 ms.collection: msec-ai-copilot
-locale: en-us
 document_id: 1cc0627a-77fa-d075-1ede-63966832d958
 document_version_independent_id: 1cc0627a-77fa-d075-1ede-63966832d958
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/security-copilot/conditional-access-agent-optimization-review-suggestions.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security-copilot/conditional-access-agent-optimization-review-suggestions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/security-copilot/conditional-access-agent-optimization-review-suggestions.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 12e8ff73-5cf0-0651-d550-f2b4337f093d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/security-copilot/conditional-access-agent-optimization-review-suggestions.md
 ---
 
-# Review suggestions from the Conditional Access Optimization Agent | Microsoft Learn
+# Review suggestions from the Conditional Access Optimization Agent
 
 The Microsoft Entra Conditional Access Optimization Agent provides suggestions to create or update Conditional Access policies and creates reports for activity related to those policies. The suggestions vary based on what the agent finds. As the administrator, you need to review the suggestions and decide what to do.
 

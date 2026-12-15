@@ -1,41 +1,36 @@
 ---
-layout: Conceptual
 title: Microsoft Entra Verified ID-supported standards - Microsoft Entra Verified ID | Microsoft Learn
+description: This article outlines current and upcoming standards
 canonicalUrl: https://learn.microsoft.com/en-us/entra/verified-id/verifiable-credentials-standards
+platformId: e0bdef57-4124-549e-f560-4b9ba9426217
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: kenwith
 ms.service: entra-verified-id
-manager: dougeby
-description: This article outlines current and upcoming standards
+manager: rogulati
 ms.topic: how-to
-ms.date: 2024-12-16T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-12-16T00:00:00Z
 document_id: d4ba8cb0-44b3-9b9d-7874-e400c5bedc2a
 document_version_independent_id: c1178663-ae66-d813-dd54-bcf17e87595a
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/verified-id/verifiable-credentials-standards.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: verified-id/verifiable-credentials-standards
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/verified-id/verifiable-credentials-standards.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/19011fa1-e010-495a-a1ea-74b88af5b9b1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3dc5b4eb-8015-403d-9d1b-ae51b20067fe
-platformId: e0bdef57-4124-549e-f560-4b9ba9426217
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/verified-id/verifiable-credentials-standards.md
 ---
 
-# Microsoft Entra Verified ID-supported standards - Microsoft Entra Verified ID | Microsoft Learn
+# Microsoft Entra Verified ID-supported standards - Microsoft Entra Verified ID
 
 ## Overview
 

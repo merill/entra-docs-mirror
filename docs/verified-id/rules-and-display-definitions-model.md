@@ -1,46 +1,36 @@
 ---
-layout: Conceptual
 title: Rules and Display Definition Reference - Microsoft Entra Verified ID | Microsoft Learn
+description: Rules and Display Definition Reference
 canonicalUrl: https://learn.microsoft.com/en-us/entra/verified-id/rules-and-display-definitions-model
+platformId: 72166bef-028a-c911-8ea8-3d83fc2e17fb
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: kenwith
 ms.service: entra-verified-id
-manager: dougeby
-description: Rules and Display Definition Reference
-documentationCenter: ''
+manager: rogulati
 ms.topic: how-to
-ms.date: 2025-01-31T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-01-31T00:00:00Z
 document_id: b9562227-5b89-83cc-95db-30f0aa1a54be
 document_version_independent_id: 86ce1a22-d940-22dc-909b-32915bbb09d1
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/verified-id/rules-and-display-definitions-model.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: verified-id/rules-and-display-definitions-model
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/verified-id/rules-and-display-definitions-model.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/19011fa1-e010-495a-a1ea-74b88af5b9b1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3dc5b4eb-8015-403d-9d1b-ae51b20067fe
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-platformId: 72166bef-028a-c911-8ea8-3d83fc2e17fb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/verified-id/rules-and-display-definitions-model.md
 ---
 
-# Rules and Display Definition Reference - Microsoft Entra Verified ID | Microsoft Learn
+# Rules and Display Definition Reference - Microsoft Entra Verified ID
 
 ## Overview
 

@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Tutorial - Advanced Microsoft Entra Verified ID setup - Microsoft Entra Verified ID | Microsoft Learn
+description: In this tutorial, you learn how to manually configure your tenant to support the Verified ID service.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/verified-id/verifiable-credentials-configure-tenant
+platformId: 972d7054-857c-d384-e971-0532fc3fc005
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: kenwith
 ms.service: entra-verified-id
-manager: dougeby
-description: In this tutorial, you learn how to manually configure your tenant to support the Verified ID service.
+manager: rogulati
 ms.topic: tutorial
-ms.date: 2026-11-23T00:00:00.0000000Z
+ms.date: 2026-11-23T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: sfi-ga-nochange, sfi-image-nochange, msecd-doc-authoring-1026
-locale: en-us
 document_id: f84b158e-eebc-7d96-0992-8864316ddf5c
 document_version_independent_id: 8909ba9b-bf26-fb5c-29f0-76244984e75a
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/verified-id/verifiable-credentials-configure-tenant.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: verified-id/verifiable-credentials-configure-tenant
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/verified-id/verifiable-credentials-configure-tenant.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/19011fa1-e010-495a-a1ea-74b88af5b9b1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f488294d-f483-456e-94e3-755f933b811b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3dc5b4eb-8015-403d-9d1b-ae51b20067fe
-- https://authoring-docs-microsoft.poolparty.biz/devrel/02662057-0b9b-40f4-a3c7-537125b6d283
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 972d7054-857c-d384-e971-0532fc3fc005
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/verified-id/verifiable-credentials-configure-tenant.md
 ---
 
-# Tutorial - Advanced Microsoft Entra Verified ID setup - Microsoft Entra Verified ID | Microsoft Learn
+# Tutorial - Advanced Microsoft Entra Verified ID setup - Microsoft Entra Verified ID
 
 ## Overview
 

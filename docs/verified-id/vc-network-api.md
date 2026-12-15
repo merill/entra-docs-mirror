@@ -1,44 +1,36 @@
 ---
-layout: Conceptual
 title: Microsoft Entra Verified ID Network API - Microsoft Entra Verified ID | Microsoft Learn
+description: Learn how to use the Microsoft Entra Verified ID Network API
 canonicalUrl: https://learn.microsoft.com/en-us/entra/verified-id/vc-network-api
+platformId: c2d1a31d-8a70-180a-6035-8e873ec7139c
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: kenwith
 ms.service: entra-verified-id
-manager: dougeby
-description: Learn how to use the Microsoft Entra Verified ID Network API
-documentationCenter: ''
+manager: rogulati
 ms.topic: reference
-ms.date: 2025-01-30T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-01-30T00:00:00Z
 document_id: c9c9f112-7562-b258-c347-414e13136e29
 document_version_independent_id: bae8f594-c267-d351-f054-526c0ea54693
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/verified-id/vc-network-api.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: verified-id/vc-network-api
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/verified-id/vc-network-api.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/19011fa1-e010-495a-a1ea-74b88af5b9b1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3dc5b4eb-8015-403d-9d1b-ae51b20067fe
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-platformId: c2d1a31d-8a70-180a-6035-8e873ec7139c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/verified-id/vc-network-api.md
 ---
 
-# Microsoft Entra Verified ID Network API - Microsoft Entra Verified ID | Microsoft Learn
+# Microsoft Entra Verified ID Network API - Microsoft Entra Verified ID
 
 ## Overview
 

@@ -1,52 +1,54 @@
 ---
-layout: Conceptual
 title: Microsoft Entra High Assurance - Microsoft Entra Verified ID | Microsoft Learn
+description: Plan Microsoft Entra high assurance scenarios for identity-verified onboarding, resource access, risk remediation, and account recovery.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/verified-id/high-assurance
+platformId: 70e78c31-6f02-35c4-d452-4fb74f7e7a19
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: tilarso
+ms.author: tilarso
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: tilarso
-ms.author: tilarso
 ms.service: entra-verified-id
-manager: dougeby
-description: Plan Microsoft Entra high assurance scenarios for identity-verified onboarding, resource access, risk remediation, and account recovery.
+manager: rogulati
 contributors: rogulati
 ms.topic: concept-article
-ms.date: 2026-12-02T00:00:00.0000000Z
-ms.custom: msecd-doc-authoring-1026
+ms.date: 2026-12-08T00:00:00Z
+ms.custom: msecd-doc-authoring-108
 ai-usage: ai-generated
-locale: en-us
 document_id: 15de57af-f8ba-864a-9457-681c7ef6fecc
 document_version_independent_id: 15de57af-f8ba-864a-9457-681c7ef6fecc
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/verified-id/high-assurance.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: verified-id/high-assurance
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/verified-id/high-assurance.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/19011fa1-e010-495a-a1ea-74b88af5b9b1
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3dc5b4eb-8015-403d-9d1b-ae51b20067fe
-platformId: 70e78c31-6f02-35c4-d452-4fb74f7e7a19
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/verified-id/high-assurance.md
 ---
 
-# Microsoft Entra High Assurance - Microsoft Entra Verified ID | Microsoft Learn
+# Microsoft Entra High Assurance - Microsoft Entra Verified ID
 
 Microsoft Entra high assurance is a scenario across Microsoft Entra products that connects identity verification with supported onboarding, credential registration, protected access, risk remediation, and account recovery. It helps you ensure the right person is accessing the intended account across the lifecycle of the user, including capabilities to record and review verification history along with details on how a credential was registered.
 
 This overview describes the preview scope and connects you to the product-owned configuration guides. Identity verification supports these journeys; it isn't itself an authentication method or a replacement for sign-in, MFA, or self-service password reset.
+
+## User eligibility
+
+During preview, the high assurance journeys described in this article don't support:
+
+- Invited or external guest users, including B2B collaboration guests.
+- Users who authenticate through federation.
+
+These restrictions apply to identity-verified onboarding, verification for resource access, risk remediation through identity verification, and account recovery. Inviting a user or adding them to a group targeted by an identity verification profile doesn't make them eligible.
+
+These limits apply to the integrated high assurance journeys, not to all Microsoft Entra Verified ID uses or Lifecycle Workflows tasks. Existing [TAP guest access](../identity/authentication/howto-authentication-temporary-access-pass#guest-access) is separate and doesn't establish support for these journeys.
 
 ## Supported journeys
 
@@ -64,6 +66,8 @@ Onboarding and recovery establish or restore credentials. They aren't substitute
 ### Protect sensitive Teams meetings
 
 Microsoft Teams extends the verification-for-resource-access journey to individual meetings. Administrators can associate a Conditional Access policy that requires identity verification with an authentication context, then make that context available to meeting organizers. Organizers can select the requirement for sensitive meetings.
+
+The same user eligibility restrictions apply to meeting participants.
 
 Granular Conditional Access for Teams meetings is currently in preview. For setup and supported meeting settings, see [Use Conditional Access to protect Microsoft Teams meetings](/en-us/microsoftteams/granular-conditional-access-meetings).
 

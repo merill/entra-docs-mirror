@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Understand monitoring with Microsoft Security Copilot | Microsoft Learn
+description: Use Microsoft Security Copilot in the Microsoft Entra admin center to monitor sign-in activities, audit logs, provisioning logs, health alerts, and service level agreements.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/security-copilot/entra-monitoring-operations
+platformId: 1e1ed127-1844-8b3b-5838-8ae52c190ae7
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: MarileeTurscak-MSFT
+ms.author: matursca
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: cilwerner
-ms.author: cwerner
-manager: pmwongera
-description: Use Microsoft Security Copilot in the Microsoft Entra admin center to monitor sign-in activities, audit logs, provisioning logs, health alerts, and service level agreements.
+manager: matursca
 ms.reviewer: ptyagi
-ms.date: 2025-09-23T00:00:00.0000000Z
+ms.date: 2025-09-23T00:00:00Z
 ms.update-cycle: 180-days
 ms.topic: how-to
 ms.service: entra
 ms.custom: security-copilot
 ms.collection: msec-ai-copilot
-locale: en-us
 document_id: a1b95a8e-5a40-70cb-68dd-db4beacb05ec
 document_version_independent_id: a1b95a8e-5a40-70cb-68dd-db4beacb05ec
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/security-copilot/entra-monitoring-operations.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security-copilot/entra-monitoring-operations
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/security-copilot/entra-monitoring-operations.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 1e1ed127-1844-8b3b-5838-8ae52c190ae7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/security-copilot/entra-monitoring-operations.md
 ---
 
-# Understand monitoring with Microsoft Security Copilot | Microsoft Learn
+# Understand monitoring with Microsoft Security Copilot
 
 Microsoft Security Copilot streamlines operational monitoring in Microsoft Entra by enabling administrators to quickly analyze sign-in activities, investigate audit logs, monitor system health, and track service performance using natural language queries. This capability helps maintain operational awareness and quickly identify and respond to issues before they impact your organization.
 

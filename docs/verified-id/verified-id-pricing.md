@@ -1,45 +1,36 @@
 ---
-layout: Conceptual
 title: Face Check with Microsoft Entra Verified ID pricing - Microsoft Entra Verified ID | Microsoft Learn
+description: Learn about Face Check with Microsoft Entra Verified ID billing model. Learn how to enable the Face Check add-on in your tenant by linking your Microsoft Azure subscription.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/verified-id/verified-id-pricing
+platformId: f3dc8299-7e9d-578d-610c-81d2708c990e
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: kenwith
 ms.service: entra-verified-id
-manager: dougeby
-description: Learn about Face Check with Microsoft Entra Verified ID billing model. Learn how to enable the Face Check add-on in your tenant by linking your Microsoft Azure subscription.
+manager: rogulati
 ms.topic: concept-article
-ms.date: 2026-03-24T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-03-24T00:00:00Z
 document_id: 96a4e37d-4c68-4df5-4bda-642a7398fe4c
 document_version_independent_id: 96a4e37d-4c68-4df5-4bda-642a7398fe4c
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/verified-id/verified-id-pricing.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: verified-id/verified-id-pricing
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/verified-id/verified-id-pricing.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2624a017-7337-44fa-9494-a407bb0e59fa
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/19011fa1-e010-495a-a1ea-74b88af5b9b1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a438284e-c3c3-4c36-ab0b-aa7c244b912c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3dc5b4eb-8015-403d-9d1b-ae51b20067fe
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: f3dc8299-7e9d-578d-610c-81d2708c990e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/verified-id/verified-id-pricing.md
 ---
 
-# Face Check with Microsoft Entra Verified ID pricing - Microsoft Entra Verified ID | Microsoft Learn
+# Face Check with Microsoft Entra Verified ID pricing - Microsoft Entra Verified ID
 
 Face Check with Microsoft Entra Verified ID pricing is based on unique Face Check verifications performed by the verifying authority during the billing cycle. There are two options to enable Face Check add-on on a workforce tenant:
 

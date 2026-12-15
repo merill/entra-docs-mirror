@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Troubleshoot revoked application credentials - Microsoft Entra Workload ID | Microsoft Learn
+description: Resolve revoked credential errors, inspect tokenRevocations, and determine whether Microsoft revoked an application credential.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/workload-id/troubleshoot-revoked-credentials
+platformId: a3951b7a-ba7d-e6e6-4f93-71dde13312a0
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: aricrowe57
+ms.author: arcrowe
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kengaderdus
-ms.author: kengaderdus
 ms.service: entra-workload-id
-manager: dougeby
-description: Resolve revoked credential errors, inspect tokenRevocations, and determine whether Microsoft revoked an application credential.
+manager: arcrowe
 ms.topic: troubleshooting
-ms.date: 2026-10-22T00:00:00.0000000Z
+ms.date: 2026-10-22T00:00:00Z
 ai-usage: ai-generated
-locale: en-us
 document_id: f61c63f1-98af-3dac-973d-a9967e932f8f
 document_version_independent_id: f61c63f1-98af-3dac-973d-a9967e932f8f
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/workload-id/troubleshoot-revoked-credentials.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: workload-id/troubleshoot-revoked-credentials
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/workload-id/troubleshoot-revoked-credentials.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f233afb4-f511-4877-ab18-c53e36c47c54
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/aa758f63-7086-440d-afba-dcb5819f0b6f
-platformId: a3951b7a-ba7d-e6e6-4f93-71dde13312a0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/workload-id/troubleshoot-revoked-credentials.md
 ---
 
-# Troubleshoot revoked application credentials - Microsoft Entra Workload ID | Microsoft Learn
+# Troubleshoot revoked application credentials - Microsoft Entra Workload ID
 
 If an application can't acquire a token because its credential was revoked, the Microsoft Entra security token service (STS) can return one of these errors.
 

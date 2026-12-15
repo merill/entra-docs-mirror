@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Configure CMMC Level 2 Access Control (AC) controls - Microsoft Entra | Microsoft Learn
+description: Learn how to configure Microsoft Entra identities to meet CMMC Level 2 Access Control (AC) requirements.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/standards/configure-cmmc-level-2-access-control
+platformId: 5b44d78e-bf16-606f-eeb9-24b4cd1ee3a3
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: janicericketts
+ms.author: jricketts
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-manager: martinco
-description: Learn how to configure Microsoft Entra identities to meet CMMC Level 2 Access Control (AC) requirements.
+manager: rogulati
 ms.service: entra
 ms.subservice: standards
 ms.topic: concept-article
-ms.date: 2023-01-03T00:00:00.0000000Z
-author: janicericketts
-ms.author: jricketts
+ms.date: 2023-01-03T00:00:00Z
 ms.reviewer: jricketts
 ms.custom: it-pro
-locale: en-us
 document_id: 019723b3-c080-5161-8b3e-d102220cf8f6
 document_version_independent_id: 857fb950-2ac9-7d5d-a656-afabb7c669f0
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/standards/configure-cmmc-level-2-access-control.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: standards/configure-cmmc-level-2-access-control
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/standards/configure-cmmc-level-2-access-control.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 5b44d78e-bf16-606f-eeb9-24b4cd1ee3a3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/standards/configure-cmmc-level-2-access-control.md
 ---
 
-# Configure CMMC Level 2 Access Control (AC) controls - Microsoft Entra | Microsoft Learn
+# Configure CMMC Level 2 Access Control (AC) controls - Microsoft Entra
 
 Microsoft Entra ID can help you meet identity-related practice requirements in each Cybersecurity Maturity Model Certification (CMMC) level. To be compliant with requirements in [CMMC V2.0 level 2](https://dodcio.defense.gov/CMMC/Model/), it's the responsibility of companies performing work with, and on behalf of, the US Dept. of Defense (DoD) to complete other configurations or processes.
 

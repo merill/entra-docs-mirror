@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Frequently asked questions about Microsoft Entra Workload ID - Microsoft Entra Workload ID | Microsoft Learn
+description: Learn about Microsoft Entra Workload ID license plans, features, and capabilities.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/workload-id/workload-identities-faqs
+platformId: 73f129e6-4d16-fa71-45a0-850724701fab
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: aricrowe57
+ms.author: arcrowe
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kengaderdus
-ms.author: kengaderdus
 ms.service: entra-workload-id
-manager: martinco
-description: Learn about Microsoft Entra Workload ID license plans, features, and capabilities.
+manager: arcrowe
 ms.topic: faq
-ms.date: 2025-03-18T00:00:00.0000000Z
+ms.date: 2025-03-18T00:00:00Z
 ms.reviewer: gasinh
 ms.custom: aaddev
-locale: en-us
 document_id: 0b2ed8dd-72be-b9b1-5a72-509a3c224758
 document_version_independent_id: e53694fc-553a-d95b-3aae-e37280dd7263
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/workload-id/workload-identities-faqs.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: workload-id/workload-identities-faqs
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/workload-id/workload-identities-faqs.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f233afb4-f511-4877-ab18-c53e36c47c54
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/aa758f63-7086-440d-afba-dcb5819f0b6f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 73f129e6-4d16-fa71-45a0-850724701fab
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/workload-id/workload-identities-faqs.md
 ---
 
-# Frequently asked questions about Microsoft Entra Workload ID - Microsoft Entra Workload ID | Microsoft Learn
+# Frequently asked questions about Microsoft Entra Workload ID - Microsoft Entra Workload ID
 
 [Microsoft Entra Workload ID](workload-identities-overview) is available in two editions: **Free** and **Microsoft Entra Workload ID Premium**. The free edition of workload identities is included with a subscription of a commercial online service such as [Azure](https://azure.microsoft.com/) and [Power Platform](https://powerplatform.microsoft.com/). The Workload ID Premium offering is available through a Microsoft representative, the [Open Volume License Program](https://www.microsoft.com/licensing/how-to-buy/how-to-buy), and the [Cloud Solution Providers program](/en-us/azure/lighthouse/concepts/cloud-solution-provider). Azure and Microsoft 365 subscribers can purchase Workload ID Premium online.
 

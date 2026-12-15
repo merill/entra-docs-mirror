@@ -1,47 +1,39 @@
 ---
-layout: Conceptual
 title: Microsoft Entra ID and PCI-DSS Requirement 6 - Microsoft Entra | Microsoft Learn
+description: Learn PCI-DSS defined approach requirements about developing and maintaining secure systems and software
 canonicalUrl: https://learn.microsoft.com/en-us/entra/standards/pci-requirement-6
+platformId: 9a6e41bc-8426-db54-e47a-a65d2dec4f7a
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: janicericketts
+ms.author: jricketts
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-manager: martinco
-description: Learn PCI-DSS defined approach requirements about developing and maintaining secure systems and software
+manager: rogulati
 ms.service: entra
 ms.subservice: standards
 ms.topic: how-to
-author: janicericketts
-ms.author: jricketts
 ms.reviewer: martinco, jricketts
-ms.date: 2023-04-18T00:00:00.0000000Z
+ms.date: 2023-04-18T00:00:00Z
 ms.custom: it-pro
-ms.collection: 
-locale: en-us
 document_id: ab8ac637-c630-6e22-0d09-9b27dac7f555
 document_version_independent_id: b34ae744-359e-9ce9-fb27-ebfb4243dc19
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/standards/pci-requirement-6.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: standards/pci-requirement-6
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/standards/pci-requirement-6.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 9a6e41bc-8426-db54-e47a-a65d2dec4f7a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/standards/pci-requirement-6.md
 ---
 
-# Microsoft Entra ID and PCI-DSS Requirement 6 - Microsoft Entra | Microsoft Learn
+# Microsoft Entra ID and PCI-DSS Requirement 6 - Microsoft Entra
 
 **Requirement 6: Develop and Maintain Secure Systems and Software** **Defined approach requirements**
 

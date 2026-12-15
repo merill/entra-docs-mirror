@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: Mutable subjects in federated identity credentials - Microsoft Entra Workload ID | Microsoft Learn
+description: Learn how mutable OIDC subject claims expose Microsoft Entra federated identity credentials to subject recycling, and how immutable claims reduce the risk.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/workload-id/workload-identities-federated-credential-mutable-subjects
+platformId: 972b3d3b-8a19-3f74-5ec7-65a54a8e90a4
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ahmed-mohamed-msft
+ms.author: ahmed.m
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: ahmed-mohamed-msft
-ms.author: ahmed.m
 ms.service: entra-workload-id
-manager: dougeby
-description: Learn how mutable OIDC subject claims expose Microsoft Entra federated identity credentials to subject recycling, and how immutable claims reduce the risk.
+manager: arcrowe
 ms.topic: concept-article
 ms.custom: msecd-doc-authoring-1018
-ms.date: 2026-07-28T00:00:00.0000000Z
+ms.date: 2026-07-28T00:00:00Z
 ai-usage: ai-generated
-locale: en-us
 document_id: e05d9f39-9b94-f493-7278-7ef65bf56023
 document_version_independent_id: e05d9f39-9b94-f493-7278-7ef65bf56023
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/workload-id/workload-identities-federated-credential-mutable-subjects.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: workload-id/workload-identities-federated-credential-mutable-subjects
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/workload-id/workload-identities-federated-credential-mutable-subjects.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 972b3d3b-8a19-3f74-5ec7-65a54a8e90a4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/workload-id/workload-identities-federated-credential-mutable-subjects.md
 ---
 
-# Mutable subjects in federated identity credentials - Microsoft Entra Workload ID | Microsoft Learn
+# Mutable subjects in federated identity credentials - Microsoft Entra Workload ID
 
 A mutable subject is an OpenID Connect (OIDC) subject (`sub`) claim value that an external issuer builds from names it allows to change or reuse. Microsoft Entra federated identity credentials establish trust by matching claims from an external issuer's token, especially the `sub` claim. When that subject is derived from a mutable value, the trust relationship can become ambiguous, because the same identifier might later belong to a different workload.
 

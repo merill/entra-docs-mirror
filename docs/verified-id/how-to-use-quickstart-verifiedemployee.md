@@ -1,45 +1,36 @@
 ---
-layout: Conceptual
 title: Tutorial - Issue a Microsoft Entra Verified ID credential for directory-based claims - Microsoft Entra Verified ID | Microsoft Learn
+description: In this tutorial, you learn how to issue verifiable credentials, from directory based claims, by using a sample app.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/verified-id/how-to-use-quickstart-verifiedemployee
+platformId: 54065104-18cc-5ae4-1b15-563d07cb662d
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: kenwith
 ms.service: entra-verified-id
-manager: dougeby
-description: In this tutorial, you learn how to issue verifiable credentials, from directory based claims, by using a sample app.
+manager: rogulati
 ms.topic: tutorial
-ms.date: 2025-01-31T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-01-31T00:00:00Z
 document_id: 0978f65e-4e06-a4e3-d682-bed270ad8a44
 document_version_independent_id: bb93b86c-c6ec-d46f-7ff5-0b0555853e89
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/verified-id/how-to-use-quickstart-verifiedemployee.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: verified-id/how-to-use-quickstart-verifiedemployee
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/verified-id/how-to-use-quickstart-verifiedemployee.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5686b492-7c45-4088-8291-ecc0458747d3
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/19011fa1-e010-495a-a1ea-74b88af5b9b1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/838f4f15-80c1-4d49-b873-501fe4ed2d28
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3dc5b4eb-8015-403d-9d1b-ae51b20067fe
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 54065104-18cc-5ae4-1b15-563d07cb662d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/verified-id/how-to-use-quickstart-verifiedemployee.md
 ---
 
-# Tutorial - Issue a Microsoft Entra Verified ID credential for directory-based claims - Microsoft Entra Verified ID | Microsoft Learn
+# Tutorial - Issue a Microsoft Entra Verified ID credential for directory-based claims - Microsoft Entra Verified ID
 
 ## Overview
 

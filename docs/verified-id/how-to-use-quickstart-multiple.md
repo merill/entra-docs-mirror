@@ -1,47 +1,37 @@
 ---
-layout: Conceptual
 title: Create verifiable credentials with multiple attestations - Microsoft Entra Verified ID | Microsoft Learn
+description: Learn how to use a quickstart to create custom credentials with multiple attestations.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/verified-id/how-to-use-quickstart-multiple
+platformId: 4d44f057-9e77-4a87-eeee-8c97a2c3b1b9
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: kenwith
 ms.service: entra-verified-id
-manager: dougeby
-description: Learn how to use a quickstart to create custom credentials with multiple attestations.
-documentationCenter: ''
+manager: rogulati
 ms.topic: how-to
-ms.date: 2025-01-17T00:00:00.0000000Z
+ms.date: 2025-01-17T00:00:00Z
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: f19667a9-9732-6b69-b3ce-64b5ddde7847
 document_version_independent_id: 1d19282b-229d-8944-60fd-55303131a5f8
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/verified-id/how-to-use-quickstart-multiple.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: verified-id/how-to-use-quickstart-multiple
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/verified-id/how-to-use-quickstart-multiple.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/19011fa1-e010-495a-a1ea-74b88af5b9b1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3dc5b4eb-8015-403d-9d1b-ae51b20067fe
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-platformId: 4d44f057-9e77-4a87-eeee-8c97a2c3b1b9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/verified-id/how-to-use-quickstart-multiple.md
 ---
 
-# Create verifiable credentials with multiple attestations - Microsoft Entra Verified ID | Microsoft Learn
+# Create verifiable credentials with multiple attestations - Microsoft Entra Verified ID
 
 ## Overview
 

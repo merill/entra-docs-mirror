@@ -1,50 +1,41 @@
 ---
-layout: Conceptual
 title: Microsoft Entra Conditional Access Optimization Agent | Microsoft Learn
+description: Learn how the Microsoft Entra Conditional Access Optimization Agent with Microsoft Security Copilot can help secure your organization.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/security-copilot/conditional-access-agent-optimization
+platformId: a6fb7622-0e28-35f3-471b-d3324308d817
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: MarileeTurscak-MSFT
+ms.author: matursca
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: cilwerner
-ms.author: cwerner
-manager: pmwongera
-description: Learn how the Microsoft Entra Conditional Access Optimization Agent with Microsoft Security Copilot can help secure your organization.
+manager: matursca
 ms.reviewer: jodah
-ms.date: 2026-06-23T00:00:00.0000000Z
+ms.date: 2026-06-23T00:00:00Z
 ms.update-cycle: 180-days
 ms.service: entra-id
 ms.subservice: conditional-access
 ms.topic: how-to
 ms.custom: security-copilot, sfi-ga-nochange
 ms.collection: msec-ai-copilot
-locale: en-us
 document_id: fb9e50e1-3081-ad23-1f71-002dc8491e30
 document_version_independent_id: fb9e50e1-3081-ad23-1f71-002dc8491e30
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/security-copilot/conditional-access-agent-optimization.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security-copilot/conditional-access-agent-optimization
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/security-copilot/conditional-access-agent-optimization.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: a6fb7622-0e28-35f3-471b-d3324308d817
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/security-copilot/conditional-access-agent-optimization.md
 ---
 
-# Microsoft Entra Conditional Access Optimization Agent | Microsoft Learn
+# Microsoft Entra Conditional Access Optimization Agent
 
 The Microsoft Entra Conditional Access Optimization Agent helps you ensure that all users, applications, and agent identities are protected by Conditional Access policies. The agent can recommend new policies and update existing policies, based on best practices aligned with [Zero Trust](/en-us/security/zero-trust/deploy/identity) and Microsoft's learnings. The agent also creates policy review reports (preview), which provide insights into spikes or dips that might indicate a policy misconfiguration.
 

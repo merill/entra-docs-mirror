@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Set up a Flexible Federated identity credential (preview) - Microsoft Entra Workload ID | Microsoft Learn
+description: Learn how to configure a flexible federated identity credential for an application or user-assigned managed identity by using the Azure portal or REST APIs.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/workload-id/workload-identities-set-up-flexible-federated-identity-credential
+platformId: 0c909956-7702-0893-ca8a-0af157538cdc
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: aricrowe57
+ms.author: arcrowe
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kengaderdus
-ms.author: kengaderdus
 ms.service: entra-workload-id
-manager: dougeby
-description: Learn how to configure a flexible federated identity credential for an application or user-assigned managed identity by using the Azure portal or REST APIs.
+manager: arcrowe
 ms.topic: how-to
-ms.date: 2026-09-18T00:00:00.0000000Z
+ms.date: 2026-09-18T00:00:00Z
 ms.custom: msecd-doc-authoring-1018
 ms.reviewer: ludwignick
 ai-usage: ai-assisted
-locale: en-us
 document_id: f7033470-bbe9-327b-6a2f-6acdffe6541f
 document_version_independent_id: f7033470-bbe9-327b-6a2f-6acdffe6541f
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/workload-id/workload-identities-set-up-flexible-federated-identity-credential.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: workload-id/workload-identities-set-up-flexible-federated-identity-credential
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/workload-id/workload-identities-set-up-flexible-federated-identity-credential.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9bdc1705-9b40-49d6-8377-caa0b71fda66
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-- https://authoring-docs-microsoft.poolparty.biz/devrel/686ed158-d915-41e9-9760-efa46ba88f6d
-platformId: 0c909956-7702-0893-ca8a-0af157538cdc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/workload-id/workload-identities-set-up-flexible-federated-identity-credential.md
 ---
 
-# Set up a Flexible Federated identity credential (preview) - Microsoft Entra Workload ID | Microsoft Learn
+# Set up a Flexible Federated identity credential (preview) - Microsoft Entra Workload ID
 
 This article shows how to set up a [flexible federated identity credential](workload-identities-flexible-federated-identity-credentials) for an application or user-assigned managed identity. You can use the Azure portal, Microsoft Graph for an application, or Azure Resource Manager for a user-assigned managed identity. Before you begin, review the requirements in Prerequisites.
 

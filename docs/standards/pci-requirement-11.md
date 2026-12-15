@@ -1,49 +1,39 @@
 ---
-layout: Conceptual
 title: Microsoft Entra ID and PCI-DSS Requirement 11 - Microsoft Entra | Microsoft Learn
+description: Learn PCI-DSS defined approach requirements for regular testing of security and network security
 canonicalUrl: https://learn.microsoft.com/en-us/entra/standards/pci-requirement-11
+platformId: 82f9486b-c379-16b3-ce4f-4ab7715b78cf
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: janicericketts
+ms.author: jricketts
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-manager: martinco
-description: Learn PCI-DSS defined approach requirements for regular testing of security and network security
+manager: rogulati
 ms.service: entra
 ms.subservice: standards
 ms.topic: how-to
-author: janicericketts
-ms.author: jricketts
 ms.reviewer: martinco, jricketts
-ms.date: 2023-04-18T00:00:00.0000000Z
+ms.date: 2023-04-18T00:00:00Z
 ms.custom: it-pro
-ms.collection: 
-locale: en-us
 document_id: 29729038-6ac6-1022-c498-d1669099c748
 document_version_independent_id: 45cfe138-0306-aef6-7c0d-6b66add74eed
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/standards/pci-requirement-11.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: standards/pci-requirement-11
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/standards/pci-requirement-11.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: 82f9486b-c379-16b3-ce4f-4ab7715b78cf
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/standards/pci-requirement-11.md
 ---
 
-# Microsoft Entra ID and PCI-DSS Requirement 11 - Microsoft Entra | Microsoft Learn
+# Microsoft Entra ID and PCI-DSS Requirement 11 - Microsoft Entra
 
 **Requirement 11: Test Security of Systems and Networks Regularly** **Defined approach requirements**
 

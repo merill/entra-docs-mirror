@@ -1,43 +1,37 @@
 ---
-layout: Conceptual
 title: Microsoft Entra Verified ID architecture overview - Microsoft Entra Verified ID | Microsoft Learn
+description: Learn foundational information to plan and design your solution
 canonicalUrl: https://learn.microsoft.com/en-us/entra/verified-id/introduction-to-verifiable-credentials-architecture
+platformId: ea6983cb-f979-521b-4cb4-dfca5dc20671
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: kenwith
 ms.service: entra-verified-id
-manager: dougeby
-description: Learn foundational information to plan and design your solution
-documentationCenter: ''
+manager: rogulati
 ms.topic: how-to
-ms.date: 2024-12-16T00:00:00.0000000Z
+ms.date: 2024-12-16T00:00:00Z
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: d9fee114-c821-ae93-4482-08bf354e06ea
 document_version_independent_id: 6e8e19fb-5fb2-cd9b-688e-de53f9f7956f
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/verified-id/introduction-to-verifiable-credentials-architecture.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: verified-id/introduction-to-verifiable-credentials-architecture
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/verified-id/introduction-to-verifiable-credentials-architecture.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/19011fa1-e010-495a-a1ea-74b88af5b9b1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3dc5b4eb-8015-403d-9d1b-ae51b20067fe
-platformId: ea6983cb-f979-521b-4cb4-dfca5dc20671
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/verified-id/introduction-to-verifiable-credentials-architecture.md
 ---
 
-# Microsoft Entra Verified ID architecture overview - Microsoft Entra Verified ID | Microsoft Learn
+# Microsoft Entra Verified ID architecture overview - Microsoft Entra Verified ID
 
 ## Overview
 

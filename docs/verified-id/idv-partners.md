@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Microsoft Entra Verified ID - IDV partner gallery - Microsoft Entra Verified ID | Microsoft Learn
+description: Explore Microsoft Entra Verified ID identity verification partners and integrations for remote onboarding, secure access, and account recovery.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/verified-id/idv-partners
+platformId: 752a209d-1362-dbe4-921e-75f0919ab39e
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: kenwith
 ms.service: entra-verified-id
-manager: dougeby
-description: Explore Microsoft Entra Verified ID identity verification partners and integrations for remote onboarding, secure access, and account recovery.
+manager: rogulati
 ms.topic: overview
-ms.date: 2026-11-13T00:00:00.0000000Z
+ms.date: 2026-11-13T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1026
-locale: en-us
 document_id: 115bf371-2c37-c26a-3c73-10722745b971
 document_version_independent_id: 115bf371-2c37-c26a-3c73-10722745b971
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/verified-id/idv-partners.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: verified-id/idv-partners
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/verified-id/idv-partners.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/19011fa1-e010-495a-a1ea-74b88af5b9b1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3dc5b4eb-8015-403d-9d1b-ae51b20067fe
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 752a209d-1362-dbe4-921e-75f0919ab39e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/verified-id/idv-partners.md
 ---
 
-# Microsoft Entra Verified ID - IDV partner gallery - Microsoft Entra Verified ID | Microsoft Learn
+# Microsoft Entra Verified ID - IDV partner gallery - Microsoft Entra Verified ID
 
 ## Overview
 

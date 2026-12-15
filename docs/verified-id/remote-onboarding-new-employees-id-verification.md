@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Remote onboarding with Microsoft Entra Verified ID overview - Microsoft Entra Verified ID | Microsoft Learn
+description: Compare built-in identity verification with Lifecycle Workflows and a custom onboarding portal that uses Microsoft Entra Verified ID REST APIs.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/verified-id/remote-onboarding-new-employees-id-verification
+platformId: eb1fec8b-c926-c2f2-e225-3ba5fb8c4bf0
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: rogulati
-ms.author: rogulati
 ms.service: entra-verified-id
-manager: dougeby
-description: Compare built-in identity verification with Lifecycle Workflows and a custom onboarding portal that uses Microsoft Entra Verified ID REST APIs.
+manager: rogulati
 services: decentralized-identity
 ms.topic: concept-article
-ms.date: 2026-11-03T00:00:00.0000000Z
+ms.date: 2026-11-03T00:00:00Z
 ms.custom: msecd-doc-authoring-1026
 ai-usage: ai-assisted
-locale: en-us
 document_id: 90f88ff8-d746-b817-9796-d63901893af3
 document_version_independent_id: 4c244c82-2fb5-9716-14e5-46fe46141cd1
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/verified-id/remote-onboarding-new-employees-id-verification.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: verified-id/remote-onboarding-new-employees-id-verification
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/verified-id/remote-onboarding-new-employees-id-verification.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/19011fa1-e010-495a-a1ea-74b88af5b9b1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3dc5b4eb-8015-403d-9d1b-ae51b20067fe
-platformId: eb1fec8b-c926-c2f2-e225-3ba5fb8c4bf0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/verified-id/remote-onboarding-new-employees-id-verification.md
 ---
 
-# Remote onboarding with Microsoft Entra Verified ID overview - Microsoft Entra Verified ID | Microsoft Learn
+# Remote onboarding with Microsoft Entra Verified ID overview - Microsoft Entra Verified ID
 
 Remote onboarding with Microsoft Entra Verified ID uses government-issued, ID-based attestations to help establish trust with users who aren't yet inside your organization's trust boundary.
 

@@ -1,44 +1,36 @@
 ---
-layout: Conceptual
 title: Introduction to Microsoft Entra Verified ID - Microsoft Entra Verified ID | Microsoft Learn
+description: An overview of Microsoft Entra Verified ID.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/verified-id/decentralized-identifier-overview
+platformId: a4e1dc76-27f4-d71a-2d26-167ef75b0e35
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: kenwith
 ms.service: entra-verified-id
-manager: dougeby
-description: An overview of Microsoft Entra Verified ID.
+manager: rogulati
 ms.topic: overview
-ms.date: 2025-06-25T00:00:00.0000000Z
-ms.reviewer: 
-locale: en-us
+ms.date: 2025-06-25T00:00:00Z
 document_id: 7ad286b8-06d3-5514-8b39-e512312966a8
 document_version_independent_id: 034267fa-645c-46f7-fd70-bc6cc3cb668d
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/verified-id/decentralized-identifier-overview.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: verified-id/decentralized-identifier-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/verified-id/decentralized-identifier-overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/19011fa1-e010-495a-a1ea-74b88af5b9b1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5686b492-7c45-4088-8291-ecc0458747d3
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3dc5b4eb-8015-403d-9d1b-ae51b20067fe
-- https://authoring-docs-microsoft.poolparty.biz/devrel/838f4f15-80c1-4d49-b873-501fe4ed2d28
-platformId: a4e1dc76-27f4-d71a-2d26-167ef75b0e35
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/verified-id/decentralized-identifier-overview.md
 ---
 
-# Introduction to Microsoft Entra Verified ID - Microsoft Entra Verified ID | Microsoft Learn
+# Introduction to Microsoft Entra Verified ID - Microsoft Entra Verified ID
 
 ## Overview
 

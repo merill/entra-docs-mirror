@@ -1,48 +1,41 @@
 ---
-layout: Conceptual
 title: Security Copilot in Microsoft Entra | Microsoft Learn
+description: Use Security Copilot in Microsoft Entra to investigate identity risks and troubleshoot identity tasks quickly.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/security-copilot/security-copilot-in-entra
+platformId: bbdf32c0-cf08-9cc3-ec0d-21ce4ab333e1
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: MarileeTurscak-MSFT
+ms.author: matursca
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: cilwerner
-ms.author: cwerner
-manager: pmwongera
-description: Use Security Copilot in Microsoft Entra to investigate identity risks and troubleshoot identity tasks quickly.
+manager: matursca
 ms.reviewer: ptyagi
-ms.date: 2026-04-23T00:00:00.0000000Z
+ms.date: 2026-04-23T00:00:00Z
 ms.update-cycle: 180-days
 ms.topic: concept-article
 ms.service: entra
 ms.custom: security-copilot
 ms.collection: msec-ai-copilot
 ai-usage: ai-assisted
-locale: en-us
 document_id: 976e3de7-1e47-0954-1b21-3d2e97e3e6b0
 document_version_independent_id: 976e3de7-1e47-0954-1b21-3d2e97e3e6b0
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/security-copilot/security-copilot-in-entra.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security-copilot/security-copilot-in-entra
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/security-copilot/security-copilot-in-entra.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: bbdf32c0-cf08-9cc3-ec0d-21ce4ab333e1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/security-copilot/security-copilot-in-entra.md
 ---
 
-# Security Copilot in Microsoft Entra | Microsoft Learn
+# Security Copilot in Microsoft Entra
 
 [Microsoft Security Copilot](/en-us/security-copilot/microsoft-security-copilot) is a platform that brings together the power of AI and human expertise to help administrators and security teams respond to attacks faster and more effectively. Microsoft Entra is one of the Microsoft plugins that enable the Security Copilot platform to generate accurate and relevant information. Through this plugin, Security Copilot can help you investigate and resolve identity risks, assess identities and access with AI-driven intelligence, and complete complex tasks quickly. Security Copilot gets insights from your Microsoft Entra users, groups, sign-in logs, audit logs, and more, while also providing contextualized insights and recommendations in security best practices.
 

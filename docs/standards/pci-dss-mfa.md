@@ -1,49 +1,39 @@
 ---
-layout: Conceptual
 title: Microsoft Entra PCI-DSS Multi-Factor Authentication guidance - Microsoft Entra | Microsoft Learn
+description: Learn the authentication methods supported by Microsoft Entra ID to meet PCI MFA requirements
 canonicalUrl: https://learn.microsoft.com/en-us/entra/standards/pci-dss-mfa
+platformId: 41efc37d-034e-262b-69c4-93f11dd8d41c
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: janicericketts
+ms.author: jricketts
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-manager: martinco
-description: Learn the authentication methods supported by Microsoft Entra ID to meet PCI MFA requirements
+manager: rogulati
 ms.service: entra
 ms.subservice: standards
 ms.topic: how-to
-author: janicericketts
-ms.author: jricketts
 ms.reviewer: martinco, jricketts
-ms.date: 2023-04-18T00:00:00.0000000Z
+ms.date: 2023-04-18T00:00:00Z
 ms.custom: it-pro
-ms.collection: 
-locale: en-us
 document_id: 781fad92-8cd6-a727-c329-21494e68574d
 document_version_independent_id: f4009201-641f-cdbc-31c2-ed131fa36f76
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/standards/pci-dss-mfa.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: standards/pci-dss-mfa
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/standards/pci-dss-mfa.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5686b492-7c45-4088-8291-ecc0458747d3
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/838f4f15-80c1-4d49-b873-501fe4ed2d28
-platformId: 41efc37d-034e-262b-69c4-93f11dd8d41c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/standards/pci-dss-mfa.md
 ---
 
-# Microsoft Entra PCI-DSS Multi-Factor Authentication guidance - Microsoft Entra | Microsoft Learn
+# Microsoft Entra PCI-DSS Multi-Factor Authentication guidance - Microsoft Entra
 
 **Information Supplement: Multi-Factor Authentication v 1.0**
 

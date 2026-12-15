@@ -1,46 +1,36 @@
 ---
-layout: Conceptual
 title: Issue verifiable credentials by presenting claims from an existing verifiable credential - Microsoft Entra Verified ID | Microsoft Learn
+description: Learn how to use a quickstart to create custom credentials from other Verifiable Credential attestation.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/verified-id/how-to-use-quickstart-presentation
+platformId: 569c31d8-035e-2576-3f81-4c7841009e90
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: kenwith
 ms.service: entra-verified-id
-manager: dougeby
-description: Learn how to use a quickstart to create custom credentials from other Verifiable Credential attestation.
-documentationCenter: ''
+manager: rogulati
 ms.topic: how-to
-ms.date: 2025-01-21T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-01-21T00:00:00Z
 document_id: da32b7ba-4780-2aa9-8d82-0deb624404cd
 document_version_independent_id: cf45d498-dfed-c005-ddf8-06edd8d9e4d4
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/verified-id/how-to-use-quickstart-presentation.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: verified-id/how-to-use-quickstart-presentation
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/verified-id/how-to-use-quickstart-presentation.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/19011fa1-e010-495a-a1ea-74b88af5b9b1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3dc5b4eb-8015-403d-9d1b-ae51b20067fe
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: 569c31d8-035e-2576-3f81-4c7841009e90
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/verified-id/how-to-use-quickstart-presentation.md
 ---
 
-# Issue verifiable credentials by presenting claims from an existing verifiable credential - Microsoft Entra Verified ID | Microsoft Learn
+# Issue verifiable credentials by presenting claims from an existing verifiable credential - Microsoft Entra Verified ID
 
 ## Overview
 

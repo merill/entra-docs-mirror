@@ -1,46 +1,36 @@
 ---
-layout: Conceptual
 title: Specify the Request Service REST API issuance request - Microsoft Entra Verified ID | Microsoft Learn
+description: Learn how to issue a verifiable credential.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/verified-id/issuance-request-api
+platformId: b84c2f51-1d09-7de5-ad1b-0ef563e01c90
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: kenwith
 ms.service: entra-verified-id
-manager: dougeby
-description: Learn how to issue a verifiable credential.
-documentationCenter: ''
+manager: rogulati
 ms.topic: reference
-ms.date: 2025-01-30T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-01-30T00:00:00Z
 document_id: 98eb9fb9-46b5-36ea-ca7c-6b27a68e03f0
 document_version_independent_id: f1888ee1-0b13-f556-7b7e-3de434d87eff
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/verified-id/issuance-request-api.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: verified-id/issuance-request-api
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/verified-id/issuance-request-api.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/19011fa1-e010-495a-a1ea-74b88af5b9b1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5686b492-7c45-4088-8291-ecc0458747d3
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3dc5b4eb-8015-403d-9d1b-ae51b20067fe
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/838f4f15-80c1-4d49-b873-501fe4ed2d28
-platformId: b84c2f51-1d09-7de5-ad1b-0ef563e01c90
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/verified-id/issuance-request-api.md
 ---
 
-# Specify the Request Service REST API issuance request - Microsoft Entra Verified ID | Microsoft Learn
+# Specify the Request Service REST API issuance request - Microsoft Entra Verified ID
 
 ## Overview
 

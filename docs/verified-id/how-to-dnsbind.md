@@ -1,42 +1,36 @@
 ---
-layout: Conceptual
 title: Link your domain to your decentralized identifier (DID) - Microsoft Entra Verified ID | Microsoft Learn
+description: Learn how to link your domain to your decentralized identifier (DID).
 canonicalUrl: https://learn.microsoft.com/en-us/entra/verified-id/how-to-dnsbind
+platformId: c05d4a51-b4a2-09e7-3c9d-1c7393eed62a
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: kenwith
 ms.service: entra-verified-id
-manager: dougeby
-description: Learn how to link your domain to your decentralized identifier (DID).
-documentationCenter: ''
+manager: rogulati
 ms.topic: how-to
-ms.date: 2024-12-18T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-12-18T00:00:00Z
 document_id: 1c3fee62-d380-c103-c965-c07aa1366f7b
 document_version_independent_id: 7f7eb40e-cc87-4f1b-457b-1b5fc23c5849
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/verified-id/how-to-dnsbind.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: verified-id/how-to-dnsbind
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/verified-id/how-to-dnsbind.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/19011fa1-e010-495a-a1ea-74b88af5b9b1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3dc5b4eb-8015-403d-9d1b-ae51b20067fe
-platformId: c05d4a51-b4a2-09e7-3c9d-1c7393eed62a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/verified-id/how-to-dnsbind.md
 ---
 
-# Link your domain to your decentralized identifier (DID) - Microsoft Entra Verified ID | Microsoft Learn
+# Link your domain to your decentralized identifier (DID) - Microsoft Entra Verified ID
 
 ## Overview
 

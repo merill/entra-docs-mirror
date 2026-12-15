@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: Create ID verification profiles in Microsoft Entra Verified ID - Microsoft Entra Verified ID | Microsoft Learn
+description: Create an ID verification profile in Microsoft Entra Verified ID. Configure user scope, verification methods, and claim matching, then deploy to production.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/verified-id/how-to-create-id-verification-profile
+platformId: e2f77a7e-88fe-ecf8-b994-ca502a3476f2
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: rogulati
-ms.author: rogulati
 ms.service: entra-verified-id
-manager: dougeby
-description: Create an ID verification profile in Microsoft Entra Verified ID. Configure user scope, verification methods, and claim matching, then deploy to production.
+manager: rogulati
 ms.topic: how-to
-ms.date: 2026-11-13T00:00:00.0000000Z
-ms.custom: msecd-doc-authoring-1026
+ms.date: 2026-12-08T00:00:00Z
+ms.custom: msecd-doc-authoring-108
 ai-usage: ai-generated
-locale: en-us
 document_id: a260b584-c967-f2d3-9a14-893b990e6114
 document_version_independent_id: a260b584-c967-f2d3-9a14-893b990e6114
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/verified-id/how-to-create-id-verification-profile.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: verified-id/how-to-create-id-verification-profile
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/verified-id/how-to-create-id-verification-profile.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/19011fa1-e010-495a-a1ea-74b88af5b9b1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3dc5b4eb-8015-403d-9d1b-ae51b20067fe
-platformId: e2f77a7e-88fe-ecf8-b994-ca502a3476f2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/verified-id/how-to-create-id-verification-profile.md
 ---
 
-# Create ID verification profiles in Microsoft Entra Verified ID - Microsoft Entra Verified ID | Microsoft Learn
+# Create ID verification profiles in Microsoft Entra Verified ID - Microsoft Entra Verified ID
 
 ID verification profiles define how your organization verifies a user's identity for account recovery, onboarding, or verification at sign-in. Each profile specifies its purpose, users in scope, and verification method. It also defines claim-validation rules.
 
@@ -49,6 +44,7 @@ Before you begin, check your Verified ID and Face Check setup and the permission
 
 - Microsoft Entra ID P1 or an eligible higher license. See [Identity verification licensing](../fundamentals/licensing#identity-verification).
 - A tenant in the Microsoft public cloud. This preview isn't available in national or sovereign clouds.
+- Users who meet the [high assurance user eligibility requirements](high-assurance#user-eligibility). Invited or external guest users and users who authenticate through federation aren't supported during preview.
 - [Verified ID](verifiable-credentials-configure-tenant-quick) enabled and [Face Check](using-facecheck) configured in your tenant.
 - The [Authentication Policy Administrator](../identity/role-based-access-control/permissions-reference#authentication-policy-administrator) or [Global Administrator](../identity/role-based-access-control/permissions-reference#global-administrator) role in the tenant. Use Authentication Policy Administrator for least privilege. Use Global Administrator only if no other role combination meets your needs.
 - The Contributor or Billing Administrator role for your Azure subscription (required for identity verification provider subscription).

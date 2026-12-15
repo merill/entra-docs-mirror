@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: Verified helpdesk with Microsoft Entra Verified ID - Microsoft Entra Verified ID | Microsoft Learn
+description: A design pattern describing how to verify in helpdesk scenarios
 canonicalUrl: https://learn.microsoft.com/en-us/entra/verified-id/helpdesk-with-verified-id
+platformId: cc79142b-aa58-19f3-9fab-fe205fa2b088
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: kenwith
 ms.service: entra-verified-id
-manager: dougeby
-description: A design pattern describing how to verify in helpdesk scenarios
+manager: rogulati
 services: decentralized-identity
 ms.topic: concept-article
-ms.date: 2024-12-13T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-12-13T00:00:00Z
 document_id: a0c7bd53-316a-968e-95db-7b897349fb79
 document_version_independent_id: a0c7bd53-316a-968e-95db-7b897349fb79
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/verified-id/helpdesk-with-verified-id.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: verified-id/helpdesk-with-verified-id
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/verified-id/helpdesk-with-verified-id.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/19011fa1-e010-495a-a1ea-74b88af5b9b1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/54fcef21-b24a-4ef4-9c4a-a525c23ee9a3
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3dc5b4eb-8015-403d-9d1b-ae51b20067fe
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ab60220-e56b-41ff-a8bf-45b8d7ab716f
-platformId: cc79142b-aa58-19f3-9fab-fe205fa2b088
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/verified-id/helpdesk-with-verified-id.md
 ---
 
-# Verified helpdesk with Microsoft Entra Verified ID - Microsoft Entra Verified ID | Microsoft Learn
+# Verified helpdesk with Microsoft Entra Verified ID - Microsoft Entra Verified ID
 
 ## Overview
 

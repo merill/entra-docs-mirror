@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: Migrate GitHub Actions federated credentials to immutable subjects - Microsoft Entra Workload ID | Microsoft Learn
+description: Learn how to migrate a Microsoft Entra federated identity credential for GitHub Actions from a mutable subject to GitHub's immutable subject format.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/workload-id/workload-identities-github-immutable-subjects
+platformId: b2f0cffb-cdfb-b6d3-4c61-fbc314a865f1
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: ahmed-mohamed-msft
+ms.author: ahmed.m
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: ahmed-mohamed-msft
-ms.author: ahmed.m
 ms.service: entra-workload-id
-manager: dougeby
-description: Learn how to migrate a Microsoft Entra federated identity credential for GitHub Actions from a mutable subject to GitHub's immutable subject format.
+manager: arcrowe
 ms.topic: how-to
 ms.custom: msecd-doc-authoring-1018
-ms.date: 2026-07-28T00:00:00.0000000Z
+ms.date: 2026-07-28T00:00:00Z
 ai-usage: ai-generated
-locale: en-us
 document_id: 19056b24-a8c7-7788-0ca6-de468894d05c
 document_version_independent_id: 19056b24-a8c7-7788-0ca6-de468894d05c
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/workload-id/workload-identities-github-immutable-subjects.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: workload-id/workload-identities-github-immutable-subjects
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/workload-id/workload-identities-github-immutable-subjects.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9bdc1705-9b40-49d6-8377-caa0b71fda66
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/686ed158-d915-41e9-9760-efa46ba88f6d
-platformId: b2f0cffb-cdfb-b6d3-4c61-fbc314a865f1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/workload-id/workload-identities-github-immutable-subjects.md
 ---
 
-# Migrate GitHub Actions federated credentials to immutable subjects - Microsoft Entra Workload ID | Microsoft Learn
+# Migrate GitHub Actions federated credentials to immutable subjects - Microsoft Entra Workload ID
 
 A Microsoft Entra federated identity credential trusts a GitHub Actions workflow by matching the subject (`sub`) claim in the OpenID Connect (OIDC) token that GitHub issues. GitHub's original subject was built from the repository and owner names, which can be renamed, transferred, or reused. A federated identity credential that trusts a name-based subject is exposed to *subject recycling*, where a different repository or owner later produces a token that matches your credential. To learn more about this risk, see [Mutable subjects in federated identity credentials](workload-identities-federated-credential-mutable-subjects).
 

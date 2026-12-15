@@ -1,43 +1,36 @@
 ---
-layout: Conceptual
 title: Integrate Verified ID APIs - Microsoft Entra Verified ID | Microsoft Learn
+description: Learn how you can implement Microsoft Entra Verified ID in your solutions.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/verified-id/integration-guidance
+platformId: 2e9197c7-3c53-6433-d213-c078f017a93d
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: kenwith
 ms.service: entra-verified-id
-manager: dougeby
-description: Learn how you can implement Microsoft Entra Verified ID in your solutions.
+manager: rogulati
 ms.topic: how-to
-ms.date: 2025-11-04T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-11-04T00:00:00Z
 document_id: b70eec4d-22d8-a9d0-82a9-4803e9dbd8be
 document_version_independent_id: b70eec4d-22d8-a9d0-82a9-4803e9dbd8be
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/verified-id/integration-guidance.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: verified-id/integration-guidance
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/verified-id/integration-guidance.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/19011fa1-e010-495a-a1ea-74b88af5b9b1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3dc5b4eb-8015-403d-9d1b-ae51b20067fe
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: 2e9197c7-3c53-6433-d213-c078f017a93d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/verified-id/integration-guidance.md
 ---
 
-# Integrate Verified ID APIs - Microsoft Entra Verified ID | Microsoft Learn
+# Integrate Verified ID APIs - Microsoft Entra Verified ID
 
 ## Overview
 

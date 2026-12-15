@@ -1,45 +1,36 @@
 ---
-layout: Conceptual
 title: Customize your Microsoft Entra Verified ID - Microsoft Entra Verified ID | Microsoft Learn
+description: This article shows you how to create your own custom verifiable credential.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/verified-id/credential-design
+platformId: 348e3ff8-cc64-dff1-266d-99adc2b8d733
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: kenwith
 ms.service: entra-verified-id
-manager: dougeby
-description: This article shows you how to create your own custom verifiable credential.
+manager: rogulati
 ms.topic: how-to
-ms.date: 2024-12-13T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-12-13T00:00:00Z
 document_id: f47338c7-5503-fab8-11fd-f3260dc568bc
 document_version_independent_id: 2304a681-074e-755a-05f8-884aaa76518c
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/verified-id/credential-design.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: verified-id/credential-design
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/verified-id/credential-design.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/19011fa1-e010-495a-a1ea-74b88af5b9b1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5686b492-7c45-4088-8291-ecc0458747d3
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3dc5b4eb-8015-403d-9d1b-ae51b20067fe
-- https://authoring-docs-microsoft.poolparty.biz/devrel/838f4f15-80c1-4d49-b873-501fe4ed2d28
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-platformId: 348e3ff8-cc64-dff1-266d-99adc2b8d733
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/verified-id/credential-design.md
 ---
 
-# Customize your Microsoft Entra Verified ID - Microsoft Entra Verified ID | Microsoft Learn
+# Customize your Microsoft Entra Verified ID - Microsoft Entra Verified ID
 
 ## Overview
 

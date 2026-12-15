@@ -1,44 +1,36 @@
 ---
-layout: Conceptual
 title: Specify the Request Service REST API verify request - Microsoft Entra Verified ID | Microsoft Learn
+description: Learn how to start a presentation request in Verifiable Credentials.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/verified-id/presentation-request-api
+platformId: 483778cf-5531-bed9-0db0-dacdac3f2a79
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: kenwith
 ms.service: entra-verified-id
-manager: dougeby
-description: Learn how to start a presentation request in Verifiable Credentials.
-documentationCenter: ''
+manager: rogulati
 ms.topic: reference
-ms.date: 2025-01-30T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-01-30T00:00:00Z
 document_id: c4fcc0e1-7256-01f1-3b8a-a8cf536ffd8e
 document_version_independent_id: 7e80041b-7f0f-f86a-a121-a1dbac207830
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/verified-id/presentation-request-api.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: verified-id/presentation-request-api
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/verified-id/presentation-request-api.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5686b492-7c45-4088-8291-ecc0458747d3
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/19011fa1-e010-495a-a1ea-74b88af5b9b1
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/838f4f15-80c1-4d49-b873-501fe4ed2d28
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3dc5b4eb-8015-403d-9d1b-ae51b20067fe
-platformId: 483778cf-5531-bed9-0db0-dacdac3f2a79
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/verified-id/presentation-request-api.md
 ---
 
-# Specify the Request Service REST API verify request - Microsoft Entra Verified ID | Microsoft Learn
+# Specify the Request Service REST API verify request - Microsoft Entra Verified ID
 
 ## Overview
 

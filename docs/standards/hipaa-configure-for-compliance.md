@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Configure Microsoft Entra ID for HIPAA compliance - Microsoft Entra | Microsoft Learn
+description: Introduction for guidance on how to configure Microsoft Entra ID for HIPAA compliance level.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/standards/hipaa-configure-for-compliance
+platformId: 2edfdcaf-bce0-3a39-5730-9777cef54f15
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: janicericketts
+ms.author: jricketts
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-manager: martinco
-description: Introduction for guidance on how to configure Microsoft Entra ID for HIPAA compliance level.
+manager: rogulati
 ms.service: entra
 ms.subservice: standards
 ms.topic: how-to
-author: janicericketts
-ms.author: jricketts
 ms.reviewer: martinco, jricketts
-ms.date: 2023-04-13T00:00:00.0000000Z
+ms.date: 2023-04-13T00:00:00Z
 ms.custom: it-pro
-locale: en-us
 document_id: 6e28462d-eb7b-5b6b-a367-ab928a3aeb8a
 document_version_independent_id: de5d2f01-6a50-bf48-edb8-946995da442a
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/standards/hipaa-configure-for-compliance.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: standards/hipaa-configure-for-compliance
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/standards/hipaa-configure-for-compliance.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 2edfdcaf-bce0-3a39-5730-9777cef54f15
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/standards/hipaa-configure-for-compliance.md
 ---
 
-# Configure Microsoft Entra ID for HIPAA compliance - Microsoft Entra | Microsoft Learn
+# Configure Microsoft Entra ID for HIPAA compliance - Microsoft Entra
 
 Microsoft services such as Microsoft Entra ID can help you meet identity-related requirements for the Health Insurance Portability and Accountability Act of 1996 (HIPAA).
 

@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Microsoft Security Copilot scenarios in Microsoft Entra Internet and Private Access | Microsoft Learn
+description: Learn how to use Microsoft Security Copilot with Microsoft Entra Internet Access and Private Access
 canonicalUrl: https://learn.microsoft.com/en-us/entra/security-copilot/entra-internet-access-private-access-scenarios
+platformId: 1c213fe9-f33c-a849-86b5-76ada4c53f6a
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: MarileeTurscak-MSFT
+ms.author: matursca
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: cilwerner
-ms.author: cwerner
-manager: pmwongera
-description: Learn how to use Microsoft Security Copilot with Microsoft Entra Internet Access and Private Access
+manager: matursca
 ms.reviewer: ptyagi
-ms.date: 2025-09-23T00:00:00.0000000Z
+ms.date: 2025-09-23T00:00:00Z
 ms.update-cycle: 180-days
 ms.topic: concept-article
 ms.service: entra
 ms.custom: security-copilot
 ms.collection: msec-ai-copilot
-locale: en-us
 document_id: 99c766a5-5d08-eaca-0c8f-9eff82a698a0
 document_version_independent_id: 99c766a5-5d08-eaca-0c8f-9eff82a698a0
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/security-copilot/entra-internet-access-private-access-scenarios.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security-copilot/entra-internet-access-private-access-scenarios
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/security-copilot/entra-internet-access-private-access-scenarios.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/03921bea-3752-4ddc-98c2-5aa70db91565
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/09911d3e-3eb9-4c8d-ab86-ce80d8d36bbd
-platformId: 1c213fe9-f33c-a849-86b5-76ada4c53f6a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/security-copilot/entra-internet-access-private-access-scenarios.md
 ---
 
-# Microsoft Security Copilot scenarios in Microsoft Entra Internet and Private Access | Microsoft Learn
+# Microsoft Security Copilot scenarios in Microsoft Entra Internet and Private Access
 
 [Microsoft Security Copilot](/en-us/security-copilot/microsoft-security-copilot) gets insights from your Microsoft Entra data through Global Secure Access network traffic analysis skills, enabling administrators to investigate and monitor network traffic usage and behavior using natural language queries. Network traffic analysis skills allow network administrators and security teams to analyze user, device, and branch network usage, identify network issues, and detect threats or policy violations in real time without the need to write complex queries.
 

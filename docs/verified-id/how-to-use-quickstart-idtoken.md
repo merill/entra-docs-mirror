@@ -1,46 +1,36 @@
 ---
-layout: Conceptual
 title: Create verifiable credentials for ID tokens - Microsoft Entra Verified ID | Microsoft Learn
+description: Learn how to use a quickstart to create custom credentials for ID tokens
 canonicalUrl: https://learn.microsoft.com/en-us/entra/verified-id/how-to-use-quickstart-idtoken
+platformId: 9c0ac92d-43eb-e3bf-94e8-4e1571f7e107
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: kenwith
 ms.service: entra-verified-id
-manager: dougeby
-description: Learn how to use a quickstart to create custom credentials for ID tokens
-documentationCenter: ''
+manager: rogulati
 ms.topic: how-to
-ms.date: 2025-01-17T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-01-17T00:00:00Z
 document_id: 2f3b84db-c99a-8e05-cfd9-ca348f91f744
 document_version_independent_id: a4a34495-a17b-6cde-cdb4-bd320e3f29a9
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/verified-id/how-to-use-quickstart-idtoken.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: verified-id/how-to-use-quickstart-idtoken
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/verified-id/how-to-use-quickstart-idtoken.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/19011fa1-e010-495a-a1ea-74b88af5b9b1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3dc5b4eb-8015-403d-9d1b-ae51b20067fe
-platformId: 9c0ac92d-43eb-e3bf-94e8-4e1571f7e107
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/verified-id/how-to-use-quickstart-idtoken.md
 ---
 
-# Create verifiable credentials for ID tokens - Microsoft Entra Verified ID | Microsoft Learn
+# Create verifiable credentials for ID tokens - Microsoft Entra Verified ID
 
 ## Overview
 

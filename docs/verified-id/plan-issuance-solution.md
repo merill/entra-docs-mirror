@@ -1,45 +1,37 @@
 ---
-layout: Conceptual
 title: Plan your Microsoft Entra Verified ID issuance solution - Microsoft Entra Verified ID | Microsoft Learn
+description: Learn to plan your end-to-end issuance solution.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/verified-id/plan-issuance-solution
+platformId: 0017bf14-9b5f-a348-560f-e632f3e7d9be
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: kenwith
 ms.service: entra-verified-id
-manager: dougeby
-description: Learn to plan your end-to-end issuance solution.
-documentationCenter: ''
+manager: rogulati
 ms.topic: how-to
-ms.date: 2024-12-17T00:00:00.0000000Z
+ms.date: 2024-12-17T00:00:00Z
 ms.custom: references_regions
-locale: en-us
 document_id: 59a75b7c-3c10-c815-07e4-d1d1353b647b
 document_version_independent_id: f7adb86a-72d1-347e-b7db-329d272f0006
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/verified-id/plan-issuance-solution.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: verified-id/plan-issuance-solution
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/verified-id/plan-issuance-solution.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/19011fa1-e010-495a-a1ea-74b88af5b9b1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f488294d-f483-456e-94e3-755f933b811b
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3dc5b4eb-8015-403d-9d1b-ae51b20067fe
-- https://authoring-docs-microsoft.poolparty.biz/devrel/02662057-0b9b-40f4-a3c7-537125b6d283
-platformId: 0017bf14-9b5f-a348-560f-e632f3e7d9be
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/verified-id/plan-issuance-solution.md
 ---
 
-# Plan your Microsoft Entra Verified ID issuance solution - Microsoft Entra Verified ID | Microsoft Learn
+# Plan your Microsoft Entra Verified ID issuance solution - Microsoft Entra Verified ID
 
 ## Overview
 

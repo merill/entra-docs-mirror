@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Configure Microsoft Entra ID for CMMC compliance - Microsoft Entra | Microsoft Learn
+description: Learn how to configure Microsoft Entra ID to meet CMMC requirements.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/standards/configure-for-cmmc-compliance
+platformId: c7c482ed-e580-2d64-c1d1-dd3a92ced24e
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: janicericketts
+ms.author: jricketts
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-manager: martinco
-description: Learn how to configure Microsoft Entra ID to meet CMMC requirements.
+manager: rogulati
 ms.service: entra
 ms.subservice: standards
 ms.topic: concept-article
-ms.date: 2023-01-03T00:00:00.0000000Z
-author: janicericketts
-ms.author: jricketts
+ms.date: 2023-01-03T00:00:00Z
 ms.reviewer: jricketts
 ms.custom: it-pro
-locale: en-us
 document_id: 70d7dc6c-35fb-5a39-7a12-7b28965f9020
 document_version_independent_id: c17a85ac-fce0-73bd-13aa-44a0c0684c31
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/standards/configure-for-cmmc-compliance.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: standards/configure-for-cmmc-compliance
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/standards/configure-for-cmmc-compliance.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: c7c482ed-e580-2d64-c1d1-dd3a92ced24e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/standards/configure-for-cmmc-compliance.md
 ---
 
-# Configure Microsoft Entra ID for CMMC compliance - Microsoft Entra | Microsoft Learn
+# Configure Microsoft Entra ID for CMMC compliance - Microsoft Entra
 
 Microsoft Entra ID helps you meet identity-related practice requirements in each Cybersecurity Maturity Model Certification (CMMC) level. To be compliant with requirements in CMMC, it's the responsibility of companies performing work with, and on behalf of, the US Dept. of Defense (DoD) to complete other configurations or processes.
 

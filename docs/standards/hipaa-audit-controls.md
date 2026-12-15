@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Configure Microsoft Entra HIPAA audit control safeguards - Microsoft Entra | Microsoft Learn
+description: Guidance on how to configure Microsoft Entra HIPAA audit control safeguards
 canonicalUrl: https://learn.microsoft.com/en-us/entra/standards/hipaa-audit-controls
+platformId: 19eef470-7899-261a-4777-31d33a48eb8a
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: janicericketts
+ms.author: jricketts
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-manager: martinco
-description: Guidance on how to configure Microsoft Entra HIPAA audit control safeguards
+manager: rogulati
 ms.service: entra
 ms.subservice: standards
 ms.topic: how-to
-author: janicericketts
-ms.author: jricketts
 ms.reviewer: martinco, jricketts
-ms.date: 2023-04-13T00:00:00.0000000Z
+ms.date: 2023-04-13T00:00:00Z
 ms.custom: it-pro
-locale: en-us
 document_id: 82ebca5f-1ad6-6096-cbed-1e5d26320b3a
 document_version_independent_id: 66a9061b-9bc9-0f45-c24e-799819a91afd
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/standards/hipaa-audit-controls.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: standards/hipaa-audit-controls
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/standards/hipaa-audit-controls.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-platformId: 19eef470-7899-261a-4777-31d33a48eb8a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/standards/hipaa-audit-controls.md
 ---
 
-# Configure Microsoft Entra HIPAA audit control safeguards - Microsoft Entra | Microsoft Learn
+# Configure Microsoft Entra HIPAA audit control safeguards - Microsoft Entra
 
 Microsoft Entra ID meets identity-related practice requirements for implementing Health Insurance Portability and Accountability Act of 1996 (HIPAA) safeguards. To be HIPAA compliant, implement the safeguards using this guidance, with other needed configurations or processes.
 

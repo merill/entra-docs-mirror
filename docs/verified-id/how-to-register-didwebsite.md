@@ -1,44 +1,36 @@
 ---
-layout: Conceptual
 title: Register your website ID - Microsoft Entra Verified ID | Microsoft Learn
+description: Learn how to register your website ID for did:web.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/verified-id/how-to-register-didwebsite
+platformId: 3d88a081-95fd-83ba-9143-16d77fed9a98
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: kenwith
 ms.service: entra-verified-id
-manager: dougeby
-description: Learn how to register your website ID for did:web.
-documentationCenter: ''
+manager: rogulati
 ms.topic: how-to
-ms.date: 2024-12-18T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-12-18T00:00:00Z
 document_id: 55734629-bf11-ae27-2bce-6b2d666dd6ab
 document_version_independent_id: 4ab43fde-5562-a32b-aea1-867848dbfb3a
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/verified-id/how-to-register-didwebsite.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: verified-id/how-to-register-didwebsite
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/verified-id/how-to-register-didwebsite.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/19011fa1-e010-495a-a1ea-74b88af5b9b1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3dc5b4eb-8015-403d-9d1b-ae51b20067fe
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: 3d88a081-95fd-83ba-9143-16d77fed9a98
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/verified-id/how-to-register-didwebsite.md
 ---
 
-# Register your website ID - Microsoft Entra Verified ID | Microsoft Learn
+# Register your website ID - Microsoft Entra Verified ID
 
 ## Overview
 

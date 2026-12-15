@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: Tutorial - Configure Microsoft Entra Verified ID verifier - Microsoft Entra Verified ID | Microsoft Learn
+description: In this tutorial, you learn how to configure your tenant to verify credentials.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/verified-id/verifiable-credentials-configure-verifier
+platformId: 99af3f6b-1c55-0e16-b343-c33bca702cba
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: kenwith
 ms.service: entra-verified-id
-manager: dougeby
-description: In this tutorial, you learn how to configure your tenant to verify credentials.
+manager: rogulati
 ms.topic: tutorial
-ms.date: 2025-04-30T00:00:00.0000000Z
+ms.date: 2025-04-30T00:00:00Z
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 3675f188-3fde-635b-0ef3-4ea74781fc05
 document_version_independent_id: ddb65f00-f254-b237-2200-c0edd8ad104f
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/verified-id/verifiable-credentials-configure-verifier.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: verified-id/verifiable-credentials-configure-verifier
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/verified-id/verifiable-credentials-configure-verifier.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/19011fa1-e010-495a-a1ea-74b88af5b9b1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3dc5b4eb-8015-403d-9d1b-ae51b20067fe
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 99af3f6b-1c55-0e16-b343-c33bca702cba
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/verified-id/verifiable-credentials-configure-verifier.md
 ---
 
-# Tutorial - Configure Microsoft Entra Verified ID verifier - Microsoft Entra Verified ID | Microsoft Learn
+# Tutorial - Configure Microsoft Entra Verified ID verifier - Microsoft Entra Verified ID
 
 ## Overview
 

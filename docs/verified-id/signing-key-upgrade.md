@@ -1,44 +1,36 @@
 ---
-layout: Conceptual
 title: Upgrade signing keys - Microsoft Entra Verified ID | Microsoft Learn
+description: Learn how to upgrade Microsoft Entra Verified ID signing keys to become FIPS compliant.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/verified-id/signing-key-upgrade
+platformId: 33ea0d17-b16e-5b06-133a-5f5ccb60f281
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: rogulati
+ms.author: rogulati
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: kenwith
-ms.author: kenwith
 ms.service: entra-verified-id
-manager: dougeby
-description: Learn how to upgrade Microsoft Entra Verified ID signing keys to become FIPS compliant.
-documentationCenter: ''
+manager: rogulati
 ms.topic: how-to
-ms.date: 2025-01-31T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-01-31T00:00:00Z
 document_id: 79dd3ab5-ffa9-919f-016a-68b137451205
 document_version_independent_id: 79dd3ab5-ffa9-919f-016a-68b137451205
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/verified-id/signing-key-upgrade.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: verified-id/signing-key-upgrade
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/verified-id/signing-key-upgrade.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f488294d-f483-456e-94e3-755f933b811b
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/19011fa1-e010-495a-a1ea-74b88af5b9b1
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/02662057-0b9b-40f4-a3c7-537125b6d283
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3dc5b4eb-8015-403d-9d1b-ae51b20067fe
-platformId: 33ea0d17-b16e-5b06-133a-5f5ccb60f281
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/verified-id/signing-key-upgrade.md
 ---
 
-# Upgrade signing keys - Microsoft Entra Verified ID | Microsoft Learn
+# Upgrade signing keys - Microsoft Entra Verified ID
 
 ## Overview
 

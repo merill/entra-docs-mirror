@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Microsoft Security Copilot scenarios in Microsoft Entra ID Governance | Microsoft Learn
+description: Learn how to use Microsoft Security Copilot with Microsoft Entra ID Governance for identity lifecycle and access management scenarios.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/security-copilot/entra-id-governance-scenarios
+platformId: 31614740-621a-b90a-e4b8-36405de684e1
+locale: en-us
 uhfHeaderId: MSDocsHeader-Entra
+page_type: conceptual
+author: MarileeTurscak-MSFT
+ms.author: matursca
 breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
-author: cilwerner
-ms.author: cwerner
-manager: pmwongera
-description: Learn how to use Microsoft Security Copilot with Microsoft Entra ID Governance for identity lifecycle and access management scenarios.
+manager: matursca
 ms.reviewer: ptyagi
-ms.date: 2025-09-23T00:00:00.0000000Z
+ms.date: 2025-09-23T00:00:00Z
 ms.update-cycle: 180-days
 ms.topic: concept-article
 ms.service: entra
 ms.custom: security-copilot
 ms.collection: msec-ai-copilot
-locale: en-us
 document_id: 13b2f6d4-a851-f565-109e-52dabd9cbb01
 document_version_independent_id: 13b2f6d4-a851-f565-109e-52dabd9cbb01
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/security-copilot/entra-id-governance-scenarios.md
 site_name: Docs
 depot_name: MSDN.entra-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security-copilot/entra-id-governance-scenarios
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: docs/security-copilot/entra-id-governance-scenarios.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac4b7417-d4c2-43d4-94bf-f22fa1416b34
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/03921bea-3752-4ddc-98c2-5aa70db91565
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68876bab-7da4-4e70-b295-395b3a255a1f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/09911d3e-3eb9-4c8d-ab86-ce80d8d36bbd
-platformId: 31614740-621a-b90a-e4b8-36405de684e1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/security-copilot/entra-id-governance-scenarios.md
 ---
 
-# Microsoft Security Copilot scenarios in Microsoft Entra ID Governance | Microsoft Learn
+# Microsoft Security Copilot scenarios in Microsoft Entra ID Governance
 
 Identity administrators face increasing pressure to ensure proper access governance while managing complex identity lifecycles at scale. Microsoft Security Copilot transforms how you approach Microsoft Entra ID Governance by enabling natural language queries to quickly analyze access reviews, manage entitlement packages, monitor privileged access, and streamline lifecycle workflows.
 
