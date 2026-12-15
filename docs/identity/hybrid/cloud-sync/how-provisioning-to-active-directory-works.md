@@ -16,9 +16,9 @@ manager: damaiya
 ms.reviewer: marshmacy
 ms.subservice: hybrid-cloud-sync
 ms.topic: concept-article
-ms.date: 2026-08-19T00:00:00Z
+ms.date: 2026-12-07T00:00:00Z
 ai-usage: ai-assisted
-ms.custom: msecd-doc-authoring-1023
+ms.custom: msecd-doc-authoring-1033
 document_id: c2c84ba5-cf56-c081-6369-fbb8a51a56e0
 document_version_independent_id: c2c84ba5-cf56-c081-6369-fbb8a51a56e0
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/hybrid/cloud-sync/how-provisioning-to-active-directory-works.md
@@ -172,9 +172,15 @@ Warning
 
 Validate scope changes in a test configuration before you apply them in production. When an object leaves scope, review the provisioning logs to confirm the resulting action. AD groups can't be disabled, so don't apply user deprovisioning behavior to groups.
 
-## Password writeback
+## Password writeback (preview)
 
-Password writeback, which synchronizes password changes in Microsoft Entra ID to the matched AD account, isn't available for cloud-managed users. These users can access Kerberos-based applications through passwordless authentication with the AD account that provisioning creates. For more information, see [How cloud-managed users sign in to the application](tutorial-users-groups-provisioning-walkthrough#how-cloud-managed-users-sign-in-to-the-application).
+Self-service password reset (SSPR) handles password writeback to the provisioned AD account, separately from the recurring Cloud Sync user and attribute provisioning cycle. Supported operations include password resets, voluntary password changes, and forced password changes after a reset, as specified in the password writeback guide. This supports applications that authenticate against AD with a password, such as applications that perform an LDAP bind. User and attribute provisioning alone doesn't validate that password writeback is working.
+
+Note
+
+During a move to cloud authentication, users in [password hash synchronization (PHS) staged rollout](../connect/how-to-connect-staged-rollout#supported-scenarios) can use SSPR writeback with Microsoft Entra Cloud Sync. Microsoft Entra Connect Sync doesn't support password writeback for users in staged rollout. For more information, see [How SSPR password writeback works](../../authentication/concept-sspr-writeback).
+
+See how to [configure password writeback for users provisioned to AD](how-to-configure-password-writeback).
 
 ## Sync frequency
 

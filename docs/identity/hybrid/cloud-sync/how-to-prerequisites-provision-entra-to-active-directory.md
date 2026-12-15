@@ -16,7 +16,7 @@ manager: damaiya
 ms.reviewer: marshmacy
 ms.subservice: hybrid-cloud-sync
 ms.topic: how-to
-ms.date: 2026-08-10T00:00:00Z
+ms.date: 2026-11-25T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1023
 document_id: 0c83d1e7-a264-3926-3558-8865462220ac
@@ -72,7 +72,7 @@ If the permissions are set manually, assign Read, Write, Create, and Delete all 
 The provisioning agent and the sync client also have their own requirements:
 
 - Install the provisioning agent on a domain-joined server. We recommend Windows Server 2025 or Windows Server 2022. You can use older Windows Server versions that are in extended support, but support for this configuration might require a [paid support program](/en-us/lifecycle/policies/fixed#extended-support).
-- The provisioning agent must be able to communicate with one or more domain controllers on ports TCP/389 (LDAP) and TCP/3268 (Global Catalog).
+- The provisioning agent must be able to communicate with one or more domain controllers on ports TCP/389 (Lightweight Directory Access Protocol, or LDAP) and TCP/3268 (Global Catalog).
     - Global Catalog lookup is required to filter out invalid membership references.
 - Microsoft Entra Connect Sync with build version [2.2.8.0](../connect/reference-connect-version-history#2280)or later.
     - Required to support on-premises user membership synchronized using Microsoft Entra Connect Sync.
@@ -80,9 +80,23 @@ The provisioning agent and the sync client also have their own requirements:
 
 ## User provisioning prerequisites (preview)
 
-If you provision users to AD DS, ensure that the applications they use support Kerberos. Applications that collect the user's password and perform an LDAP bind aren't supported for cloud-managed users because there's no AD DS password to present.
+Choose the authentication path that your applications require. For Kerberos applications that support passwordless authentication, configure the passwordless method your organization uses. For applications that collect the user's AD password, such as LDAP bind applications, complete the password writeback prerequisites.
 
-To give cloud-managed users passwordless access to on-premises Kerberos resources, configure the passwordless method your organization uses. For Windows Hello for Business, configure [cloud Kerberos trust](/en-us/windows/security/identity-protection/hello-for-business/deploy/hybrid-cloud-kerberos-trust). For FIDO2 security keys, follow [Passwordless security key sign-in to on-premises resources](/en-us/entra/identity/authentication/howto-authentication-passwordless-security-key-on-premises). Microsoft Entra ID issues a partial TGT that the client exchanges with an on-premises domain controller for a full AD TGT.
+For Windows Hello for Business, configure [cloud Kerberos trust](/en-us/windows/security/identity-protection/hello-for-business/deploy/hybrid-cloud-kerberos-trust). For FIDO2 security keys, follow [Passwordless security key sign-in to on-premises resources](../../authentication/howto-authentication-passwordless-security-key-on-premises). Microsoft Entra ID issues a partial TGT that the client exchanges with an on-premises domain controller for a full AD TGT.
+
+## Password writeback prerequisites
+
+If your users access applications that authenticate against AD with a password, such as LDAP bind applications, configure password writeback in addition to user provisioning.
+
+Before you enable password writeback:
+
+- Complete the [cloud sync password writeback prerequisites](../../authentication/tutorial-enable-cloud-sync-sspr-writeback#prerequisites) for the Microsoft Entra ID to AD flow.
+- Ensure that the provisioning agent's service account has the [permissions required for password writeback](../../authentication/tutorial-enable-cloud-sync-sspr-writeback#troubleshooting). Permissions to create and update user objects don't replace password writeback permissions.
+- Confirm that the user accounts are successfully provisioned to AD before you validate password writeback.
+
+Enabling self-service password reset (SSPR) and registering users for SSPR aren't prerequisites for UPAD password writeback. If you want users to reset their own passwords through SSPR, [enable SSPR](../../authentication/tutorial-enable-sspr#enable-self-service-password-reset) and meet its requirements for those users.
+
+For setup and validation, see [Password writeback for cloud-managed users provisioned to AD](how-to-configure-password-writeback).
 
 ## More information
 

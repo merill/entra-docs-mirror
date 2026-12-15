@@ -15,8 +15,10 @@ ms.service: entra-id
 manager: damaiya
 ms.topic: concept-article
 ms.subservice: hybrid-cloud-sync
-ms.date: 2025-09-30T00:00:00Z
+ms.date: 2026-12-07T00:00:00Z
 ms.reviewer: dhanyahk
+ai-usage: ai-assisted
+ms.custom: msecd-doc-authoring-1032
 document_id: 3bf1a807-f6b1-ef15-0bbf-47461269a383
 document_version_independent_id: 3bf1a807-f6b1-ef15-0bbf-47461269a383
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/hybrid/user-source-of-authority-guidance.md
@@ -42,11 +44,11 @@ One of the key scenarios for transferring SOA for users, is the ability to minim
 
 Note
 
-If users still require access to on-premises resources after SOA transfer, then these attributes must be maintained manually using Microsoft Graph. For more information on these attributes, see: [Clear on-premises attributes for SOA transferred users](how-to-user-source-of-authority-configure#clear-on-premises-attributes-for-soa-transferred-users)
+Retain the AD accounts and on-premises attributes that applications still require after SOA transfer. When Microsoft Entra Cloud Sync provisions users to AD, it automatically writes the resulting [on-premises attribute values back to Microsoft Entra ID](cloud-sync/how-provisioning-to-active-directory-works#on-premises-attributes-written-back-to-microsoft-entra-id). Without that provisioning flow, plan how to maintain the required attributes through Microsoft Graph. Clear attributes only when they're no longer needed; see [Clear on-premises attributes for SOA transferred users](how-to-user-source-of-authority-configure#clear-on-premises-attributes-for-soa-transferred-users).
 
 ## Best practices
 
-Follow these best practices to transition user management from on-premises to Microsoft Entra ID
+Follow these best practices to transition user management from on-premises to Microsoft Entra ID.
 
 ### Move users to an OU
 
@@ -58,7 +60,9 @@ Before shifting the SOA of users, ensure the sync cycle of the users is complete
 
 ### Users using LDAP applications
 
-If you want to shift users using on-premises LDAP applications to the cloud, use [Microsoft Entra Domain services](../domain-services/overview) to shift the LDAP application to the cloud before transferring the SOA of users.
+If a Lightweight Directory Access Protocol (LDAP) application must remain connected to on-premises AD, use Microsoft Entra Cloud Sync to provision the cloud-managed users to AD. For applications that authenticate by performing an LDAP bind with the user's password, [configure password writeback with self-service password reset (SSPR)](cloud-sync/how-to-configure-password-writeback) so supported password resets and changes in Microsoft Entra ID are written back to the provisioned AD account. Forced password changes are supported after a reset, as specified in the [password operation support matrix](../authentication/tutorial-enable-cloud-sync-sspr-writeback#password-operation-support-matrix).
+
+Alternatively, use [Microsoft Entra Domain Services](../domain-services/overview) to move the LDAP application to a cloud-managed domain before transferring user SOA.
 
 ### Third-party federated authentication
 
