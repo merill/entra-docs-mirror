@@ -105,7 +105,7 @@ You need to be a Global Administrator or a Privileged Role Administrator with Ca
 5. Select **Add resource roles** to open the Add resource roles to access package page.
 
     ![Access package - Add resource roles](media/entitlement-management-access-package-resources/resource-roles-add.png)
-6. Depending on whether you want to add a membership of a group or team, access to an application, SharePoint site, Microsoft Entra role (Preview), API permission, or SAP IAG access right (Preview), perform the steps in one of the following resource role sections.
+6. Depending on whether you want to add a membership of a group or team, access to an application, SharePoint site, Microsoft Entra role (Preview), API permission, or SAP IAG access right, perform the steps in one of the following resource role sections.
 
 ## Add a group or team resource role
 
@@ -264,7 +264,7 @@ Note
 
 Because of the autonomous nature of agents and the potential risks they pose, certain high-risk Microsoft Graph API permissions are explicitly blocked for agents to prevent misuse or unintended access to sensitive data. The permissions listed in [Microsoft Graph permissions blocked for agents](/en-us/graph/api/resources/agentid-platform-overview?view=graph-rest-beta&amp;preserve-view=true#microsoft-graph-permissions-blocked-for-agents) can't be assigned to agent identities.
 
-## Add a SAP IAG access right (Preview)
+## Add a SAP IAG access right
 
 Once you have [integrated with SAP IAG](entitlement-management-sap-integration) and added SAP IAG as a resource to a catalog, then you can select the SAP IAG access rights to include in an access package.
 

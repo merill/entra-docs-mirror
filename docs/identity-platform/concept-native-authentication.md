@@ -79,7 +79,7 @@ For supported custom authentication extension events, see the [approach comparis
 
 ## Integration responsibilities
 
-Use the configuration guide and API references for a direct integration, or use a documented JavaScript, Android, or Apple SDK. The [SDK quickstart](quickstart-native-authentication) configures a React Next.js sample. SDK entry points and supported continuation interfaces are specific to the package and platform.
+Use the configuration guide and API references for a direct integration, or use a documented JavaScript, Android, or Apple SDK. Follow the [SDK quickstart](quickstart-native-authentication) for a React Next.js sample or the [iOS guide](how-to-native-authentication-ios) for Swift examples. SDK entry points and supported continuation interfaces are specific to the package and platform.
 
 | Responsibility | What your application implements |
 | --- | --- |

@@ -85,7 +85,7 @@ Here are the types of resources you can manage identities' access to, with entit
 - Assignment to Microsoft Entra enterprise applications, including SaaS applications and custom-integrated applications that support federation/single sign-on and/or provisioning
 - Membership of SharePoint Online sites
 - API permissions, for agents with agent IDs or service principals, as part of Microsoft Entra Agent ID
-- SAP IAG business roles and other access rights, in preview
+- SAP IAG business roles and other access rights
 - [Snowflake account, database, and application roles](entitlement-management-snowflake-configure), in preview
 
 You can also control access to other resources that rely upon Microsoft Entra security groups or Microsoft 365 Groups. For example:

@@ -106,10 +106,10 @@ Microsoft Entra roles and Microsoft Graph API permissions serve different purpos
 
 | Role | Intended tasks |
 | --- | --- |
-| Resource Policy Administrator | Manage definitions and assignments, and evaluate policies. |
-| Resource Policy Reader | Read definitions and assignments, and inspect policy behavior. |
-| Resource Policy Evaluator | Evaluate policy logic without policy management permissions. |
-| Reports Reader | Read [evaluation audit events](resource-policy-logs). |
+| [Resource Policy Administrator](../../identity/role-based-access-control/permissions-reference#resource-policy-administrator) | Manage definitions and assignments, and evaluate policies. |
+| [Resource Policy Reader](../../identity/role-based-access-control/permissions-reference#resource-policy-reader) | Read definitions and assignments, and inspect policy behavior. |
+| [Resource Policy Evaluator](../../identity/role-based-access-control/permissions-reference#resource-policy-evaluator) | Evaluate policy logic without policy management permissions. |
+| [Reports Reader](../../identity/role-based-access-control/permissions-reference#reports-reader) | Read [evaluation audit events](resource-policy-logs). |
 
 The following Microsoft Graph API permissions cover resource policy tasks and are available as delegated and application permissions:
 

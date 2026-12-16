@@ -143,7 +143,7 @@ Inline method registration has a separate contract from profile attribute collec
 
 ## Verify the configuration
 
-Use the request and response contracts in the [API reference](reference-native-authentication) for a direct integration, or run the [SDK quickstart](quickstart-native-authentication) with the React Next.js sample. Validate the selected integration with your application and user flow.
+Use the [API reference](reference-native-authentication) for a direct integration, run the [React Next.js quickstart](quickstart-native-authentication), or [integrate MSAL into an iOS app](how-to-native-authentication-ios). Validate the selected integration with your application and user flow.
 
 1. Start authorization. An unauthenticated request normally returns `401 InsufficientAuthorization` with a continuation token and enabled journey links.
 2. Confirm that the intended journey link is present. If it isn't, check the app's user-flow association and policy configuration instead of constructing a missing URL.
