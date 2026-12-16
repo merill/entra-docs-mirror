@@ -15,7 +15,6 @@ ms.service: entra-id
 manager: damaiya
 ms.topic: overview
 ms.date: 2025-04-09T00:00:00Z
-ms.subservice: hybrid
 document_id: e1ec78e2-e021-2e44-b0d2-d44fd2183b35
 document_version_independent_id: 6508a127-7832-c56c-5dca-51d82e08df49
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/hybrid/what-is-inter-directory-provisioning.md

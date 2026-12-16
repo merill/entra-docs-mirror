@@ -14,7 +14,7 @@ feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d9
 ms.service: global-secure-access
 manager: alexpav
 ms.topic: how-to
-ms.date: 2026-08-06T00:00:00Z
+ms.date: 2026-12-15T00:00:00Z
 ms.reviewer: katabish
 ms.custom: sfi-image-nochange
 ai-usage: ai-assisted
@@ -102,49 +102,53 @@ To configure the MCP firewall, complete the following steps:
 4. On the **Basics** tab, enter the policy **Name** and **Description**.
 5. On the **Policy settings** tab, pick a **Default action** of Allow or Block.
 6. On the **Add rules** tab, add one or more rules. For each rule, enter the **Rule name**, **Priority, Description**, **Status**, and then configure the matching conditions.
-7. Configure **MCP protocol versions** to allow or block based on MCP version used for communication.
+7. (Optional) To target specific supported local agent types (preview), under **Agent conditions**, select **Any** under **Agent types**. In the **Select agent types** pane, choose one or more agent types, then select **Add**. If you don't select any agent types, the rule isn't restricted by agent type.
 
-[![Screenshot showing MCP protocol version.](media/how-to-configure-mcp-firewall/mcp-protocol-version.png)](media/how-to-configure-mcp-firewall/mcp-protocol-version.png#lightbox)
+    [![Screenshot of the Select agent types pane showing the search field, agent type checkboxes, selected items pane, and Add button.](media/how-to-configure-mcp-firewall/select-agent-types.png)](media/how-to-configure-mcp-firewall/select-agent-types.png#lightbox)
 
-1. You may also configure specific **MCP methods**, **Transport protocol**, and **Protected resource metadata**.
-2. Configure **MCP server primitives** based on your requirements:
+    Both the agent type and the configured MCP matching conditions must match. User traffic and traffic from other agent types don't match this rule. Other rules or the policy's default action can still block that traffic.
 
-- **Block all MCP traffic.** Add a block rule with no server or primitive scoping to disable all MCP protocol traffic across the assigned users.
-- **Match on discovered MCP servers.** Scope the rule to a discovered MCP server based on Gen AI insights
+    For the current list of supported local agent types on Windows, see the [Microsoft Defender for Endpoint AI agent support matrix](/en-us/defender-endpoint/ai-agent-support-matrix#windows).
+8. Configure **MCP protocol versions** to allow or block based on MCP version used for communication.
 
-    - Click on **View suggested MCP servers from recent activity**.
-    - Pick one or more servers and tools from suggested MCP servers.
-    - Select **Add servers and tools**.
-- **Match on known MCP servers.** Scope the rule to one or more known MCP servers by:
+    [![Screenshot showing MCP protocol version.](media/how-to-configure-mcp-firewall/mcp-protocol-version.png)](media/how-to-configure-mcp-firewall/mcp-protocol-version.png#lightbox)
+9. You may also configure specific **MCP methods**, **Transport protocol**, and **Protected resource metadata**.
+10. Configure **MCP server primitives** based on your requirements:
 
-    - **Server URL** — enter the server URL, or a comma separated list.
-    - Click on **Add server.**
-- **Match on discovered tools.** Discover and add the tools that a server exposes:
+    - **Block all MCP traffic.** Add a block rule with no server or primitive scoping to disable all MCP protocol traffic across the assigned users, subject to any agent type conditions you selected.
+    - **Match on discovered MCP servers.** Scope the rule to a discovered MCP server based on Gen AI insights
 
-    - Add an MCP server URL. Select **Add server**.
-    - Once the server is added, select **Discover**.
-    - Tools available under this server are listed and a classification is auto applied.
-    - You can granularly select the tools to be in scope for this rule.
-    - Select a matching condition on the tool name for this rule to be applied.
+        - Click on **View suggested MCP servers from recent activity**.
+        - Pick one or more servers and tools from suggested MCP servers.
+        - Select **Add servers and tools**.
+    - **Match on known MCP servers.** Scope the rule to one or more known MCP servers by:
 
-[![Screenshot showing discovered tools.](media/how-to-configure-mcp-firewall/mcp-discovered-tools.png)](media/how-to-configure-mcp-firewall/mcp-discovered-tools.png#lightbox)
+        - **Server URL** — enter the server URL, or a comma separated list.
+        - Click on **Add server.**
+    - **Match on discovered tools.** Discover and add the tools that a server exposes:
 
-- **Add a primitive manually.** If an MCP server requires authentication or isn't reachable, tools, resources, or prompts can be added manually as well.
+        - Add an MCP server URL. Select **Add server**.
+        - Once the server is added, select **Discover**.
+        - Tools available under this server are listed and a classification is auto applied.
+        - You can granularly select the tools to be in scope for this rule.
+        - Select a matching condition on the tool name for this rule to be applied.
 
-    - Add an MCP server URL. Select **Add server**.
-    - Select **Add Manually.**
-    - Choose the primitive **type** from **Tool, Resource, or Prompt.**
-    - Provide a **Name** and **Description.**
-    - Select **Add**.
-    - Select a matching condition on the tool name for this rule to be applied.
+        [![Screenshot showing discovered tools.](media/how-to-configure-mcp-firewall/mcp-discovered-tools.png)](media/how-to-configure-mcp-firewall/mcp-discovered-tools.png#lightbox)
+    - **Add a primitive manually.** If an MCP server requires authentication or isn't reachable, tools, resources, or prompts can be added manually as well.
 
-[![Screenshot showing manual option.](media/how-to-configure-mcp-firewall/mcp-manual-tools.png)](media/how-to-configure-mcp-firewall/mcp-manual-tools.png#lightbox)
+        - Add an MCP server URL. Select **Add server**.
+        - Select **Add Manually.**
+        - Choose the primitive **type** from **Tool, Resource, or Prompt.**
+        - Provide a **Name** and **Description.**
+        - Select **Add**.
+        - Select a matching condition on the tool name for this rule to be applied.
 
-1. Set the **Action** to **Allow** or **Block**.
-2. Click **Add**.
-3. Select **Next** when all rules are added.
-4. On the **Review** tab, review your settings.
-5. Click **Create** to create the policy.
+        [![Screenshot showing manual option.](media/how-to-configure-mcp-firewall/mcp-manual-tools.png)](media/how-to-configure-mcp-firewall/mcp-manual-tools.png#lightbox)
+11. Set the **Action** to **Allow** or **Block**.
+12. Click **Add**.
+13. Select **Next** when all rules are added.
+14. On the **Review** tab, review your settings.
+15. Click **Create** to create the policy.
 
 Tip
 

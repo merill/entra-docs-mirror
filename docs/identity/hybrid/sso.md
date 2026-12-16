@@ -16,7 +16,6 @@ manager: damaiya
 ms.topic: get-started
 ms.tgt_pltfrm: na
 ms.date: 2025-04-09T00:00:00Z
-ms.subservice: hybrid
 document_id: 5c9313af-5596-69e7-a701-0a12c89c88fd
 document_version_independent_id: 0cd45781-6c6f-0628-5c72-bcf884be3b23
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/hybrid/sso.md

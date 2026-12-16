@@ -16,7 +16,6 @@ manager: damaiya
 ms.topic: how-to
 ms.tgt_pltfrm: na
 ms.date: 2025-04-09T00:00:00Z
-ms.subservice: hybrid
 document_id: dfbbfe1a-7192-ae14-764e-1ccbd130545b
 document_version_independent_id: 5cba21f3-9f28-ed39-3480-47a676655c6b
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/hybrid/verify-sync-tool-version.md

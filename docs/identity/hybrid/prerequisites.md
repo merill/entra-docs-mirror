@@ -16,7 +16,6 @@ manager: damaiya
 ms.topic: concept-article
 ms.tgt_pltfrm: na
 ms.date: 2025-09-29T00:00:00Z
-ms.subservice: hybrid
 document_id: 1b00cc74-b597-6e6e-743a-41258116e933
 document_version_independent_id: c45d73b7-82ec-a96b-9399-9e99decce825
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/hybrid/prerequisites.md

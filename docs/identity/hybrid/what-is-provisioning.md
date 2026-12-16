@@ -15,7 +15,6 @@ ms.service: entra-id
 manager: damaiya
 ms.topic: overview
 ms.date: 2025-04-09T00:00:00Z
-ms.subservice: hybrid
 document_id: 8be579ee-c8ae-f9da-17e3-916ea6281317
 document_version_independent_id: b093984d-6d12-9517-916e-b6fb7934a48a
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/hybrid/what-is-provisioning.md

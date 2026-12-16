@@ -16,7 +16,6 @@ manager: damaiya
 ms.topic: how-to
 ms.tgt_pltfrm: na
 ms.date: 2025-04-09T00:00:00Z
-ms.subservice: hybrid
 document_id: 8f1a4bf8-be49-11b9-eaae-c8192424d845
 document_version_independent_id: 45749c9d-91fd-0395-53c9-8833a27d50b2
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/hybrid/on-demand-provision.md

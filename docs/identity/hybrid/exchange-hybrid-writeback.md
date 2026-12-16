@@ -16,7 +16,6 @@ manager: damaiya
 ms.topic: concept-article
 ms.tgt_pltfrm: na
 ms.date: 2025-04-09T00:00:00Z
-ms.subservice: hybrid
 ms.custom: sfi-image-nochange
 document_id: e23e8fee-870c-b4e6-9a84-9273905d2791
 document_version_independent_id: 3afdbb0b-f49d-5fb5-0003-01aa2c0fc1e3

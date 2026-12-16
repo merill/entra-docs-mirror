@@ -16,7 +16,6 @@ manager: damaiya
 ms.topic: concept-article
 ms.tgt_pltfrm: na
 ms.date: 2025-04-09T00:00:00Z
-ms.subservice: hybrid
 document_id: 7c4dca19-ce85-d3dc-f3e2-3d0f3d52874b
 document_version_independent_id: 3c660665-d507-ed79-5d63-161666cf721e
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/hybrid/accounts.md

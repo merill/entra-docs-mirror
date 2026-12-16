@@ -17,7 +17,6 @@ keywords: introduction to Azure AD Connect, Azure AD Connect overview, what is A
 ms.assetid: 59bd209e-30d7-4a89-ae7a-e415969825ea
 ms.topic: overview
 ms.date: 2025-04-09T00:00:00Z
-ms.subservice: hybrid
 document_id: 17b3fb25-936b-0ef1-9423-608c0a2364c5
 document_version_independent_id: 42126028-d632-ed78-a8d3-c52758503ed2
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/hybrid/whatis-hybrid-identity.md

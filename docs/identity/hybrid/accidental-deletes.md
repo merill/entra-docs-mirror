@@ -16,7 +16,6 @@ manager: damaiya
 ms.topic: how-to
 ms.tgt_pltfrm: na
 ms.date: 2025-04-09T00:00:00Z
-ms.subservice: hybrid
 document_id: db9dd64a-7f7c-e264-4bcd-9bfcae7c952c
 document_version_independent_id: ba18564e-3421-9d97-83f9-421b3e5a7a83
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/hybrid/accidental-deletes.md

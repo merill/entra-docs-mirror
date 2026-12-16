@@ -12,7 +12,7 @@ breadcrumb_path: /entra/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
 ms.service: entra-id
-ms.subservice: hybrid
+ms.subservice: authentication
 manager: tilarso
 ms.topic: how-to
 ms.date: 2026-09-02T00:00:00Z

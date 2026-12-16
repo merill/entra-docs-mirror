@@ -16,7 +16,6 @@ manager: damaiya
 ms.topic: install-set-up-deploy
 ms.tgt_pltfrm: na
 ms.date: 2025-09-18T00:00:00Z
-ms.subservice: hybrid
 document_id: 34e19887-0e3d-8843-c01f-393fde81ed31
 document_version_independent_id: 58b5f7a1-dd28-70a7-cb51-0d0d8f778a40
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/hybrid/install.md

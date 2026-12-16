@@ -13,7 +13,6 @@ feedback_system: Standard
 feedback_product_url: https://feedback.azure.com/d365community/forum/22920db1-ad25-ec11-b6e6-000d3a4f0789
 ms.service: entra-id
 manager: damaiya
-ms.subservice: hybrid
 ms.topic: how-to
 ms.date: 2025-08-04T00:00:00Z
 ms.reviewer: justinha
