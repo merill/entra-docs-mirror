@@ -14,8 +14,8 @@ feedback_product_url: /entra/identity-platform/developer-support-help-options
 ms.service: identity-platform
 manager: adamstoffel
 ms.topic: how-to
-ms.custom: msecd-doc-authoring-1030
-ms.date: 2026-11-17T00:00:00Z
+ms.custom: msecd-doc-authoring-1033
+ms.date: 2026-12-17T00:00:00Z
 ai-usage: ai-generated
 document_id: b16047ff-e7a4-e7cd-3d0c-bbdc88472a81
 document_version_independent_id: b16047ff-e7a4-e7cd-3d0c-bbdc88472a81
@@ -143,7 +143,7 @@ Inline method registration has a separate contract from profile attribute collec
 
 ## Verify the configuration
 
-Use the [API reference](reference-native-authentication) for a direct integration, run the [React Next.js quickstart](quickstart-native-authentication), or [integrate MSAL into an iOS app](how-to-native-authentication-ios). Validate the selected integration with your application and user flow.
+Use the [API reference](reference-native-authentication) for a direct integration. For an SDK integration, run the [React Next.js quickstart](quickstart-native-authentication) or follow the guide for [Android](how-to-native-authentication-android) or [iOS](how-to-native-authentication-ios). Validate the selected integration with your application and user flow.
 
 1. Start authorization. An unauthenticated request normally returns `401 InsufficientAuthorization` with a continuation token and enabled journey links.
 2. Confirm that the intended journey link is present. If it isn't, check the app's user-flow association and policy configuration instead of constructing a missing URL.

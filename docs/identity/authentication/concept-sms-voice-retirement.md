@@ -15,7 +15,7 @@ ms.service: entra-id
 ms.subservice: authentication
 manager: tilarso
 ms.topic: how-to
-ms.date: 2026-12-03T00:00:00Z
+ms.date: 2026-12-17T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1026
 document_id: 7835dd44-f139-7efd-07fc-378e46335dad
@@ -37,7 +37,7 @@ github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blo
 
 To help enterprises adopt AI at scale, it is imperative for users to use secure authentication and move from phishable authentication methods to phishing-resistant authentication methods like [passkeys](concept-authentication-passkeys-fido2). Therefore, Microsoft Entra ID is making passkeys the default sign-in experience, so every organization gets phishing-resistant security by default. SMS and voice are no longer positioned as secure authentication methods and will no longer be provided natively in Entra ID.
 
-Starting September 1, 2026, passkeys become the default authentication experience and will be automatically enabled for users enabled for SMS or voice. From February 1, 2027, Microsoft-provided telephony delivery for SMS and voice will be retired for all users except Global Administrators and external users. For Global Administrators and external users, Microsoft-provided SMS and voice authentication will be retired on July 1, 2027. Customers who still require these methods should configure a telephony provider through Microsoft Security Store. Soprano and Telesign are the initial providers available during the private preview, and more providers will become available by general availability. For provider and offer information, see [Choose a telephony provider for SMS and voice authentication](concept-telephony-providers).
+Starting September 1, 2026, passkeys become the default authentication experience and will be automatically enabled for users enabled for SMS or voice. From February 1, 2027, Microsoft-provided telephony delivery for SMS and voice will be retired for all users except Global Administrators and external users. For Global Administrators and external users, Microsoft-provided SMS and voice authentication will be retired on July 1, 2027. Customers who still require these methods should configure a telephony provider through Microsoft Security Store. [Choose Your Own Telephony Provider (CYOT)](concept-telephony-providers#available-telephony-providers) is generally available, with providers including Soprano and Telesign. For provider and offer information, see [Choose a telephony provider for SMS and voice authentication](concept-telephony-providers#available-telephony-providers).
 
 If your organization uses SMS-based single-factor authentication (SMS 1F), where users sign in with an SMS code instead of a password, plan to migrate those users to passkeys. If passkeys aren't suitable, choose another supported authentication method that meets your organization's security and sign-in requirements.
 
@@ -101,7 +101,7 @@ Choose Your Own Telephony Provider (CYOT) won't support SMS-based single-factor 
 Microsoft recommends passkeys as the primary migration path for all users where possible. If you operate in a regulated industry or have an operational need for a telephony channel — for example, specific compliance regimes that require an out-of-band SMS, or scenarios where no other method is workable — you can use a telephony provider available through Microsoft Security Store for those user segments.
 
 1. Identify the specific user segments where you have a genuine regulatory or operational need for a telephony channel. Document the requirement, such as the applicable regulation or scenario.
-2. Review the initial private-preview providers, Soprano and Telesign, and their offers in [Choose a telephony provider for SMS and voice authentication](concept-telephony-providers). More providers will become available by general availability.
+2. Review the available providers, including Soprano and Telesign, and their offers in [Choose a telephony provider for SMS and voice authentication](concept-telephony-providers#available-telephony-providers).
 3. Beginning October 30, 2026, customers who need to continue using SMS or voice can select and configure a telephony provider from Microsoft Security Store.
 4. Stand up the carrier contract through the marketplace flow and test with a pilot group before broad rollout.
 5. For every other user segment in your tenant, default to passkeys.

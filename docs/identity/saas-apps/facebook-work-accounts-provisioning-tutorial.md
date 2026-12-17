@@ -16,7 +16,7 @@ ms.service: entra-id
 ms.subservice: saas-apps
 manager: arvinh
 ms.topic: how-to
-ms.date: 2026-12-09T00:00:00Z
+ms.date: 2026-12-15T00:00:00Z
 ms.custom: msecd-doc-authoring-1032
 ai-usage: ai-assisted
 document_id: e011cc34-d817-f8e3-62bc-d618dffb566a
@@ -54,6 +54,7 @@ Follow the [Meta Work Accounts SCIM migration guide](facebook-work-accounts-prov
 - Remove users in Meta Work Accounts when they don't require access anymore
 - Keep user attributes synchronized between Microsoft Entra ID and Meta Work Accounts
 - Single sign-on to Meta Work Accounts (recommended)
+- OAuth2 client credentials grant authentication supported
 
 ## Prerequisites
 
@@ -97,20 +98,17 @@ This section guides you through the steps to configure the Microsoft Entra provi
     Important
 
     Configure OAuth-based provisioning admin credentials that require interactive consent in the [Azure portal](https://portal.azure.com). The Microsoft Entra admin center doesn't currently support this authorization flow. In the Azure portal, go to **Microsoft Entra ID** &gt; **Enterprise applications**, select your application, and then select **Provisioning** before you authorize access.
-6. Select **OAuth2 Client Credentials Grant** as the Authentication Method.
+6. If you selected **OAuth2 client credentials grant** as the authentication method, input the **Tenant URL**, the **Client identifier**, the **Client secret** and the **OAuth token endpoint** which you have copied from Meta Work Accounts.
 
-    1. Enter the **Client ID** and **Client Secret** retrieved from Netskope.
-    2. Select **Test Connection** to ensure Microsoft Entra ID can connect to Meta Work Accounts.
-    3. If the connection fails, ensure your Meta Work Accounts account has Admin permissions and try again.
-
-        ![Screenshot of showing the test connection.](media/facebook-work-accounts-provisioning-tutorial/oauth2-entra-configuration.png)
-7. Select **Create** to create your configuration.
-8. Select **Properties** in the **Overview** page.
-9. Select the pencil to edit the properties. Enable notification emails and provide an email to receive quarantine emails. Enable accidental deletions prevention. Select **Apply** to save the changes.
+    ![Screenshot of showing the test connection.](media/facebook-work-accounts-provisioning-tutorial/oauth2-entra-configuration.png)
+7. Select **Test Connection** to ensure Microsoft Entra ID can connect to Meta work accounts. If the connection fails, ensure your Meta work accounts account has Admin permissions and try again.
+8. Select **Create** to create your configuration.
+9. Select **Properties** in the **Overview** page.
+10. Select the pencil to edit the properties. Enable notification emails and provide an email to receive quarantine emails. Enable accidental deletions prevention. Select **Apply** to save the changes.
 
     ![Screenshot of Provisioning properties.](common/provisioning-properties.png)
-10. Select **Attribute Mapping** in the left panel and select **users**.
-11. Review the user attributes that are synchronized from Microsoft Entra ID to Meta Work Accounts in the **Attribute-Mapping** section. The attributes selected as **Matching** properties are used to match the user accounts in Meta Work Accounts for update operations. If you choose to change the [matching target attribute](../app-provisioning/customize-application-attributes), you need to ensure that the Meta Work Accounts API supports filtering users based on that attribute. Select the **Save** button to commit any changes.
+11. Select **Attribute Mapping** in the left panel and select **users**.
+12. Review the user attributes that are synchronized from Microsoft Entra ID to Meta Work Accounts in the **Attribute-Mapping** section. The attributes selected as **Matching** properties are used to match the user accounts in Meta Work Accounts for update operations. If you choose to change the [matching target attribute](../app-provisioning/customize-application-attributes), you need to ensure that the Meta Work Accounts API supports filtering users based on that attribute. Select the **Save** button to commit any changes.
 
     | Attribute | Type | Supported for filtering |
     | --- | --- | --- |
@@ -132,9 +130,9 @@ This section guides you through the steps to configure the Microsoft Entra provi
     | phoneNumbers[type eq "work"].value | String |  |
     | urn:ietf:params:scim:schemas:extension:enterprise:2.0:User:employeeNumber | String |  |
     | urn:ietf:params:scim:schemas:extension:enterprise:2.0:User:department | String |  |
-12. To configure scoping filters, refer to the following instructions provided in the [Scoping filter article](../app-provisioning/define-conditional-rules-for-provisioning-user-accounts).
-13. Use [on-demand provisioning](../app-provisioning/provision-on-demand) to validate sync with a small number of users before deploying more broadly in your organization.
-14. When you're ready to provision, select **Start Provisioning** from the **Overview** page.
+13. To configure scoping filters, refer to the following instructions provided in the [Scoping filter article](../app-provisioning/define-conditional-rules-for-provisioning-user-accounts).
+14. Use [on-demand provisioning](../app-provisioning/provision-on-demand) to validate sync with a small number of users before deploying more broadly in your organization.
+15. When you're ready to provision, select **Start Provisioning** from the **Overview** page.
 
 ## Step 5: Monitor your deployment
 

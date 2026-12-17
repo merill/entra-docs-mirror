@@ -16,7 +16,7 @@ ms.service: entra-id
 ms.subservice: saas-apps
 manager: arvinh
 ms.topic: how-to
-ms.date: 2026-03-24T00:00:00Z
+ms.date: 2026-12-15T00:00:00Z
 document_id: b4246d97-7990-4c4b-1e14-924c09738fa4
 document_version_independent_id: fd675778-90d5-dfaa-24df-eb3dc873c65c
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/identity/saas-apps/taskize-connect-provisioning-tutorial.md
@@ -36,6 +36,10 @@ github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blo
 
 This article describes the steps you need to perform in both Taskize Connect and Microsoft Entra ID to configure automatic user provisioning. When configured, Microsoft Entra ID automatically provisions and de-provisions users and groups to [Taskize Connect](https://www.taskize.com/) using the Microsoft Entra provisioning service. For important details on what this service does, how it works, and frequently asked questions, see [Automate user provisioning and deprovisioning to SaaS applications with Microsoft Entra ID](../app-provisioning/user-provisioning).
 
+Important
+
+To improve the security posture of application provisioning, Microsoft is retiring the **OAuth 2.0 Authorization Code Grant** for this application. **Migrate affected provisioning jobs to Workload Identity based or Client Credential Grant authentication by March 31, 2027**, to avoid disruption to provisioning. After this date, provisioning jobs that continue to use Authorization Code Grant might stop working and could eventually be removed from the service. **This change doesn't affect SSO.** Existing provisioned users can continue signing in, but new users won't be provisioned and changes to existing users and groups won't be synchronized while provisioning isn't functioning.
+
 ## Capabilities Supported
 
 - Create users in Taskize Connect.
@@ -43,7 +47,7 @@ This article describes the steps you need to perform in both Taskize Connect and
 - Keep user attributes synchronized between Microsoft Entra ID and Taskize Connect.
 - Provision groups and group memberships in Taskize Connect
 - [Single sign-on](taskize-connect-tutorial) to Taskize Connect (recommended).
-- Code Auth Grant flow authentication supported.
+- OAuth2 Client Credentials Grant authentication supported.
 
 ## Prerequisites
 
@@ -94,16 +98,17 @@ This section guides you through the steps to configure the Microsoft Entra provi
 5. Select **+ New configuration**.
 
     ![Screenshot of Provisioning tab automatic.](common/application-provisioning.png)
-6. In the **Tenant URL** field, input your Taskize Connect Tenant URL and Secret Token. Select **Test Connection** to ensure Microsoft Entra ID can connect to Taskize Connect. If the connection fails, ensure your Taskize Connect account has the required admin permissions and try again.
+6. If you selected **OAuth2 client credentials grant** as the authentication method, input the **Tenant URL**, the **Client identifier**, the **Client secret** and the **OAuth token endpoint** which you have copied from Taskize Connect.
 
-    ![Screenshot of Provisioning test connection.](common/provisioning-test-connection.png)
-7. Select **Create** to create your configuration.
-8. Select **Properties** on the **Overview** page.
-9. Select the **Edit** icon to edit the properties. Enable notification emails and provide an email to receive quarantine emails. Enable accidental deletions prevention. Select **Apply** to save the changes.
+    ![Screenshot of showing the test connection.](media/taskize-connect-provisioning-tutorial/oauth2-entra-configuration.png)
+7. Select **Test Connection** to ensure Microsoft Entra ID can connect toTaskize Connect. If the connection fails, ensure yourTaskize Connect account has Admin permissions and try again.
+8. Select **Create** to create your configuration.
+9. Select **Properties** on the **Overview** page.
+10. Select the **Edit** icon to edit the properties. Enable notification emails and provide an email to receive quarantine emails. Enable accidental deletions prevention. Select **Apply** to save the changes.
 
     ![Screenshot of Provisioning properties.](common/provisioning-properties.png)
-10. Select **Attribute Mapping** in the left panel and select **users**.
-11. Review the user attributes that are synchronized from Microsoft Entra ID to Taskize Connect in the **Attribute-Mapping** section. The attributes selected as **Matching** properties are used to match the user accounts in Taskize Connect for update operations. If you choose to change the [matching target attribute](../app-provisioning/customize-application-attributes), you need to ensure that the Taskize Connect API supports filtering users based on that attribute. Select the **Save** button to commit any changes.
+11. Select **Attribute Mapping** in the left panel and select **users**.
+12. Review the user attributes that are synchronized from Microsoft Entra ID to Taskize Connect in the **Attribute-Mapping** section. The attributes selected as **Matching** properties are used to match the user accounts in Taskize Connect for update operations. If you choose to change the [matching target attribute](../app-provisioning/customize-application-attributes), you need to ensure that the Taskize Connect API supports filtering users based on that attribute. Select the **Save** button to commit any changes.
 
     | Attribute | Type | Supported for filtering |
     | --- | --- | --- |
@@ -112,17 +117,17 @@ This section guides you through the steps to configure the Microsoft Entra provi
     | displayName | String |  |
     | name.formatted | String |  |
     | externalId | String |  |
-12. Select **Groups**.
-13. Review the group attributes that are synchronized from Microsoft Entra ID to Taskize Connect in the **Attribute-Mapping** section. The attributes selected as **Matching** properties are used to match the groups in Taskize Connect for update operations. Select the **Save** button to commit any changes.
+13. Select **Groups**.
+14. Review the group attributes that are synchronized from Microsoft Entra ID to Taskize Connect in the **Attribute-Mapping** section. The attributes selected as **Matching** properties are used to match the groups in Taskize Connect for update operations. Select the **Save** button to commit any changes.
 
     | Attribute | Type | Supported for filtering |
     | --- | --- | --- |
     | displayName | String | ✓ |
     | externalId | String |  |
     | members | Reference |  |
-14. To configure scoping filters, refer to the following instructions provided in the [Scoping filter article](../app-provisioning/define-conditional-rules-for-provisioning-user-accounts).
-15. Use [on-demand provisioning](../app-provisioning/provision-on-demand) to validate sync with a small number of users before deploying more broadly in your organization.
-16. When you're ready to provision, select **Start Provisioning** from the **Overview** page.
+15. To configure scoping filters, refer to the following instructions provided in the [Scoping filter article](../app-provisioning/define-conditional-rules-for-provisioning-user-accounts).
+16. Use [on-demand provisioning](../app-provisioning/provision-on-demand) to validate sync with a small number of users before deploying more broadly in your organization.
+17. When you're ready to provision, select **Start Provisioning** from the **Overview** page.
 
 ## Step 6: Monitor your deployment
 
