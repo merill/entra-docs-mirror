@@ -1,6 +1,6 @@
 ---
 title: Troubleshoot Secure Enterprise Browser (Preview) - Global Secure Access | Microsoft Learn
-description: Troubleshoot secure enterprise browser in Microsoft Edge and Global Secure Access by checking configuration, policy assignments, traffic logs, and network traces.
+description: Troubleshoot secure enterprise browser on Windows, macOS, and Android by checking Microsoft Edge policies, Global Secure Access settings, and traffic logs.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/troubleshoot-secure-enterprise-browser
 platformId: 8c75f5ab-d90d-2f3f-057e-e330c64edeb7
 locale: en-us
@@ -14,7 +14,7 @@ feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d9
 ms.service: global-secure-access
 manager: alexpav
 ms.topic: troubleshooting-general
-ms.date: 2026-11-13T00:00:00Z
+ms.date: 2026-12-16T00:00:00Z
 ms.custom: msecd-doc-authoring-1026
 ai-usage: ai-generated
 document_id: afa5b352-3be9-b9df-6770-36d5e0e2665b
@@ -34,13 +34,15 @@ github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blo
 
 # Troubleshoot Secure Enterprise Browser (Preview) - Global Secure Access
 
-Use this article to diagnose secure enterprise browser access and policy issues in Microsoft Edge with Global Secure Access. Check browser sign-in, configuration in both admin centers, and traffic logs before collecting a network trace. The guidance covers internet, Microsoft 365, and private web application access on Windows and macOS. It also helps you investigate Transport Layer Security (TLS) inspection issues for Internet Access traffic.
+Use this article to diagnose secure enterprise browser access and policy issues in Microsoft Edge with Global Secure Access. Check browser sign-in, configuration in both admin centers, and traffic logs before collecting a network trace. The guidance covers internet, Microsoft 365, and private web application access on Windows, macOS, and Android. It also helps you investigate Transport Layer Security (TLS) inspection issues for Internet Access traffic.
 
 Before you begin, have access to the affected employee's work profile and the administrators who manage Global Secure Access and Edge policies.
 
 ## Prerequisites
 
-- A Windows or macOS device running Microsoft Edge, version **157.0.4341.46** or newer.
+- A device running Microsoft Edge on a supported platform:
+    - **Windows or macOS:** Version **157.0.4341.46** or newer.
+    - **Android:** Version **159.0.4402.56** or newer.
 - An employee work account in the tenant configured for Global Secure Access. Business-to-business (B2B) guest accounts aren't supported.
 - Access to review your [secure enterprise browser configuration](how-to-configure-global-secure-access-browser-settings), including traffic forwarding profiles and Edge Management Experience (EMX) policy assignments.
 - Access to Global Secure Access traffic logs and, for configuration changes, the required administrative roles. See [Global Secure Access traffic logs](how-to-view-traffic-logs).
@@ -63,9 +65,9 @@ Start with the affected work profile and one failing destination. Record the rep
 
 Confirm that you're testing a supported browser profile:
 
-1. Record the installed Edge version and confirm that the device runs Windows or macOS. The minimum supported preview version is **157.0.4341.46**.
+1. Record the operating system and installed Edge version. Confirm that Edge is version **157.0.4341.46** or newer on Windows or macOS, or version **159.0.4402.56** or newer on Android.
 2. Check that the affected Edge profile is signed in with the employee's work account in your Global Secure Access tenant.
-3. Open `edge://signin-internals` to review browser sign-in status. Record any relevant errors rather than switching to a personal profile for the test.
+3. On Windows or macOS, open `edge://signin-internals` to review browser sign-in status. Record any relevant errors rather than switching to a personal profile for the test.
 4. Confirm that the same employee is included in the applicable Global Secure Access and EMX assignments.
 
 For information about the browser diagnostic pages, see [Microsoft Edge sign-in and policy diagnostics](/en-us/deployedge/microsoft-edge-troubleshoot-enterprise-sync). Use the sign-in checks for this investigation, not the sync reset procedures.
@@ -95,9 +97,10 @@ Compare the intended cloud configuration with the policy Edge actually receives:
 
 1. In the Microsoft 365 admin center, go to **Settings** &gt; **Microsoft Edge** &gt; **Configuration policies**.
 2. Open the policy used for secure enterprise browser. Under **Customization Settings** &gt; **Security settings**, confirm that **Enable secure network access (preview)** is set to **Enabled**. Review the assignments and confirm that the affected employee is in scope.
-3. Check for other assigned configuration policies that configure the same setting. Review their priorities rather than assuming the most recently edited policy wins.
-4. In the affected Edge work profile, open `edge://policy`. Check the integration policy's effective value, source, and any reported errors or conflicts.
-5. If you changed the policy, restart Edge and check the effective value again.
+3. Review the policy's target platforms. For an Android device, confirm that the policy targets **Android**.
+4. Check for other assigned configuration policies that configure the same setting. Review their priorities rather than assuming the most recently edited policy wins.
+5. In the affected Edge work profile, open `edge://policy`. Check the effective value and source of `GlobalSecureAccessForwardingProxyEnabled` and any reported errors or conflicts.
+6. If you changed the policy, restart Edge and check the effective value again.
 
 EMX is the only supported configuration method for enabling this integration in the preview. Don't substitute an Intune app policy. For general cloud-policy assignment and priority behavior, see [Microsoft Edge management service](/en-us/deployedge/microsoft-edge-management-service).
 
@@ -145,7 +148,7 @@ For a failing private web application, check its assignment, destination, and co
 
 See [Configure per-app access](how-to-configure-per-app-access) and [Troubleshoot connectors](troubleshoot-connectors). Private DNS isn't supported in the browser preview; use FQDN-based private web application definitions.
 
-If the main page opens but sign-in or page resources fail, use the DevTools Network tool to identify the failing destinations. Compare those destinations with your forwarding rules and private application segments.
+On Windows or macOS, if the main page opens but sign-in or page resources fail, use the DevTools Network tool to identify the failing destinations. Compare those destinations with your forwarding rules and private application segments.
 
 ## Causes and solutions
 
@@ -177,13 +180,15 @@ Automatic delivery to Edge doesn't establish device-wide certificate trust. Don'
 
 ### Use a supported preview scenario
 
-If the test uses an unsupported scenario, change the test rather than the policy. The preview supports Windows and macOS with employee work accounts. The Microsoft Entra traffic profile, compliant network checks, and tenant restrictions v2 for Microsoft Entra ID aren't supported.
+If the test uses an unsupported scenario, change the test rather than the policy. The preview supports Windows, macOS, and Android with employee work accounts. The Microsoft Entra traffic profile, compliant network checks, and tenant restrictions v2 for Microsoft Entra ID aren't supported.
 
 Use Internet Access, Microsoft 365, or an FQDN-based private web application to validate the integration. Don't use a B2B guest account or private DNS functionality as a validation test.
 
 ## Advanced troubleshooting and data collection
 
 If configuration and service logs don't explain the issue, collect browser evidence for one reproduction. Keep the browser profile, destination, and time consistent with your traffic-log investigation.
+
+The DevTools and NetLog procedures in this section apply to Windows and macOS. For Android, provide the policy and traffic-log evidence described in Prepare information for support.
 
 ### Inspect failed requests with DevTools
 
@@ -219,7 +224,7 @@ See [Capture network traffic with NetLog](/en-us/troubleshoot/entra/entra-id/app
 Provide the evidence needed to correlate the browser request with service-side processing:
 
 - The affected user's tenant and work profile, shared only through the authorized support case.
-- The operating system (Windows or macOS) and Edge versions, and the destination and action that reproduce the issue.
+- The operating system (Windows, macOS, or Android) and Edge versions, and the destination and action that reproduce the issue.
 - The exact error, reproduction time, and time zone.
 - The relevant EMX policy, assignment, and effective value from `edge://policy`.
 - The Global Secure Access browser enablement, traffic profiles, application assignments, and applicable security policies.

@@ -15,7 +15,8 @@ ms.service: entra-id-governance
 manager: alfilipi
 ms.subservice: access-reviews
 ms.topic: how-to
-ms.date: 2026-03-12T00:00:00Z
+ms.date: 2026-12-16T00:00:00Z
+ms.custom: msecd-doc-authoring-1026
 document_id: 706805d0-10bf-a3aa-5c86-b3099dd8af3b
 document_version_independent_id: 54485263-aebd-fed6-820c-3f4824742a6a
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/access-reviews-downloadable-review-history.md
@@ -55,6 +56,10 @@ Review history and request review history are available for any user if they're 
 ## How to download review history reports
 
 Once a review history report is created, you can download it. All reports that are created are available for download for 30 days in CSV format.
+
+Note
+
+Access review data is retained for a rolling 12-month period. Data older than 12 months is unavailable.
 
 1. Select **Review History** under **Identity Governance**. All review history reports that you created are available.
 2. Select the report you wish to download.

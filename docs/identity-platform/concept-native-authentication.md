@@ -15,8 +15,8 @@ ms.service: identity-platform
 manager: adamstoffel
 ms.subservice: external
 ms.topic: overview
-ms.date: 2026-11-17T00:00:00Z
-ms.custom: msecd-doc-authoring-1030
+ms.date: 2026-12-16T00:00:00Z
+ms.custom: msecd-doc-authoring-1026
 ai-usage: ai-assisted
 document_id: 82b9a249-1fd3-f098-b2bf-9ca0a0f7c3fe
 document_version_independent_id: 82b9a249-1fd3-f098-b2bf-9ca0a0f7c3fe
@@ -80,6 +80,8 @@ For supported custom authentication extension events, see the [approach comparis
 ## Integration responsibilities
 
 Use the configuration guide and API references for a direct integration, or use a documented JavaScript, Android, or Apple SDK. Follow the [SDK quickstart](quickstart-native-authentication) for a React Next.js sample or the [iOS guide](how-to-native-authentication-ios) for Swift examples. SDK entry points and supported continuation interfaces are specific to the package and platform.
+
+For JavaScript and TypeScript, use the generally available V2 SDK APIs in MSAL Browser. The [JavaScript SDK overview](concept-native-authentication-javascript-sdk) describes the shared entry points, result states, and error handling. SDK availability doesn't change the service methods enabled for your tenant or the availability of other platform SDKs.
 
 | Responsibility | What your application implements |
 | --- | --- |
