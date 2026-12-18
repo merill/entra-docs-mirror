@@ -13,7 +13,7 @@ feedback_system: Standard
 feedback_product_url: /entra/identity-platform/developer-support-help-options
 ms.service: identity-platform
 manager: adamstoffel
-ms.date: 2023-05-26T00:00:00Z
+ms.date: 2026-12-17T00:00:00Z
 ms.topic: reference
 document_id: 17e609b1-0415-98fe-bf56-3d0dd219dfd6
 document_version_independent_id: 1f1ba989-94c4-964b-24ba-9732b437a4ba
@@ -76,7 +76,7 @@ Applications should not take hard dependency on claims being present or in speci
 | `nbf` | int, a Unix timestamp | Specifies the time after which the JWT can be processed. |  |
 | `exp` | int, a Unix timestamp | Specifies the expiration time before which the JWT can be accepted for processing. A resource may reject the token before this time as well. The rejection can occur for a required change in authentication or when a token is revoked. |  |
 | `aio` | Opaque String | An internal claim used by Microsoft Entra ID to record data for token reuse. Resources shouldn't use this claim. |  |
-| `acr` | String, a `0` or `1`, only present in v1.0 tokens | A value of `0` for the "Authentication context class" claim indicates the end-user authentication didn't meet the requirements of ISO/IEC 29115. |  |
+| `acr` | String, a `0` or `1`, only present in v1.0 tokens | This is a legacy claim and should not be used. |  |
 | `amr` | JSON array of strings | Identifies the authentication method of the subject of the token. |  |
 | `appid` | String, a GUID, only present in v1.0 tokens | The application ID of the client using the token. The application can act as itself or on behalf of a user. The application ID typically represents an application object, but it can also represent a service principal object in Microsoft Entra ID. | `appid` may be used in authorization decisions. |
 | `azp` | String, a GUID, only present in v2.0 tokens | A replacement for `appid`. The application ID of the client using the token. The application can act as itself or on behalf of a user. The application ID typically represents an application object, but it can also represent a service principal object in Microsoft Entra ID. | `azp` may be used in authorization decisions. |
