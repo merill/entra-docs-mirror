@@ -15,9 +15,10 @@ ms.service: entra
 ms.subservice: fundamentals
 manager: ptyagi
 ms.topic: concept-article
-ms.date: 2026-12-17T00:00:00Z
+ms.date: 2026-12-18T00:00:00Z
 ms.reviewer: vincesm
 ms.custom: sfi-ga-nochange, sfi-image-nochange
+ai-usage: ai-assisted
 document_id: 510faed7-b79d-b8ec-f32f-e64d8773a30c
 document_version_independent_id: 522e7e2e-ea93-5249-5e6f-5c984f1b6277
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/fundamentals/users-default-permissions.md
@@ -126,6 +127,12 @@ When a user adds a new enterprise application, they're automatically added as an
 
 An owner can also add or remove other owners. Unlike those users assigned at least the Application Administrator role, owners can manage only the applications that they own.
 
+### Agent identity blueprint owner permissions
+
+An owner of an agent identity blueprint can manage all properties of that blueprint, including its authentication settings, requested and exposed permissions, and credentials (client secrets, certificates, and federated identity credentials).
+
+An owner can also add or remove other owners. Unlike those users assigned the [Agent ID Administrator](../identity/role-based-access-control/permissions-reference#agent-id-administrator) role, owners can manage only the blueprints that they own.
+
 ### Group owner permissions
 
 When a user creates a group, they're automatically added as an owner for that group. As an owner, they can manage properties of the group (such as the name) and manage group membership.
@@ -181,6 +188,23 @@ Users can perform the following actions on owned enterprise applications. An ent
 | microsoft.directory/servicePrincipals/synchronizationJobs/manage | Start, restart, and pause application provisioning synchronization jobs |
 | microsoft.directory/servicePrincipals/synchronizationSchema/manage | Create and manage application provisioning synchronization jobs and schema |
 | microsoft.directory/servicePrincipals/synchronization/standard/read | Read provisioning settings associated with your service principal |
+
+#### Owned agent identity blueprints
+
+Users can perform the following actions on owned agent identity blueprints:
+
+| **Action** | **Description** |
+| --- | --- |
+| microsoft.directory/agentIdentityBlueprints/allProperties/update | Update all properties of agent identity blueprints, including credentials. |
+| microsoft.directory/agentIdentityBlueprints/appRoles/update | Update app roles on agent identity blueprints. |
+| microsoft.directory/agentIdentityBlueprints/audience/update | Update the audience of agent identity blueprints. |
+| microsoft.directory/agentIdentityBlueprints/authentication/update | Update authentication settings on agent identity blueprints. |
+| microsoft.directory/agentIdentityBlueprints/basic/update | Update basic properties on agent identity blueprints. |
+| microsoft.directory/agentIdentityBlueprints/credentials/update | Update credentials on agent identity blueprints, including client secrets, certificates, and federated identity credentials. |
+| microsoft.directory/agentIdentityBlueprints/delete | Delete agent identity blueprints. |
+| microsoft.directory/agentIdentityBlueprints/owners/update | Update owners on agent identity blueprints. |
+| microsoft.directory/agentIdentityBlueprints/permissions/update | Update exposed permissions and required permissions on agent identity blueprints. |
+| microsoft.directory/agentIdentityBlueprints/tag/update | Update tags of agent identity blueprints. |
 
 #### Owned devices
 
