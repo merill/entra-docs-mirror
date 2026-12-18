@@ -15,7 +15,7 @@ ms.service: entra-id
 ms.subservice: agent-id
 manager: rogulati
 ms.topic: how-to
-ms.date: 2026-11-05T00:00:00Z
+ms.date: 2026-12-16T00:00:00Z
 ms.reviewer: dastrock
 ai-usage: ai-assisted
 document_id: 3dae09c9-a5ff-1449-f5b2-a72bc8b8b16c
@@ -78,11 +78,16 @@ The following example shows a minimal document for a Microsoft Entra-backed MCP 
 ```
 
 - **`resource`** — The canonical MCP server URL registered as the Application ID URI. This value must match the client's OAuth `resource` parameter. For v2 access tokens, the token's `aud` is the resource application's client-ID GUID, not this URL.
-- **`authorization_servers`** — For CIMD support, advertise the versioned identifier `https://login.microsoftonline.com/<tenant>/oauth21/2026-08`. Use your tenant ID for a server that accepts users from a single tenant, or `organizations` for a server that accepts users from any organization. Clients append `/.well-known/openid-configuration` to this URL to discover the authorization and token endpoints. This field contains an authorization server identifier, not the full discovery-document URL, and must not contain a query string or fragment. The ordinary `/v2.0` discovery identifier is used for conventional integrations, but doesn't select the versioned CIMD endpoints.
+- **`authorization_servers`** — Use the OAuth 2.1 profile identifier: `https://login.microsoftonline.com/<tenant>/oauth21/2026-08`.
+    - For one tenant, use your tenant ID. For any organization, use `organizations`. For an external tenant, use `https://<tenant-id>.ciamlogin.com/<tenant-id>/oauth21/2026-08`.
+    - Enter the identifier only. Don't add `/.well-known/...`, a query string, or a fragment.
+    - Its metadata includes the PKCE support that MCP clients check for before sign-in.
 - **`scopes_supported`** — The fully qualified delegated scopes exposed by the MCP server: the registered Application ID URI plus the exact scope name. For example, `https://mcp.contoso.com/mcp` and `mcp.access` produce `https://mcp.contoso.com/mcp/mcp.access`. List only the scopes clients need to call the server.
 - **`bearer_methods_supported`** — Set to `["header"]` to indicate that clients must send the token in the `Authorization` request header.
 
-For the full metadata format and discovery behavior, see the [MCP authorization specification](https://modelcontextprotocol.io/specification/2025-06-18/basic/authorization).
+MCP clients find the sign-in endpoints from this identifier. Microsoft Entra ID returns the same metadata at every URL that MCP clients check. To compare protocol versions, see [OAuth and OpenID Connect protocol versions](../identity-platform/oauth-oidc-protocol-versions).
+
+For the full metadata format and discovery flow, see the [MCP authorization specification](https://modelcontextprotocol.io/specification/2025-11-25/basic/authorization).
 
 On an unauthenticated request, return a `401` response whose `WWW-Authenticate` header points to the metadata document and lists the required fully qualified scope:
 
@@ -102,6 +107,8 @@ For v2 tokens issued to your MCP server, the following claims are issued:
 | `iss` | `https://login.microsoftonline.com/<issuing-tenant-id>/v2.0` |
 | `aud` | Your resource application's client-ID GUID |
 | `scp` | The short, case-sensitive scope value, such as `mcp.access` |
+
+The OAuth 2.1 profile doesn't change access tokens. The token version still matches the version configured on the [app manifest](/en-us/graph/api/resources/apiapplication) (`requestedAccessTokenVersion`), so `iss` for v2.0 tokens still ends in `/v2.0`.
 
 For the complete validation checklist, see [Validate Agent ID tokens in a downstream API](how-to-validate-agent-tokens-downstream-api).
 
