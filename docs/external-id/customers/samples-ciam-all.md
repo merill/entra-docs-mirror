@@ -37,7 +37,7 @@ github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blo
 
 Use these samples and guides to integrate authentication and authorization with Microsoft Entra External ID. Choose by app type, language, or platform. Each guide explains how to build and run a sample or develop your own app, with code comments that explain the integration.
 
-**Applies to external tenants:** Feature support varies by authentication approach and API or SDK version. Compare Microsoft-hosted authentication, Embedded native authentication, and Bring Your Own UX (BYO UX) in the [authentication approach overview](concept-choose-authentication-approach). Check feature availability in the [authentication support matrix](concept-supported-features-customers#authentication-approach-supportability).
+**Applies to external tenants:** Compare Microsoft-hosted authentication, Embedded native authentication, and Bring Your Own UX (BYO UX) in the [authentication approach overview](concept-choose-authentication-approach). Check feature availability in the [authentication support matrix](concept-supported-features-customers#authentication-approach-supportability).
 
 **Sample inventory:** This index lists Microsoft-hosted and Embedded native authentication examples. No Bring Your Own UX (BYO UX) sample is listed here.
 

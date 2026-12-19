@@ -37,7 +37,7 @@ github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blo
 
 Multifactor authentication (MFA) adds a layer of security to your applications by requiring users to provide a second method for verifying their identity during sign-up or sign-in.
 
-**Applies to external tenants:** Feature support varies by authentication approach and API or SDK version. Compare Microsoft-hosted authentication, Embedded native authentication, and Bring Your Own UX (BYO UX) in the [authentication approach overview](concept-choose-authentication-approach). Check feature availability in the [authentication support matrix](concept-supported-features-customers#authentication-approach-supportability).
+**Applies to external tenants:** Compare Microsoft-hosted authentication, Embedded native authentication, and Bring Your Own UX (BYO UX) in the [authentication approach overview](concept-choose-authentication-approach). Check feature availability in the [authentication support matrix](concept-supported-features-customers#authentication-approach-supportability).
 
 The following user experiences describe Microsoft-hosted authentication. Tenant policy configuration is shared, but runtime method and enrollment support varies by integration.
 

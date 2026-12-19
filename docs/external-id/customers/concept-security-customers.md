@@ -37,7 +37,7 @@ github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blo
 
 Customer identity and access management (CIAM) systems face threats such as credential stuffing, automated bot sign-ups, account takeover attempts, and high-volume traffic spikes. Microsoft Entra External ID provides security capabilities you can build on to address these threats. Use this guide to prioritize controls and integrations that help protect your customer-facing applications.
 
-**Applies to external tenants:** Feature support varies by authentication approach and API or SDK version. Compare Microsoft-hosted authentication, Embedded native authentication, and Bring Your Own UX (BYO UX) in the [authentication approach overview](concept-choose-authentication-approach). Check feature availability in the [authentication support matrix](concept-supported-features-customers#authentication-approach-supportability).
+**Applies to external tenants:** Compare Microsoft-hosted authentication, Embedded native authentication, and Bring Your Own UX (BYO UX) in the [authentication approach overview](concept-choose-authentication-approach). Check feature availability in the [authentication support matrix](concept-supported-features-customers#authentication-approach-supportability).
 
 This article outlines:
 

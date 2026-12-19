@@ -16,7 +16,7 @@ ms.subservice: external
 manager: adamstoffel
 ai-usage: ai-assisted
 ms.topic: concept-article
-ms.date: 2026-11-17T00:00:00Z
+ms.date: 2026-12-17T00:00:00Z
 ms.custom: it-pro, seo-july-2024, msecd-doc-authoring-1030
 document_id: 4cd23bdf-a161-ab3b-4940-f42726aaefe7
 document_version_independent_id: e68e8f00-c2ec-7885-4139-cf6c9455c159
@@ -37,7 +37,7 @@ github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blo
 
 Microsoft Entra External ID adds customer identity and access management (CIAM) to your app on the Microsoft Entra platform, so you get consistent app integration, tenant management, and operations across workforce and customer scenarios.
 
-**Applies to external tenants:** Feature support varies by authentication approach and API or SDK version. Compare Microsoft-hosted authentication, Embedded native authentication, and Bring Your Own UX (BYO UX) in the [authentication approach overview](concept-choose-authentication-approach). Check feature availability in the [authentication support matrix](concept-supported-features-customers#authentication-approach-supportability).
+**Applies to external tenants:** Compare Microsoft-hosted authentication, Embedded native authentication, and Bring Your Own UX (BYO UX) in the [authentication approach overview](concept-choose-authentication-approach). Check feature availability in the [authentication support matrix](concept-supported-features-customers#authentication-approach-supportability).
 
 Use this guide to plan your deployment in six steps. Each section summarizes the key choices and links to setup instructions and reference documentation.
 
@@ -147,4 +147,4 @@ Customize the sign-in look and feel and extend it with your own business logic. 
 
 - **Customize branding***(Microsoft-hosted pages)*. Apply your logo, colors, and language strings to the sign-in pages. See [Customize the sign-in look and feel](concept-branding-customers).
 - **Use a custom URL domain where required.** The Native Authentication API V2 requires a tenant-verified custom domain for browser-based apps, such as SPAs, but not for non-browser clients, such as iOS and Android apps using native HTTP transports. BYO UX requires a tenant-verified custom domain. See [Custom URL domain](concept-custom-url-domain).
-- **Add custom authentication extensions.** Extend the flow with server-side logic. Event availability can differ by approach and API or SDK version. See [Custom authentication extensions](concept-custom-extensions).
+- **Add custom authentication extensions.** Extend the flow with server-side logic. See [Custom authentication extensions](concept-custom-extensions) for the events your authentication approach supports.

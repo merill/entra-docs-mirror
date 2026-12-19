@@ -40,10 +40,6 @@ github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blo
 
 Configure your application registration and user flow before calling the Native Authentication API. This guide prepares a public client application for Embedded native authentication through direct API calls or an SDK.
 
-Important
-
-The Native Authentication API V2 is in preview. The [Native Authentication API V1](reference-native-authentication-api-v1) remains generally available. See the [Supplemental Terms of Use for Microsoft Azure Previews](https://azure.microsoft.com/support/legal/preview-supplemental-terms/) for legal terms that apply to preview features.
-
 ## Prerequisites
 
 - An [external tenant](../external-id/customers/how-to-create-external-tenant-portal).

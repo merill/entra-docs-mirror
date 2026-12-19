@@ -42,10 +42,6 @@ Android and iOS apps that call the API through native HTTP transports don't need
 
 **Authentication approach:** Embedded native authentication.
 
-Important
-
-The Native Authentication API V2 is in preview. The [Native Authentication API V1](reference-native-authentication-api-v1) remains generally available. See the [Supplemental Terms of Use for Microsoft Azure Previews](https://azure.microsoft.com/support/legal/preview-supplemental-terms/) for legal terms that apply to preview features.
-
 ## Why browser CORS applies
 
 A browser app and its tenant authentication endpoint typically have different origins. For cross-origin requests, the browser checks the server's CORS response headers before exposing the response to application code.

@@ -48,6 +48,8 @@ Key details:
 
 The tenant must meet the [Backup and Recovery prerequisites](overview#prerequisites) for the selected plan. To recover objects, you need the **Microsoft Entra Backup Administrator** role.
 
+For tenant-wide recovery planning, see [Prioritize recovery actions](../architecture/recoverability-tenant#prioritize-recovery-actions) and [Frequently asked questions about tenant recovery](../architecture/recoverability-tenant#frequently-asked-questions-about-tenant-recovery).
+
 ## Recover from a difference report
 
 Use this method when you already created a difference report and reviewed the changes.

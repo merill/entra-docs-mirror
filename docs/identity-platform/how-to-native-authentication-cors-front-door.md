@@ -44,10 +44,6 @@ Use these CORS rules for single-page applications with Embedded native authentic
 
 **Authentication approach:** Embedded native authentication.
 
-Important
-
-The Native Authentication API V2 is in preview. The [Native Authentication API V1](reference-native-authentication-api-v1) remains generally available. See the [Supplemental Terms of Use for Microsoft Azure Previews](https://azure.microsoft.com/support/legal/preview-supplemental-terms/) for legal terms that apply to preview features.
-
 ## Prerequisites
 
 - An Azure subscription and permission to deploy subscription-scoped templates, create the resource group, and manage its Front Door and monitoring resources. Use a scoped deployment role. If you use **Contributor** for this one-time provisioning task, limit the assignment's scope and duration, for example with [Privileged Identity Management](../id-governance/privileged-identity-management/pim-resource-roles-assign-roles).

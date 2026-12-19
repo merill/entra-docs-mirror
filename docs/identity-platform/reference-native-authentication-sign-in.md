@@ -47,10 +47,6 @@ The examples use a [tenant-verified custom-domain authority](reference-native-au
 
 ## Start sign-in discovery
 
-Important
-
-The Native Authentication API V2 is in preview. The [Native Authentication API V1](reference-native-authentication-api-v1) remains generally available. See the [Supplemental Terms of Use for Microsoft Azure Previews](https://azure.microsoft.com/support/legal/preview-supplemental-terms/) for legal terms that apply to preview features.
-
 The diagram shows one possible sign-in sequence. Policy requirements can add, repeat, or reorder actions; always follow the current response.
 
 [!\[Sequence diagram of native sign-in, credential verification, additional policy interactions, and authorization-code exchange.\](media/native-authentication-v2/native-sign-in-sequence.svg)

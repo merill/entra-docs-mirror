@@ -15,7 +15,7 @@ ms.service: entra-external-id
 ms.subservice: external
 manager: adamstoffel
 ms.topic: concept-article
-ms.date: 2026-11-17T00:00:00Z
+ms.date: 2026-12-17T00:00:00Z
 ms.custom: it-pro, seo-july-2024, sfi-ropc-nochange, msecd-doc-authoring-1030
 ai-usage: ai-assisted
 document_id: 2bb93356-67a7-32cd-fd3b-cdce20871675
@@ -49,17 +49,17 @@ For more information about these tenants, see [Workforce and external tenant con
 
 Important
 
-The Embedded native authentication and Bring Your Own UX (BYO UX) comparisons describe the current Native Authentication API (V2, preview). BYO UX is also in preview. SDK support varies by platform and version. See the [Supplemental Terms of Use for Microsoft Azure Previews](https://azure.microsoft.com/support/legal/preview-supplemental-terms/) for legal terms that apply to preview features.
+Bring Your Own UX (BYO UX) is in preview. See the [Supplemental Terms of Use for Microsoft Azure Previews](https://azure.microsoft.com/support/legal/preview-supplemental-terms/) for legal terms that apply to preview features.
 
 ## Authentication approach support
 
 Compare methods and journeys and integration, policy, and sessions for customer-app authentication in **external tenants**. For architectural choices, see [Choose an authentication approach](concept-choose-authentication-approach). Company branding and branding themes are presentation options within Microsoft-hosted authentication, not separate authentication approaches.
 
-For SDK integrations, use a release compatible with the current API that supports the operations your app requires. See the [Native authentication overview](../../identity-platform/concept-native-authentication) and [platform-specific SDK guidance](../../identity-platform/concept-native-authentication#how-to-use-native-authentication). SDK support varies by platform and version.
+For Embedded native authentication, see the [Native authentication overview](../../identity-platform/concept-native-authentication) and [platform-specific SDK guidance](../../identity-platform/concept-native-authentication#how-to-use-native-authentication).
 
 For API operations, see the [Native Authentication API reference](../../identity-platform/reference-native-authentication).
 
-**How to read the comparison:** "Supported" applies to the approach and API version described here, not to every SDK. Configure required tenant methods and policies before using a supported operation.
+**How to read the comparison:** "Supported" applies to the listed approach. For Embedded native authentication and Bring Your Own UX (BYO UX), the comparison covers the Native Authentication API V2. Configure required tenant methods and policies before using a supported operation.
 
 ### Methods and journeys by approach
 
@@ -93,7 +93,7 @@ Password recovery support doesn't imply support for Microsoft-hosted reset-page 
 
 ### Multifactor authentication behavior
 
-For [tenant MFA configuration](concept-multifactor-authentication-customers) and [first-factor restrictions](concept-multifactor-authentication-customers#enabling-mfa-methods), see the MFA guidance. For SDK integrations, confirm that the SDK supports the steps to enroll and activate an MFA method.
+For [tenant MFA configuration](concept-multifactor-authentication-customers) and [first-factor restrictions](concept-multifactor-authentication-customers#enabling-mfa-methods), see the MFA guidance.
 
 | Capability | Microsoft-hosted authentication | Embedded native authentication | Bring Your Own UX |
 | --- | --- | --- | --- |
@@ -145,13 +145,15 @@ Session reuse, persistent sessions, and coordinated sign-out are different capab
 | **Sign-out across applications** | Supported for configured browser applications as described in Single sign-on. | Sign-out is application-specific. | Manage relying-application and browser sessions separately; the self-hosted authentication page doesn't currently offer a logout hook. |
 | **Authentication diagnostics** | Use sign-in logs. | Record HTTP status codes, request IDs, correlation IDs, and timestamps without exposing sensitive data. See [API diagnostics](../../identity-platform/reference-native-authentication#security-and-diagnostics). | Use the Native Authentication API request diagnostics and relying-application authorization diagnostics. |
 
-For platform guidance, see [Supported languages and frameworks](concept-choose-authentication-approach#supported-languages-and-frameworks). For package versions and continuation interfaces, see [SDK compatibility](../../identity-platform/how-to-migrate-native-authentication-v1-v2#sdk-compatibility). Native SDKs don't orchestrate the BYO UX handoff-to-finish transaction.
+For platform guidance, see [Supported languages and frameworks](concept-choose-authentication-approach#supported-languages-and-frameworks). For package versions and continuation interfaces, see [SDK compatibility](../../identity-platform/how-to-migrate-native-authentication-v1-v2#sdk-compatibility).
+
+For BYO UX, you can use the Microsoft Authentication Library (MSAL) in the relying application. MSAL isn't supported on the custom authentication page. Call the Native Authentication API directly from that page.
 
 For architecture and integration guidance, see the [Bring Your Own UX overview](concept-bring-your-own-ux).
 
 ## General feature comparison
 
-The remaining tables compare **tenant-level capabilities** in workforce and external tenants. An external-tenant capability doesn't establish that every authentication approach or SDK supports it; use the approach comparison for those differences.
+The remaining tables compare **tenant-level capabilities** in workforce and external tenants. Use the approach comparison to check which capabilities your authentication approach supports.
 
 The following table compares the general features and capabilities in workforce and external tenants.
 
@@ -177,7 +179,7 @@ The following table compares the features for interface customization in workfor
 | Company branding | You can add [company branding](../../fundamentals/how-to-customize-branding) that applies to all these experiences to create a consistent sign-in experience for your users. | Supported. [Customize branding](how-to-customize-branding-customers). |
 | Language customization | [Customize the sign-in experience by browser language](../../fundamentals/how-to-customize-branding). | Supported. [Customize languages](how-to-customize-languages-customers). |
 | Custom domain names | You can use [custom domains](../../fundamentals/add-custom-domain) for administrative accounts only. | A [tenant-verified custom URL domain](concept-custom-url-domain) is required for browser-based apps using the Native Authentication API V2 and for BYO UX. It isn't required for non-browser native HTTP clients and is optional for Microsoft-hosted authentication. |
-| Embedded native authentication for mobile apps | Not supported. | [Embedded native authentication](../../identity-platform/concept-native-authentication) gives you control over the design of your mobile application's sign-in experiences. Confirm support for your API or SDK version in the [Native Authentication API reference](../../identity-platform/reference-native-authentication) or [SDK integration guidance](../../identity-platform/concept-native-authentication#how-to-use-native-authentication). |
+| Embedded native authentication for mobile apps | Not supported. | [Embedded native authentication](../../identity-platform/concept-native-authentication) gives you control over the design of your mobile application's sign-in experiences. See the [Native Authentication API reference](../../identity-platform/reference-native-authentication) or [SDK integration guidance](../../identity-platform/concept-native-authentication#how-to-use-native-authentication). |
 
 ## Add your own business logic
 
@@ -327,7 +329,7 @@ The following table compares the features for Microsoft Entra Conditional Access
 | Target resources | - [Cloud apps](../../identity/conditional-access/concept-conditional-access-cloud-apps)<br>- [User actions](../../identity/conditional-access/concept-conditional-access-cloud-apps#user-actions)<br>- [Global Secure Access](../../identity/conditional-access/concept-conditional-access-cloud-apps#traffic-forwarding-profiles)<br>- [Authentication context](../../identity/conditional-access/concept-conditional-access-cloud-apps#authentication-context) | - [All resources, selected apps](how-to-multifactor-authentication-customers), or [filter applications](../../identity/conditional-access/concept-filter-for-applications)<br>- [Authentication context](../../identity/conditional-access/concept-conditional-access-cloud-apps#authentication-context) |
 | Conditions | - [Sign-in risk](../../identity/conditional-access/concept-conditional-access-conditions#sign-in-risk)<br>- [User risk](../../identity/conditional-access/concept-conditional-access-conditions#user-risk)<br>- [Device platforms](../../identity/conditional-access/concept-conditional-access-conditions#device-platforms)<br>- [Locations](../../identity/conditional-access/concept-conditional-access-conditions#locations)<br>- [Client apps](../../identity/conditional-access/concept-conditional-access-conditions#client-apps)<br>- [Filter for devices](../../identity/conditional-access/concept-conditional-access-conditions#filter-for-devices) | - [Device platforms](../../identity/conditional-access/concept-conditional-access-conditions#device-platforms)<br>- [Locations](../../identity/conditional-access/concept-conditional-access-conditions#locations) |
 | Grant | [Grant or block access to resources](../../identity/conditional-access/concept-conditional-access-grant) | - [Block access](../../identity/conditional-access/concept-conditional-access-grant#block-access)<br>- [Require multifactor authentication](how-to-multifactor-authentication-customers)<br>- [Require password reset](how-to-enable-password-reset-customers) |
-| Session | [Session controls](../../identity/conditional-access/concept-conditional-access-session) | The following session controls are available: <br>- [Sign-in frequency (SIF)](../../identity/conditional-access/concept-session-lifetime#user-sign-in-frequency) for Microsoft-hosted authentication and supported Embedded native authentication integrations. Availability can differ by approach and API or SDK version.<br>- Persistent browser session for browser-based sessions. |
+| Session | [Session controls](../../identity/conditional-access/concept-conditional-access-session) | The following session controls are available: <br>- [Sign-in frequency (SIF)](../../identity/conditional-access/concept-session-lifetime#user-sign-in-frequency) for Microsoft-hosted authentication and supported Embedded native authentication integrations.<br>- Persistent browser session for browser-based sessions. |
 
 ## Terms-of-use policies
 

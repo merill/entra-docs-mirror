@@ -38,7 +38,7 @@ github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blo
 
 A user flow defines how customers sign up and sign in to your application and which attributes you collect.
 
-**Applies to external tenants:** Feature support varies by authentication approach and API or SDK version. Compare Microsoft-hosted authentication, Embedded native authentication, and Bring Your Own UX (BYO UX) in the [authentication approach overview](concept-choose-authentication-approach). Check feature availability in the [authentication support matrix](concept-supported-features-customers#authentication-approach-supportability).
+**Applies to external tenants:** Compare Microsoft-hosted authentication, Embedded native authentication, and Bring Your Own UX (BYO UX) in the [authentication approach overview](concept-choose-authentication-approach). Check feature availability in the [authentication support matrix](concept-supported-features-customers#authentication-approach-supportability).
 
 Configure methods such as email and password, one-time passcodes, social accounts from [Google](how-to-google-federation-customers), [Facebook](how-to-facebook-federation-customers), or [Apple](how-to-apple-federation-customers), or custom [OpenID Connect (OIDC) federation](how-to-custom-oidc-federation-customers). Confirm availability for your integration in the [methods and journeys comparison](concept-supported-features-customers#methods-and-journeys-by-approach).
 

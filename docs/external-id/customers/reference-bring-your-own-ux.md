@@ -15,7 +15,7 @@ ms.service: entra-external-id
 ms.subservice: external
 manager: adamstoffel
 ms.topic: reference
-ms.date: 2026-11-13T00:00:00Z
+ms.date: 2026-12-17T00:00:00Z
 ms.custom: msecd-doc-authoring-1030
 ai-usage: ai-generated
 document_id: b7a69692-646c-4fff-2b3e-5143213a981b
@@ -74,6 +74,8 @@ The browser-facing proxy URL is a transport route, not the service authority. Re
 The OAuth request carries the relying application's `client_id`, registered `redirect_uri`, requested scopes, `response_type=code`, and application state. The `redirect_uri` is the relying application's web-type reply URL, not the self-hosted page URL. Both public and confidential relying applications use a web-type reply URL for BYO UX.
 
 The relying application uses the same OAuth or Microsoft Authentication Library (MSAL) integration as a Microsoft-hosted flow. It validates the OAuth response, including its original state, and redeems the code. Use the maintained [authorization-code protocol reference](../../identity-platform/v2-oauth2-auth-code-flow) and [MSAL guidance](../../identity-platform/msal-overview). Keep confidential-client credentials on the server, outside the browser page.
+
+MSAL isn't supported on the custom authentication page. That page calls the Native Authentication API directly.
 
 ## Authorization handoff
 

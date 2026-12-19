@@ -44,10 +44,6 @@ CORS applies to browser API calls from single-page applications with Embedded na
 
 **Authentication approach:** Embedded native authentication.
 
-Important
-
-The Native Authentication API V2 is in preview. The [Native Authentication API V1](reference-native-authentication-api-v1) remains generally available. See the [Supplemental Terms of Use for Microsoft Azure Previews](https://azure.microsoft.com/support/legal/preview-supplemental-terms/) for legal terms that apply to preview features.
-
 ## Prerequisites
 
 - An Azure subscription and permission to deploy subscription-scoped templates and create the resource group. The template also creates Azure role assignments, so the deployment identity needs `Microsoft.Authorization/roleAssignments/write` at the resource scopes. **Contributor** alone doesn't grant that action; use an appropriately scoped role-assignment operator rather than granting tenant-wide administration.

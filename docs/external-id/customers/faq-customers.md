@@ -135,7 +135,7 @@ Our next-generation CIAM platform is designed to accommodate equivalent capabili
 
 For customer apps in external tenants, use user flows to configure sign-up and sign-in, and [custom authentication extensions](concept-custom-extensions) to add business logic at supported events. Review event availability for your chosen authentication approach.
 
-**Applies to external tenants:** Feature support varies by authentication approach and API or SDK version. Compare Microsoft-hosted authentication, Embedded native authentication, and Bring Your Own UX (BYO UX) in the [authentication approach overview](concept-choose-authentication-approach). Check feature availability in the [authentication support matrix](concept-supported-features-customers#authentication-approach-supportability).
+**Applies to external tenants:** Compare Microsoft-hosted authentication, Embedded native authentication, and Bring Your Own UX (BYO UX) in the [authentication approach overview](concept-choose-authentication-approach). Check feature availability in the [authentication support matrix](concept-supported-features-customers#authentication-approach-supportability).
 
 ### What identity providers does External ID support?
 
@@ -179,7 +179,7 @@ For example code, see the [sample applications](samples-ciam-all).
 
 For customer apps in external tenants, yes. You can customize Microsoft-hosted pages, use **Embedded native authentication** to add sign-in screens to your app, or use **Bring Your Own UX (BYO UX)** within a browser flow. To compare the options, see [Choose an authentication approach](concept-choose-authentication-approach).
 
-**Applies to external tenants:** Feature support varies by authentication approach and API or SDK version. Compare Microsoft-hosted authentication, Embedded native authentication, and Bring Your Own UX (BYO UX) in the [authentication approach overview](concept-choose-authentication-approach). Check feature availability in the [authentication support matrix](concept-supported-features-customers#authentication-approach-supportability).
+**Applies to external tenants:** Compare Microsoft-hosted authentication, Embedded native authentication, and Bring Your Own UX (BYO UX) in the [authentication approach overview](concept-choose-authentication-approach). Check feature availability in the [authentication support matrix](concept-supported-features-customers#authentication-approach-supportability).
 
 Important
 

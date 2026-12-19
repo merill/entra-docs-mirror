@@ -50,10 +50,6 @@ In this tutorial, you:
 
 **Authentication approach:** Embedded native authentication.
 
-Important
-
-The Native Authentication API V2 is in preview. The [Native Authentication API V1](reference-native-authentication-api-v1) remains generally available. See the [Supplemental Terms of Use for Microsoft Azure Previews](https://azure.microsoft.com/support/legal/preview-supplemental-terms/) for legal terms that apply to preview features.
-
 ## Prerequisites
 
 - An external tenant and public client application configured according to [Configure an application for native authentication](how-to-native-authentication-configure-app).

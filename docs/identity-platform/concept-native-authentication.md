@@ -43,10 +43,6 @@ Embedded native authentication is an authentication approach that lets your appl
 
 ## API version boundaries
 
-Important
-
-The Native Authentication API V2 is in preview. The [Native Authentication API V1](reference-native-authentication-api-v1) remains generally available. See the [Supplemental Terms of Use for Microsoft Azure Previews](https://azure.microsoft.com/support/legal/preview-supplemental-terms/) for legal terms that apply to preview features.
-
 The primary references describe the response-driven Native Authentication API, with native routes such as `/api/v2.0`. Follow service-returned links without rewriting their versions or paths. The `/oauth2/v2.0` OAuth endpoint path is also used by V1 integrations.
 
 Existing V1 integrations can continue to use the [V1 API reference](reference-native-authentication-api-v1) and its [SDK library references](reference-native-authentication-api-v1#sdk-references). The legacy V1 guides and tutorials have been removed from this documentation. This documentation change doesn't announce retirement of V1 or its SDKs. See [SDK compatibility and migration](how-to-migrate-native-authentication-v1-v2#sdk-compatibility) for platform and package requirements.
@@ -79,9 +75,9 @@ For supported custom authentication extension events, see the [approach comparis
 
 ## Integration responsibilities
 
-Use the configuration guide and API references for a direct integration, or use a documented JavaScript, Android, or Apple SDK. Follow the [SDK quickstart](quickstart-native-authentication) for a React Next.js sample, the [Android guide](how-to-native-authentication-android) for Kotlin examples, or the [iOS guide](how-to-native-authentication-ios) for Swift examples. SDK entry points and supported continuation interfaces are specific to the package and platform.
+Use the configuration guide and API references for a direct integration, or use a documented JavaScript, Android, or Apple SDK. Follow the [SDK quickstart](quickstart-native-authentication) for a React Next.js sample, the [Android guide](how-to-native-authentication-android) for Kotlin examples, or the [iOS guide](how-to-native-authentication-ios) for Swift examples.
 
-For JavaScript and TypeScript, use the generally available V2 SDK APIs in MSAL Browser. The [JavaScript SDK overview](concept-native-authentication-javascript-sdk) describes the shared entry points, result states, and error handling. SDK availability doesn't change the service methods enabled for your tenant or the availability of other platform SDKs.
+For JavaScript and TypeScript, use the V2 SDK APIs in MSAL Browser. The [JavaScript SDK overview](concept-native-authentication-javascript-sdk) describes the shared entry points, result states, and error handling. Installing the SDK doesn't enable authentication methods in your tenant.
 
 | Responsibility | What your application implements |
 | --- | --- |

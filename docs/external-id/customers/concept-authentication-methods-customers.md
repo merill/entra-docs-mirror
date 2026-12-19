@@ -15,7 +15,7 @@ ms.service: entra-external-id
 ms.subservice: external
 manager: adamstoffel
 ms.topic: concept-article
-ms.date: 2026-11-12T00:00:00Z
+ms.date: 2026-12-17T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: it-pro, seo-july-2024, msecd-doc-authoring-1030
 document_id: 45318478-94cf-144d-0dd7-d0bb70decf55
@@ -41,7 +41,7 @@ This article applies to External ID in external tenants. For information about w
 
 Microsoft Entra External ID supports several identity providers for your customer-facing apps.
 
-**Applies to external tenants:** Feature support varies by authentication approach and API or SDK version. Compare Microsoft-hosted authentication, Embedded native authentication, and Bring Your Own UX (BYO UX) in the [authentication approach overview](concept-choose-authentication-approach). Check feature availability in the [authentication support matrix](concept-supported-features-customers#authentication-approach-supportability).
+**Applies to external tenants:** Compare Microsoft-hosted authentication, Embedded native authentication, and Bring Your Own UX (BYO UX) in the [authentication approach overview](concept-choose-authentication-approach). Check feature availability in the [authentication support matrix](concept-supported-features-customers#authentication-approach-supportability).
 
 Customers can create a local account with an email address and a password or one-time passcode (OTP). They can also use an external identity provider (IdP), such as Facebook, Google, Apple, or another Microsoft Entra ID tenant. For custom providers, configure OpenID Connect (OIDC), Security Assertion Markup Language (SAML), or WS-Federation (WS-Fed). During sign-up, Microsoft Entra External ID creates a user object in your directory with the collected identity information.
 
@@ -51,13 +51,9 @@ This article describes the identity providers that are available for primary aut
 
 Configure identity providers in your external tenant. Confirm sign-up, sign-in, and recovery availability for each required method in the [methods and journeys comparison](concept-supported-features-customers#methods-and-journeys-by-approach). Review [Choose an authentication approach](concept-choose-authentication-approach) for architectural guidance and [Supported features](concept-supported-features-customers) for tenant capabilities.
 
-Important
-
-The Native Authentication API V2 is in preview. The [Native Authentication API V1](../../identity-platform/reference-native-authentication-api-v1) remains generally available. See the [Supplemental Terms of Use for Microsoft Azure Previews](https://azure.microsoft.com/support/legal/preview-supplemental-terms/) for legal terms that apply to preview features.
-
 For integration guidance, see the [Native Authentication API reference](../../identity-platform/reference-native-authentication), [platform-specific SDK guidance](../../identity-platform/concept-native-authentication#how-to-use-native-authentication), or [Bring Your Own UX requirements](concept-choose-authentication-approach#when-to-use-bring-your-own-ux).
 
-The provider-specific page interactions below describe Microsoft-hosted authentication. Configuring a provider in your tenant doesn't make it available through every Native Authentication API or SDK contract; verify the selected integration in the comparison.
+The provider-specific page interactions below describe Microsoft-hosted authentication. Check the comparison to see which providers your authentication approach supports.
 
 ## Email and password sign-in
 

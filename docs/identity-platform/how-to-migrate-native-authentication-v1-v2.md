@@ -40,10 +40,6 @@ github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blo
 
 The Native Authentication API uses service-provided states, actions, and links to drive authentication journeys in Microsoft Entra External ID. This guide helps you migrate an existing V1 integration to that response-driven contract. It covers direct HTTP integration and SDK compatibility. The V1 API reference and linked SDK library references remain available for existing integrations.
 
-Important
-
-The Native Authentication API V2 is in preview. The [Native Authentication API V1](reference-native-authentication-api-v1) remains generally available. See the [Supplemental Terms of Use for Microsoft Azure Previews](https://azure.microsoft.com/support/legal/preview-supplemental-terms/) for legal terms that apply to preview features.
-
 ## Prerequisites
 
 - An existing integration whose behavior you can compare with the [V1 API reference](reference-native-authentication-api-v1) and the [SDK library references](reference-native-authentication-api-v1#sdk-references) for your installed package.
@@ -56,7 +52,7 @@ The Native Authentication API V2 is in preview. The [Native Authentication API V
 Separate native HTTP calls from browser-delegated authentication before changing your app:
 
 1. Inventory calls to `/signup/v1.0/...`, `/resetpassword/v1.0/...`, `/oauth2/v2.0/initiate`, `/oauth2/v2.0/challenge`, `/oauth2/v2.0/introspect`, and V1 registration operations. Also inventory token requests using V1 grant types.
-2. If the app uses an SDK, identify its package version and native interfaces. Verify support for each required V2 scenario in that library's documentation. Use the direct API where a V2 wrapper contract is unavailable.
+2. If the app uses an SDK, identify its package version and native interfaces. Review the V2 entry points for your platform.
 3. Record the user flow, required attributes, API scopes, multifactor authentication (MFA) policies, registration requirements, browser fallback, and custom-header integrations that the app depends on.
 4. Compare those dependencies with the shared [method and journey matrix](../external-id/customers/concept-supported-features-customers#methods-and-journeys-by-approach). Choose the supported integration for each required capability before migrating it.
 
@@ -81,7 +77,7 @@ CORS and proxy configuration apply to cross-origin browser calls from SPAs with 
 
 ## SDK compatibility
 
-Use a Microsoft Authentication Library (MSAL) release that supports the V2 interfaces for your platform. See the linked SDK documentation for platform prerequisites and setup instructions.
+Use the latest stable release of the Microsoft Authentication Library (MSAL) for your platform. See the linked SDK documentation for platform prerequisites and setup instructions.
 
 | Platform | SDK requirements | V2 interface |
 | --- | --- | --- |
@@ -93,7 +89,7 @@ Display only methods returned for the transaction. Use the shared [method and jo
 
 - **Android:** Email and SMS strong-auth registration, activation-code submission, and resend are implemented. Other enrollment channels aren't implemented.
 - **Apple:** Registration, verification, and MFA resend have implementations. Use the returned states to identify the methods available for the current transaction.
-- **JavaScript:** The V2 SDK APIs are generally available in MSAL Browser. The package implements method selection, MFA, registration, activation, and resend. Use each returned state to determine the next step.
+- **JavaScript:** The V2 SDK APIs in MSAL Browser support method selection, MFA, registration, activation, and resend. Use each returned state to determine the next step.
 
 ### Android migration
 
@@ -224,7 +220,7 @@ Recovery can also start within sign-in by following a password method's `recover
 
 V1 uses `mfa_required` and `registration_required` capability declarations and token suberrors. V2 uses returned methods and actions for additional authentication.
 
-The direct API supports inline email and SMS registration. The [enrollment contract](reference-native-authentication#authentication-method-enrollment) defines `enroll` and `activate`. Phone registration uses `type: phone` with an advertised `sms` channel; an existing SMS verification method uses `type: sms`. Follow the operations advertised for the transaction, and apply the platform-specific SDK limits in SDK compatibility.
+The direct API supports inline email and SMS registration. The [enrollment contract](reference-native-authentication#authentication-method-enrollment) defines `enroll` and `activate`. Phone registration uses `type: phone` with an advertised `sms` channel; an existing SMS verification method uses `type: sms`. Follow the operations advertised for the transaction. For registration and resend interfaces, see SDK compatibility.
 
 ## Replace token acquisition and failure handling
 
