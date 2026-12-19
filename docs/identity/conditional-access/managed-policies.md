@@ -16,7 +16,7 @@ ms.subservice: conditional-access
 manager: adamstoffel
 ms.topic: concept-article
 ms.date: 2026-05-28T00:00:00Z
-ms.reviewer: swethar
+ms.reviewer: anksridhar
 ms.custom: sfi-image-nochange
 ai-usage: ai-assisted
 document_id: 363f6ddc-5e98-73d8-bf28-e94a1f49cd7f
@@ -82,6 +82,7 @@ These Microsoft-managed policies allow administrators to make simple modificatio
 - Multifactor authentication and reauthentication for risky sign-ins
 - Block access for high-risk users
 - Require remediation for high-risk users
+- Block high-risk service principals
 - [Require phishing resistant authentication for admins](/en-us/microsoft-365/baseline-security-mode/baseline-security-mode-settings) (Baseline security mode policy)
 
 ## How to access and manage Microsoft-managed policies
@@ -204,6 +205,28 @@ Key considerations:
 - This policy isn't supported for external and guest users.
 
 Administrators can review policy impact in report-only mode, exclude emergency access accounts, and turn the policy On before the scheduled enforcement date. If the policy remains in Report-only, Microsoft automatically enables it according to the schedule communicated to your tenant.
+
+### Block high-risk service principals
+
+This policy helps protect your organization by blocking token requests from high-risk service principals. Microsoft Entra ID Protection uses [workload identity risk detections](/en-us/entra/id-protection/concept-workload-identity-risk#workload-identity-risk-detections), such as leaked credentials and suspicious sign-ins, to assess the likelihood that a service principal has been compromised.
+
+Note
+
+This policy applies only to **single-tenant service principals** for applications registered in your tenant. It doesn't cover **multitenant service principals**, even if Microsoft Entra ID Protection identifies them as high risk.
+
+This policy targets:
+
+- All supported service principals in your tenant, except those you exclude
+- All resources and client app types
+
+Key considerations:
+
+- This policy evaluates service principal risk, not user risk or sign-in risk.
+- It doesn't apply to user accounts, managed identities, or Microsoft applications.
+- Administrators can exclude individual service principals or use filters based on custom security attributes. Only the policy state and exclusions are editable.
+- Blocking token requests can interrupt applications and automated processes. Work with application owners to [investigate risky workload identities](/en-us/entra/id-protection/concept-workload-identity-risk#investigate-risky-workload-identities) before enforcement.
+
+In eligible tenants, the policy starts in **Report-only** mode and doesn't block access. Administrators can review the **Report-only** tab in the [service principal sign-in logs](workload-identity#sign-in-logs) to see which requests the policy would block. If the policy remains in **Report-only**, Microsoft automatically enables it according to the schedule communicated to your tenant.
 
 ## Upgrade from security defaults
 

@@ -409,7 +409,7 @@ If you previously disabled browser QUIC specifically for Global Secure Access, r
 
 Important
 
-Cloud firewall for clients supports QUIC acquisition and blocking in preview, not end-to-end QUIC forwarding. An **Allow** rule for UDP port `443` doesn't enable supported end-to-end QUIC connectivity.
+Cloud firewall is generally available for the Windows client and supports QUIC traffic acquisition and blocking. However, known client issues can affect QUIC connectivity, so connections might succeed or fail depending on the application, even when a firewall rule allows UDP port `443`. Browsers and other HTTP applications that support fallback can use HTTP/2 or HTTP/1.1 over TCP when QUIC fails. Applications without a fallback mechanism might lose connectivity.
 
 ### Configure settings for Microsoft Entra Internet Access by using Intune
 
