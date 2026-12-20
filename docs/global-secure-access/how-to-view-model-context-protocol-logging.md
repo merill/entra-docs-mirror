@@ -14,7 +14,7 @@ feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d9
 ms.service: global-secure-access
 manager: alexpav
 ms.topic: how-to
-ms.date: 2026-03-31T00:00:00Z
+ms.date: 2026-12-16T00:00:00Z
 ai-usage: ai-assisted
 document_id: 6088c4b6-3f05-f905-ba15-e655047cbf33
 document_version_independent_id: 6088c4b6-3f05-f905-ba15-e655047cbf33

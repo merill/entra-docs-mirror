@@ -14,7 +14,7 @@ feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d9
 ms.service: global-secure-access
 manager: alexpav
 ms.topic: concept-article
-ms.date: 2026-11-22T00:00:00Z
+ms.date: 2026-12-16T00:00:00Z
 ms.reviewer: kerenSemel
 ai-usage: ai-assisted
 document_id: 47759872-0045-2987-bb37-a1f37acea508
