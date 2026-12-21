@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "cursor": "https://learn.microsoft.com/en-us/entra/identity/saas-apps/jamfprosamlconnector-tutorial",
+  "cursor": "https://learn.microsoft.com/en-us/entra/identity/saas-apps/idid-manager-tutorial",
   "pages": {
     "https://learn.microsoft.com/en-us/entra/": {"etag":"\"x9QbZlshMO4xN0S8lSUgSSLKM1U=\"","gitCommitId":"1f69d2717e26373c40bbe0a5fe8fcdb6684c6a67","path":"docs/index.md","sourcePath":"docs/index.yml","updatedAt":"2026-12-08T08:34:00.0000000Z"},
     "https://learn.microsoft.com/en-us/entra/agent-id/": {"etag":"\"1ZJq/S4EBBfHxEMxIrW6Ff/qwhc=\"","gitCommitId":"cc69d860a4bb41dfafbdf5063125a011526df4ae","path":"docs/agent-id/index.md","sourcePath":"docs/agent-id/index.yml","updatedAt":"2026-11-17T08:34:00.0000000Z"},
