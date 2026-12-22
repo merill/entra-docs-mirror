@@ -41,10 +41,6 @@ This capability is useful when a Private Access application segment overlaps the
 
 When **Prefer Local Network** is enabled, the client identifies the directly connected local subnet and sends matching traffic directly to the local network.
 
-Note
-
-Home network support is currently in preview. This information relates to a prerelease product that might be substantially modified before release. Microsoft makes no warranties, expressed or implied, with respect to the information provided here. For more information, see the [Microsoft Entra preview terms](https://azure.microsoft.com/support/legal/preview-supplemental-terms/).
-
 ## Prerequisites
 
 Before you begin, make sure you have:
