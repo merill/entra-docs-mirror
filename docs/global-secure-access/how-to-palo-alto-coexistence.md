@@ -1,6 +1,6 @@
 ---
 title: Security Service Edge (SSE) coexistence with Microsoft and Palo Alto Networks - Global Secure Access | Microsoft Learn
-description: Deploy Microsoft Entra Private Access alongside Palo Alto Prisma Access. Includes configuration steps for secure internet access and private application connectivity.
+description: Deploy Microsoft Entra Private Access and Internet Access alongside Palo Alto Prisma Access. Configure private, user internet, and local AI agent traffic.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-palo-alto-coexistence
 platformId: b3845034-bb12-7587-8efd-7f4c8499aaf6
 locale: en-us
@@ -14,7 +14,7 @@ feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d9
 ms.service: global-secure-access
 manager: alexpav
 ms.topic: how-to
-ms.date: 2026-05-26T00:00:00Z
+ms.date: 2026-12-17T00:00:00Z
 ms.subservice: entra-private-access
 ms.reviewer: shkhalid
 ai-usage: ai-assisted
@@ -43,27 +43,29 @@ This document contains steps to deploy these solutions side by side across sever
 
 1. **Microsoft Entra Private Access with Palo Alto Prisma Access for secure Internet Access**
 
-In this scenario Global Secure Access will handle private application traffic. Prisma Access will only capture Internet traffic.
+    In this scenario Global Secure Access will handle private application traffic. Prisma Access will only capture Internet traffic.
+2. **Microsoft Entra Private Access with Palo Alto Prisma Access for Private Application and Internet Access**
 
-1. **Microsoft Entra Private Access with Palo Alto Prisma Access for Private Application and Internet Access**
+    In this scenario both clients will handle traffic for separate private applications. Private applications in Microsoft Entra Private Access will be handled by Global Secure Access while private applications in Prisma Access service connections, or ZTNA connectors, will be accessed through GlobalProtect client. Internet traffic will be handled by Prisma Access.
+3. **Microsoft traffic with Palo Alto Prisma Access for Private Application and Internet Access**
 
-In this scenario both clients will handle traffic for separate private applications. Private applications in Microsoft Entra Private Access will be handled by Global Secure Access while private applications in Prisma Access service connections, or ZTNA connectors, will be accessed through GlobalProtect client. Internet traffic will be handled by Prisma Access.
+    In this scenario Global Secure Access will handle all Microsoft 365 traffic. Prisma Access will handle Private applications via service connection or ZTNA connectors. Internet traffic will be handled by Prisma Access.
+4. **Microsoft Entra Internet Access and Microsoft traffic with Palo Alto Prisma Access for Private Application Access**
 
-1. **Microsoft traffic with Palo Alto Prisma Access for Private Application and Internet Access**
+    In this scenario Global Secure Access will handle Internet and Microsoft 365 traffic. Prisma Access will only capture private application traffic via service connection or ZTNA connectors.
+5. **Microsoft Entra Internet Access for agentic traffic with Palo Alto Prisma Access for users**
 
-In this scenario Global Secure Access will handle all Microsoft 365 traffic. Prisma Access will handle Private applications via service connection or ZTNA connectors. Internet traffic will be handled by Prisma Access.
-
-1. **Microsoft Entra Internet Access and Microsoft traffic with Palo Alto Prisma Access for Private Application Access**
-
-In this scenario Global Secure Access will handle Internet and Microsoft 365 traffic. Prisma Access will only capture private application traffic via service connection or ZTNA connectors.
+    In this scenario, Microsoft Entra Internet Access acquires traffic from local AI agents, while Palo Alto Prisma Access handles user internet traffic.
 
 Note
 
-The following configurations were tested for Palo Alto Prisma Access and managed with Strata Cloud Manager. Private application access was tested through Service Connections and ZTNA connectors. Connectivity to Prisma Access service was provided by GlobalProtect and tested with SSL and IPsec VPN configurations.
+The first four configurations were tested for Palo Alto Prisma Access and managed with Strata Cloud Manager. Private application access was tested through Service Connections and ZTNA connectors. Connectivity to Prisma Access service was provided by GlobalProtect and tested with SSL and IPsec VPN configurations.
 
 **Prerequisites**
 
-To configure Microsoft and Palo Alto Prisma Access for a unified SASE solution, start by setting up Microsoft Entra Internet Access and Microsoft Entra Private Access. Next, configure Prisma Access for private application access by service connection or ZTNA connector. Finally, make sure to establish the required FQDN and IP bypasses to ensure smooth integration between the two platforms.
+Complete the prerequisites for the scenarios you plan to deploy. For the agentic traffic scenario, you need Microsoft Entra Internet Access and Palo Alto Prisma Access for internet access. Microsoft Entra Private Access, its private network connector, and Prisma Access service connections or ZTNA connectors for private applications aren't required.
+
+To configure Microsoft and Palo Alto Prisma Access for scenarios that include private access, start by setting up Microsoft Entra Internet Access and Microsoft Entra Private Access. Next, configure Prisma Access for private application access by service connection or ZTNA connector. Finally, make sure to establish the required FQDN and IP bypasses to ensure smooth integration between the two platforms.
 
 - Set up Microsoft Entra Internet Access and Microsoft Entra Private Access. These products make up the Global Secure Access solution.
 - Set up Palo Alto Prisma Access for Private Access and Internet Access
@@ -315,3 +317,28 @@ For information about troubleshooting health check failures, see [Troubleshoot t
 5. Sign in to Palo Alto Networks’ Strata Cloud Manager and browse to **Incidents & Alerts** &gt; **Log Viewer**. Validate traffic related to the RDP session is present and that traffic related to Microsoft 365 and Internet Traffic such as `Instagram.com`, Outlook Online, and SharePoint Online is missing from the Prisma Access logs.
 6. In the system tray, right-click **Global Secure Access Client** and then select **Advanced Diagnostics**. In the network traffic dialog box, select **Stop collecting**.
 7. Scroll to observe that the Global Secure Access client **isn't** capturing traffic from the private application. Also, observe that the Global Secure Access client **is** capturing traffic for Microsoft 365 and other internet traffic.
+
+## Microsoft Entra Internet Access for agentic traffic with Palo Alto Prisma Access for users
+
+Use this scenario to route traffic from supported local AI agents, such as GitHub Copilot CLI or Claude Code, through Microsoft Entra Internet Access while Palo Alto Prisma Access continues to handle user internet traffic. The Global Secure Access and GlobalProtect clients run on the same device. The Internet Access profile's **Source matching conditions** distinguish local agent traffic from user traffic, rather than relying only on the destination.
+
+### Configure Microsoft Entra Internet Access for local agents
+
+Configure the Internet Access profile to acquire traffic from local agents only:
+
+1. Review the [Internet Access profile prerequisites](how-to-manage-internet-access-profile#prerequisites), including the required administrator role and licensing.
+2. Install and configure the Global Secure Access client on supported Windows or macOS devices. For supported local agent types and client version requirements, see [How to enable agentic acquire policy](how-to-manage-internet-access-profile#how-to-enable-agentic-acquire-policy).
+3. Follow [How to enable agentic acquire policy](how-to-manage-internet-access-profile#how-to-enable-agentic-acquire-policy) to enable the Internet Access profile and set **Source matching conditions** to **Agents** (**Match traffic from local agents only**). Don't select **Any**, which doesn't restrict acquisition by source.
+4. Keep the Microsoft traffic forwarding profile disabled for this scenario so that it doesn't separately acquire user Microsoft 365 traffic.
+
+Source matching doesn't replace acquisition rules. The Internet Access profile's acquisition and bypass rules still determine which destinations, ports, and protocols it acquires from local agents.
+
+### Verify agent and user traffic flow
+
+After the updated forwarding profile reaches the device, verify that each solution handles the intended traffic:
+
+1. In the Global Secure Access client, open **Advanced Diagnostics** and confirm that the Internet Access forwarding profile is applied and **Health Check** reports no failures.
+2. On the **Traffic** tab, select **Start collecting**.
+3. Use a supported local AI agent to generate internet traffic to a destination covered by the Internet Access profile's acquisition rules and not excluded by a bypass rule. Confirm that the traffic appears in Global Secure Access client diagnostics and in **Global Secure Access** &gt; **Monitor** &gt; **Traffic logs** in the Microsoft Entra admin center.
+4. Open the same destination in a web browser. Confirm that this user traffic isn't acquired by the Global Secure Access client and appears in **Incidents & Alerts** &gt; **Log Viewer** in Strata Cloud Manager.
+5. In the Global Secure Access client **Traffic** tab, select **Stop collecting**.

@@ -3965,6 +3965,8 @@ The following roles should not be used. They have been deprecated and will be re
 - Device Users
 - Email Verified User Creator
 - Mailbox Administrator
+- Modern Commerce Administrator
+- Modern Commerce User
 - Workplace Device Join
 
 ## Roles not shown in the portal
@@ -3980,7 +3982,8 @@ Not every role returned by PowerShell or Microsoft Graph API is visible in Micro
 | Directory Synchronization Accounts | Not shown because it shouldn't be used | Directory Synchronization Accounts documentation |
 | Guest User | Not shown because it can't be used | NA |
 | Microsoft 365 Support Engineer | Not shown because it shouldn't be used | Microsoft 365 Support Engineer documentation |
-| Modern Commerce Administrator | Not shown because it can't be used | Modern Commerce Administrator |
+| Modern Commerce Administrator | Deprecated | Modern Commerce Administrator |
+| Modern Commerce User | Deprecated | Modern Commerce User |
 | Partner Tier 1 Support | Not shown because it shouldn't be used | Partner Tier1 Support documentation |
 | Partner Tier 2 Support | Not shown because it shouldn't be used | Partner Tier2 Support documentation |
 | Restricted Guest User | Not shown because it can't be used | NA |
@@ -4033,7 +4036,9 @@ Do not use - not intended for general use.
 
 Template ID: d24aef57-1500-4070-84db-2666f29cf966
 
-Don't use. This role isn't returned by PowerShell or the Microsoft Graph API. It's automatically assigned from Commerce, and isn't intended or supported for any other use.
+This role has been deprecated and can't be assigned.
+
+Removing this role assignment from a user has no impact. For general information about identifying and managing Microsoft Entra role assignments, see [Assign Microsoft Entra roles](manage-roles-portal) and [List unifiedRoleAssignments](/en-us/graph/api/rbacapplication-list-roleassignments). To remove an assignment by its assignment ID, see [Remove-MgRoleManagementDirectoryRoleAssignment](/en-us/powershell/module/microsoft.graph.identity.governance/remove-mgrolemanagementdirectoryroleassignment) or [Delete unifiedRoleAssignment](/en-us/graph/api/unifiedroleassignment-delete).
 
 The Modern Commerce Administrator role gives certain users permission to access Microsoft 365 admin center and see the left navigation entries for **Home**, **Billing**, and **Support**. The content available in these areas is controlled by [commerce-specific roles](/en-us/azure/cost-management-billing/manage/understand-mca-roles) assigned to users to manage products that they bought for themselves or your organization. This might include tasks like paying bills, or for access to billing accounts and billing profiles.
 
@@ -4054,3 +4059,9 @@ If the Modern Commerce Administrator role is unassigned from a user, they lose a
 | microsoft.commerce.volumeLicenseServiceCenter/allEntities/allTasks | Manage all aspects of Volume Licensing Service Center |
 | microsoft.office365.supportTickets/allEntities/allTasks | Create and manage Microsoft 365 service requests |
 | microsoft.office365.webPortal/allEntities/basic/read | Read basic properties on all resources in the Microsoft 365 admin center |
+
+### Modern Commerce User
+
+This role has been deprecated by the Commerce team and shouldn't be assigned.
+
+Removing this role assignment from a user has no impact. For general information about identifying and managing Microsoft Entra role assignments, see [Assign Microsoft Entra roles](manage-roles-portal) and [List unifiedRoleAssignments](/en-us/graph/api/rbacapplication-list-roleassignments). To remove an assignment by its assignment ID, see [Remove-MgRoleManagementDirectoryRoleAssignment](/en-us/powershell/module/microsoft.graph.identity.governance/remove-mgrolemanagementdirectoryroleassignment) or [Delete unifiedRoleAssignment](/en-us/graph/api/unifiedroleassignment-delete).
