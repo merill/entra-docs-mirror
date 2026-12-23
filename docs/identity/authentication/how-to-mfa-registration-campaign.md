@@ -15,7 +15,7 @@ ms.service: entra-id
 ms.subservice: authentication
 manager: tilarso
 ms.topic: how-to
-ms.date: 2026-12-09T00:00:00Z
+ms.date: 2026-12-22T00:00:00Z
 ms.reviewer: marisanchez
 ai-usage: ai-assisted
 ms.custom: sfi-ga-nochange, sfi-image-nochange, msecd-doc-authoring-1026
@@ -510,7 +510,7 @@ It depends on the registration campaign:
 - Passkey registration campaigns are supported on mobile devices, including:
 
     - Browser-based experiences on mobile devices.
-    - Native iOS mobile apps. Native Android mobile app support isn't currently available.
+    - Native iOS and Android mobile apps. For supported Microsoft apps on Android, see [Microsoft app support without authentication broker](concept-fido2-compatibility?tabs=native#microsoft-app-support-without-authentication-broker).
 
 ### How long does the campaign run?
 

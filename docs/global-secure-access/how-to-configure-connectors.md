@@ -1,6 +1,6 @@
 ---
-title: How to configure connectors for Microsoft Entra Private Access - Global Secure Access | Microsoft Learn
-description: Set up private network connectors that enable outbound connections from your private network to Global Secure Access. Includes installation, connector groups, and high availability.
+title: Configure Windows connectors for Microsoft Entra Private Access - Global Secure Access | Microsoft Learn
+description: Install and register Windows private network connectors for Microsoft Entra Private Access and application proxy. Configure connector groups and verify connectivity.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-configure-connectors
 platformId: 813a43ea-e86d-5339-ffb6-aadef1dc9d83
 locale: en-us
@@ -14,7 +14,7 @@ feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d9
 ms.service: global-secure-access
 manager: alexpav
 ms.topic: how-to
-ms.date: 2026-05-26T00:00:00Z
+ms.date: 2026-12-22T00:00:00Z
 ms.subservice: entra-private-access
 ms.reviewer: katabish
 ai-usage: ai-assisted
@@ -34,11 +34,13 @@ source_path: docs/global-secure-access/how-to-configure-connectors.md
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/global-secure-access/how-to-configure-connectors.md
 ---
 
-# How to configure connectors for Microsoft Entra Private Access - Global Secure Access
+# Configure Windows connectors for Microsoft Entra Private Access - Global Secure Access
 
 ## Overview
 
 Connectors are lightweight agents that run on a server in a private network and facilitate outbound connections to the Global Secure Access service. Connectors must be installed on a Windows Server that has access to the backend resources and applications. You can organize connectors into connector groups, with each group handling traffic to specific applications. To learn more about connectors, see [Microsoft Entra private network connectors](concept-connectors).
+
+This article covers Windows connectors. To deploy the container-based Linux connector for Microsoft Entra Private Access, see [Configure Linux connectors (preview)](how-to-configure-linux-connectors).
 
 ## Prerequisites
 
@@ -212,7 +214,7 @@ The Private Network Connector is now available on [Azure Marketplace](https://az
 
 ## Things to know
 
-If you've previously installed a connector, reinstall it to get the latest version. When upgrading, uninstall the existing connector and delete any related folders. To see information about previously released versions and what changes they include, see [Application Proxy: Version Release History](/en-us/azure/active-directory/app-proxy/application-proxy-release-version-history).
+If you've previously installed a connector, reinstall it to get the latest version. When upgrading, uninstall the existing connector and delete any related folders. To see information about previously released Windows versions and what changes they include, see [Windows connector version release history](reference-version-history).
 
 If you choose to have more than one Windows server for your on-premises applications, you need to install and register the connector on each server. You can organize the connectors into connector groups. For more information, see [connector groups](concept-connector-groups).
 
