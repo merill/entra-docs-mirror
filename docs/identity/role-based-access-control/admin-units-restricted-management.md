@@ -15,7 +15,7 @@ ms.service: entra-id
 ms.subservice: role-based-access-control
 manager: dkershaw
 ms.topic: concept-article
-ms.date: 2026-12-07T00:00:00Z
+ms.date: 2026-12-23T00:00:00Z
 ms.custom: oldportal, it-pro;, sfi-ga-nochange
 ai-usage: ai-assisted
 document_id: 3e507877-02a1-ce25-3100-fa6a85f0b5d8
@@ -93,9 +93,13 @@ For administrators not explicitly assigned at the restricted management administ
 | Add or remove a group as a site owner in SharePoint |  | ✅ |
 | Assign licenses and update the usage location of users in a restricted management administrative unit |  | ✅ |
 
+Important
+
+The cross-tenant synchronization service, `Microsoft.Azure.SyncFabric`, is exempt from restricted management administrative unit checks in app-only flows. Its authorized synchronization operations can include deleting protected users and removing users from protected security groups. For details, see Cross-tenant synchronization.
+
 ## Who can modify objects?
 
-Only administrators with an explicit assignment at the scope of a restricted management administrative unit can change the Microsoft Entra properties of objects in the restricted management administrative unit.
+Administrators must have an explicit assignment at the scope of a restricted management administrative unit to change the Microsoft Entra properties of objects in the restricted management administrative unit. For application access, see Programmability.
 
 | Role | Scope | Blocked | Allowed |
 | --- | --- | --- | --- |
@@ -117,6 +121,14 @@ If an administrator with tenant scope attempts to modify an object in a restrict
 For users and devices, this message appears on the **Overview** page. For groups, this message appears on the **Members** page.
 
 [![Screenshot of a message that indicates that user is a member of a restricted management administrative unit and management rights are limited.](media/admin-units-restricted-management/user-restricted-message.png)](media/admin-units-restricted-management/user-restricted-message.png#lightbox)
+
+### Cross-tenant synchronization
+
+The cross-tenant synchronization service, `Microsoft.Azure.SyncFabric` (app ID: `00000014-0000-0000-c000-000000000000`), is exempt from restricted management administrative unit checks when it operates in an app-only flow, without a signed-in user. This exception is by design.
+
+The service can perform authorized synchronization operations that delete users in restricted management administrative units. It can also change the membership of security groups in restricted management administrative units, including removing users from those groups. For group membership changes, protection depends on whether the group is in a restricted management administrative unit, not whether an individual member is in one.
+
+Don't rely on restricted management administrative unit membership alone to prevent changes by cross-tenant synchronization. Review your cross-tenant synchronization scope and provisioning configuration to control which users the service manages.
 
 ## Who can manage restricted management administrative units?
 
@@ -170,7 +182,7 @@ Here are some of the limits and constraints for restricted management administra
 
 ## Programmability
 
-Applications can't modify objects in restricted management administrative units by default. To grant an application access to manage objects in a restricted management administrative unit, you must assign a Microsoft Entra role to the application at the scope of the restricted management administrative unit. If you assign [Microsoft Graph application permissions](/en-us/graph/permissions-reference) to the application, those permissions won't apply because it's restricted.
+Applications can't modify objects in restricted management administrative units by default. To grant an application access to manage those objects, you must assign a Microsoft Entra role to the application at the scope of the restricted management administrative unit. Assigning [Microsoft Graph application permissions](/en-us/graph/permissions-reference) alone doesn't grant access to restricted objects. For the cross-tenant synchronization exception, see Cross-tenant synchronization.
 
 ## License requirements
 
