@@ -14,9 +14,9 @@ feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d9
 ms.service: global-secure-access
 manager: alexpav
 ms.topic: reference
-ms.date: 2026-08-21T00:00:00Z
+ms.date: 2026-12-29T00:00:00Z
 ms.reviewer: lirazbarak
-ms.custom: msecd-doc-authoring-1024
+ms.custom: msecd-doc-authoring-1030
 ai-usage: ai-assisted
 document_id: ec95de65-8dc2-aca0-ab10-f22eb417fe43
 document_version_independent_id: ec95de65-8dc2-aca0-ab10-f22eb417fe43
@@ -45,6 +45,23 @@ You can download the current version of the Global Secure Access client from the
 2. Browse to **Global Secure Access** &gt; **Connect** &gt; **Client download**.
 3. Select the **macOS** tab.
 4. Select **Download Client**. ![Screenshot of the client download screen with the Download Client button highlighted.](media/reference-macos-client-release-history/macos-client-download-screen.png)
+
+## Version 1.1.26090806
+
+Released for download on December 29, 2026.
+
+### Functional changes
+
+- Added support for internal source IP addresses in Cloud Firewall scenarios.
+- Added Intelligent Local Access (ILA) private network configuration details to the **Forwarding Profile** tab of the Advanced Diagnostics tool.
+- Added the traffic forwarding profile name and ID to the **Forwarding Profile** tab of the Advanced Diagnostics tool.
+
+### Other changes
+
+- Security improvements.
+- Accessibility improvements.
+- Enhanced telemetry for better supportability and monitoring.
+- Miscellaneous bug fixes and improvements.
 
 ## Version 1.1.26060207
 
