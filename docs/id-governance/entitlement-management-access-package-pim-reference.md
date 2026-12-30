@@ -1,5 +1,5 @@
 ---
-title: Using groups managed by Privileged Identity Management with access packages - Microsoft Entra ID Governance | Microsoft Learn
+title: Using groups enabled in Privileged Identity Management with access packages - Microsoft Entra ID Governance | Microsoft Learn
 description: This article serves as a reference for Microsoft Entra ID behavior when assignment periods of an access package and PIM policy don't align.
 canonicalUrl: https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-access-package-pim-reference
 platformId: 71ef2ff7-7a81-6cbb-c814-f974e7b57c97
@@ -30,9 +30,9 @@ source_path: docs/id-governance/entitlement-management-access-package-pim-refere
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/id-governance/entitlement-management-access-package-pim-reference.md
 ---
 
-# Using groups managed by Privileged Identity Management with access packages - Microsoft Entra ID Governance
+# Using groups enabled in Privileged Identity Management with access packages - Microsoft Entra ID Governance
 
-This article contains information about Microsoft Entra ID behavior in scenarios where a group managed by PIM, and the access package expiration periods, differ. By assigning a group managed by PIM to an access package, you're able to assign eligible roles when an access package is requested. If you’re looking for a guide on setting up a group to assign eligible roles via access packages, see: [Assign eligible group membership and ownership in access packages via Privileged Identity Management for Groups (Preview)](entitlement-management-access-package-eligible).
+This article contains information about Microsoft Entra ID behavior in scenarios where a group enabled in Privileged Identity Management (PIM), and the access package expiration periods, differ. By assigning a group enabled in PIM to an access package, you're able to assign eligible roles when an access package is requested. If you’re looking for a guide on setting up a group to assign eligible roles via access packages, see: [Assign eligible group membership and ownership in access packages via Privileged Identity Management for Groups (Preview)](entitlement-management-access-package-eligible).
 
 ## Shorter access package expiration
 

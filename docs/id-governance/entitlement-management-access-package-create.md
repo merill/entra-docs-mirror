@@ -16,7 +16,7 @@ manager: alfilipi
 ms.subservice: entitlement-management
 ms.topic: how-to
 ms.custom: msecd-doc-authoring-1032
-ms.date: 2024-08-25T00:00:00Z
+ms.date: 2026-12-28T00:00:00Z
 document_id: 066dbfa5-08ba-8b7a-845b-854c873362b6
 document_version_independent_id: 97d7f2b3-904a-574f-3732-9f6851291890
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/entitlement-management-access-package-create.md
@@ -111,7 +111,7 @@ If you're not sure which resource roles to include, you can skip adding them whi
     ![Screenshot that shows resource role selection for a new access package.](media/entitlement-management-access-package-create/resource-roles-role.png)
 
     For SharePoint Online sites with a large number of roles, use the search box to find the role you want to add to the access package. Search returns matching SharePoint roles even when all available roles aren't initially displayed in the list.
-4. For [groups managed by Privileged Identity Management](privileged-identity-management/groups-discover-groups), both active and eligible roles are available as options. ![Screenshot of available roles to be assigned to PIM for groups resource in an access package.](media/entitlement-management-access-package-create/pim-for-groups-roles.png)
+4. For [groups enabled in Privileged Identity Management (PIM)](privileged-identity-management/concept-pim-for-groups#groups-enabled-in-privileged-identity-management), both active and eligible memberships/ownerships are available as options. The group must be enabled in PIM before you add eligible roles to an access package. ![Screenshot of available roles to be assigned to PIM for groups resource in an access package.](media/entitlement-management-access-package-create/pim-for-groups-roles.png)
 5. For [assigning Microsoft Entra roles](entitlement-management-roles), both active and eligible member assignments are available as options.
 6. For [including API permissions](entitlement-management-access-package-resources#add-an-api-permission) as a resource role of an access package for service principals or agent IDs, select one or more API permissions from the list. API permissions can be either delegated or application permissions, depending on whether the agent is working alongside the user or operating autonomously on its own. ![Screenshot of adding API permissions as resource roles to an access package.](media/entitlement-management-access-package-create/api-permissions-roles.png)
 7. Select **Next: Requests**.

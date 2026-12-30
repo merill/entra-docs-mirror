@@ -15,7 +15,7 @@ ms.service: entra-id-governance
 manager: alfilipi
 ms.subservice: entitlement-management
 ms.topic: how-to
-ms.date: 2025-06-25T00:00:00Z
+ms.date: 2026-12-28T00:00:00Z
 document_id: f925338f-e219-4fae-3ef7-460bcfc40d4e
 document_version_independent_id: 4b2d9db3-90a2-e4d1-282f-44ebce285412
 original_content_git_url: https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/id-governance/entitlement-management-access-package-resources.md
@@ -143,7 +143,7 @@ For more information, see [Compare groups](/en-us/office365/admin/create-groups/
     | Distribution | Used for sending notifications to a group of people. |
     | Microsoft 365 | Microsoft 365 Group that isn't Teams-enabled. Used for collaboration between identities, both inside and outside your company. |
     | Team | Microsoft 365 Group that is Teams-enabled. Used for collaboration between identities, both inside and outside your company. |
-4. In the **Role** list, select the role you want to assign. If the [group is managed by Privileged Identity Management](privileged-identity-management/groups-discover-groups), eligible memberships such as **Eligible Owner** and **Eligible Member** are also options that can be selected.
+4. In the **Role** list, select the role you want to assign. For [groups enabled in Privileged Identity Management (PIM)](privileged-identity-management/concept-pim-for-groups#groups-enabled-in-privileged-identity-management), eligible memberships/ownerships such as **Eligible Owner** and **Eligible Member** are also options that can be selected. The group must be enabled in PIM before you add these roles.
 
     You typically select the Member role. If you select the Owner role, then identities become an owner of the group, which allows those identities to add or remove other members or owners.
 
@@ -154,7 +154,7 @@ For more information, see [Compare groups](/en-us/office365/admin/create-groups/
 
 Note
 
-If an Access Package expiration period exceeds the "*Expire eligible assignments after*" policy setting in the PIM managed group, it can cause discrepancies between Entitlement Management and Privileged Identity Management, leading to identities losing access while EM shows they're still assigned. For more information, see: [Using groups managed by Privileged Identity Management with access packages reference](entitlement-management-access-package-pim-reference).
+If an Access Package expiration period exceeds the "*Expire eligible assignments after*" setting in the group's PIM policy, it can cause discrepancies between Entitlement Management and Privileged Identity Management, leading to identities losing access while EM shows they're still assigned. For more information, see: [Using eligible group memberships/ownerships with Privileged Identity Management in access packages](entitlement-management-access-package-pim-reference).
 
 ## Add an application resource role
 

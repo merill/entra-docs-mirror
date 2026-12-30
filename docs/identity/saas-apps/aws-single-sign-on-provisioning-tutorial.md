@@ -183,11 +183,10 @@ With PIM for Groups, you can provide just-in-time access to groups in Amazon Web
 **Enable PIM for groups**
 
 1. Create a second group in Microsoft Entra ID. This group provides access to admin permissions in AWS.
-2. Bring the group under [management in Microsoft Entra PIM](/en-us/azure/active-directory/privileged-identity-management/groups-discover-groups).
-3. Assign your test user as [eligible for the group in PIM](/en-us/azure/active-directory/privileged-identity-management/groups-assign-member-owner) with the role set to member.
-4. Assign the second group to the AWS IAM Identity Center application.
-5. Use on-demand provisioning to create the group in AWS IAM Identity Center.
-6. Sign-in to AWS IAM Identity Center and assign the second group the necessary permissions to perform admin tasks.
+2. Assign your test user as [eligible for the group in PIM](/en-us/azure/active-directory/privileged-identity-management/groups-assign-member-owner) with the role set to member.
+3. Assign the second group to the AWS IAM Identity Center application.
+4. Use on-demand provisioning to create the group in AWS IAM Identity Center.
+5. Sign-in to AWS IAM Identity Center and assign the second group the necessary permissions to perform admin tasks.
 
 Now any end user that was made eligible for the group in PIM can get JIT access to the group in AWS by [activating their group membership](/en-us/azure/active-directory/privileged-identity-management/groups-activate-roles#activate-a-role).
 
